@@ -15,7 +15,7 @@ This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pu
  * [[DoESStyleGuide]]
 
 ## Equipment
- * [[Mangusta Mill]]: Details of the large experimental CNC mill
+ * [[Arcitype]]: Details of the large experimental CNC mill
 
  * [[LaserPrinter]]: details for how to connect to printer
  * [[LaserCutter]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
