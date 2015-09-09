@@ -1,7 +1,7 @@
-#### Small print
+> #### Small print
 This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pursuant to [Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97).  Main reason is to ride off github user accounts.  Use Markdown edit mode as github's mediawiki implementation seems buggy.
 
-## The Basics You Need To Know
+## The Basics
  * Join the Mailing List: http://doesliverpool.com/get-involved/
  * [Somebody Should...](https://github.com/DoESLiverpool/somebody-should/issues): suggest improvements! Help us make them happen (if you want)!  
  * [[DoESPledges]]: A page to work out what cool things we should get at DoES
@@ -14,7 +14,9 @@ This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pu
  * [[DoESCentralHeating]]
  * [[DoESStyleGuide]]
 
-## DoES Equipment
+## Equipment
+ * [[Mangusta Mill]]: Details of the large experimental CNC mill
+
  * [[LaserPrinter]]: details for how to connect to printer
  * [[LaserCutter]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
  * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
@@ -23,7 +25,6 @@ This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pu
  * [[RepRapPrusaMendel]]: details of the other 3D-printer
  * [[Up3dPrinter]]: details of the other other 3D-printer
  * [[CNCMill]]: details of the small Proxxon CNC mill
- * [[ArcitypeMill]]: details of the large CNC mill
  * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
  * * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
  * [[VacuumFormer]]: info on the vac former
