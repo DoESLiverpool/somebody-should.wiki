@@ -1,13 +1,12 @@
 > #### Small print
 This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pursuant to [Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97).  Main reason for the change is to ride off github user accounts so that more people can edit content (and so can you).  Use Markdown as github's mediawiki implementation seems buggy.
 
-# The Basics
  * Join the Mailing List: http://doesliverpool.com/get-involved/
  * [Somebody Should...](https://github.com/DoESLiverpool/somebody-should/issues): suggest improvements! Help us make them happen (if you want)!  
  * [[DoESPledges]]: A page to work out what cool things we should get at DoES
  * [[Events]]: A page listing regular and one off events held at and/or by DoES.
 
-# Departments
+# Equipment
 Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 
 ### 3D Printing
@@ -38,6 +37,12 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
  * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
+
+# Infrastructure
+* [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
+* [DoES Screen](https://github.com/DoESLiverpool/doesscreens): The display of information next to the door.
+* [Coffeebot](https://github.com/DoESLiverpool/CoffeeBot/wiki): Check the coffee pot stock levels.
+* [[Access]]: [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 
 # Projects
  * [[FlightsOfFancy]]: ideas for future of DoES
