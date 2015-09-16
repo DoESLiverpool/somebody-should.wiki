@@ -5,6 +5,7 @@ It needs a proper name, AdrianMcEwen just decided to name it the Mangusta Mill b
 # Specification
  * Build area 250mm x 250mm x 100mm
  * Controller is http://www.linuxcnc.org/
+ * [[Arcitype Bill of materials]]
 
 # Uses
 Can cut steel, aluminium, resin, plastic, PCBs and moves very fast.  
@@ -13,5 +14,7 @@ Can cut steel, aluminium, resin, plastic, PCBs and moves very fast.
  * Better clamping technology and knowhow
  * Touch pad to align the vertical position of the cutter
  * Probing tool to find the position of clamped stock and to scan objects
+
+
 
 
