@@ -16,6 +16,8 @@ Can cut steel, aluminium, resin, plastic, PCBs and moves very fast.
  * Touch pad to align the vertical position of the cutter
  * Probing tool to find the position of clamped stock and to scan objects
 
+# Fixing
+  If the motor trips out when you move it, check the fuse.  2A for Z and 3.15A on X and Y quick blow.
 
 
 
