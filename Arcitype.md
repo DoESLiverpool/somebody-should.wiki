@@ -4,7 +4,8 @@ It needs a proper name, AdrianMcEwen just decided to name it the Mangusta Mill b
 
 # Specification
  * Build area 250mm x 250mm x 100mm
- * Controller is http://www.linuxcnc.org/
+ * Controller is [http://www.linuxcnc.org/](LinuxCNC) generates direction and pulses
+ * 3x [Siboni 30PL082](http://www.siboni.it/EN/Products/Motors/Raw_dc_en) servos, [US Digital E5D](http://www.usdigital.com/products/e5) rotary encoders, [Leadshine DB810A](http://www.control-drive.com/Products/Servo_Drives/Leadshine/Servo_Drives.html) drivers.
  * [[Arcitype Bill of materials]]
 
 # Uses
