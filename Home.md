@@ -26,7 +26,6 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [[CNCMill]]: details of the small Proxxon CNC mill
 
 ### Misc
- * [[LaserPrinter]]: details for how to connect to printer
  * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
  * [[VacuumFormer]]: info on the vac former
  * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
