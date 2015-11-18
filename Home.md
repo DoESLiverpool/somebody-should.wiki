@@ -1,5 +1,5 @@
 > #### Small print
-This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to [Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97).  
+This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
 
 | [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]]
 |------|-----|-----|-----|----|
