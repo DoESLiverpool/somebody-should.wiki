@@ -10,7 +10,7 @@ Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 ### 2D Cutting
  * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
  * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
- * [[LasersCutterTraining]]
+ * [[LaserCutterTraining]]
  * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
  * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
