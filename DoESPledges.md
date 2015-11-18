@@ -1,3 +1,5 @@
+See also [[ClosedDoESPledges]]
+
 ## PledgeMicroscope
 
 We've got the opportunity to purchase a very expensive microscope much cheaper than list price. Not sure what we'd use it for but there must be some things we can think of. The microscope is available for £150 and we've got £50 sorted already. It's the one shown here: http://www.philipharris.co.uk/product/advanced-digital-dmsk122-microscope-b8r02406
