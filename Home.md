@@ -14,7 +14,7 @@ Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
  * [[Ultimaker]]: the new one that's getting all the attention
 
 ### 2D Cutting
- * [[LaserCutter]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
+ * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
  * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
  * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
  * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
