@@ -6,7 +6,7 @@
 
 [Laser cutting workshop calendar](http://doesliverpool.com/laser-cutting-workshop/#calendar)
 
-[OrganizingAnEventAtDoES]
+[[OrganizingAnEventAtDoES]]
 
 ## Regular Monthly Events at DoES Liverpool
 These get scheduled definitively in [Main calendar](http://doesliverpool.com/calendar/).
