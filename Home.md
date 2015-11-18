@@ -36,7 +36,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
  * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
- * [LaserCutterInkscape]
+ * [[LaserCutterInkscape]]
 
 # Infrastructure
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
