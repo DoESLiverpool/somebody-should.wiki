@@ -7,18 +7,18 @@ This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursu
 # Equipment
 Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 
-### 3D Printing
- * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
- * [[RepRapPrusaMendel]]: details of the other 3D-printer
- * [[Up3dPrinter]]: details of the other other 3D-printer
- * [[Ultimaker]]: the new one that's getting all the attention
-
 ### 2D Cutting
  * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
  * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
  * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
  * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
+
+### 3D Printing
+ * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
+ * [[RepRapPrusaMendel]]: details of the other 3D-printer
+ * [[Up3dPrinter]]: details of the other other 3D-printer
+ * [[Ultimaker]]: the new one that's getting all the attention
 
 ### 3D Cutting
  * [[Arcitype]]: Details of the large experimental CNC mill
@@ -35,6 +35,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
  * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
+ * [LaserCutterInkscape]
 
 # Infrastructure
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
