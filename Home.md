@@ -1,10 +1,8 @@
 > #### Small print
-This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pursuant to [Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97).  Main reason for the change is to ride off github user accounts so that more people can edit content (and so can you).  Use Markdown as github's mediawiki implementation seems buggy.
+This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to [Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97).  
 
- * Join the Mailing List: http://doesliverpool.com/get-involved/
- * [Somebody Should...](https://github.com/DoESLiverpool/somebody-should/issues): suggest improvements! Help us make them happen (if you want)!  
- * [[DoESPledges]]: A page to work out what cool things we should get at DoES.  (There are [[ClosedDoESPledges]].)
- * [[Events]]: A page listing regular and one off events held at and/or by DoES.
+| [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]]
+|------|-----|-----|-----|----|
 
 # Equipment
 Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
