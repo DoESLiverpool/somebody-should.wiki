@@ -3,7 +3,7 @@ This is an ongoing portage of http://wiki.doesliverpool.com/FrontPage to here pu
 
  * Join the Mailing List: http://doesliverpool.com/get-involved/
  * [Somebody Should...](https://github.com/DoESLiverpool/somebody-should/issues): suggest improvements! Help us make them happen (if you want)!  
- * [[DoESPledges]]: A page to work out what cool things we should get at DoES
+ * [[DoESPledges]]: A page to work out what cool things we should get at DoES.  (There are [[ClosedDoESPledges]].)
  * [[Events]]: A page listing regular and one off events held at and/or by DoES.
 
 # Equipment
