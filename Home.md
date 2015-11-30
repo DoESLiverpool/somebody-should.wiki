@@ -9,11 +9,12 @@ Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 
 ### 2D Cutting
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
-   -[[Cut-Etch-Settings-(Sophia)]]: Settings for materials that have been cut/etched with Sophia
- * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
- * [[LaserCutterTraining]]
- * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
- * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
+  -[[Cut-Etch-Settings-(Sophia)]]: Settings for materials that have been cut/etched with Sophia
+* [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
+* [[LaserCutterTraining]]
+* [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
+* [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
+
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
 ### 3D Printing
