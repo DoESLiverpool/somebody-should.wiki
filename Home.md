@@ -9,6 +9,7 @@ Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 
 ### 2D Cutting
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
+  * [[UserGuideSophia]]: Complete guide to using Sophia by Becka Lawson
   * [[CutEtchSettingsSophia]]: Settings for materials that have been cut/etched with Sophia
 * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
 * [[LaserCutterTraining]]
