@@ -4,6 +4,20 @@ We have two laser cutters.  The information below is for the smaller laser cutte
 
 ### [Booking](http://doesliverpool.com/laser-cutting-workshop/#calendar)
 
+## General Info & Size 
+The DoES Liverpool Laser Cutter is an [LS3040 from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=80)
+
+The kerf (width of cut made by the laser) is 0.15mm (usually this doesn't make any difference, but it's handy to know).
+
+The bed size is supposedly A3 but due to some "features" of its layout we can only fit specific sizes of material, this diagram illustrates:
+
+![](https://raw.githubusercontent.com/wiki/DoESLiverpool/wiki/lasercut.png)
+
+ * Resting on the outer edges does mean that the material is raised from the honeycomb by a very small amount
+ * The posts holding the bed up mean that the bed is a fair bit smaller than it looks
+ * This diagram shows the size of material that will fit on the bed. Please note that there are small areas on the lower and right area which the laser does not reach which are not displayed on the image above.
+
+
 ## Check list
 ##### General prep
  1. Turn laser on 5 minutes before cutting.
@@ -42,19 +56,6 @@ You should:
  * Generally you have placed the origin in the wrong place in **Immeadiate mode** or the artwork is bigger than the work area. 
  * Won't seem to Datum properly; head plate continues past Datum point and makes grinding noise.
  * Hit stop and check the metal bar at the back end of the mirror/cut head plate clears the screw at the top of the bed in the top-left corner; if it hits or scrapes the screw it wont hit the datum point. A gentle bend upwards should allow it to clear the screw.
-
-## General Info & Size 
-The DoES Liverpool Laser Cutter is an [LS3040 from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=80)
-
-The kerf (width of cut made by the laser) is 0.15mm (usually this doesn't make any difference, but it's handy to know).
-
-The bed size is supposedly A3 but due to some "features" of its layout we can only fit specific sizes of material, this diagram illustrates:
-
-![](https://raw.githubusercontent.com/wiki/DoESLiverpool/wiki/lasercut.png)
-
- * Resting on the outer edges does mean that the material is raised from the honeycomb by a very small amount
- * The posts holding the bed up mean that the bed is a fair bit smaller than it looks
- * This diagram shows the size of material that will fit on the bed. Please note that there are small areas on the lower and right area which the laser does not reach which are not displayed on the image above.
 
 == Suppliers ==
 We've found the following suppliers of consumables:
