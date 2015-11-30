@@ -35,9 +35,17 @@ The bed size is supposedly A3 but due to some "features" of its layout we can on
   1. Close lid
   1. Press Start to start cutting.
 
+A more detailed [[UserGuideSophia]].
+
 Some [[LaserCutterTraining]] information.
 
 There is a separate page on [[LaserCutterInkscape]].
+
+## "Do Not Cut" Materials
+You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
+
+http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
+
 
 ## Reporting Problems
 
@@ -91,11 +99,6 @@ For 1.5mm laminate, need really low power.  Maybe speed of 200 to etch, with low
 For etching acrylic, light etching is better, and if you use cast acrylic you should get a nice white etch.  Blue film on the acrylic usually means it's extruded, whereas white film (or Perspex labelling) means it's cast.
 
 If you're wanting to make a box, then http://boxmaker.rahulbotics.com/ makes generating the drawings much easier.
-
-## "Do Not Cut" Materials
-You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
-
-http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
 
 ## Cleaning
 There are three mirrors to clean outside the focusing head, and one mirror and a lens on the focusing head.
