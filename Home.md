@@ -1,11 +1,7 @@
-> #### Small print
-This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
-
 | [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]]
 |------|-----|-----|-----|----|
 
 # Equipment
-Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 
 ### 2D Cutting
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
@@ -16,6 +12,8 @@ Tech that's old, Tech that's new, Tech that's borrowed, Tech that's virtual
 * [[LaserCutterTraining]]
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
+
+* [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
 
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
@@ -54,4 +52,5 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [[DoESCentralHeating]]
  * [[DoESStyleGuide]]
 
- 
+> #### Small print
+This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
