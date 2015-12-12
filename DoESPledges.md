@@ -25,6 +25,7 @@ It would be really cool to have a heat press so we can use the vinyl cutter to m
 | Who  | How much? | Paid? | Comments|
 |------|-----------|-------|---------|
 |Jackie| £20       | No    |         |
+|@amcewen| £20       | No    |         |
 
 
 ## PledgeEmotivDevelopmentKit 
