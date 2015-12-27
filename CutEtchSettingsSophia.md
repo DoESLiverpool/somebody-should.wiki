@@ -8,6 +8,9 @@ Using a power of 10 appears to do nothing, 11 and up should give some useful eff
 |------------|---|-------------|-------------|------------|--------------------|---------------------|
 | 5mm |Acrylic -- JRPeterson| -  | - | 4 | 50 | 2015-08 |
 | 3mm |Glass -- ChrisHuffee| 40 | 35 | - | -  | 2015-08 |
+|? |Synthetic double satin ribbon -- Jackie Pease| 400 | 20 | - | - | 2015-12 |*
+
+*Still experimenting: defocused (69mm from bed to top of laser head), grade engrave, unidirectional - melts top layer for subtle matte effect
 
 ##### Old data 
 | 3040 (tube)|   |   |  Etch Speed | Etch power  |   |  Cut speed | Cut power(/corner) | Date last confirmed |
