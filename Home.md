@@ -17,6 +17,9 @@
 
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
+### 2D Printing
+* [[OfficePrinters]]: For all your paper and ink needs
+
 ### 3D Printing
  * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
  * [[RepRapPrusaMendel]]: details of the other 3D-printer
