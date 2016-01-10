@@ -18,7 +18,9 @@
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
 ### 2D Printing
-* [[OfficePrinters]]: For all your paper and ink needs
+* [[A4 laser printer|OfficePrinters]]: It's double-sided and Black and White.
+* [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
+* [[Sticky Label printer]]: I think there's something in the stationery cupboard
 
 ### 3D Printing
  * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
