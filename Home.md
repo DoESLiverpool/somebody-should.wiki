@@ -13,7 +13,7 @@
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
 * [[Bandsaw]]: For when you're too lazy to use the laser
-* [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
+* [[Pillar drill]]: Give me holes now!
 
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
@@ -41,6 +41,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
  * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
  * [[LaserCutterInkscape]]
+* [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
 
 # Infrastructure
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
