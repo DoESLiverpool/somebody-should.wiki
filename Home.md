@@ -12,7 +12,7 @@
 * [[LaserCutterTraining]]
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
-
+* [[Bandsaw]]: For when you're too lazy to use the laser
 * [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
 
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
