@@ -23,7 +23,7 @@ This page is a non-exhaustive list of the things it's stocked with.  It is mainl
 
 ### Component Stocks
 
-  * We have a resistors and all sorts of other components in stock for general use.  Mostly from the hoard that NOC donated.  They are slowly being sorted through and put into labelled storage.  Please help :-)  So far a list of some of the components can be found at StockComponents
+  * We have a resistors and all sorts of other components in stock for general use.  Mostly from the hoard that NOC donated.  They are slowly being sorted through and put into labelled storage.  Please help :-)  So far a list of some of the components can be found at [[StockComponents]]
 
 ------------------------
 ## NOC Equipment
