@@ -59,6 +59,8 @@ JR Peterson: I do however think that if there is much future in the bits boxes, 
 
 JR Peterson: if a matched pair of decent high power (1.5-3 amp) bi-polar steppers shows up in there can I get first dibs?
 
+Jamie Roberts: The MakerSoc might do well to have a box of stuff for people to delve into that's definitely ours rather than scrap or the uni if there's one going
+
 ### Other
 
 Not much room in space for worktops, radio clock interesting but don't know if it would be useful.
