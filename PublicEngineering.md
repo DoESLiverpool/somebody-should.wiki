@@ -1,11 +1,11 @@
 ![](http://soundnetwork.org.uk/misc/Bochum/DasLiverpoolOK.png) ![](http://www.schauspielhausbochum.de/images/4784/stencil_orange.jpg)
 ![](https://lh4.googleusercontent.com/-Ksoax3ucG7I/U6IdXYUUDqI/AAAAAAAADG4/XoHFzehv7pM/w929-h522-no/IMG_20140618_200632338_HDR.jpg)
 
-# Public Engineering #
+# Public Engineering
 
 [SchauspielHaus Public Engineering Webpage](http://www.schauspielhausbochum.de/spielplan/2014-06/public-engineering/833/)
 
-## Public Engineering Talk ##
+## Public Engineering Talk
 
 Find out about the PublicEngineeringTalk on Saturday 22nd June at 5pm
 
@@ -21,7 +21,7 @@ Find out about the PublicEngineeringTalk on Saturday 22nd June at 5pm
 ## The Project ##
 
 [Public Engineering](http://das-labor.org/wiki/PublicEngineering) is a project by artist 
-[Ross Dalziel]http://cheapjack.org.uk) for 
+[Ross Dalziel](http://cheapjack.org.uk) for 
 [DAS DETROIT-PROJEKT](http://www.urbanekuensteruhr.de/en/projects/das-detroit-projekt.67/), 
 a project by [Schauspielhaus Bochum](http://www.schauspielhausbochum.de/) and 
 [Urbane Künste Ruhr](http://www.urbanekuensteruhr.de/de/) in collaboration with 
@@ -34,9 +34,9 @@ Like most wikis its a mix of essential information for the public, specialist in
 It's part of a response to Bochum losing a big part of its car industry, a Vauxhall/Opel factory (General Motors) 
 while counterpart GM factories remain open like the one in Ellesmere Port near Liverpool. Local cultural organisations in Bochum have set up artistic projects in response to this, one of which they invited Ross Dalziel to develop through curator Paul Domela.
 
-**PUBLICENGINEERING** is his response; a family friendly event for local engineers, hackers, makers and industrial hobbyists. Its a way of putting the city's local hackerspace, DasLabor in a more public platform and as a model for social and economic practice . DasLabor already do yearly events like this but for PUBLICENGINEERING we wanted to setup a specific collaborative event based on an exchange between Ross Dalziel, DoESLiverpool the maker/co-working space Ross is based at, the DasLabor community and DoESLiverpool's engineer in residence [http://www.deferredprocrastination.co.uk Patrick Fenner]
+**PUBLICENGINEERING** is his response; a family friendly event for local engineers, hackers, makers and industrial hobbyists. Its a way of putting the city's local hackerspace, DasLabor in a more public platform and as a model for social and economic practice . DasLabor already do yearly events like this but for PUBLICENGINEERING we wanted to setup a specific collaborative event based on an exchange between Ross Dalziel, DoESLiverpool the maker/co-working space Ross is based at, the DasLabor community and DoESLiverpool's engineer in residence [Patrick Fenner](http://www.deferredprocrastination.co.uk) 
 
-The project is a celebration of DIY engineering, maker and hackspace culture in the Ruhr region. It's an attempt to discuss strategies & practices that retain & support technical knowledge in a region that loses part of it's industry. The focus of the event is the #TLRN (Tri-Lateration) crane built by [http://www.deferredprocrastination.co.uk/blog/2013/tlrn-a-wire-supported-hanging-delta-robot/ Patrick Fenner] and a cardboard box press and production line built by DasLabor. The crane, controlled by the public uses 3 motors to move a grabber head to pickup and place cardboard units: alot like a robotic lego set. The production line makes up an installation and social space designed to spark up conversations about local engineering and manufacturing. 
+The project is a celebration of DIY engineering, maker and hackspace culture in the Ruhr region. It's an attempt to discuss strategies & practices that retain & support technical knowledge in a region that loses part of it's industry. The focus of the event is the #TLRN (Tri-Lateration) crane built by Patrick Fenner and a cardboard box press and production line built by DasLabor. The crane, controlled by the public uses 3 motors to move a grabber head to pickup and place cardboard units: alot like a robotic lego set. The production line makes up an installation and social space designed to spark up conversations about local engineering and manufacturing. 
 
 The main aim is to make local spaces like DasLabor more visible, valuable and accessible to the public and to get them involved in making and building something in a public space. Ross hopes that by visiting this public event and talking to the people who made it will open up alternative discourse around what industry, engineering and manufacture really means. When a major company closes operations, where does the technical knowledge go? Does it pull out with the company or does it seep and leak into alternative infrastructures, into the internet or spaces like DasLabor or DoesLiverpool
 
