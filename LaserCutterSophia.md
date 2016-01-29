@@ -65,6 +65,7 @@ You should:
  * Generally you have placed the origin in the wrong place in **Immeadiate mode** or the artwork is bigger than the work area. 
  * Won't seem to Datum properly; head plate continues past Datum point and makes grinding noise.
  * Hit stop and check the metal bar at the back end of the mirror/cut head plate clears the screw at the top of the bed in the top-left corner; if it hits or scrapes the screw it wont hit the datum point. A gentle bend upwards should allow it to clear the screw.
+ * If a dxf file or folder path contains non-ascii characters, the import process may fail silently, i.e. when importing, the file will appear to open, but no cutting shapes appear. Renaming the offending file/folder will fix the issue. 
 
 ## Suppliers
 We've found the following suppliers of consumables:
