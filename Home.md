@@ -9,6 +9,7 @@
   * [[CutEtchSettingsSophia]]: settings for materials that have been cut/etched with Sophia
   * [[MaintenanceSophia]]: Maintenance information for Sophia
 * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
+  * [[CutEtchSettingsGerald]]: settings for materials that have been cut/etched with Gerald
 * [[LaserCutterTraining]]
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
