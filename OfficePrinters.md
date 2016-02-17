@@ -2,7 +2,7 @@ The purchase was made under [Issue#230](https://github.com/DoESLiverpool/somebod
 
 ### White A4 B/W double-sided Laser Printer
 
-Shows up as **NPICC4D02** when I try to print from Linux.  
+Shows up as **NPICC4D02**, or as **HP-Laserjet-M604-M605-M606** when I try to print from Linux.  
 
 The specifications are at: [HP LaserJet Pro M402dn Printer](http://store.hp.com/UKStore/Merch/Product.aspx?id=C5F94A&opt=B19&sel=PRN)
 
