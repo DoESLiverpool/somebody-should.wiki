@@ -2,9 +2,12 @@ See also [[ClosedDoESPledges]]
 
 ## Pledge Hot Air Rework Station
 
-Seeing as we're able to do some nice surface mount soldering with the hot plate, then comes the need to repair the mistakes that you make, without having to recook the whole board. This one looks like it could do the job, is out of production from the main manufacturer, but still looks to have many available nozzles and replacement heating elements which are still available directly, but for £75 (+import cost) instead of £300 for a newer model: http://www.aliexpress.com/item/220V-Low-Price-Soldering-Iron-Station-Hakko-850B-Rework-Station/32272020313.html?ws_ab_test=searchweb201556_1,searchweb201644_4_10001_10002_10005_301_10006_10003_10004_62,searchweb201560_2,searchweb1451318400_6151
+Seeing as we're able to do some nice surface mount soldering with the hot plate, then comes the need to repair the mistakes that you make, without having to recook the whole board. As recommended on the google group:
+ 
+ * (AOYUE Int857A)[http://www.amazon.co.uk/AOYUE-Int857A-SMD-Rework-Soldering-Station/dp/B004CXZKEC/ref=sr_1_17?ie=UTF8&qid=1453223748&sr=8-17&keywords=hot+air+rework] (£85)
+ * (Duratool ZD-939A)[http://cpc.farnell.com/duratool/zd-939a-89-3912/station-hot-air-bs-plug/dp/SD01139] (£73)
 
-**Expected cost:** £100
+**Expected cost:** £85
 
 | Who          | How much? | Paid?      | Comments|
 |--------------|-----------|------------|---------|
