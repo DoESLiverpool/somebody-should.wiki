@@ -3,7 +3,14 @@ Using a power of 10 appears to do nothing, 11 and up should give some useful eff
 
 **Using power of 50 or below is typically better than using 50-100**
 
-#### Data after 2015-08 maintinace
+#### Settings since Feb-2016 tube change
+
+| Size | Material | Etch Speed | Etch power | Scan gap | Cut speed | Cut power(/corner) | Last confirmed |
+|------|----------|------------|------------|----------|-----------|--------------------|----------------|
+|   | Mylar sheet for solder stencil | 250 | 25 (thru) | 0.1 | 250 | 25 (15) | 28-02-2016 (PF)|
+
+#### Data after 2015-08 maintenance
+
 | 3040 (tube)|   |  Etch Speed | Etch power  |  Cut speed | Cut power(/corner) | Date last confirmed |
 |------------|---|-------------|-------------|------------|--------------------|---------------------|
 | 5mm |Acrylic -- JRPeterson| -  | - | 4 | 50 | 2015-08 |
