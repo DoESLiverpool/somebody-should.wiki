@@ -13,6 +13,7 @@ Seeing as we're able to do some nice surface mount soldering with the hot plate,
 |--------------|-----------|------------|---------|
 |PatrickFenner | £25       | No         |         |
 |@amcewen      | £20       | No         |         |
+|@shrkey       | £20       | No         |         |
 
 
 ## PledgeMicroscope
