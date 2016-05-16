@@ -40,3 +40,9 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
  * [[LaserCutterInkscape]]
 * [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
+
+# Infrastructure
+* [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
+* [DoES Screen](https://github.com/DoESLiverpool/doesscreens): The display of information next to the door.
+* [Coffeebot](https://github.com/DoESLiverpool/CoffeeBot/wiki): Check the coffee pot stock levels.
+* [[Access]]: [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
