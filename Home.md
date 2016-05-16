@@ -1,6 +1,6 @@
 | [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]] |
 |------|-----|-----|-----|----|
-| ToC: | [Rooms](#Rooms) | [Equipment](#Equipment) | [Infrastructure](#Infrastructure) | [Projects](#Projects)
+| ToC: | [Rooms](#Rooms) | [Equipment](#Equipment) | [Infrastructure](#Infrastructure) | [Projects](#Projects) |
 
 
 
