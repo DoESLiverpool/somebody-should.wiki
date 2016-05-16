@@ -43,10 +43,8 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [[CNCMill]]: details of the small Proxxon CNC mill
 
 ### Misc
- * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
- * [[VacuumFormer]]: info on the vac former
- * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
  * [[ElectronicsEquipment]]: details of the various tools, meters, etc. around the electronics workbench
+ * [[VacuumFormer]]: info on the vac former
 
 ### CAD/CAM
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
@@ -62,6 +60,10 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 * [[Access]]: [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 
 # Projects
+ * [[Wearables group]]: tech to decorate yourself with
+ * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
+ * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
+
  * [[FlightsOfFancy]]: ideas for future of DoES
  * [[FreshStaleLastChance]] boxes: FREE STUFF! You just have to take it away...
  * [[PublicEngineering]] Ross Dalziel's exchange between DoES and [Das Labor](http://das-labor.org/wiki/PublicEngineering)
