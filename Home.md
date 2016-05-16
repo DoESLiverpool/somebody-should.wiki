@@ -5,8 +5,10 @@ This hackspace has [[Three Rooms]] and [[Lots of Equipment]], some of which can 
 
 
 # Projects
+ * [[Make-night]]: Regular open night and community get together  
  * [[Wearables group]]: tech to decorate yourself with
  * [[Liverpool Sewing club]]: also holds court in Dinky
+
 
  * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
  * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
