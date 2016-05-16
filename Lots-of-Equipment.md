@@ -1,0 +1,42 @@
+# Equipment
+
+### 2D Cutting
+* [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
+  * [[UserGuideSophia]]: complete guide to using Sophia by Becka Lawson
+  * [[CutEtchSettingsSophia]]: settings for materials that have been cut/etched with Sophia
+  * [[MaintenanceSophia]]: Maintenance information for Sophia
+* [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
+  * [[CutEtchSettingsGerald]]: settings for materials that have been cut/etched with Gerald
+* [[LaserCutterTraining]]
+* [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
+* [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
+* [[Bandsaw]]: For when you're too lazy to use the laser
+* [[Pillar drill]]: Give me holes now!
+
+For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
+
+### 2D Printing
+* [[A4 laser printer|OfficePrinters]]: It's double-sided and Black and White.
+* [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
+* [[Sticky Label printer]]: I think there's something in the stationery cupboard
+
+### 3D Printing
+ * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
+ * [[RepRapPrusaMendel]]: details of the other 3D-printer
+ * [[Up3dPrinter]]: details of the other other 3D-printer
+ * [[Ultimaker]]: the new one that's getting all the attention
+
+### 3D Cutting
+ * [[Arcitype]]: Details of the large experimental CNC mill
+ * [[CNCMill]]: details of the small Proxxon CNC mill
+
+### Misc
+ * [[ElectronicsEquipment]]: details of the various tools, meters, etc. around the electronics workbench
+ * [[VacuumFormer]]: info on the vac former
+
+### CAD/CAM
+ * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
+ * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
+ * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
+ * [[LaserCutterInkscape]]
+* [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
