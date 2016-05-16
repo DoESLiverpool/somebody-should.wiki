@@ -1,5 +1,8 @@
-| [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]]
+| [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]] |
 |------|-----|-----|-----|----|
+| ToC: | [Rooms](#Rooms) | [Equipment](#Equipment) | [Infrastructure](#Infrastructure) | [Projects](#Projects)
+
+
 
 # Rooms
 * [[Main hot desking room]]: It's the big one in the corner of of the two hallways.
