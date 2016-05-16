@@ -1,8 +1,7 @@
 | [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]] |
 |------|-----|-----|-----|----|
-| ToC: | [Rooms](#rooms) | [Equipment](#equipment) | [Infrastructure](#infrastructure) | [Projects](#projects) |
 
-
+This hackspace has [[Three Rooms]] and [[Lots of Equipment]], some of which can be [[Booked|Bookings]]
 
 # Rooms
 * [[Main hot desking room]]: It's the big one in the corner of of the two hallways.
