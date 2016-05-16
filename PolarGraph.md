@@ -2,6 +2,11 @@
 
 The slightly strange drawing machine hanging on the wall is a [DRBO PolarGraph](http://stuartchilds.com/drbo/).
 
+# Issues tracking
+
+... Is here: https://github.com/DoESLiverpool/Tosca/issues
+
+
 ## Instructions for using it
  
  * Installing the software.  Either:
