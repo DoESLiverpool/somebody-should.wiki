@@ -5,14 +5,14 @@ This hackspace has [[Three Rooms]] and [[Lots of Equipment]], some of which can 
 
 
 # Projects
- * [[Make-night]]: Regular open night and community get together  
+ * [[Maker-night]]: Regular open night and community get together  
  * [[Wearables group]]: tech to decorate yourself with
  * [[Liverpool Sewing club]]: also holds court in Dinky
 
 
+### Other Projects
  * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
  * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
-
  * [[FlightsOfFancy]]: ideas for future of DoES
  * [[FreshStaleLastChance]] boxes: FREE STUFF! You just have to take it away...
  * [[PublicEngineering]] Ross Dalziel's exchange between DoES and [Das Labor](http://das-labor.org/wiki/PublicEngineering)
