@@ -42,5 +42,6 @@ Change the fill and stroke mode (to no fill and black stroke) by right clicking 
 ### Handy Extensions
 
  * The [Eggbot software](http://code.google.com/p/eggbotcode/) has some nice extensions for Inkscape with CNC output - e.g. the Hershey text extension provides some new fonts which draw the font as a stroke rather than in the fill
- * http://www.keppel.demon.co.uk/111000/111000.html A tabbed box generator
+ * --(http://www.keppel.demon.co.uk/111000/111000.html A tabbed box generator)-- (seems to have disappeared :-/)
+ * http://boxmaker.rahulbotics.com/ - another tabbed box generator (not Inkscape-specific)
  * Not an extension as such, but http://www.cambam.co.uk/forum/index.php?topic=1557.0 has a nice collection of single stroke fonts
