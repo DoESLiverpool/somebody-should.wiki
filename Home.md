@@ -11,7 +11,8 @@ This hackspace has [[Three Rooms]] and [[Lots of Equipment]], some of which can 
 
 
 ### Other Projects
- * [[PolarGraph]]: details of the DRBO PolarGraph drawbot
+ * [Tosca polar graph](https://github.com/DoESLiverpool/Tosca/): The one with servo motors
+ * [[PolarGraph]]: old original one
  * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
  * [[FlightsOfFancy]]: ideas for future of DoES
  * [[FreshStaleLastChance]] boxes: FREE STUFF! You just have to take it away...
