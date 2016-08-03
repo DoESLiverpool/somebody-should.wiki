@@ -3,6 +3,7 @@
 
 This hackspace has [[Three Rooms]] and [[Lots of Equipment]], some of which can be [[Booked|Bookings]].
 
+Find out about [[who is in charge?]]
 
 # Projects
  * [[Maker-night]]: Regular open night and community get together  
