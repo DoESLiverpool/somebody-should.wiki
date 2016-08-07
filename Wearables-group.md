@@ -31,12 +31,12 @@ For more inspiration, look at some of the well-documented projects at [Adafruit]
 (http://www.kobakant.at/DIY/) Tutorials to make your own sensors, switches and some more complex projects. Good resource for conductive materials etc.  Also on Instructables: (http://www.instructables.com/member/Plusea/?show=INSTRUCTABLES) 
  
  
-Softwear http://softwear.cc/  Resources for e-textiles & Arduino projects.   
-
+[Softwear] 
+(http://softwear.cc/)  Resources for e-textiles & Arduino projects.   
  
- E-textile Lounge http://etextilelounge.com/  Lots of tutorials and guides from basic to advanced.   
+[E-textile Lounge] 
+(http://etextilelounge.com/) Lots of tutorials and guides from basic to advanced.   
  
- 
-Eyebeam Downloadable resources on computational fashion: https://eyebeam.org/sites/default/files/Computational%20Fashion%20publication%20 6x9%20as%20of%2001-06-15.pdf 
+[Eyebeam Downloadable resources on computational fashion](https://eyebeam.org/sites/default/files/Computational%20Fashion%20publication%20 6x9%20as%20of%2001-06-15.pdf )
 
 
