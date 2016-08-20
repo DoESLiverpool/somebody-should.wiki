@@ -2,29 +2,22 @@
 
 **Ensure your design is formatted correctly as below, think about the sections of your design and how you will apply it. Text below 30mm high just does not work with this cutter well; can become a nightmare! Also some fonts are easier to cut than others!**
 
- * Connect usb to Gerald the Gigantic Laser cutter laptop DO NOT REMOVE THE RED USB DONGLE
- * Power up and login to Offcut; no password required; note there is no wifi card you dont need the internet for this one! ;-)
- * Save your design from Inkscape or Illustrator which should have no fill, outlined all fonts and minimum stroke ( that must be saved as a DXF, SVG or WMF(windows meta file, most reliable) on to the laptop desktop.
- * Open the application 2D design from the Desktop Alias
- * Import the file from the desktop
- * Select your entity and orientate 90 degrees using the rotate tool; -edit-select all-draw-transform- rotate 90 degrees then click on the page to rotate your design: you have to click to complete the rotation. You can input the rotation amount using the rotate tools shortcut key ('ctrl' & 'g')
- * Release the handle on the right ( behind the machine) to release the roll locks
- * Feed in your vinyl roll from the back
- * Position rollers under the white rectangle shapes; otherwise the machine cannot lock the material correctly
- * Ensure the vinyl is rolled over the sensors at the front or the machine cannot 'see' the material
- * Lock the vinyl into position by pulling the handle back down
- * Switch vinyl cutter on at the left hand side to warm up machine
- * On the vinyl machine’s LCD screen select roll (note can be hard to see with limited viewing angle, crouch down to get viewing angle; it was made a long time ago)
- * Press enter
- * It will then say now loading
- * Make a note of the width on the screen
- * Go back to 2d design
- * Then file- Print setup-properties- enter your width that you made a note of and the approx. length you are going to cut e.g 1 meter
- * Check your design elements fit within this width comfortably; if it does not trim with edit tools some parts, print them, then undo and cut the other parts. think about arranging the blocks of the design and how & where you will fix it to your surface.
- * Final Adjustments & check for snags – ok
- * Then hit print and confirm do NOT use plot by mistake it wont work!
- * Monitor the DIY roll feed be careful with snagging on cuts bigger than 1m!
- * When your finished please shutdown the laptop and return to Gerald: DO NOT REMOVE THE RED USB DONGLE
+## Making it work
+
+### Inserting the vinyl
+
+Turn the machine on at the switch on the left.  Push lever on back right down to release the rollers.  Position the vinyl under the rollers and slide them sideways to the widest extent of the bed but always under one the white rectangles.  (If you don't the cutter will give an error.)  Pull the lever up to push down the rollers.  Click the "Enter" to button to so it scans the width of the vinyl.  It will be a number like 140mm or 400mm.  Copy this down.  (It is approximately the width between the rollers as the cutter is unable to pull and cut outside the region where the material is held down.)
+
+### Setting up the software
+
+The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine.  Log on with the user "OFFCUT".  Open the program called "2D design".  Go into File -> Print setup -> Properties and enter the width number of the vinyl that you copied down in the paragraph above.  Set the length of the vinyl you intend to cut as well.  (Do overestimate this because if your parts go off the top of the page the software will truncate them and the results will be useless.)  The white page rectangle in the software represents the working area.  
+
+### Cutting your shapes
+Import your designs from WMF (windows metafile) files.  Inkscape is able to save these, but you must not have filled areas.  (In Inkscape select the part and change the stroke type to have a colour, and cancel the fill type.)  If you don't it will cut round your shapes twice and ruin them.  
+
+Position your shape at the bottom of the white page rectangle and it will come out at the bottom of the page.  (If you put your shapes at the top of the area then the cutter will feed through lots of blank vinyl before it makes the shape and it will be difficult to use that blank area again.)
+
+Feel free to rotate, scale, reflect your shapes before you are ready.  Then go File -> Print (not plot) and it will do the shape you have selected.  
 
 ## Notes: A nicer laser cut roller feed would help; one for the todo list.
 
