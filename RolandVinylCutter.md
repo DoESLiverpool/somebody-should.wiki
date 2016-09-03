@@ -8,6 +8,8 @@
 
 Turn the machine on at the switch on the left.  Push lever on back right down to release the rollers.  Position the vinyl under the rollers and slide them sideways to the widest extent of the bed but always under one the white rectangles.  (If you don't the cutter will give an error.)  Pull the lever up to push down the rollers.  Click the "Enter" to button to so it scans the width of the vinyl.  It will be a number like 140mm or 400mm.  Copy this down.  (It is approximately the width between the rollers as the cutter is unable to pull and cut outside the region where the material is held down.)
 
+> Vinyl not scanning? On a bright day the sun can cause an error when scanning so you may have to stand on the left of the cutter to prevent sunlight being cast on the head's sensor. Turn the cutter off and repeat the process above.
+
 ### Setting up the software
 
 The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine.  Log on with the user "OFFCUT".  Open the program called "2D design".  Go into File -> Print setup -> Properties and enter the width number of the vinyl that you copied down in the paragraph above.  Set the length of the vinyl you intend to cut as well.  (Do overestimate this because if your parts go off the top of the page the software will truncate them and the results will be useless.)  The white page rectangle in the software represents the working area.  
