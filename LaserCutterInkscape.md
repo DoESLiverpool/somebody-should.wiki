@@ -41,8 +41,14 @@ Change the fill and stroke mode (to no fill and black stroke) by right clicking 
 
 ### Handy Extensions
 
- * The [Eggbot software](http://code.google.com/p/eggbotcode/) has some nice extensions for Inkscape with CNC output - e.g. the Hershey text extension provides some new fonts which draw the font as a stroke rather than in the fill
+ * ~~The [Eggbot software](http://code.google.com/p/eggbotcode/) has some nice extensions for Inkscape with CNC output - e.g. the Hershey text extension provides some new fonts which draw the font as a stroke rather than in the fill~~ - See the laser friendly fonts below
  * https://github.com/hellerbarde/inkscape-boxmaker - a tabbed box generator extension
  * http://boxmaker.rahulbotics.com/ - another tabbed box generator (not Inkscape-specific)
  * Not an extension as such, but http://www.cambam.co.uk/forum/index.php?topic=1557.0 has a nice collection of single stroke fonts
  * https://github.com/Neon22/inkscape-jigsaw - an extension to create jigsaw puzzles and pieces
+
+## Laser friendly fonts
+
+[Summary of single-line fonts](http://imajeenyus.com/computer/20150110_single_line_fonts/index.shtml)
+
+[Hershey Text](http://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) was a popular Inkscape extension for creating laser friendly text.  It's included in Inkscape since version 0.91.0, so there is no need to install it anymore.  It can be found in Extensions > Render > Hershey Text.
