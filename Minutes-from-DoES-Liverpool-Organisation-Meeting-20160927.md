@@ -1,6 +1,6 @@
-##Review of/actions from last meeting (review [list](https://github.com/DoESLiverpool/somebody-should/issues?q=is%3Aissue+is%3Aopen+label%3A%22Organisers+meeting+action%22) and new actions from the meeting should be raised as issues straight away rather than minuted-and-then-raised-afterwards)
+ * Review of/actions from last meeting (review [list](https://github.com/DoESLiverpool/somebody-should/issues?q=is%3Aissue+is%3Aopen+label%3A%22Organisers+meeting+action%22) and new actions from the meeting should be raised as issues straight away rather than minuted-and-then-raised-afterwards)
 
-Track actions in somebodyshould/issues under [Organisers Meeting Action](https://github.com/DoESLiverpool/somebody-should/issues?q=is%3Aissue+is%3Aopen+label%3A%22Organisers+meeting+action%22)
+  *Tracked actions in somebodyshould/issues under [Organisers Meeting Action](https://github.com/DoESLiverpool/somebody-should/issues?q=is%3Aissue+is%3Aopen+label%3A%22Organisers+meeting+action%22)
 
 *When each item is reviewed we will comment in the relevant issue*
 
