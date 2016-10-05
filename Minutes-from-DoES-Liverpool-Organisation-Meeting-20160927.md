@@ -11,12 +11,13 @@
   * Liverpool MakeFest 
    * General feeling was positive & got a few new maker night faces not necessarily
   * Manchester MakeFest 
-   * Was a positive response but felt we had poorly planned it and ended up firefighting a little and luckily people were around just in time.
+    * Was a positive response but felt although transport organised, we had poorly planned it and ended up firefighting a little but luckily people were around just in time.
  * Upcoming Events
   * Make:Shift:Do 
-   * Review Made Invaders: make a scaled down version and confirm volunteers and made [action](https://github.com/DoESLiverpool/somebody-should/issues/353)
+    * Review Made Invaders: make a scaled down version (no tent, no scoring/RFID)
+    * confirm volunteers and made [action](https://github.com/DoESLiverpool/somebody-should/issues/353)
   * Derby Mini Maker Faire 
-   * We're not sure if we are attending unless someone volunteers driving this on
+    * We're not sure if we are attending unless someone volunteers driving this fwd
     
  * Official Disciplinary Procedures
   * Covered in the review of previous actions see comment in [#246](https://github.com/DoESLiverpool/somebody-should/issues/246)
@@ -24,6 +25,6 @@
   * Move team (Sean, Jen, John) will continue to drive this, to be reviewed again at next meeting
  * AOB
   * Do we want some additional office equipment?
-   * Raised [issue](https://github.com/DoESLiverpool/somebody-should/issues/354) to confirm nature of desks and if we can find space to store and a designated driver to transport by Friday 7th 
+    * Raised [issue](https://github.com/DoESLiverpool/somebody-should/issues/354) to confirm nature of desks and if we can find space to store and a designated driver to transport by Friday 7th 
  * Confirm time & date of next meeting 
   * Sean is in process of organising this by doodle
