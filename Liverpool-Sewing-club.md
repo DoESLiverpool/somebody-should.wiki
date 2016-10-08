@@ -1,8 +1,10 @@
-Liverpool Sewing club meets in Dinky twice a month on the first and third Monday at 6:30pm. 
+Liverpool Sewing club meets in Dinky twice a month on the **first and third Monday** at **6:30pm**. 
 
-For most up to date info, see [liverpoolsewing twitter feed](https://twitter.com/liverpoolsewing) and refer to their [Facebook page](https://www.facebook.com/LiverpoolSewingClub).
+Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
-Also there's a [better looking intro page](http://www.thesewingdirectory.co.uk/business/liverpool-sewing-club-1)
+For most up to date info, see **[liverpoolsewing twitter feed](https://twitter.com/liverpoolsewing)** and refer to their **[Facebook page](https://www.facebook.com/LiverpoolSewingClub)**.
 
-They've got some fancy sewing machines for use after a thorough induction.  Do not even think about it.  
+There's an **[introduction page](http://www.thesewingdirectory.co.uk/business/liverpool-sewing-club-1)**
+
+The sewing machines are theirs; you need to get trained with them before you help yourself.
 
