@@ -5,10 +5,10 @@ This hackspace has **[[Three Rooms]]** and **[[Lots of Equipment]]** (eg [[Laser
 
 [[Who is in charge?]] you might ask.  Come to an [event](http://doesliverpool.com/calendar/) and find out.
 
-# Selected projects
- * [[Maker-night]]: Regular open night and community get together  
- * [[Wearables group]]: tech to decorate yourself with
- * [[Liverpool Sewing club]]: also holds court in Dinky
+## Selected projects
+ * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
+ * [[Wearables group]]: tech to decorate yourself with on Mondays two times a month
+ * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
 
 
 ### Other Projects
