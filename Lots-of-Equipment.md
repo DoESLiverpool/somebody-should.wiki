@@ -43,6 +43,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 ### Misc
  * [[ElectronicsEquipment]]: details of the various tools, meters, etc. around the electronics workbench
  * [[VacuumFormer]]: info on the vac former
+ * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
 
 ### CAD/CAM
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
