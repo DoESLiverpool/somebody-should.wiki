@@ -1,5 +1,7 @@
 # Equipment
 
+Does it work?  Check the [Equipment Status Panel](http://status.doesliverpool.com/).
+
 ### 2D Cutting
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
   * [[UserGuideSophia]]: complete guide to using Sophia by Becka Lawson
