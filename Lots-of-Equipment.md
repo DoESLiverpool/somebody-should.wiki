@@ -46,6 +46,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [[VacuumFormer]]: info on the vac former
  * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
  * [[Microscope]]: Apparently it's be bought but not entirely paid for.
+ * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
 
 ### CAD/CAM
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
