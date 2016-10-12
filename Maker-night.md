@@ -1,17 +1,11 @@
-Maker Night is a regular meeting organised by DoES Liverpool to provide a space for people to learn, experiment and work on projects related to…
-
-* Physical computing
-* Laser cutting
-* Arduino
-* Electronics
-* 3D printing
+Maker Night is a regular meeting organised by DoES Liverpool to provide a space for people to learn, experiment and work on projects related to Physical computing, Laser cutting, Arduino, Electronics, 3D printing...
 
 They’re informal, friendly events about building cool stuff and sharing expertise and enthusiasm.  Everyone is welcome, of any ability level – just don’t blame us when you end up spending more and more of your time tinkering with things…
 
 If you’d like to keep up to date with DoES Liverpool and get notices about future events, you can join the [DoES Liverpool Google group](http://groups.google.com/group/does-liverpool). Come and introduce yourself to the equipment, people and what is possible.  
 
-Runs every Thursday from 6:30pm and the second Saturday of every month from 10am to 5pm.  
+**Runs every Thursday from 6:30pm and the second Saturday of every month from 10am to 5pm.**  
+
+**Check the [Calendar](https://doesliverpool.com/calendar/) for final confirmation.**
 
 If you are new and don't know DoES this is the best time and place to come along.  
-
-(small print: There's an out of date webpage here: http://makernight.co.uk/)
