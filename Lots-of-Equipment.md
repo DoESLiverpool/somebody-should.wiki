@@ -19,6 +19,7 @@ Sometimes things are broken.  Check the [Equipment Status Panel](http://status.d
 * [[LaserCutterTraining]]
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
+* [[Heatpress]]: A fancy iron for sticking things on T-shirts
 * [[Bandsaw]]: For when you're too lazy to use the laser
 * [[Pillar drill]]: Give me holes now!
 
