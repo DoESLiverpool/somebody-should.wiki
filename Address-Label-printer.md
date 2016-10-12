@@ -1,0 +1,1 @@
+There's an address label printer attached to LaserCutterSophia's computer. That computer already has the DYMO Label software installed for it. Use this to label your box in the workshop, cupboards, drawers, etc. in the space. Always be labelling the space!
