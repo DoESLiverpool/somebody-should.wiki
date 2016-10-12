@@ -1,6 +1,13 @@
 # Equipment
 
-Does it work?  Check the [Equipment Status Panel](http://status.doesliverpool.com/).
+DoES at it’s heart is all about making, and we like our kit, so naturally the DoES Workshop is a most exciting place to be. 
+
+Workshop access is £10 a day or £5 a half-day, or you can buy anytime access for £50 a month.
+Electronics, Arduino, Shrimping.
+
+[[Maker-night]] is core to our maker community, and the best place to learn.  A community of makers and hackers who love new stuff, and are happy to talk and offer support.  Maker-night is free and open to all.
+
+Sometimes things are broken.  Check the [Equipment Status Panel](http://status.doesliverpool.com/) if it is working, and report breakages on the [Issues list](https://github.com/DoESLiverpool/somebody-should/issues).
 
 ### 2D Cutting
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
