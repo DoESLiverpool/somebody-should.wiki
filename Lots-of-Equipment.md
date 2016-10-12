@@ -19,7 +19,6 @@ Sometimes things are broken.  Check the [Equipment Status Panel](http://status.d
 * [[LaserCutterTraining]]
 * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
-* [[Heatpress]]: A fancy iron for sticking things on T-shirts
 * [[Bandsaw]]: For when you're too lazy to use the laser
 * [[Pillar drill]]: Give me holes now!
 
@@ -30,6 +29,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 * [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
 * [[Address Label printer]]: There's an address label printer attached to [[LaserCutterSophia]]'s computer.  That computer already has the DYMO Label software installed for it.  Use this to label your box in the workshop, cupboards, drawers, etc. in the space.  Always be labelling the space!
 * [[Thin ribbon-label printer]]: There's one in the stationery cupboard
+* _[[Heatpress]]_: Not got this yet.  It's a fancy iron for sticking things on T-shirts
 
 ### 3D Printing
  * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
