@@ -1,5 +1,5 @@
-| [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[DoESPledges]] | [[Bookings]] |
-|------|-----|-----|-----|----|
+| [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) | [[Bookings]] |
+|------|-----|-----|-----|
 
 This hackspace has **[[Three Rooms]]** and **[[Lots of Equipment]]** (eg [[Laser cutters|Lots of Equipment#2d-cutting]], [[3D printers|Lots of Equipment#3d-printing]], [[milling machines|Lots of Equipment#3d-cutting]], etc), some of which can be **[[Booked|Bookings]]**.
 
