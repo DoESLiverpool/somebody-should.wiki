@@ -1,5 +1,3 @@
-# Equipment
-
 DoES at it’s heart is all about making, and we like our kit, so naturally the DoES Workshop is a most exciting place to be. 
 
 Workshop access is £10 a day or £5 a half-day, or you can buy anytime access for £50 a month.
