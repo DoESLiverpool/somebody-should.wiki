@@ -15,6 +15,7 @@ In reverse chronological order...
  * 2014-07-15 - [[OrganisersMeetingMinutes20140715|OrganisersMeetingMinutes20140715]]
  * 2014-01-10 - [[OrganisersMeetingMinutes20140110|OrganisersMeetingMinutes20140110]]
  * 2013-10-22 - [[OrganisersMeetingMinutes20131022|OrganisersMeetingMinutes20131022]]
+ * 2013-06-04 - [[OrganisersMeetingMinutes20130604|OrganisersMeetingMinutes20130604]]
  * 2013-04-29 - [[OrganisersMeetingMinutes20130429|OrganisersMeetingMinutes20130429]]
  * 2013-03-01 - [[OrganisersMeetingMinutes20130301|OrganisersMeetingMinutes20130301]]
  * 2012-12-18 - [[OrganisersMeetingMinutes20121218|OrganisersMeetingMinutes20121218]]
