@@ -30,26 +30,7 @@ This page is a non-exhaustive list of the things it's stocked with.  It is mainl
 
 #### Oscilloscopes
 
-If you would like an oscilloscope list your name here, these will not be stored in DoES (unless in your storage box).
-
- * DoES Liverpool
- * Phil Jones
- * Francis Irving
- * Mark Holmes
- * JR Peterson
-
-JR Peterson: Are we serious about this whole "o-scopes are so unwanted that they are being given away to anyone that wants them" thing? it sounds a little ludicrous to me as they are likely worth some money, but I’ve added my name ot the list anyway. I'd sugest keeping 2 in DoES.
-
-The scopes we've got:
- * Gould 4050 35MHz DSO (Digital Storage Oscilloscope) - 
- * Gould 4035 20MHz DSO
- * Tektronix 2215A 60MHz (with manual)
- * Tektronix 2211 50MHz DSO
- * HP 1741A 100MHz
- * Tektronix 465 100MHz
  * Tektronix 2232 DSO 100MHz (with manual)
-
-details moved to: DoesOscilloscopes
 
 ### Boxes of Components 
 
@@ -64,44 +45,4 @@ Jamie Roberts: The MakerSoc might do well to have a box of stuff for people to d
 ### Other
 
 Not much room in space for worktops, radio clock interesting but don't know if it would be useful.
-
-
-------------------------
-## Oscilloscopes 
-
-#### sources 
-The scopes we've got from NOCEquipment
- * Gould 4050 35MHz DSO (Digital Storage Oscilloscope) - 
- * Gould 4035 20MHz DSO
- * Tektronix 2215A 60MHz (with manual)
- * Tektronix 2211 50MHz DSO
- * HP 1741A 100MHz
- * Tektronix 465 100MHz
- * Tektronix 2232 DSO 100MHz (with manual)
-
-2 more were aquired 2013-03 (could somone please give details of where from and why?):
-AdrianMcEwen: They were donated by Liam Craddock, and if no use for us, as destined to be passed on to Cefn Hoile for use in Shrimping.it workshops
- * Gould Advance OS250B (labled BM 54)
- * Gould Advance OS260 (I can't quite make out the model number on the photo I took, the 6 could be an 8)
-these seem to be very close to identical, and look like they are dual beam machines. They are very basic, and should be much less intimidating than some of the other machines, they look like they were desgned for education.
-
-### Statuses of machines 
-
-http://www.sphere.bc.ca/test/tek-parts/troubleshooting-scopes.pdf might have some useful information to help with debugging any remaining issues.
-
-|Name|Verdict|Powers up|voltage calibration checked|notes|
-|----|-------|---------|---------------------------|-----|
-|Tek 2232 DSO|Good, DoES to keep|yes|yes|both chans work. Very good machine by the looks of things|
-|Gould 4050 DSO|Needs work, DoES candidate|yes|showing between .75 and .9v|vpos knobs were very scratchy -- This is now sorted thanks to a couple of squirts of servisol. If we can sort the v-cal, and checks out properly, this one will be kept. service manual for similar model here http://elektrotanya.com/gould_os-4040,4041_service_and_operating_manual.pdf/download.html|
-|HP 1741A|Good, alt DoES candidate|yes|yes|basic functionality seems to work. Looks basic, but is actually quite advanced.|
-|Tek 2215A|Part working|yes|yes(c1)|Basic functionality works on chan 1. Chan2 seems to be dead on initial inspection. Will make a very good basic scope with enough features to be useful for the hobiest if we can get c2 working. Service manual here http://bama.edebris.com/manuals/tek/2215/index-640477417.html |
-|Gould 4035 DSO|Not great|yes|sort of| Bit cranky|
-|Tek 465|Usable, ish|yes|bad|v-cal gives whole number output, fairly sure it's calibrated to a third of what it should be -- old school, buut seems good enough. Have attempted vcalibration on it, but the adjustment pots don't have enough travel to fix the issue, not sure what to do next with it, it's usable if it's owner knows to compensate for the issue and is really good at mental arythmetic though.|
-|Gould OS250b|Unknown |yes | | Not checked properly yet |
-|Gould OS260|Unknown |yes | | Not checked properly yet |
-
-#### Machines that are no longer at DoES
-|Name|Verdict|Powers up|voltage calibration checked|notes|
-|----|-------|---------|---------------------------|-----|
-|Tek 2211 DSO|Good -- taken by JRPeterson|yes|yes|both chans work|
 
