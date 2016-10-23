@@ -1,6 +1,6 @@
 ## Materials Suppliers
 
-For materials for specific pieces of equipment (e.g. the LaserCutter) see that items page on the wiki.  However, for suppliers of materials which don't fit into anywhere else, list them here.
+For materials for specific pieces of equipment (e.g. [the laser cutter](LaserMaterials) see that items page on the wiki.  However, for suppliers of materials which don't fit into anywhere else, list them here.
 
  * http://trylon.co.uk/ - acrylic, vacuum forming sheets, "blue" foam
  * http://www.cfsnet.co.uk/ - resins, acetone, etc.
