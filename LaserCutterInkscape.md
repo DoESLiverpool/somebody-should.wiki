@@ -1,21 +1,8 @@
-Inkscape is designed for drawing things, it isn't a 2d cad package, but it seems to do the job.
+Inkscape is designed for creating vector drawings, it isn't a 2d cad package, but it works. If you don't already have a favourite vector editor you can download inkscape for free from https://inkscape.org/en/download/
 
-## Exporting
-
-### Might Work
-When saving a file for use with lasercutting, use dxf R13 format [Desktop Cutting Plotter (AutoCAD DXF R14)] and use the following setting:
-
-Uncheck "...ROBO-Master..."
-
-Check "...LWPOLYLINE..."
-
-But remember to save the main file in Inkscapes SVG format.
-
-### Works Better
-Save the file as an EPS, and then convert it to DXF by either:
-
- * Using the version of Corel Draw on Sophia's computer
- * Using _pstoedit_ as detailed in https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_2D_formats
+## Creating
+### Document properties
+When you open a new Inkscape document it's worth changing the 'Default units' to mm in the Document properties (File > Document Properties or Shift - Ctrl - D) You can also resize your document from this dialogue.
 
 ### Grids
 it may be useful to set a grid at the same spacing as the material is thick, this allows joints to be made more easily.
@@ -38,6 +25,25 @@ Duplicate objects by selecting and pressing shift+D
 Object>transform (Shift+Ctrl+m) can resize objects predictably.
 
 Change the fill and stroke mode (to no fill and black stroke) by right clicking on the colour bar at the bottom.
+
+## Exporting
+
+### Might Work
+When saving a file for use with lasercutting, use dxf R13 format [Desktop Cutting Plotter (AutoCAD DXF R14)] and use the following setting:
+
+Uncheck "...ROBO-Master..."
+
+Check "...LWPOLYLINE..."
+
+Set "Base Unit" to mm
+
+You should also save a copy of the main file in Inkscape's SVG format.
+
+### Works Better
+Save the file as an EPS, and then convert it to DXF by either:
+
+ * Using the version of Corel Draw on Sophia's computer
+ * Using _pstoedit_ as detailed in https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_2D_formats
 
 ### Handy Extensions
 
