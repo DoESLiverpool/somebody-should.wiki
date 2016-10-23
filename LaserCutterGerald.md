@@ -2,10 +2,11 @@
 
 We have two laser Cutters.  The information below is for the larger laser cutter (Gerald the Gigantic).  It has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  For smaller/everyday jobs see the LaserCutter page.
 
-We'll have more information up about this one shortly, but this is a start.
-
 ### Booking
 See [[LaserCutting]] for details on how to book Gerald.
+
+## General Info & Size
+The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2).  The bed size is 1200mm by 900mm.
 
 ## Check list
 ##### General prep
@@ -52,10 +53,8 @@ Be careful replacing the bed, dropping it into the frame can affect the level an
 
 There is a separate page on [[LaserCutterInkscape]].
 
-## General Info & Size
-The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2).  The bed size is 1200mm by 900mm.
-
-See the [[LaserCutterSophia]] page for details of suppliers of consumables.
+## Materials
+See [[LaserMaterials]] for details of materials and suppliers suitable for laser cutting.
 
 ## "Do Not Cut" Materials
 You cannot cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is _** EXTREMELY dangerous & potentially fatal_** to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
