@@ -25,4 +25,13 @@ We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing
 See the other wiki pages for more information
 including power and speed setting for materials we’ve already cut, and the procedure for starting to cut. If you cut something new, please add it to the appropriate wiki page [[CutEtchSettingsSophia]] or [[CutEtchSettingsGerald]] or email the settings to us at hello@doesliverpool.com
 
-<iframe src="https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+###Booking
+The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
+
+If you’ve not used our lasers before, you will need to [book and induction](https://doeslaserinductions.youcanbook.me/), or you won’t be able to use your booked slot. You should book your induction first, to happen before any laser booking. Please contact us at hello@doesliverpool.com if you need to ask for another induction time.
+
+To make a booking first check the availability of the laser cutters in their calendars; 
+[Sophia the Small](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London)
+[Gerald the Gigantic](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) 
+
+Then make your booking at https://doesliverpool.youcanbook.me/
