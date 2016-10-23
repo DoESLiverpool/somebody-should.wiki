@@ -1,6 +1,6 @@
 # DoES "Gerald the Gigantic Laser Cutter" Information
 
-We have two laser Cutters.  The information below is for the larger laser cutter (Gerald the Gigantic).  It has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  For smaller/everyday jobs see the LaserCutter page.
+We have two laser Cutters.  The information below is for the larger laser cutter (Gerald the Gigantic).  It has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  For smaller/everyday jobs use [[LaserCutterSophia]].
 
 ### Booking
 See [[LaserCutting]] for details on how to book Gerald.
