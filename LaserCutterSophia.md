@@ -42,6 +42,9 @@ Some [[LaserCutterTraining]] information.
 
 There is a separate page on [[LaserCutterInkscape]].
 
+## Materials
+See [[LaserMaterials]] for details of materials and suppliers suitable for laser cutting.
+
 ## "Do Not Cut" Materials
 You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
 
@@ -66,11 +69,6 @@ You should:
  * Won't seem to Datum properly; head plate continues past Datum point and makes grinding noise.
  * Hit stop and check the metal bar at the back end of the mirror/cut head plate clears the screw at the top of the bed in the top-left corner; if it hits or scrapes the screw it wont hit the datum point. A gentle bend upwards should allow it to clear the screw.
  * If a dxf file or folder path contains non-ascii characters, the import process may fail silently, i.e. when importing, the file will appear to open, but no cutting shapes appear. Renaming the offending file/folder will fix the issue. 
-
-## Materials
-See [[LaserMaterials]] for details of materials and suppliers suitable for laser cutting.
-
-If you're wanting to make a box, then http://boxmaker.rahulbotics.com/ makes generating the drawings much easier.
 
 ## Maintenance
 For maintenance notes see [[MaintenanceSophia]]
