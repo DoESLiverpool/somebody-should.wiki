@@ -10,7 +10,7 @@
 
 
 ### Other Projects
- * [Tosca polar graph](https://github.com/DoESLiverpool/Tosca/): The one with servo motors
+ * [Tosca polargraph](https://github.com/DoESLiverpool/Tosca/): The one with servo motors
  * [[PolarGraph]]: old original one
  * [[KinectScanner]]: info on 3d scanning with Xbox Kinect
  * [[FlightsOfFancy]]: ideas for future of DoES
