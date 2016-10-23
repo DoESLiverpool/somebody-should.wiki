@@ -19,7 +19,7 @@ Sophia is in theory A3, but the fixings holding up the bed intrude into this are
 ###Files and Software
 The lasers run LaserCut 5 which can be tempermental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
 
-We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Coreldraw (on our computer) and export as .dxf.
+We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Coreldraw (on our computer) and export as .dxf. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]]
 
 ###Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
