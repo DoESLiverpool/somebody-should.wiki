@@ -1,3 +1,10 @@
+## "Do Not Cut" Materials
+You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
+
+http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
+
+But there are plenty of materials that can be safely cut on our machines. See [[CutEtchSettingsSophia]] and [[CutEtchSettingsGerald]] to see what materials have been cut. If you cut a material that isn't already listed here remember to add the cut settings to the list.
+
 ## Suppliers
 We've found the following suppliers of consumables:
 
