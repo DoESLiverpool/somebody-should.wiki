@@ -28,7 +28,7 @@ Change the fill and stroke mode (to no fill and black stroke) by right clicking 
 
 ## Exporting
 
-### Might Work
+### Straight to .dxf 
 When saving a file for use with lasercutting, use dxf R13 format [Desktop Cutting Plotter (AutoCAD DXF R14)] and use the following setting:
 
 Uncheck "...ROBO-Master..."
@@ -39,8 +39,8 @@ Set "Base Unit" to mm
 
 You should also save a copy of the main file in Inkscape's SVG format.
 
-### Works Better
-Save the file as an EPS, and then convert it to DXF by either:
+### Via .EPS
+If you have problems importing a .dxf file from Inkscape into the Laser cutter software try using .eps Save the file from Inkscape as an EPS, and then convert it to DXF by either:
 
  * Using the version of Corel Draw on Sophia's computer
  * Using _pstoedit_ as detailed in https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_2D_formats
