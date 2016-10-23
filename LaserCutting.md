@@ -9,7 +9,7 @@ We don’t cut for you, but offer you the opportunity to cut your own projects. 
 Inductions generally occur on Thursday morning and cost £20 per person. You can also be inducted for free (and use the lasers for free) at one of our Maker Night or Maker Day events [[Maker-night]], see our [calendar](https://doesliverpool.com/laser-cutting-workshop/) for dates.
 
 ###Materials
-We have some material, mostly smaller (300mm square, 3mm thick) sections of plywood and acrylic in various colours. Occassionally we have larger sheets of of mdf, but would suggest you bring your own if you want larger or unsual pieces to cut. The laser will cut most materials, including ply, mdf, acrylic, card, paper, leather, and cloth, and will etch glass. You can’t cut metal (reflects the laser) or vinyl or PVC (corrosive gases). See [[LaserCutterSophia]] for a list of materials suppliers.
+We have some material, mostly smaller (300mm square, 3mm thick) sections of plywood and acrylic in various colours. Occassionally we have larger sheets of of mdf, but would suggest you bring your own if you want larger or unsual pieces to cut. The laser will cut most materials, including ply, mdf, acrylic, card, paper, leather, and cloth, and will etch glass. You can’t cut metal (reflects the laser) or vinyl or PVC (corrosive gases). See [[LaserMaterials]] for a list of materials suppliers.
 
 ###Laser Cutter Sizes
 Sophia is in theory A3, but the fixings holding up the bed intrude into this area, limiting the size. See [[LaserCutterSophia]] for more details on the bed size. This laser cuts ply and acrylic upto 6mm depth, but is best at 3mm or thinner.
