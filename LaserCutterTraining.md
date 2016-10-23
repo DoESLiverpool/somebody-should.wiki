@@ -23,7 +23,11 @@ In case of a small flame follow these instructions:
 
 ## Use of Laser Cutter
 
-Follow the checklist on the [[LaserCutter]] page.
+Follow the checklist on the Laser Cutter page. 
+
+[[LaserCutterSophia]]
+
+[[LaserCutterGerald]]
 
 #### Laser Trained People
 
