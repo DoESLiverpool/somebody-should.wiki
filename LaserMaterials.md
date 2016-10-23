@@ -1,5 +1,5 @@
 ## Materials
-There are plenty of materials that can be safely cut on our machine such as ply, mdf, acrylic, card, paper, leather, and fabric. We've also had success etching glass, bread and Tic-tacs. See [[CutEtchSettingsSophia]] and [[CutEtchSettingsGerald]] to see what materials have been cut. If you cut a material that isn't already listed here remember to add the cut settings to the list.
+There are plenty of materials that can be safely cut on our Laser Cutters such as ply, mdf, acrylic, card, paper, leather, and fabric. We've also had success etching glass, bread and Tic-tacs. See [[CutEtchSettingsSophia]] and [[CutEtchSettingsGerald]] to see what materials have been cut. If you cut a material that isn't already listed here remember to add the cut settings to the list.
 
 ## "Do Not Cut" Materials
 While we encourage using unusual materials in our cutters there are some materials which should never be cut. 
