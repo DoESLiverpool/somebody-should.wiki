@@ -21,10 +21,6 @@ The lasers run LaserCut 5 which can be tempermental when importing, especially c
 
 We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Coreldraw (on our computer) and export as .dxf.
 
-###More details
-See the other wiki pages for more information
-including power and speed setting for materials we’ve already cut, and the procedure for starting to cut. If you cut something new, please add it to the appropriate wiki page [[CutEtchSettingsSophia]] or [[CutEtchSettingsGerald]] or email the settings to us at hello@doesliverpool.com
-
 ###Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
 
@@ -35,3 +31,6 @@ To make a booking first check the availability of the laser cutters in their cal
 * [Gerald the Gigantic](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) 
 
 Then make your booking at https://doesliverpool.youcanbook.me/
+
+###More details
+See the other wiki pages for more information including power and speed setting for materials we’ve already cut, and the procedure for starting to cut. If you cut something new, please add it to the appropriate wiki page [[CutEtchSettingsSophia]] or [[CutEtchSettingsGerald]] or email the settings to us at hello@doesliverpool.com
