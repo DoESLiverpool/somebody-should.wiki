@@ -25,9 +25,9 @@ In case of a small flame follow these instructions:
 
 Follow the checklist on the Laser Cutter page. 
 
-[[LaserCutterSophia]]
+[[LaserCutterSophia#check-list]]
 
-[[LaserCutterGerald]]
+[[LaserCutterGerald#check-list]]
 
 #### Laser Trained People
 
