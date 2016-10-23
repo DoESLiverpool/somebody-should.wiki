@@ -1,0 +1,32 @@
+## Suppliers
+We've found the following suppliers of consumables:
+
+ * https://www.kitronik.co.uk/ (Nottingham) They have poplar (soft) and birch ply and a range of perspex
+ * http://www.diyclick2buy.com/ (Liverpool based)
+ * http://www.hindleys.com/ (JMU use them)
+ * http://hpclaser.co.uk/index.php?main_page=product_info&products_id=21 (Where we got the laser cutter from)
+ * http://www.hobarts.com/ (Mentioned on London Hackspace wiki)
+  * The current stock of 3mm ply came from Hobarts and is good quality.
+ * http://www.laserscript.co.uk/phpBB3/viewtopic.php?f=9&t=294 (Huge selection from HPC's forum)
+ * http://www.modelshop.co.uk/category/Raw_Materials/Wood_Sheet/Ply,l.html?sortBy=FeaturedDesc (Recommended by Point Five)
+ * http://www.sheetplastics.co.uk/ - Various colours plastic, available pre-cut to A4 or A5, or for a touch more can be cut to size. (Used by PF if you want to see samples)
+ * http://www.trentplastics.co.uk/
+ * http://www.thestencilstudio.com/cut-your-own-168-c.asp (for Mylar sheets for stencils, etc)
+ * http://www.908ltd.co.uk/webshop - not used yet, but lots of laminate and engraving supplies
+A useful [http://lasercuttingshapes.com/page/materials overview of materials that work well].
+
+Martin Raynsford has a good list of suppliers at http://msraynsford.blogspot.co.uk/p/materials.html
+
+London Hackspace have a useful [Laser Cutter](http://wiki.london.hackspace.org.uk/view/Equipment/LaserCutter) page on their wiki, as does Adafruit on http://www.ladyada.net/library/laser/index.html their wiki (which includes details on etching iPods, laptops, etc. although their cutter is an Epilog, so isn't directly comparable)
+
+There's an excellent library of different materials and how well they cut at http://www.cutlasercut.com/laser-cutting-materials-laser-engraving-materials and another (including mention of some which are no-go for cutting, like PVC) at http://www.lasercuttingshapes.com/page/materials
+
+There's been a bit of discussion about laser-cutting rubber stamps, so http://wiki.nottinghack.org.uk/wiki/Laser_Stamps might be of interest.  The Epilog "how to cut rubber stamps" instructions talk about using a special driver that means you etch stuff with \_/ sort of profile rather than |_| profile, but it's not clear how essential that is.
+
+If buying laminate acrylic (to allow you to etch through one colour to expose a different colour), Hobarts gave these instructions on working out which kind you need:
+
+ * White on black - Here you engrave away the surface to reveal black underneath. Therefore your sign will be white with black lettering.
+ * Black on white - The opposite to the above. Here you engrave away the surface to reveal white underneath. Therefore your sign will be black with white lettering.
+For 1.5mm laminate, need really low power.  Maybe speed of 200 to etch, with low power.  Probably something like speed 25, power 40 for cutting.
+
+For etching acrylic, light etching is better, and if you use cast acrylic you should get a nice white etch.  Blue film on the acrylic usually means it's extruded, whereas white film (or Perspex labelling) means it's cast.
