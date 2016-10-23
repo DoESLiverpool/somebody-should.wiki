@@ -8,7 +8,9 @@ While we encourage using unusual materials in our cutters there are some materia
 http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
 
 ## Suppliers
-We've found the following suppliers of consumables:
+We keep a small stock of 300mm square Acrylic and Birch Plywood (3mm) that you can buy to use, and you are welcome to anything in the offcuts drawer. Otherwise you will need to bring your own materials.
+
+We've found the following suppliers of Laser cut-able materials:
 
  * https://www.kitronik.co.uk/ (Nottingham) They have poplar (soft) and birch ply and a range of perspex
  * http://www.diyclick2buy.com/ (Liverpool based)
