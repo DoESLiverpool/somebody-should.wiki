@@ -1,4 +1,4 @@
-We have two laser cutters here at DoES, known as (Sophia \(the Smaller\))[[LaserCutterSophia]] and Gerald (the Gigantic). You can book either laser for the day or half-day. They’re easy to use, but **please read this whole section before booking or emailing us.**
+We have two laser cutters here at DoES, known as [(Sophia (the Smaller)]([LaserCutterSophia]) and Gerald (the Gigantic). You can book either laser for the day or half-day. They’re easy to use, but **please read this whole section before booking or emailing us.**
 
 ###Workshop Access
 To use the laser cutters you will need to arrange access to our workshop, letting you use any of our machines, including 3D printers, a vacuum former, vinyl cutter and much more. Entry to the workshop, which includes use of the laser is £10 a day, or £5 a half-day. Use of the larger laser has a £2 daily surcharge. Use of the lasers is included in the anytime workshop membership of £50/month but you will still need to book and continue to pay the larger laser surcharge, see our workshop page [here](https://doesliverpool.com/workshop/). You can also use the laser cutters at our weekly [[Maker-night]]
