@@ -8,6 +8,7 @@ Electronics, Arduino, Shrimping.
 Sometimes things are broken.  Check the [Equipment Status Panel](http://status.doesliverpool.com/) if it is working, and report breakages on the [Issues list](https://github.com/DoESLiverpool/somebody-should/issues).
 
 ### 2D Cutting
+* [[LaserCutting]]: Introduction to booking and using our Laser Cutters
 * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
   * [[UserGuideSophia]]: complete guide to using Sophia by Becka Lawson
   * [[CutEtchSettingsSophia]]: settings for materials that have been cut/etched with Sophia
