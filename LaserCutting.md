@@ -25,3 +25,4 @@ We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing
 See the other wiki pages for more information
 including power and speed setting for materials we’ve already cut, and the procedure for starting to cut. If you cut something new, please add it to the appropriate wiki page [[CutEtchSettingsSophia]] or [[CutEtchSettingsGerald]] or email the settings to us at hello@doesliverpool.com
 
+<iframe src="https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
