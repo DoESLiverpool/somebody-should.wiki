@@ -4,7 +4,7 @@ We have two laser cutters.  The information below is for the smaller laser cutte
 
 ### [Booking](http://doesliverpool.com/laser-cutting-workshop/#calendar)
 To book Sophia for a day / half day check availability in the [calendar](http://doesliverpool.com/laser-cutting-workshop/#calendar)
-[Both](https://calendar.google.com/calendar/embed?height=600&;wkst=1&;bgcolor=%23FFFFFF&;src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&;color=%230F4B38&;src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&;color=%236B3304&;ctz=Europe%2FLondon)
+[Both](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&;color=%230F4B38&;src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&;color=%236B3304&;ctz=Europe/London)
 ## General Info & Size 
 The DoES Liverpool Laser Cutter is an [LS3040 from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=80)
 
