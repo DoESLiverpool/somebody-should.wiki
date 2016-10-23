@@ -2,9 +2,9 @@
 
 We have two laser cutters.  The information below is for the smaller laser cutter (Sophia the smaller), which will be the laser most people use.  The larger laser (Gerald the Gigantic) has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  See [[LaserCutterGerald]] for details on the larger laser cutter.
 
-### [Booking](http://doesliverpool.com/laser-cutting-workshop/#calendar)
-To book Sophia for a day / half day check availability in the [calendar](http://doesliverpool.com/laser-cutting-workshop/#calendar)
-[Both](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&;color=%230F4B38&;src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&;color=%236B3304&;ctz=Europe/London)
+### Booking
+See [LaserCutting] for details on how to book Sophia. 
+
 ## General Info & Size 
 The DoES Liverpool Laser Cutter is an [LS3040 from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=80)
 
