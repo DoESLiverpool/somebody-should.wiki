@@ -58,3 +58,5 @@ If you have problems importing a .dxf file from Inkscape into the Laser cutter s
 [Summary of single-line fonts](http://imajeenyus.com/computer/20150110_single_line_fonts/index.shtml)
 
 [Hershey Text](http://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) was a popular Inkscape extension for creating laser friendly text.  It's included in Inkscape since version 0.91.0, so there is no need to install it anymore.  It can be found in Extensions > Render > Hershey Text.
+
+If you're wanting to make a box, then http://boxmaker.rahulbotics.com/ makes generating the drawings much easier.
