@@ -5,9 +5,9 @@ Inkscape is designed for creating vector drawings, it isn't a 2d cad package, bu
 When you open a new Inkscape document it's worth changing the 'Default units' to mm in the Document properties (File > Document Properties or Shift - Ctrl - D) You can also resize your document from this dialogue.
 
 ### Grids
-it may be useful to set a grid at the same spacing as the material is thick, this allows joints to be made more easily.
+It may be useful to set a grid at the same spacing as the material is thick, this allows joints to be made more easily.
 
-to do this go
+To do this go
 
 File>Document properties>Grids
 
@@ -39,8 +39,8 @@ Set "Base Unit" to mm
 
 You should also save a copy of the main file in Inkscape's SVG format.
 
-### Via .EPS
-If you have problems importing a .dxf file from Inkscape into the Laser cutter software try using .eps Save the file from Inkscape as an EPS, and then convert it to DXF by either:
+### Via .eps
+If you have problems importing a .dxf file from Inkscape into the Laser cutter software try using .eps Save the file from Inkscape as an .eps file, and then convert it to .dxf by either:
 
  * Using the version of Corel Draw on Sophia's computer
  * Using _pstoedit_ as detailed in https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Other_2D_formats
@@ -58,5 +58,3 @@ If you have problems importing a .dxf file from Inkscape into the Laser cutter s
 [Summary of single-line fonts](http://imajeenyus.com/computer/20150110_single_line_fonts/index.shtml)
 
 [Hershey Text](http://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) was a popular Inkscape extension for creating laser friendly text.  It's included in Inkscape since version 0.91.0, so there is no need to install it anymore.  It can be found in Extensions > Render > Hershey Text.
-
-If you're wanting to make a box, then http://boxmaker.rahulbotics.com/ makes generating the drawings much easier.
