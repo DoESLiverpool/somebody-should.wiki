@@ -4,7 +4,8 @@ We have two laser Cutters.  The information below is for the larger laser cutter
 
 We'll have more information up about this one shortly, but this is a start.
 
-### [Booking](http://doesliverpool.com/laser-cutting-workshop/#calendar)
+### Booking
+See [[LaserCutting]] for details on how to book Gerald.
 
 ## Check list
 ##### General prep
@@ -46,7 +47,8 @@ Some [[LaserCutterTraining]] information.
 
 ## Accessing material below the bed
 You can simply lift the steel slatted bed to access cut material that falls through the bed but please 
-_**ENSURE THE LASER HEAD IS PUSHED TO THE EDGE OF THE BED OTHERWISE YOU RISK DAMAGE TO CUTTING HEAD**_ at best requiring re-calibration, at worst seriously damaging gerald.
+_**ENSURE THE LASER HEAD IS PUSHED TO THE EDGE OF THE BED OTHERWISE YOU RISK DAMAGE TO CUTTING HEAD**_ at best requiring re-calibration, at worst seriously damaging gerald. 
+Be careful replacing the bed, dropping it into the frame can affect the level and cause cutting problems.  
 
 There is a separate page on [[LaserCutterInkscape]].
 
