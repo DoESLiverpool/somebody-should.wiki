@@ -14,8 +14,6 @@ The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser]
   1. Power up PC Shuttle Login with Bubblino password) and import your files. No wifi card on this machine
   1. DO NOT REMOVE THE RED USB DONGLE AND ENSURE IT IS PLUGGED IN TO THE LASER BY USB: this should be by default now
   1. Place exhaust tube out of window pointing _up_ (if you point it down then the smoke goes straight into the office below!)
-  1. Check water output tube has water coming out
-  1. Periodically test water temperature by hand; if it feels warm to touch its approaching a temperature that could affect the power of your cuts and if ignored will warp the laser tube permanently! To bring temperature down slowly add distilled water based ice that is in the top drawer of the freezer in the kitchen. If this is empty ask an organiser or buy ice from tesco its £1 for 2kg and its distilled and clean. NOTE: Be very careful doing this; ensure no trailing wires are near the water coolant box BEFORE you check temperature. NB We are working on a temperature monitor so we can do this easier and safer and will be upgrading the cooling system at some point soon.
 
 ##### For each cut from the LaserWrite software alias on the Desktop:
   1. Click "Laser Output" from the drop down menus and arrange your layers in the order you want
