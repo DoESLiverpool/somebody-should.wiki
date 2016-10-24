@@ -23,7 +23,6 @@ The bed size is supposedly A3 but due to some "features" of its layout we can on
 ##### General prep
  1. Turn laser on 5 minutes before cutting.
  1. Place exhaust tube out of window pointing **up** (if you point it down then the smoke goes straight into the office below!)
- 1. Check water output tube has water coming out
 
 ##### For each cut
   1. Make sure layers are in the correct order, i.e. etching before cutting
