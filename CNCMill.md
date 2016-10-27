@@ -23,7 +23,7 @@ When Martin last used it he had it hooked up to a PC with a parallel port and ru
 
 _**This section needs updating.  Some of Stefano's notes in the Experiments Log, particularly the images and descriptions, should go here**_
 
-MillingPrintedCircuitBoardsOnTheProxxon details the process for using the Proxxon mill to create PCBs.
+[[MillingPrintedCircuitBoardsOnTheProxxon]] details the process for using the Proxxon mill to create PCBs.
 
 
 # Experiments Log
