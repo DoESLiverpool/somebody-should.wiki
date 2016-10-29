@@ -8,7 +8,7 @@ Using a power of 10 appears to do nothing, 11 and up should give some useful eff
 | Size | Material | Etch Speed | Etch power | Scan gap | Cut speed | Cut power(/corner) | Last confirmed |
 |------|----------|------------|------------|----------|-----------|--------------------|----------------|
 |   | Mylar sheet for solder stencil | 250 | 25 (thru) | 0.1 | 250 | 25 (15) | 28-02-2016 (PF)|
-
+|   | Leaf | 200 | 15 | - | - | - | 29-10-2016 (CH)|
 #### Data after 2015-08 maintenance
 
 | 3040 (tube)|   |  Etch Speed | Etch power  |  Cut speed | Cut power(/corner) | Date last confirmed |
