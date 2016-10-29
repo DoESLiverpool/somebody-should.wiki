@@ -42,7 +42,8 @@ Some [[LaserCutterTraining]] information.
 There is a separate page on [[LaserCutterInkscape]].
 
 ## Materials
-For power and speed settings for materials cut on Sophia see [[CutEtchSettingsSophia]]  General details of materials suitable for laser cutting and suppliers are listed in [[LaserMaterials]].
+For power and speed settings for materials cut on Sophia see [[CutEtchSettingsSophia]]  
+General details of materials suitable for laser cutting and suppliers are listed in [[LaserMaterials]].
 
 ## "Do Not Cut" Materials
 You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
