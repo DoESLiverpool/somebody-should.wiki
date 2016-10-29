@@ -52,7 +52,7 @@ Be careful replacing the bed, dropping it into the frame can affect the level an
 There is a separate page on [[LaserCutterInkscape]].
 
 ## Materials
-See [[LaserMaterials]] for details of materials and suppliers suitable for laser cutting.
+For power and speed settings for materials cut on Sophia see [[CutEtchSettingsGerald]]  General details of materials suitable for laser cutting and suppliers are listed in [[LaserMaterials]].
 
 ## "Do Not Cut" Materials
 You cannot cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is _** EXTREMELY dangerous & potentially fatal_** to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
