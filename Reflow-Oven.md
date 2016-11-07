@@ -43,3 +43,7 @@
  * Wait for it to cool to below 45 degrees before removing from the oven
 
 There is also a Processing sketch to allow you to control the controller over a USB connection.
+
+## Quality Control
+
+If you're looking for an idea of what soldered boards *should* look like after reflow, the [NASA Guidelines, Section 7](http://workmanship.nasa.gov/lib/insp/2%20books/frameset.html) is a good guide. 
