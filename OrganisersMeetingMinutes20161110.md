@@ -3,10 +3,10 @@
 * Financials
 
 * Recent Events
-         Make:Shift:Do
+         * Make:Shift:Do
 
 * Upcoming Events
-         Derby Mini Maker Faire
+         * Derby Mini Maker Faire
          We're not sure if we are attending unless someone volunteers driving this fwd
 
 * Building Move
