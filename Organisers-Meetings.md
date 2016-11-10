@@ -4,6 +4,7 @@ On the old wiki, the agenda was listed separately.  Now just the page for the me
 
 In reverse chronological order...
 
+ * 2016-11-10 - [[OrganisersMeetingMinutes20161110|OrganisersMeetingMinutes20161110]]
  * 2016-09-27 - [[OrganisersMeetingMinutes20160927|OrganisersMeetingMinutes20160927]]
  * 2016-06-14 - [[OrganisersMeetingMinutes20160614|OrganisersMeetingMinutes20160614]]
  * 2015-10-29 - [[OrganisersMeetingMinutes20151029|OrganisersMeetingMinutes20151029]]
