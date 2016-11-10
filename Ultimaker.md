@@ -39,4 +39,4 @@ The reels of filament are stacked randomly on the counter mixed in with many ful
 
 Post up an issue when you run out or want more colours.
 
-A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 3mm PLA filament (I think).  
+A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 3mm PLA filament.  
