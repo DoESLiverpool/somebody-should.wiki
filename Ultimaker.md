@@ -39,4 +39,6 @@ The reels of filament are stacked randomly on the counter mixed in with many ful
 
 Post up an issue when you run out or want more colours.
 
-A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 3mm PLA filament.  
+A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 3mm PLA filament.  2.85mm is acceptable.  
+
+Filament can come on a coil rather than a roll, so you will need to roll it up on one of the empty spools before you can use it.  Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can.  Recommended also to stand the spool on a heated bed of the printer for a few minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.  
