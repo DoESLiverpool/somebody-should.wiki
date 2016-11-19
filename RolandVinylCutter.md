@@ -34,7 +34,6 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	Ensure the total height of your vector in mm is less than the **width** given by the machine when you set-up your vinyl
 *	File > Print
 *	Choose properties.  In the height, enter the number taken from the vinyl cutter.  In the width, enter the width of your vector.
-
 *	Ensure the box ‘Rotate 90 degrees’ is ticked.
 *	Save properties, and Print
 
