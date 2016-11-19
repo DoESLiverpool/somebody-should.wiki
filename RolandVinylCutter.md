@@ -24,7 +24,7 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	Your Inscape vector must be stroke only, not fill, or it will cut each line twice and ruin your cut.
 *	When printing you will rotate your vector by 90 degrees anti-clockwise, cutting along the length of the vinyl cutter.  Position your graphic accordingly, to make best use of the roll. (e.g. a tall vector will be upright on screen, and be cut sideways on the machine.)
 *	Set your page to be the size of your vector. (File> Document Properties. ‘Resize page to drawing or selection’)
-*	You height cannot be bigger than the **width** of the available cutting area shown on the machine.  This is always smaller than the width of your roll.
+*	You **height** cannot be bigger than the number shown on the machine, giving the available cutting width.  This is always smaller than the width of your roll.
 
 ###Using the computer
 
