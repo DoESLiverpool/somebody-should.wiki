@@ -11,7 +11,9 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	Turn the machine on at the switch on the left.  Push down the roller lever at the very back right of the machine to release the rollers.  If you look inside the front of the machine, you will see the rollers lift.
 *	If you look at the rollers, you’ll see some areas of the machine directly above them are shaded in blocks of white/silver.  This is where you can position the rollers depending in the size of your vinyl sheet/roll.  You can only position these when the rollers are lifted.  The large block of white on the left **must** have a roller under it.  You can position the other under any block you like.  The machine will **only** cut between the two rollers.
 *	Put your role of Vinyl into the machine from behind, and position it under the rollers.  
->  There is a small light sensor on the left front of the machine, which must be covered by the vinyl, in order for the cutter to function.  On very bright days, the sun may shine through light coloured vinyl resulting in the machine reporting as no roll present.  To counter this you can create a shadow by standing in the right place, or stick something over the light sensor.
+
+>There is a small light sensor on the left front of the machine, which must be covered by the vinyl, in order for the cutter to function.  On very bright days, the sun may shine through light coloured vinyl resulting in the machine reporting as no roll present.  To counter this you can create a shadow by standing in the right place, or stick something over the light sensor.
+
 *	Pull the lever up to lower the rollers.  Click the "Enter" button so it scans the width of the vinyl.  It will be a number like 140mm or 400mm.  You’ll need this to cut.  (It is approximately the width between the rollers as the cutter is unable to pull and cut outside the region where the material is held down.)  You are ready to cut.
 *	To reset the machine, press the buttonto the left of enter, then press enter again twice.  This will return it to it’s origin.
 
