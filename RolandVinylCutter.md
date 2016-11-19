@@ -1,4 +1,4 @@
-# RolandVinylCutter Instructions Instructions for Vinyl Cutter
+# RolandVinylCutter User Guide
 
 **Vinyl cutting works by cutting through just the vinyl layer, while leaving the backing untouched.  You then remove the vinyl you don’t want, leaving just your image, before applying application tape to the non-sticky side, removing the backing paper and sticking the whole thing to your surface.  Very carefully you then remove the backing tape, leaving each individual shape on the surface.  As you might imagine this can be very delicate, and you’ll want to think carefully about the sections of your design and how you will apply it. Text below 30mm high just does not work with this cutter well; can become a nightmare!  Some fonts are easier to cut than others!**
 
