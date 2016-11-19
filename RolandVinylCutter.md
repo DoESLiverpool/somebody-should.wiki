@@ -1,39 +1,71 @@
 # RolandVinylCutter Instructions Instructions for Vinyl Cutter
 
-**Ensure your design is formatted correctly as below, think about the sections of your design and how you will apply it. Text below 30mm high just does not work with this cutter well; can become a nightmare! Also some fonts are easier to cut than others!**
+**Vinyl cutting works by cutting through just the vinyl layer, while leaving the backing untouched.  You then remove the vinyl you don’t want, leaving just your image, before applying application tape to the non-sticky side, removing the backing paper and sticking the whole thing to your surface.  Very carefully you then remove the backing tape, leaving each individual shape on the surface.  As you might imagine this can be very delicate, and you’ll want to think carefully about the sections of your design and how you will apply it. Text below 30mm high just does not work with this cutter well; can become a nightmare!  Some fonts are easier to cut than others!**
+
+We have some older scraps of Vinyl lying around, which you are free to use.  We suggest you buy your own for any extensive work.  See below for the shop we use.
 
 ## Making it work
 
-### Inserting the vinyl
+### Inserting and positioning the vinyl
 
-Turn the machine on at the switch on the left.  Push lever on back right down to release the rollers.  Position the vinyl under the rollers and slide them sideways to the widest extent of the bed but always under one the white rectangles.  (If you don't the cutter will give an error.)  Pull the lever up to push down the rollers.  Click the "Enter" to button to so it scans the width of the vinyl.  It will be a number like 140mm or 400mm.  Copy this down.  (It is approximately the width between the rollers as the cutter is unable to pull and cut outside the region where the material is held down.)
+*	Turn the machine on at the switch on the left.  Push down the roller lever at the very back right of the machine to release the rollers.  If you look inside the front of the machine, you will see the rollers lift.
+*	If you look at the rollers, you’ll see some areas of the machine directly above them are shaded in blocks of white/silver.  This is where you can position the rollers depending in the size of your vinyl sheet/roll.  You can only position these when the rollers are lifted.  The large block of white on the left **must** have a roller under it.  You can position the other under any block you like.  The machine will **only** cut between the two rollers.
+*	Put your role of Vinyl into the machine from behind, and position it under the rollers.  
+>  There is a small light sensor on the left front of the machine, which must be covered by the vinyl, in order for the cutter to function.  On very bright days, the sun may shine through light coloured vinyl resulting in the machine reporting as no roll present.  To counter this you can create a shadow by standing in the right place, or stick something over the light sensor.
+*	Pull the lever up to lower the rollers.  Click the "Enter" button so it scans the width of the vinyl.  It will be a number like 140mm or 400mm.  You’ll need this to cut.  (It is approximately the width between the rollers as the cutter is unable to pull and cut outside the region where the material is held down.)  You are ready to cut.
+*	To reset the machine, press the buttonto the left of enter, then press enter again twice.  This will return it to it’s origin.
 
-> Vinyl not scanning? On a bright day the sun can cause an error when scanning so you may have to stand on the left of the cutter to prevent sunlight being cast on the head's sensor. Turn the cutter off and repeat the process above.
+###Preparing your vector graphic
 
-### Setting up the software
+*	We cut with Inkscape, which uses SVG files as default, but it can import a range of files.  [See here](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F).  
+*	Importing to Inkscape can change vector dimensions and cause other issues, and so we highly recommend that you download Inkscape youself (free for multiple platforms), and ensure your vector is correct in inkscape before you come to DoES.
+*	Your Inscape vector must be stroke only, not fill, or it will cut each line twice and ruin your cut.
+*	When printing you will rotate your vector by 90 degrees anti-clockwise, cutting along the length of the vinyl cutter.  Position your graphic accordingly, to make best use of the roll. (e.g. a tall vector will be upright on screen, and be cut sideways on the machine.)
+*	Set your page to be the size of your vector. (File> Document Properties. ‘Resize page to drawing or selection’)
+*	You height cannot be bigger than the **width** of the available cutting area shown on the machine.  This is always smaller than the width of your roll.
 
-The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine.  Log on with the user "OFFCUT".  Open the program called "2D design".  Go into File -> Print setup -> Properties and enter the width number of the vinyl that you copied down in the paragraph above.  Set the length of the vinyl you intend to cut as well.  (Do overestimate this because if your parts go off the top of the page the software will truncate them and the results will be useless.)  The white page rectangle in the software represents the working area.  
+###Using the computer
 
-### Cutting your shapes
-Import your designs from WMF (windows metafile) files.  Inkscape is able to save these, but you must not have filled areas.  (In Inkscape select the part and change the stroke type to have a colour, and cancel the fill type.)  If you don't it will cut round your shapes twice and ruin them.  
+*	The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine. (This may change shortly).  Log on with the user "OFFCUT".
 
-Position your shape at the bottom of the white page rectangle and it will come out at the bottom of the page.  (If you put your shapes at the top of the area then the cutter will feed through lots of blank vinyl before it makes the shape and it will be difficult to use that blank area again.)
+> If the laptop screen doesn’t display, you’ll need to angle it at about 30 degrees, and reboot to get it working.
+*	Open Inkspace, and open and check your vector.
+*	Ensure the total height of your vector in mm is less than the **width** given by the machine when you set-up your vinyl
+*	File > Print
+*	Choose properties.  In the height, enter the number taken from the vinyl cutter.  In the width, enter the width of your vector.
 
-Feel free to rotate, scale, reflect your shapes before you are ready.  Then go File -> Print (not plot) and it will do the shape you have selected.  
+*	Ensure the box ‘Rotate 90 degrees’ is ticked.
+*	Save properties, and Print
 
-## Notes: A nicer laser cut roller feed would help; one for the todo list.
+###The actual Cutting
 
- * When it completes the cut it often outputs the message "Wrong Numbers" but it just means its ran out of data and its completed the cut.
- * If you find the cuts are not quite right you may need to replace the blades; ask Ross to help or mail him at hello@doesliverpool.com
- * Give yourself some clear workspace.
- * Remove and cut the completed vinyl. Use a FRESH blade on a scalpel and carefully unpick the negative of the design but take EXTRA CARE you dont lift up the part you want by mistake; it will stick to the negative parts (the parts you dont want) and be irretrievable! Do a section at a time and use the scalpel to lightly cut the vinyl but NOT the backing.
- * Take the low tack transparent roll of application tape and roll evenly onto the prepared vinyl and its backing: there is a knack to this; use a cardboard roll
- * When applying to your surface make sure its clean then CAREFULLY peel off the vinyl from its backing using the transparent low tack application tape & ensure you dont lose any items. Use your finger or a plastic squeedgy (near the machine) to make sure it adheres to the application tape.
- * Lightly place on surface; don't fully commit until you sure its in the right spot then press vinyl to surface through tape FIRMLY
- * Finally gently remove the application tape
- * Done!
+*	As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and begin to cut.
+*	It will now cut your shape.
+*	When it finishes (It’s very quick), it will likely say ‘Wrong numbers’.  This means it has run out of data, and is finished.
+*	To reset the machine a move the cutting head out of the way, press the button to the left of enter, then press enter again twice.
+
+>  The cut will start from the very highest point of your vector on the *screen*, regardless of whether that highest part of the shape is on the left or the right.  Because of the 90 degree rotate, on the *machine* this highest point is now the left-most point of your cut.  The cut will start from the exact highest point, and move left or right, depending on your shape.  (So if the highest point is at the centre of your image, it will need space to move both sides.  If your highest point is on the left of the image, it will only move right from the starting point.  Try and visualise your image rotated on the vinyl.)
+
+###Hacking to save vinyl
+
+The cutter can be quite wasteful in terms of where it prints, so you can hack it slightly, to get better use of the material.
+*	As soon as you’ve hit print, once the vinyl starts being moved around, press the enter key.  This will pause the cutter  once it’s done positioning.  You can now see where it is planning to start cutting.
+*	You can now use the lever to lift the rollers, and reposition your Vinyl to a better position.  Ensure that the light sensor is still covered and that you’ve left enough room for your full cut (bearing in mind the explanation above).  Drop the rollers back onto the vinyl and press enter again to unpause.
+
+###Applying the cut vinyl
+
+*	If you find the cuts are not quite right you may need to replace the blades; ask someone for help.
+*	Give yourself some clear workspace
+*	Remove and cut the completed vinyl. Use a FRESH blade on a scalpel and carefully unpick the negative of the design but take EXTRA CARE you don’t lift up the part you want by mistake; it will stick to the negative parts (the parts you dont want) and be irretrievable! Do a section at a time and use the scalpel to lightly cut the vinyl but NOT the backing.
+*	Take the low tack transparent roll of application tape and roll evenly onto the prepared vinyl and its backing: there is a knack to this; use a cardboard roll
+*	When applying to your surface make sure it’s clean then CAREFULLY peel off the vinyl from its backing using the transparent low tack application tape & ensure you don’t lose any items. Use your finger or a plastic squeedgy (near the machine) to make sure it adheres to the application tape.
+*	Lightly place on surface; don't fully commit until you sure it’s in the right spot then press vinyl to surface through tape FIRMLY.
+*	You can press down smaller sections of vinyl using the back of a spoon, or appropriate object.
+*	Finally gently remove the application tape.
+*	Done!
 
 ## Tips and Vinyl Stock
- * I use [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the wirral who do quick delivery but you can pickup from their shop also. You need to buy the 610mm width tape of the length you require. 
- * Try not to use text characters of less than 20mm high; the plotter can jam text thats cut too small or most likely cut the vinyl but end up fouling up when it comes to application stage. Also you will find some fine cyrillic/italic text can foul up also, you have to experiment!
- * Nottinghack have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server.  They've also found the manual for it, which can be downloaded from their wiki https://wiki.nottinghack.org.uk/wiki/Signmaker
+
+*	I use [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral who do quick delivery but you can pickup from their shop also. You need to buy the 610mm width tape of the length you require. 
+*	Try not to use text characters of less than 20mm high; the plotter can jam text that’s cut too small or most likely cut the vinyl but end up fouling up when it comes to application stage. Also you will find some fine cyrillic/italic text can foul up also, you have to experiment!
+*	Nottinghack have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server.  They've also found the manual for it, which can be downloaded from their wiki https://wiki.nottinghack.org.uk/wiki/Signmaker
