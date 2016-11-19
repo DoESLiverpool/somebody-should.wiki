@@ -28,9 +28,9 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 
 ###Using the computer
 
-*	The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine. (This may change shortly).  Log on with the user "OFFCUT".
+>If the laptop screen doesn’t display, you’ll need to angle it at about 30 degrees, and reboot to get it working.
 
-> If the laptop screen doesn’t display, you’ll need to angle it at about 30 degrees, and reboot to get it working.
+*	The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine. (This may change shortly).  Log on with the user "OFFCUT".
 *	Open Inkspace, and open and check your vector.
 *	Ensure the total height of your vector in mm is less than the **width** given by the machine when you set-up your vinyl
 *	File > Print
@@ -46,7 +46,7 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	When it finishes (It’s very quick), it will likely say ‘Wrong numbers’.  This means it has run out of data, and is finished.
 *	To reset the machine a move the cutting head out of the way, press the button to the left of enter, then press enter again twice.
 
->  The cut will start from the very highest point of your vector on the *screen*, regardless of whether that highest part of the shape is on the left or the right.  Because of the 90 degree rotate, on the *machine* this highest point is now the left-most point of your cut.  The cut will start from the exact highest point, and move left or right, depending on your shape.  (So if the highest point is at the centre of your image, it will need space to move both sides.  If your highest point is on the left of the image, it will only move right from the starting point.  Try and visualise your image rotated on the vinyl.)
+>The cut will start from the very highest point of your vector on the *screen*, regardless of whether that highest part of the shape is on the left or the right.  Because of the 90 degree rotate, on the *machine* this highest point is now the left-most point of your cut.  The cut will start from the exact highest point, and move left or right, depending on your shape.  (So if the highest point is at the centre of your image, it will need space to move both sides.  If your highest point is on the left of the image, it will only move right from the starting point.  Try and visualise your image rotated on the vinyl.)
 
 ###Hacking to save vinyl
 
