@@ -2,8 +2,6 @@ Some jobs aren't appropriate for a ["somebody should" issue](https://github.com/
 
 # General
 
-## As required
-
 * Tidying Up
  * Your help is appreciated with keeping DoES Liverpool tidy!
  * Tidy up everywhere, the areas you've used, even the areas you haven't used! If someone leaves a cup or other rubbish when vacating a room feel free to point it out!
@@ -11,11 +9,11 @@ Some jobs aren't appropriate for a ["somebody should" issue](https://github.com/
 
 * Rubbish Bins
  * Should be emptied when full and shouldn't be left to overflow (note that the kitchen bin is full when the rubbish is a few inches below the lid).
- * Replacement bin bags can be found in the kitchen drawers, bins should not be left without a bin bag if possible as people will still use them and then they're a pain to deal with.
+ * Replacement bin bags can be found in the kitchen drawers, bins should not be left without a bin bag as people will still use them and then they're a pain to deal with.
  * Full bin bags can be left on the workshop side of the double doors in the corridor outside the workshop, although...
  * Full bin bags in corridor should be either moved to the area by the lift first thing in the morning before Tony cleans the toilets or taken down to the wheelie bins via the 1st floor
 * Recycling Bins
- * When full the green plastic bag should be removed and secured and a replacement fitted.
+ * When full the green plastic bag should be removed and tied, and a replacement fitted.
  * Replacement green recycling bags can be found in the kitchen drawers.
  * Full recycling bags are currently stored in the area underneath the recycling bins.
 
@@ -24,7 +22,7 @@ Some jobs aren't appropriate for a ["somebody should" issue](https://github.com/
 ## Each Morning
 
 * Review the space, remove any litter or cake left out from the previous day.
-* Place "Available Hot Desk" signs correctly.
+* Place "[Available Hot Desk](https://github.com/DoESLiverpool/somebody-should/issues/28)" signs correctly.
 
 ## End of the Day
 
@@ -63,5 +61,5 @@ Ideally immediately following the event but should be confirmed the following mo
 
 ## End of the Week
 
-* Take home two tea towels and wash.
+* Take home two tea towels and wash. Someone is currently doing this, probably @amcewen.
 
