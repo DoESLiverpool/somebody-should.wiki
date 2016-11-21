@@ -61,5 +61,5 @@ Ideally immediately following the event but should be confirmed the following mo
 
 ## End of the Week
 
-* Take home two tea towels and wash. Someone is currently doing this, probably @amcewen.
+* Take home used tea towels and wash. Someone is currently doing this, probably @amcewen.
 
