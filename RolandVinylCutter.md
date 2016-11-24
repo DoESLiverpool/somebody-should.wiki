@@ -69,3 +69,7 @@ The cutter can be quite wasteful in terms of where it prints, so you can hack it
 *	I use [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral who do quick delivery but you can pickup from their shop also. You need to buy the 610mm width tape of the length you require. 
 *	Try not to use text characters of less than 20mm high; the plotter can jam text that’s cut too small or most likely cut the vinyl but end up fouling up when it comes to application stage. Also you will find some fine cyrillic/italic text can foul up also, you have to experiment!
 *	Nottinghack have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server.  They've also found the manual for it, which can be downloaded from their wiki https://wiki.nottinghack.org.uk/wiki/Signmaker
+
+## Troubleshooting
+
+If printing fails, you can try reseating the parallel cable into the cutter, and the USB into the laptop.  Also try removing any USB drives. (One of then worked once!)
