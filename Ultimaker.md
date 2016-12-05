@@ -42,3 +42,9 @@ Post up an issue when you run out or want more colours.
 A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 2.85mm PLA filament.  (If it's listed as 3mm, check whether it's really 2.85mm.  It often is - e.g. with Faberdashery - but not always).  
 
 Filament can come on a coil rather than a roll, so you will need to roll it up on one of the empty spools before you can use it.  Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can.  Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.  
+
+# Spares
+Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers.
+
+## Places to order more spares
+ * https://www.imakr.com/en/160-ultimaker-spare-parts
