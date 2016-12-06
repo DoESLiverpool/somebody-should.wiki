@@ -48,3 +48,7 @@ Spare parts are kept in a box in the 3D printer supplies cupboard underneath the
 
 ## Places to order more spares
  * https://www.imakr.com/en/160-ultimaker-spare-parts
+
+# Upgrades
+
+We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2, because it allows removing the nozzle (for changing OR cleaning) without having to remove the entire heater block.
