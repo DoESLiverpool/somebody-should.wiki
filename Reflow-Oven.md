@@ -1,5 +1,7 @@
 :warning: **Not fully provisioned yet, so not for general use at the moment!  Talk to Patrick to get access.** :warning:
 
+TODO: Insert photos to show the process.  In the meantime, check out this Flickr album of the [photos showing the process](https://www.flickr.com/photos/amcewen/albums/72157673591984224) (which will be include inline at some point...)
+
 ## Prep Boards
  * Get your PCB made
  * Lasercut (etching with cut settings is better for precision) a solderpaste stencil
