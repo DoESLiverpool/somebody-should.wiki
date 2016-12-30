@@ -42,6 +42,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 
 ### Misc
  * [[ElectronicsEquipment]]: details of the various tools, meters, etc. around the electronics workbench
+ * [[PC Systems]]: details on setup & software installation for workshop PC systems
  * [[VacuumFormer]]: info on the vac former
  * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
  * [[Microscope]]: Apparently it's be bought but not entirely paid for.
