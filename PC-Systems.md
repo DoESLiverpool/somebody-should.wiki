@@ -46,6 +46,6 @@ Laser Cut 5.3: used with "new" security dongle for Sophia
 
 DLS842Setup: device driver and Dynmo application for LabelWriter 450
 
-# Installation file location
+# Installation files location
 
 All installers can be found in the DoES DropBox [here](https://www.dropbox.com/sh/cotkvz579ujus1d/AAAk-y1lhw0ZFi4npOXEL2jwa?dl=0)
