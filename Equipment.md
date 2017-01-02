@@ -47,11 +47,13 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
  * [[Microscope]]: Apparently it's be bought but not entirely paid for.
  * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
+ * [[StripHeater]]: For bending/folding thermoplastic sheets along a straight line
+
 
 ### CAD/CAM
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
- * [OpenSCAD](http://www.openscad.org/): CAD by command line.  Popular for a while.
+ * [OpenSCAD](http://www.openscad.org/): CAD by code.
  * [[LaserCutterInkscape]]
 * [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
 
