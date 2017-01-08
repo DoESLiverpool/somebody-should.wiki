@@ -20,7 +20,7 @@ Eggs are steamed in their shells.
 As it's not sitting in boiling water, it seems easy for your brain to forget they come out very hot.  Just a warning.
 **Please** give it a quick wipe out of any egg stuff gets on it.
 
-&#x2605; We have one at home.  I never do this, and I put the eggs in the other way up.  It works just fine.
+&#x2605; We have one at home, and I never do this.  I also put the eggs in the other way up.  It works just fine.
 
 **Other cooking**
 
