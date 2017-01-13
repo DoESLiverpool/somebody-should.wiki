@@ -3,6 +3,9 @@
 
 [[Who is in charge?]] you might ask.  Come to an [event](http://doesliverpool.com/calendar/) and find out.
 
+Remember to check the ****[[Equipment]]**** page
+
+
 ## Selected projects
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
  * [[Wearables group]]: tech to decorate yourself with on Mondays two times a month
