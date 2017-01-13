@@ -5,7 +5,7 @@ Electronics, Arduino, Shrimping.
 
 [[Maker-night]] is core to our maker community, and the best place to learn.  A community of makers and hackers who love new stuff, and are happy to talk and offer support.  Maker-night is free and open to all.
 
-Sometimes things are broken.  Check the [Equipment Status Panel](http://status.doesliverpool.com/) if it is working, and report breakages on the [Issues list](https://github.com/DoESLiverpool/somebody-should/issues).
+There is an [Equipment Operating Status](http://status.doesliverpool.com/).  Please report/track all problems/requests on the "somebody-should" ***[Issues list](https://github.com/DoESLiverpool/somebody-should/issues)***.
 
 ### 2D Cutting
 * [[LaserCutting]]: Introduction to booking and using our laser-cutters
