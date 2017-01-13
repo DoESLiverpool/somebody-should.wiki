@@ -1,6 +1,8 @@
 | [[Rooms]] | [[Equipment]] | [Email list](http://doesliverpool.com/get-involved/) | [Events Calendar](http://doesliverpool.com/calendar/) | [Somebody should...](https://github.com/DoESLiverpool/somebody-should/issues) |
 |------|-----|-----|-----|----|
 
+DoES at it’s heart is all about making, and we like our kit, so naturally the DoES Workshop is a most exciting place to be.  [[Maker-night]] is core to our maker community, and the best place to learn.  A community of makers and hackers who love new stuff, and are happy to talk and offer support.  Maker-night is free and open to all.  At other times workshop access is £10 a day or £5 a half-day, or you can buy anytime access for £50 a month.
+
 [[Who is in charge?]] you might ask.  Come to an [event](http://doesliverpool.com/calendar/) and find out.
 
 Remember to check the ****[[Equipment]]**** page
