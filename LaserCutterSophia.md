@@ -1,6 +1,6 @@
 ## DoES "Sophia the Smaller Laser Cutter" Information
 
-We have two laser cutters.  The information below is for the smaller laser cutter (Sophia the smaller), which will be the laser most people use.  The larger laser (Gerald the Gigantic) has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  See [[LaserCutterGerald]] for details on the larger laser cutter.
+We have two laser cutters.  The information below is for the smaller laser cutter (Sophia the smaller red one), which will be the laser most people use.  The larger laser (Gerald the Gigantic) has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  See [[LaserCutterGerald]] for details on the larger laser cutter.  There is also a [[Sticky Label printer]] on the same computer for general use.
 
 ### Booking
 See [[LaserCutting]] for details on how to book Sophia. 
