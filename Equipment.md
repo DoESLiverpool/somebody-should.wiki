@@ -26,7 +26,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 ### 2D Printing
 * [[A4 laser printer|OfficePrinters]]: It's double-sided and Black and White.
 * [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
-* [[Address Label printer]]: Short page of description there
+* [[Sticky Label printer]]: Short page of description there
 * [[Thin ribbon-label printer]]: There's one in the stationery cupboard
 * _[[Heatpress]]_: Not got this yet.  It's a fancy iron for sticking things on T-shirts
 
