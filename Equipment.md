@@ -20,8 +20,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 * [[A4 laser printer|OfficePrinters]]: It's double-sided and Black and White.
 * [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
 * [[Sticky Label printer]]: Short page of description there
-* [[Thin ribbon-label printer]]: There's one in the stationery cupboard
-* _[[Heatpress]]_: Not got this yet.  It's a fancy iron for sticking things on T-shirts
+* [[Heatpress]]: It looks like we have one.  Needs writing up.  It's a fancy iron for sticking things on T-shirts
 
 ### 3D Printing
  * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
