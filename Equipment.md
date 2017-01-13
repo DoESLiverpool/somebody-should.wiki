@@ -1,11 +1,4 @@
-DoES at it’s heart is all about making, and we like our kit, so naturally the DoES Workshop is a most exciting place to be. 
-
-Workshop access is £10 a day or £5 a half-day, or you can buy anytime access for £50 a month.
-Electronics, Arduino, Shrimping.
-
-[[Maker-night]] is core to our maker community, and the best place to learn.  A community of makers and hackers who love new stuff, and are happy to talk and offer support.  Maker-night is free and open to all.
-
-There is an [Equipment Operating Status](http://status.doesliverpool.com/).  Please report/track all problems/requests on the "somebody-should" ***[Issues list](https://github.com/DoESLiverpool/somebody-should/issues)***.
+See the [Equipment Operating Status](http://status.doesliverpool.com/).  Please report/track all problems/requests on the "somebody-should" ***[Issues list](https://github.com/DoESLiverpool/somebody-should/issues)***.
 
 ### 2D Cutting
 * [[LaserCutting]]: Introduction to booking and using our laser-cutters
