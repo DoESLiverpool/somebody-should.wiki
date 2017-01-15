@@ -30,10 +30,10 @@
 
 ### Shaping acrylic
 I've experimented to a limited extent, and it seems feasible to use the heat press to shape acrylic sheet around a surface (but use the strip heater https://github.com/DoESLiverpool/wiki/wiki/StripHeater to bend along a straight line)
-*       Place a sheet of silicone paper, followed by the acrylic, on the base plate of the heat press
-*       Cover with another sheet of silicone paper and close the heat press (only use the woven non-stick sheet if you want its texture imprinted on the acrylic)
-*       Heat until the acrylic goes soft and rubbery (I used temperature of 160C, but probably needs more experimentation)
-*       Quickly remove the acrylic with oven gloves and bend round former. The thinner the sheet, the more quickly it will cool down, and the shorter the time you have to work. **It can get extremely hot, especially thicker pieces**
-*       Switch off the heat press and leave to cool down - this can take a long time
-*       Done!
+* Place a sheet of silicone paper, followed by the acrylic, on the base plate of the heat press
+* Cover with another sheet of silicone paper and close the heat press (only use the woven non-stick sheet if you want its texture imprinted on the acrylic)
+* Heat until the acrylic goes soft and rubbery (I used temperature of 160C, but probably needs more experimentation)
+* Quickly remove the acrylic with oven gloves and bend round former. The thinner the sheet, the more quickly it will cool down, and the shorter the time you have to work. **It can get extremely hot, especially thicker pieces**
+* Switch off the heat press and leave to cool down - this can take a long time
+* Done!
 
