@@ -1,6 +1,6 @@
 # Heat Press User Guide
 
-**CAUTION: heat presses get very hot in use, including along the outside edges, so take care for yourself and others who are in the workshop**
+**CAUTION: heat presses get very hot in use, including along the outside edges, so take care for yourself and others who are in the workshop.**
 
 **We currently have two working heat presses (thanks to everyone at Maker night esp. JR and Paul). We need to decide which one to keep, after which we can name it. We've used the older looking heat press with heat transfer vinyl. Wikipedia also mentions the following: Printable Heat Transfer Vinyl, Inkjet Transfer Paper, Laser Transfer Paper, Plastisol Transfers, Sublimation (needs a dedicated printer and special sublimation inks). They can also be used to soften acrylic for shaping.**
 
@@ -27,6 +27,7 @@
 
 *	As with sign vinyl, we've used MDP supplies on the Wirral: https://www.mdpsupplies.co.uk/categories/clothing-vinyl.asp
 *	MDP also have a range of clothing, bags, hats etc. which seem very cheap (remember to add VAT): http://www.mdpsupplies.co.uk/garments.asp
+*	There is a small amount of garment vinyl and some t-shirts left over from Make:Shift:Do. Please make a small donation if you use these (it's with the other vinyl - if you can't tell which is which then please ask)
 
 ### Shaping acrylic
 I've experimented to a limited extent, and it seems feasible to use the heat press to shape acrylic sheet around a surface (but use the strip heater https://github.com/DoESLiverpool/wiki/wiki/StripHeater to bend along a straight line)
