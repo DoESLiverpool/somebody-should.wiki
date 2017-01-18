@@ -29,8 +29,10 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 
 >If the laptop screen doesn’t display, you’ll need to angle it at about 30 degrees, and reboot to get it working.
 
-*	The vinyl cutter is controlled by a small silver "Advent" laptop to the right of the machine. (This may change shortly).  Log on with the user "OFFCUT".
-*	Open Inkspace, and open and check your vector.
+
+*	The vinyl cutter is now controlled by the `does-roland-pc` shuttle in the workshop. Turn it on and login to the `does-roland-pc`user with the password `bubblino`. Full details of the new PC system in the workshop [available here](https://github.com/DoESLiverpool/wiki/wiki/PC-Systems)
+*	The vinyl cutter was previously controlled by a small silver "Advent" laptop to the right of the machine. If you wish to continue using this fire it up and log on with user "OFFCUT". Not recommended as the screen sometimes disconnects and fails to display.
+*	Once on `does-roland-pc` Open Inkspace, and open and check your vector.
 *	Ensure the total height of your vector in mm is less than the **width** given by the machine when you set-up your vinyl
 *	File > Print
 *	Choose properties.  In the height, enter the number taken from the vinyl cutter.  In the width, enter the width of your vector.
