@@ -30,6 +30,7 @@ The bed size is supposedly A3 but due to some "features" of its layout we can on
   1. Place material in laser cutter and then **focus laser**, top of "ruler" should be level with flat metal part of laser head.
   1. **REMOVE BED ADJUSTMENT TOOL** 
   1. _**CHECK TO MAKE SURE THAT YOU REMOVED BED ADJUSTMENT TOOL**_
+  1. Check that you've set the Laser Origin (blue diamond/dot on the screen around t to the place you expect. TOP-LEFT is usually set: Observe the TOP and LEFT labels on Sophia's bed so you can predict where it will cut from.
   1. Click "Download" in software, "Delete All" and "Download Current"
   1. Click "Test" button to make sure your cut will fit on your material.
   1. Close lid
