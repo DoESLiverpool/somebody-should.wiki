@@ -1,8 +1,23 @@
 DoESLiverpool needs cash-money to pay for room rent, [[machines|equipment]], materials, cleaning, a part-time administrator and "free" coffee.  As we are independent we raise this money from our membership rates.  That's the plan which has worked for us since 2012.  
 
-You are welcome to come for free during any [[Maker night]] (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  Here's a map of where we are in -- fourth floor (turn left out of the elevator and look for the open door) in the Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN.  _Drop by any time for a look around if you can't make it on [[Maker night]]_.
+You are welcome to come for free during any [[Maker night]] (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  Here's a map of where we are in Liverpool:  _Drop by any time for a look around if you can't make it on [[Maker night]]_.
 
-![Location map](https://doesliverpool.com/wp-content/uploads/2011/07/does-osm.png)
+## Location
+![Location map](https://doesliverpool.com/wp-content/uploads/2011/07/does-osm.png) 
+
+**Address**: Fourth floor Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN -- turn left out of the elevator and look for the open door at the end of the hallway.
+
+**Opening Hours**:  Mon-Fri: 9:30 - 17:30 (core hours)
+
+**Nearest Stations**:  Liverpool Central (5 mins walk), Liverpool Lime Street  (10 mins walk)
+
+**By Bus**: 5 mins walk from LiverpoolONE bus station
+
+**Parking**: There are plenty of car parks in the city center but we don't have any recommendations for long term parking and highly recommend using public transport where possible.
+
+**Cycling**: Visitors to DoES Liverpool are welcome to park their bikes in the corridor just outside, we provide no guarantees but visitors regularly do this and have no problems. During events we may try to offer more secure space for bikes.
+
+![gostindoes](https://doesliverpool.com/wp/wp-content/uploads/2011/07/gostinsdoes.png)
 
 ## Rates
 
