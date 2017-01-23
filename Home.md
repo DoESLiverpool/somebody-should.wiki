@@ -19,5 +19,5 @@ DoES at it’s heart is all about making, and we like our kit, so naturally the 
  * [[DoESCentralHeating]]
  * [[DoESStyleGuide]]
 
-> #### Small print
-This is an ongoing port of http://wiki.doesliverpool.com/FrontPage to here pursuant to **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
+### More content
+Please help scavenge more content from the old wiki, listed at the bottom of **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
