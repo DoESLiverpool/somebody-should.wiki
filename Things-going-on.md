@@ -5,8 +5,10 @@ This page is the exhaustive list of regular and one-off events happening now or 
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
  * [[Wearables group]]: tech to decorate yourself with on Mondays two times a month
  * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
- * IoT Liverpool: Once a month, see https://twitter.com/IoTLiverpool and https://www.meetup.com/iotliverpool/events/147393242/ and in [[Unorganized-administrative-content]]
+ * **IoT Liverpool**: Once a month, see https://twitter.com/IoTLiverpool and https://www.meetup.com/iotliverpool/events/147393242/ and in [[Unorganized-administrative-content]]
  * Liverpool Friends of the Earth: Hold their monthly meetings here in Dinky
+ * [Jelly Liverpool](https://jellyliverpool.com/): Not actually a DoES event, but a free day in another hackspace once a month if you are organized enough to book it, so anyone who would come here might want to go there. 
+ * [Ignite Liverpool](http://igniteliverpool.com/): Four times a hear just up the road, compered by Adrian for the last >5 years.
 
 ## Other public happenings (past or unknown)
  * Drone interest group: There's a restart discussed.  Needs a page for it listing some projects of interest and how to arrange meeting times
