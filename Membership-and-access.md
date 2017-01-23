@@ -1,6 +1,6 @@
 DoESLiverpool needs cash-money to pay for room rent, [[machines|equipment]], materials, cleaning, a part-time administrator and "free" coffee.  As we are independent we raise this money from our membership rates.  That's the plan which has worked for us since 2012.  
 
-You are welcome to come for free during any MakerNight (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  Here's a map of where we are in -- fourth floor (turn left out of the elevator and look for the open door) in the Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN.  _Drop by any time for a look around if you can't make it on MakerNight_.
+You are welcome to come for free during any [[Maker night]] (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  Here's a map of where we are in -- fourth floor (turn left out of the elevator and look for the open door) in the Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN.  _Drop by any time for a look around if you can't make it on [[Maker night]]_.
 
 ![Location map](https://doesliverpool.com/wp-content/uploads/2011/07/does-osm.png)
 
@@ -23,7 +23,3 @@ The simple answer is "everyone!"  In practice there are [[Organisers Meetings]] 
 For the most part we are a **Do**-ocracy.  So we "Do" stuff rather than talk about it (this applies to the washing up).  
 
 Our main organising hub is the [somebody-should list](https://github.com/DoESLiverpool/somebody-should/issues), where we have used a computer software bug-tracking system to keep track of all the stuff that is/isn't/should be going on.  Please post up issues there as you encounter them -- or browse it for ideas for what you could do to make things better.
-
-## MakerNight
-
-The people who look after the Maker Night and Maker Day hold the workshop open during these times.  They can be reached at makernight@doesliverpool.com or [see the calendar for details](https://doesliverpool.com/calendar/).
