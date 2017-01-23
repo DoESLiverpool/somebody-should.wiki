@@ -1,3 +1,22 @@
 This page is the exhaustive list of regular and one-off events happening now or in the past.  There's a lot of stuff happening, so [check the calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_4f906tbj39irupt6crbjhi998k@group.calendar.google.com&amp;ctz=Europe/London)
 
-[[Unorganized-administrative-content]]
+## Current happenings
+
+ * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
+ * [[Wearables group]]: tech to decorate yourself with on Mondays two times a month
+ * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
+ * IoT Liverpool: Once a month, see https://twitter.com/IoTLiverpool and https://www.meetup.com/iotliverpool/events/147393242/ and in [[Unorganized-administrative-content]]
+ * Liverpool Friends of the Earth: Hold their monthly meetings here in Dinky
+
+## Other public happenings (past or unknown)
+ * Drone interest group: There's a restart discussed.  Needs a page for it listing some projects of interest and how to arrange meeting times
+ * Geek-up Liverpool: see [[Unorganized-administrative-content]], first one was in 2007
+ * Gardening group: see [[Unorganized-administrative-content]]
+ * Salsa dancing: see [[cooking and brewing]]
+ * Brewing of something: see [[cooking and brewing]]
+ * Javascript user group: who knows about this one?
+ * Linux user group (LUG): as above
+
+
+
+
