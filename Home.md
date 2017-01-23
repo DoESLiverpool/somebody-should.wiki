@@ -1,5 +1,5 @@
-| [[Rooms]] | [[Equipment]] | [[Membership and access]] | [Calendar](http://doesliverpool.com/calendar/) | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
-|------|-----|-----|-----|----|
+| [[Rooms]] | [[Equipment]] | [[Membership and access]] | [Calendar](https://www.google.com/calendar/embed?src=doesliverpool.com_4f906tbj39irupt6crbjhi998k%40group.calendar.google.com&amp;ctz=Europe/London) | [[Laser booking|LaserCutting#booking]] | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
+|------|---|-----|-----|-----|----|
 
 DoES at it’s heart is all about making, and we like our kit, so naturally the DoES Workshop with all it's ****[[Equipment]]**** is a most exciting place to be.  [[Maker-night]] is core to our maker community, and the best place to meet the community of makers and hackers and learn.  Maker-night is free and open to all.  At other times workshop access is £10 a day or £5 a half-day, or you can buy anytime access for £50 a month with a [[Workshop membership|Membership and access]].  
 
