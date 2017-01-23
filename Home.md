@@ -20,4 +20,9 @@ DoES at it’s heart is all about making, and we like our kit, so naturally the 
  * [[DoESStyleGuide]]
 
 ### More content
-Please help scavenge more content from the old wiki, listed at the bottom of **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  
+This has been quickly ported over from the old wiki pages, listed at the bottom of **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  Some of it is here only to be committed, and then archived to be deleted because it might be useful to go back over some of it.
+ * [[AV setup in Dinky]]: the past plans for the excellent meeting space
+ * [[Past plans for Dinky]]: what it was supposed to look like before it was like this
+ * [[Intern tasks]]: Out of date archival material for now
+ * [[Unorganized administrative content]]: Insurance, building phone number, administrator job spec, elf and safety, past visions, etc
+ * [[Cooking and brewing]]: whatever this is for, some dancing too.   
