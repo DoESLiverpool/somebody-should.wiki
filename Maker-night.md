@@ -12,3 +12,4 @@ Come and introduce yourself to the [[equipment]], people and what is possible.
 
 If you are new and don't know DoES this is the best time and place to come along.  
 
+Here's [a video](https://www.youtube.com/watch?v=48dE7TuVN8M&feature=youtu.be) if you need to see what it looks like.
