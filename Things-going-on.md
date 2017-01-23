@@ -22,7 +22,7 @@ When a regular event gets its own page, you might want to keep a note on it abou
  * Brewing of something: see [[cooking and brewing]]
  * Javascript user group: who knows about this one?
  * Linux user group (LUG): as above
-
+ * Liverpool Clojure Dojo: discussing a restart, and to become a more general Functional Programming meetup.
 
 
 
