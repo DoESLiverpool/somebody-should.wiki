@@ -16,10 +16,13 @@ This page is a non-exhaustive list of the things it's stocked with.  It is mainl
  http://www.ko4bb.com/Manuals/09%29_Misc_Test_Equipment/Thurlby/Sinclair_Thurlby_1503-1504_Multimeter_Service_Manual.pdf 
  suggests it'll take something between 6.3 and 15VDC.  Needs 6x C cell batteries, and some probes.
 
+### Other test equipment
+ * GPS repeater in "Sensor Boards" drawer, right hand side of workshop under Vinyl cutter. The bit with the USB power connector is the transmitter and sits inside. The other bit sits outside. The USB power connector goes in a USB socket (although an improvement is seen even when unpowered)
 
 ### Bench power supplies
 
  * Blue one <insert output ratings here> (long-term loan from AdrianMcEwen)
+ * Grey QW-MS3010D DC power supply <rated 30V, 10A> (long-term loan from @ajlennon)
 
 ### Component Stocks
 
