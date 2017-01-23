@@ -28,3 +28,4 @@ This has been quickly ported over from the old wiki pages, listed at the bottom 
  * [[Intern tasks]]: Out of date archival material for now
  * [[Unorganized administrative content]]: Insurance, building phone number, administrator job spec, elf and safety, past visions, etc
  * [[Cooking and brewing]]: whatever this is for, some dancing too.   
+ * Surf over to the [Cambridge Make space equipment page](http://wiki.makespace.org/Equipment) to find information that maybe we ought to link to or bring back here.  After all, we're all using much the same things the the same reasons.
