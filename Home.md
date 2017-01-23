@@ -9,6 +9,7 @@ DoES at it’s heart is all about making, and we like our kit, so naturally the 
  * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
  * IoT Liverpool: Once a month, see https://twitter.com/IoTLiverpool
 
+Complete list is at [[things going on]].
 
 ### Other Projects
  * [Tosca polargraph](https://github.com/DoESLiverpool/Tosca/): The one with servo motors
