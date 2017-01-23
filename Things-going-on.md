@@ -1,4 +1,8 @@
-This page is the exhaustive list of regular and one-off events happening now or in the past.  There's a lot of stuff happening, so [check the calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_4f906tbj39irupt6crbjhi998k@group.calendar.google.com&amp;ctz=Europe/London)
+This page will be the exhaustive list of regular and one-off events happening now or in the past -- once [issue 430](https://github.com/DoESLiverpool/somebody-should/issues/430) is cleared.  
+
+There's a lot of stuff happening, so [check the calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_4f906tbj39irupt6crbjhi998k@group.calendar.google.com&amp;ctz=Europe/London)
+
+When a regular event gets its own page, you might want to keep a note on it about what went on at each meeting if something important happened.
 
 ## Current happenings
 
