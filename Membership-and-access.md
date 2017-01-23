@@ -1,14 +1,18 @@
 DoESLiverpool needs cash-money to pay for room rent, [[machines|equipment]], materials, cleaning, a part-time administrator and "free" coffee.  As we are independent we raise this money from our membership rates.  That's the plan which has worked for us since 2012.  
 
+You are welcome to come for free during any MakerNight (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  Here's a map of where we are in -- fourth floor (turn left out of the elevator and look for the open door) in the Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN.  _Drop by any time for a look around if you can't make it on MakerNight_.
+
+![Location map](https://doesliverpool.com/wp-content/uploads/2011/07/does-osm.png)
+
 ## Rates
 
 Full membership fees are £150 per month for a hot-desking access or £10 for a day rate (first day free if you bring cake), and £50 per month for workshop access, which gets you everywhere except the main room.  
 
-Core hours are 9:30am-5:30pm.  Your keyfob will get you in outside of those hours as long as the front door of the building is open (8am to 9pm weekdays, 9 to 5 on Saturdays).  Some people have keys to the building and you can stay later if they are around.  But there is  _no sleeping in the hackspace_.
+Core hours are 9:30am-5:30pm.  Your keyfob will work outside of those hours as long as the front door of the building is open (8am to 9pm weekdays, 9 to 5 on Saturdays).  Some people have keys to the building so you can stay later if they are around.  But please  _no sleeping in the hackspace_.
 
-Members get the benefits of an automated monthly invoice through their email which is good for claiming off their expenses if they happen to be using the space for paid work (which most hot-deskers are).  Payment is usually done by direct transfers to the DoESLiverpool bank account and cleared by Sean our administrator.
+Members get the benefits of an automated monthly invoice through their email (good for claiming off their expenses if you doing paid work).  Payment is usually done by direct transfers to the DoESLiverpool bank account and cleared by Sean our administrator.
 
-Members can use an RFID-card or keyfob that gives them access from the hallway into each room.  The list is administered by hand until a more automated method is worked out. https://github.com/DoESLiverpool/somebody-should/issues/166
+Members can use an RFID-card or keyfob that gives them access from the hallway into each room.  The list is administered by hand until [we work out a more automated method](https://github.com/DoESLiverpool/somebody-should/issues/166). 
 
 Keep up to date by joining the [Email list](https://groups.google.com/forum/#!forum/DoES-Liverpool).
 
@@ -22,4 +26,4 @@ Our main organising hub is the [somebody-should list](https://github.com/DoESLiv
 
 ## MakerNight
 
-The people who look after the Maker Night and Maker Day open workshop times.  They can be reached at makernight@doesliverpool.com
+The people who look after the Maker Night and Maker Day hold the workshop open during these times.  They can be reached at makernight@doesliverpool.com or [see the calendar for details](https://doesliverpool.com/calendar/).
