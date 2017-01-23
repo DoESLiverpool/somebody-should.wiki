@@ -20,8 +20,14 @@ You are welcome to come for free during any [[Maker night]] (usually Thursday ni
 ![gostindoes](https://doesliverpool.com/wp/wp-content/uploads/2011/07/gostinsdoes.png)
 
 ## Rates
-
-Full membership fees are £150 per month for a hot-desking access or £10 for a day rate (first day free if you bring cake), and £50 per month for workshop access, which gets you everywhere except the main room.  
+ * Maker Night (free)
+ * Maker Day (free)
+ * evening events (normally free to attend)
+ * Friends of DoES £9
+ * Friends with benefits £15
+ * Hotdesking £10/£5 for full day/half-day
+ * Monthly Workshop access £50
+ * Monthly desk rate £150 (first day free if you bring cake)
 
 Core hours are 9:30am-5:30pm.  Your keyfob will work outside of those hours as long as the front door of the building is open (8am to 9pm weekdays, 9 to 5 on Saturdays).  Some people have keys to the building so you can stay later if they are around.  But please  _no sleeping in the hackspace_.
 
