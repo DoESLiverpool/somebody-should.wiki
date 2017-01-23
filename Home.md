@@ -7,6 +7,7 @@ DoES at it’s heart is all about making, and we like our kit, so naturally the 
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
  * [[Wearables group]]: tech to decorate yourself with on Mondays two times a month
  * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
+ * IoT Liverpool: Once a month, see https://twitter.com/IoTLiverpool
 
 
 ### Other Projects
