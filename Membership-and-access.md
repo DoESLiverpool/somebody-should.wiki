@@ -1,5 +1,7 @@
 DoESLiverpool is a self-funded independent hack-space [incorporated as a community interest company](https://opencorporates.com/companies/gb/07664868) that raises money from membership rates to pay for room rent, [[machines|equipment]], materials, cleaning, a part-time administrator and "free" coffee.  
 
+See our [[partial list of members]] for an idea of the sorts of people who are here.
+
 You are welcome to come for free during any [[Maker night]] (usually Thursday nights) or MakerDay (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details).  
 
 _Please drop by any time for a look around if you can't make it on [[Maker night]]_.
