@@ -1,6 +1,6 @@
 We have two laser cutters here at DoES, known as [Sophia (the Smaller)](LaserCutterSophia) and [Gerald (the Gigantic)](LaserCutterGerald). 
 
-You can [book either laser for the day or half-day](#booking). They’re easy to use, but **please read this whole section before booking or emailing us.**
+You can [book either laser for the day or half-day](#booking) **one day at a time**. They’re easy to use, but **please read this whole section before booking or emailing us.**
 
 ###Workshop Access
 To use the laser cutters you will need to arrange access to our workshop, letting you use any of our machines, including 3D printers, a vacuum former, vinyl cutter and much more. Entry to the workshop, which includes use of the laser is £10 a day, or £5 a half-day. Use of the larger laser has a £2 daily surcharge. Use of the lasers is included in the anytime workshop membership of £50/month but you will still need to book and continue to pay the larger laser surcharge, see our workshop page [here](https://doesliverpool.com/workshop/). You can also use the laser cutters at our weekly [[Maker-night]]
@@ -32,7 +32,9 @@ To make a booking first check the availability of the laser cutters in their cal
 * [Sophia the Small](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London)
 * [Gerald the Gigantic](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) 
 
-Then make your booking at https://doesliverpool.youcanbook.me/
+Then make your booking at https://doesliverpool.youcanbook.me/  
+
+So that other people can get a chance to use the lasers, **YOU CAN ONLY BOOK ONE DAY AT A TIME**.
 
 ###More details
 See the other wiki pages for more information including power and speed setting for materials we’ve already cut, and the procedure for starting to cut. If you cut something new, please add it to the appropriate wiki page [[CutEtchSettingsSophia]] or [[CutEtchSettingsGerald]] or email the settings to us at hello@doesliverpool.com
