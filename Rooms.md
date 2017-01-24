@@ -24,23 +24,16 @@ To avoid clashes there is a [Dinky Room booking system](https://newdinky.youcanb
 
 There is a **large broom cupboard** behind the door where the [[Arcitype]] milling machine lives.
 
-### Regular Monthly Events at DoES Liverpool
-These get scheduled definitively in [Main calendar](http://doesliverpool.com/calendar/).
+Many [[things going on]] events are held in Dinky.  
 
-| When | Event | Location | More Info | Contact |
-|------|-------|----------|-----------|---------|
-| 1st Monday - 6pm to 9pm | Sewing Club | Dinky | [link](http://www.thesewingdirectory.co.uk/business/liverpool-sewing-club-1)  | Via Website|
-| 2nd Tuesday - 7pm to 9pm | JavaScript User Group | Dinky | [link](http://www.meetup.com/Liverpool-Javascript-user-group-client-server-side-JS/) | http://www.meetup.com/Liverpool-Javascript-user-group-client-server-side-JS/ |
-| Every Thursday - 6:30pm to 9pm | Maker Night | Workshop | [link](http://makernight.co.uk) | hello@doesliverpool.com |
-| 2nd Thursday - 7pm to 9pm | Liverpool Startup Club | Dinky| [link](http://meetup.com/Liverpool-Startup-Club/) | http://meetup.com/Liverpool-Startup-Club/ |
-| 2nd Saturday- 10am to 5pm | Maker Day | Workshop | [link](http://makernight.co.uk) | hello@doesliverpool.com |
-| 3rd Monday - 6pm to 9pm | Sewing Club | Dinky | [link](http://www.thesewingdirectory.co.uk/business/liverpool-sewing-club-1) | Via Website  |
-| 3rd Wednesday - 7pm to 9pm | Friends Of The Earth | Dinky | [link](http://liverpoolfoe.org.uk/get-involved/) | michael@liverpoolfoe.org.uk |
-| 4th Monday - 6:30pm to 9pm | Maker Night | Workshop | [link](http://makernight.co.uk) | hello@doesliverpool.com |
-| Last Tuesday - 7pm | GeekUp Liverpool | Dinky | [link](http://geekup.org) | |
-| Occasional Saturdays - 9am - 5pm | Saturday Startup Club | Dinky | [link](http://meetup.com/Liverpool-Startup-Club/) | paul@doesliverpool.com |
+#### Conference Style Layout ####
+Seating for up to about 30 people, a projector that does 1024x786, and a screen.
+At a push, we could squeeze in 40.
 
-If you're thinking of starting a new event, then have a look at our [[OrganisingEventsAtDoES]] page.
+#### Social Meeting Layout ####
+Group of tables plus seating around for about 12 people.
+We can expand on this for an extra couple of desks to 14 to 16.
+
 
 
 
