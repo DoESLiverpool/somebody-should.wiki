@@ -1,9 +1,8 @@
-# DoES "Gerald the Gigantic Laser Cutter" Information
-
-We have two laser Cutters.  The information below is for the larger laser cutter (Gerald the Gigantic).  It has a £2 surcharge to cover costs, and should only be used when your project needs the greater size and power.  For smaller/everyday jobs use [[LaserCutterSophia]].
+This page is for the larger laser cutter which incurs a £2 surcharge.  You should only use it when your project needs the greater size and power.  
 
 ### Booking
-See [[LaserCutting]] for details on how to book Gerald.
+See [[LaserCutting#Booking]] for details on how to book the laser.  Here are quicklinks to the 
+[Gerald Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) and the [booking page](https://doesliverpool.youcanbook.me/) where you can please book only one day at a time.  
 
 ## General Info & Size
 The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2).  The bed size is 1200mm by 900mm.
