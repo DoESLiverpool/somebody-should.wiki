@@ -34,6 +34,6 @@ At a push, we could squeeze in 40.
 Group of tables plus seating around for about 12 people.
 We can expand on this for an extra couple of desks to 14 to 16.
 
-
+Need to edit in the [[AV setup in Dinky]] page.
 
 
