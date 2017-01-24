@@ -30,17 +30,23 @@ Here's a map of where we are in Liverpool
  * Maker Day (free)
  * evening events (normally free to attend)
  * Friends of DoES £9
- * Friends with benefits £15
- * Hotdesking £10/£5 for full day/half-day
+ * Friends with Benefits £15 (a box in the workshop)
+ * Hotdesking
+   * £10 day,
+   * £5 per half-day
  * Monthly Workshop access £50
- * Monthly desk rate £150 (first day free if you bring cake)
- * Mail box only £99/year
+   * one month deposit option for out-of-hours access
+ * Monthly desk rate £150 
+   * one month deposit option for out-of-hours access
+ * Mail box and business address: £99/year (including 6 days hotdesking)
 
-Core hours are 9:30am-5:30pm.  Your keyfob will work outside of those hours as long as the front door of the building is open (8am to 9pm weekdays, 9 to 5 on Saturdays).  Some people have keys to the building so you can stay later if they are around.  But please  _no sleeping in the hackspace_.
+**Your first day free if you bring cake**
 
-Members get the benefits of an automated monthly invoice through their email (good for claiming off their expenses if you doing paid work).  Payment is usually done by direct transfers to the DoESLiverpool bank account and cleared by Sean our administrator.
+Core hours are 9:30am-5:30pm.  If you have a monthly access level, you can extend your keyfob for out-of-hours access while the building is open (7.30am to 9pm weekdays, 9 to 5 on Saturdays, closed Sunday).  Some people have keys to the building so you can stay later if they are around.  But definitely _no sleeping in the hackspace_.
 
-Members can use an RFID-card or keyfob that gives them access from the hallway into each room.  The list is administered by hand until [we work out a more automated method](https://github.com/DoESLiverpool/somebody-should/issues/166). 
+Members get the benefits of an automated monthly invoice through their email (good for claiming off their expenses if you doing paid work).  Payment is usually done by direct transfers to the DoES Liverpool bank account and cleared by Sean our administrator, although we do accept cash payments on the day. Unfortunately, we don't have the facilities to take card payments, but there is a cash machine near by. 
+
+Members can use an RFID-card or keyfob that gives them access from the hallway into each room.  The list is administered by hand until [we work out a more automated method](https://github.com/DoESLiverpool/somebody-should/issues/166). If you don't have an RFID fob, or have lost yours, please talk to an organiser to arrange a replacement. These are normally free. 
 
 Keep up to date by joining the [Email list](https://groups.google.com/forum/#!forum/DoES-Liverpool).
 
