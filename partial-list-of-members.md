@@ -5,7 +5,7 @@ This is a partial table of people and businesses that operate out of DoESLiverpo
 |Adrian McEwen | http://mcqn.com/ | [@amcewen](https://twitter.com/amcewen) |
 |Patrick Fenner| [def-proc.co.uk](http://www.deferredprocrastination.co.uk/) | [@defproc](https://twitter.com/defproc)  |
 | Julian Todd | [Freesteel blog](http://www.freesteel.co.uk/wpblog/frontpage/) | [@goatchurch](https://twitter.com/goatchurch) | [bitbucket/goatchurch](https://bitbucket.org/goatchurch/) | IoT, machine tools
-| Alex Lennon | [dynamicdevices.co.uk](http://www.dynamicdevices.co.uk/) |  | [github/ajlennon](https://github.com/ajlennon) | 
+| Alex Lennon | [dynamicdevices.co.uk](http://www.dynamicdevices.co.uk/) | [@embedded_iot](https://twitter.com/embedded_iot) | [github/dynamicdevices](https://github.com/dynamicdevices) | Embedded Systems, IoT, Social Justice
 | Ross Dalziel | [cheapjack.github.io](http://cheapjack.github.io/) | [@cheapjack](https://twitter.com/cheapjack) | [github/cheapjack](https://github.com/cheapjack) |
 | your name | yourwebpage | yourtwitter | yourrepo | anything about you
 
