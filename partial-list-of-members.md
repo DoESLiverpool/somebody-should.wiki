@@ -9,6 +9,7 @@ This is a partial table of people and businesses that operate out of DoESLiverpo
 | Ross Dalziel | [cheapjack.github.io](http://cheapjack.github.io/) | [@cheapjack](https://twitter.com/cheapjack) | [github/cheapjack](https://github.com/cheapjack) |
 | John McKerrell | [johnmckerrell.com](http://johnmckerrell.com/) | [@mcknut](https://twitter.com/mcknut) | [github/johnmckerrell](https://github.com/johnmckerrell) | iOS, Swift, OpenStreetMap, IoT |
 | Martin Dunschen |  | [@mdunschen](https://twitter.com/mdunschen) | [github/mdunschen](https://github.com/mdunschen)| I work for Autodesk, CAM, renewable energy, air pollution data
+| Steve Sparrow | [LampLight]{http://www.lamplightdb.co.uk/) | Database implementation, Training, Charity change management. | 
 | your name | yourwebpage | yourtwitter | yourrepo | anything about you
 
 ### Additional frequent visitors and members
