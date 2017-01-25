@@ -12,5 +12,4 @@ This is a partial table of people and businesses that operate out of DoESLiverpo
 | your name | yourwebpage | yourtwitter | yourrepo | anything about you
 
 ### Additional frequent visitors and members
-### Additional frequent visitors and members
-Jackie, JR, MartinD, Paul G, fill-in-your-name-if-you-don't-put-it-in-the-table. 
+Jackie, JR, Paul G, fill-in-your-name-if-you-don't-put-it-in-the-table. 
