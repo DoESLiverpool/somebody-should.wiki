@@ -6,11 +6,15 @@ There is a screw-tight **composting waste** bucket by the coffee maker for groun
 
 Although there are several hoards of PLA and ABS printed scrap plastic, there is currently no recycling for them.  Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
 
+Similarly it would be nice if we could find a way to recycle the acrylic and birch ply waste generated as a by-product of all the laser-cutting.
+
 ## Dustbins
 Empty them before they overflow.  There are big bins in the workshop area and dinky, smaller ones in the main room, and a robot one in the kitchen.  There is a large grey wheelie bin in the hall to put the bags into when full and closed.  
 
+The bin bags are stored in one of the drawers in the kitchen.  Use black ones for the general waste bins, and the green ones for the recycling bins.
+
 ## Vacuum cleaner
-There is a purple cyclone one which has lost its 3D printed nozzle attachments [issue 436](https://github.com/DoESLiverpool/somebody-should/issues/436).  Usually it's used to handle dust from the bandsaw, drill and machine tool.  It should be emptied more often, probably into a big mostly-full dustbin bag just before it gets tied up.  
+There is a purple cyclone one which has lost its [3D printed nozzle attachments](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/3Dprints/DysonVacuumAttachment.scad) [issue 436](https://github.com/DoESLiverpool/somebody-should/issues/436).  Usually it's used to handle dust from the bandsaw, drill and machine tool.  It should be emptied more often, probably into a big mostly-full dustbin bag just before it gets tied up.  
 
 ## Washing up
 Mugs and dishes sometimes pile up in the sink and people do it.  It's not a big deal.  
