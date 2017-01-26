@@ -1,4 +1,4 @@
-There are three rooms with [[key fob|Membership and access]] access to members: Main, Workshop, and Dinky.  Workshop members can get access to Workshop and Dinky, but not the Main hot-desking room (which doesn't matter to most people as it's the most boring!)
+There are three rooms with [[key fob|Membership and access]] access to members: **Main**, **Workshop**, and **Dinky**.  Workshop members can get access to **Workshop** and **Dinky**, but not the **Main**.  Please help with any [[waste, recycling and cleaning up]].
 
 # Main hot desking room 
 
