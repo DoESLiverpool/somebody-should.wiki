@@ -6,16 +6,7 @@ Some jobs aren't appropriate for a ["somebody should" issue](https://github.com/
  * Your help is appreciated with keeping DoES Liverpool tidy!
  * Tidy up everywhere, the areas you've used, even the areas you haven't used! If someone leaves a cup or other rubbish when vacating a room feel free to point it out!
  * We do have a cleaning lady that comes in once a week and does some hoovering and cleaning but we do need to keep on top of it during the week.
-
-* Rubbish Bins
- * Should be emptied when full and shouldn't be left to overflow (note that the kitchen bin is full when the rubbish is a few inches below the lid).
- * Replacement bin bags can be found in the kitchen drawers, bins should not be left without a bin bag as people will still use them and then they're a pain to deal with.
- * Full bin bags can be left on the workshop side of the double doors in the corridor outside the workshop, although...
- * Full bin bags in corridor should be either moved to the area by the lift first thing in the morning before Tony cleans the toilets or taken down to the wheelie bins via the 1st floor
-* Recycling Bins
- * When full the green plastic bag should be removed and tied, and a replacement fitted.
- * Replacement green recycling bags can be found in the kitchen drawers.
- * Full recycling bags are currently stored in the area underneath the recycling bins.
+For emptying the bins, see [[waste, recycling and cleaning up]] 
 
 # Main Space
 
