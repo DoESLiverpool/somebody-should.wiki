@@ -55,3 +55,4 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 * [Coffeebot](https://github.com/DoESLiverpool/CoffeeBot/wiki): Check the coffee pot stock levels.
 * [[Access]]: [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 * [Toaster and Egg Steamer](https://github.com/DoESLiverpool/wiki/wiki/Toaster-&-Egg-steamer)  Quick instructions.
+* [[Waste and cleaning up]]: Vacuum cleaner, bin bags, recycling, scraps
