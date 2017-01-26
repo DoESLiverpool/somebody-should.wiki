@@ -18,22 +18,20 @@ The [[Kitchen]] is off to one side with free tea, coffee and squash, toaster and
 
 # Dinky
 
-This very attractive meeting room is diagonally opposite from the main hotdesking room.  [[Events|OrganizingAnEventAtDoES]] are held here with a capacity of 50 people with enough chairs to seat an audience.  There's a digital projector, a white board and a large flat screen at one end.   Sometimes this room gets used as a temporary breakout for hot-deskers.  
+This very attractive meeting room is diagonally opposite from the main hotdesking room, which is sometimes used as a breakout for hot-deskers when there are no events happening.  
 
-To avoid clashes there is a [Dinky Room booking system](https://newdinky.youcanbook.me/).  Or [check the calendar](http://doesliverpool.com/calendar/)
+See [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to claim the room.  
+
+Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) contact the administrator for rates.
+
+Capacity is about 50 seated as an audience with enough chairs, or up to 20 if you spread out the tables to use as working desks.  
+
+There is a whiteboard and a flipchart.  
+
+There is a large flat screen TV at one end that can be used for conference calls or video.  
+
+There is a projector can only take VGA and can't do HDMI. [issue 433](https://github.com/DoESLiverpool/somebody-should/issues/433).
 
 There is a **large broom cupboard** behind the door where the [[Arcitype]] milling machine lives.
-
-Many [[things going on]] events are held in Dinky.  
-
-#### Conference Style Layout ####
-Seating for up to about 30 people, a projector that does 1024x786, and a screen.
-At a push, we could squeeze in 40.
-
-#### Social Meeting Layout ####
-Group of tables plus seating around for about 12 people.
-We can expand on this for an extra couple of desks to 14 to 16.
-
-Need to edit in the [[AV setup in Dinky]] page.
 
 
