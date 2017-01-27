@@ -4,9 +4,13 @@ The recycling bins are opposite the kitchen door and take **cans**, **cardboard*
 
 There is a screw-tight **composting waste** bucket by the coffee maker for grounds, teabags, applecores, etc, which Julian takes home and empties.  We are looking for a replacement container.  [issue 428](https://github.com/DoESLiverpool/somebody-should/issues/428).
 
-Although there are several hoards of PLA and ABS printed scrap plastic, there is currently no recycling for them.  Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
+### Laser cutting waste
+Huge amounts of cut sheets (birch plywood and acrylic) are created and shoved into drawers and under the laser cutter itself.  You should really leave only the stuff that looks like there is enough clear space for it to be cut by someone else.  
 
-Similarly it would be nice if we could find a way to recycle the acrylic and birch ply waste generated as a by-product of all the laser-cutting.
+We don't have a way to recycle any laser cut waste (any ideas?) so the only solution is to break it down into small enough pieces and pack it in the dustbins provided.
+
+### 3D printing waste
+Although there are several hoards of PLA and ABS printed scrap plastic, there is currently no recycling for them.  Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
 
 ## Dustbins
 Empty them before they overflow.  There are big bins in the workshop area and dinky, smaller ones in the main room, and a robot one in the kitchen.  There is a large grey wheelie bin in the hall to put the bags into when full and closed.  
