@@ -28,6 +28,18 @@ Now click on the [Home All] button so that each of the three axes moves and make
 # Switches, coordinate systems and monitoring
 From the "Axis with machinekit" window, click on [Machine] | [Show HAL Configuration] and click on the "watch" tab and select under "Signals" all-home, probe-in, switchtestx, switchtesty.  These are the GPIO pins that feed back into the controller for positioning and homing.  (All motion is relative, so it needs to start with an absolute known position and work from there.)
 
+The configuration of which pin does what and whether it is inverted is controlled by the HAL file, and the transformation from XY coordinates to non-cartesian table/arm joint positions is done in mk6skins.c.  For more see [bbhquad/arcitypecalibration](https://bitbucket.org/goatchurch/bbhquad/src/3810359b1f924744726b07005a2435f2157d86fc/arcitypecalibration/?at=master).
+
+All conversion parameters are set according to the dimensions of the machine, except the plane rotation, which can be set under the "Show" tab of the HAL Configuration with "kins-rotrad" (in radians).  The command to change it is:
+    
+    setp kins-rotrad 2.76784
+
+
+
+
+
+
+
 
 
 
