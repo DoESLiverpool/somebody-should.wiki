@@ -16,7 +16,7 @@ We have some material, mostly smaller (300mm square, 3mm thick) sections of plyw
 ###Laser Cutter Sizes
 Sophia is in theory A3, but the fixings holding up the bed intrude into this area, limiting the size. See [[LaserCutterSophia]] for more details on the bed size. This laser cuts ply and acrylic upto 6mm depth, but is best at 3mm or thinner.
 
-[[LaserCutterGerald]] should only be booked when you require the extra size or power. The bed size is 1,200mm by 900mm. This laser will cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet.
+[[LaserCutterGerald]] should only be booked when you require the extra size or power. The bed size is 1,200mm by 900mm. This laser will cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet. For comparison A0 size is 841mm x 1189mm.
 
 ###Files and Software
 The lasers run LaserCut 5 which can be tempermental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
