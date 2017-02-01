@@ -34,22 +34,13 @@ All conversion parameters are set according to the dimensions of the machine, ex
     
     setp kins-rotrad 2.76784
 
-
-
-
-
-
-
-
-
-
-
 # Specification
  * Build area 250mm x 250mm x 100mm
  * 3x [Siboni 30PL082](http://www.siboni.it/EN/Products/Motors/Raw_dc_en) servos, [US Digital E5D](http://www.usdigital.com/products/e5) rotary encoders, [Geckodrive G320](http://www.geckodrive.com/g320.html) drivers.
  * Spindle is [ER16 High Speed Spindle - 0.75kW (1HP) - 24000rpm](http://www.arceurotrade.co.uk/Catalogue/High-Speed-Spindles-Motors-Inverters) with a [Frenic mini inverter](https://www.instrumart.com/products/39297/fuji-electric-frenic-mini-inverter).
  * There is a selection of small carbide and HSS tools with collets, clamps and bolts, and a vice
  * Runs [Machinekit](http://www.machinekit.io/) for Beaglebone through our own PCB wiring setup -- designs are at [bitbucket/bbhquad](https://bitbucket.org/goatchurch/bbhquad)
+ * [R1610 C5 ballscrews](http://www.zappautomation.co.uk/mechanical-products/ballscrews/c5-ballscrews/14-20mm-diameter-ballscrews/r1610-c5-ballscrew-4704.html#product_tabs_description_tabbed)
  * [[Arcitype Bill of materials]]
 
 
