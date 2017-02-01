@@ -4,7 +4,7 @@ They’re informal, friendly events about building cool stuff and sharing expert
 
 If you’d like to keep up to date with DoES Liverpool and get notices about future events, you can join the [DoES Liverpool Google group](http://groups.google.com/group/does-liverpool) or email makernight@doesliverpool.com. 
 
-Come and introduce yourself to the [[equipment]], people and what is possible.  
+Come and introduce yourself to the [[equipment]], [[makers]] and what is possible.  
 
 **Runs every Thursday from 6:30pm and the second Saturday of every month from 10am to 5pm.**  
 
