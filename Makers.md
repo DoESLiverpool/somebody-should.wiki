@@ -7,5 +7,5 @@ People you are likely to meet at Maker-nights at DoES.
 |JR |  |  |
 |Chris Huffee |[@huffeec](https://twitter.com/huffeec) / [@huffee](https://www.instagram.com/huffee) | [https://github.com/huffeec](https://github.com/huffeec/) | Laser cut wood
 | Ross | [@cheapjack](https://twitter.com) | [@cheapjack](https://github.com/cheapjack) | laser cut things/iot text adventures/knowledge sharing art vibes/supply chains  
-| your name | your social media | your repo | what you make
+| your name | your social media | your repo | what you make/interested in
 
