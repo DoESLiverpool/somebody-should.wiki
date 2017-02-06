@@ -26,7 +26,7 @@ We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing
 ###Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
 
-If you’ve not used our lasers before, you will need to [book and induction](https://doeslaserinductions.youcanbook.me/), or you won’t be able to use your booked slot. You should book your induction first, to happen before any laser booking. Please contact us at hello@doesliverpool.com if you need to ask for another induction time.
+If you’ve not used our lasers before, you will need to [book an induction](https://doeslaserinductions.youcanbook.me/), or you won’t be able to use your booked slot. You should book your induction first, to happen before any laser booking. Please contact us at hello@doesliverpool.com if you need to ask for another induction time.
 
 To make a booking first check the availability of the laser cutters in their calendars; 
 * [Sophia the Small](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London)
