@@ -37,7 +37,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [[PC Systems]]: details on setup & software installation for workshop PC systems
  * [[VacuumFormer]]: info on the vac former
  * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
- * [[Microscope]]: Apparently it's be bought but not entirely paid for.
+ * [[Microscope]]
  * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
  * [[StripHeater]]: For bending/folding thermoplastic sheets along a straight line
 
@@ -56,3 +56,4 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 * [[Access]]: [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 * [Toaster and Egg Steamer](https://github.com/DoESLiverpool/wiki/wiki/Toaster-&-Egg-steamer)  Quick instructions.
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
+* [[Pull-up banner]]: Pull up banner/stand for use at events
