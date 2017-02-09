@@ -19,7 +19,7 @@ Here's a map of where we are in Liverpool
 
 **By Bus**: 5 mins walk from LiverpoolONE bus station
 
-**Parking**: There are plenty of car parks in the city center but we don't have any recommendations for long term parking and highly recommend using public transport where possible.
+**Parking**: There are plenty of car parks in the city center but we don't have any recommendations for long term parking and highly recommend using public transport where possible. One of our members have [[made a map of parking spaces for disabled members or people with limited mobility|http://bit.ly/DoESDisabledParking]] which shows some of the closest parking facilities and nearest disabled bays.
 
 **Cycling**: Visitors to DoES Liverpool are welcome to park their bikes in the corridor just outside, we provide no guarantees but visitors regularly do this and have no problems. During events we may try to offer more secure space for bikes.
 
