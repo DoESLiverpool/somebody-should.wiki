@@ -11,7 +11,7 @@ Here's a map of where we are in Liverpool
 ## Location
 ![Location map](https://doesliverpool.com/wp-content/uploads/2011/07/does-osm.png) 
 
-**Address**: Fourth floor Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN -- turn left out of the elevator and look for the open door at the end of the hallway.
+**Address**: Fourth floor, Gostins Building on 32-36 Hanover Street, Liverpool L1 4LN -- Enter through the main green steel framed doors, go past reception and access lifts or stairs. Turn left out of the elevators on the 4th floor and look for the open co-working space door and DoES Welcome screen at the end of the hallway. If closed try the workshop through the firedoors on the left by the co-working space office door. If you are looking for an event that is not Maker night or Maker Day then try the Dinky space which is the room on the left of the corridor as you approach the co-working space office door.
 
 **Opening Hours**:  Mon-Fri: 9:30 - 17:30 (core hours)
 
