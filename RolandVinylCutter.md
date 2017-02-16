@@ -75,3 +75,22 @@ The cutter can be quite wasteful in terms of where it prints, so you can hack it
 ## Troubleshooting
 
 If printing fails, you can try reseating the parallel cable into the cutter, and the USB into the laptop.  Also try removing any USB drives. (One of then worked once!)
+
+### Blade force
+
+Different materials will require different force from the blade. When the vinyl is loaded you can Test the force. Use the arrow keys on the front panel to position the vinyl and the plotter head and hold the 'TEST' button for half a second, you should be able to peel the circle it draws away easily, leaving a square. If the plotter cuts this with no issue then everything is just right and you don't have to change anything.
+
+The blade may cut too deep so you will have to **decrease** the force, or it won't cut deep enough so you will have to **increase** the force. See the section, changing the blade force.
+
+#### Changing the blade force
+
+- With the material loaded, rotate the dial until the left hand of the display reads 'FORCE'
+- Press 'MENU/PARAM' to move the cursor to the right hand side of the display.
+- Rotate the dial to amend the grams of force
+- Press 'MENU/PARAM' to apply the force selected, the cursor will move back to the right
+- Hold the 'TEST' for half a second to see the results
+- Repeat above process as necessary 
+
+### User manual
+
+The manual is stored on the desktop of the cutter PC and also [available here](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/cx-12-24_use_manual_r5.pdf)
