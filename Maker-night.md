@@ -2,7 +2,7 @@ Maker Night is a regular meeting organised by DoES Liverpool to provide a space 
 
 They’re informal, friendly events about building cool stuff and sharing expertise and enthusiasm.  Everyone is welcome, of any ability level – just don’t blame us when you end up spending more and more of your time tinkering with things...
 
-If you’d like to keep up to date with DoES Liverpool and get notices about future events, you can join the [DoES Liverpool Google group](http://groups.google.com/group/does-liverpool) or email makernight@doesliverpool.com. 
+If you’d like to keep up to date with DoES Liverpool, find out what the community is doing with our [#weeknotes](https://doesliverpool.com/weeknotes/talking-about-ourselves/) and get notices about future events, you can join the [DoES Liverpool Google group](http://groups.google.com/group/does-liverpool) If you've got questions about coming to Maker Night's email makernight@doesliverpool.com. 
 
 Come and introduce yourself to the [[equipment]], [[makers]] and what is possible.  
 
