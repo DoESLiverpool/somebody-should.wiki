@@ -28,5 +28,5 @@ and have some PDFs explaining vacuum forming basics at http://www.crclarke.co.uk
 
 We've found these suppliers of consumables (please add any more you find/use):
 
- * Hindleys http://www.hindleys.com/materials/plastics-and-foam/sheet/vacuum-forming-sheets/
+ * Hindleys https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html
  * Technology Supplies http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html  Used by some of the Cambridge Makespace crew, particularly for the food-grade plastic to let you make Easter egg moulds...
