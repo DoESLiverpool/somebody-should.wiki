@@ -3,7 +3,7 @@
 A vacuum former so we can make interestingly shaped plastic things :-)
 
 It's a Model 917 from C R Clarke & Co.  They're still going (though I doubt their phone number is still the "(0269) 2329" printed on the machine...) 
-and have some PDFs explaining vacuum forming basics at http://www.crclarke.co.uk/products/VF/VF.html  The bed size seems to be 9" x 17".
+and have some PDFs explaining vacuum forming basics at https://web.archive.org/web/20160119174520/http://www.crclarke.co.uk/products/VF/VF.html  The bed size seems to be 9" x 17".
 
 ## Instructions 
 1) Place the thing (known as the 'buck') that you want to vacuum form onto the wooden platform.
