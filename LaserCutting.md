@@ -28,9 +28,7 @@ The laser cutters are a shared resource, so to stop the laser being booked up fo
 
 If you’ve not used our lasers before, you will need to [book an induction](https://doeslaserinductions.youcanbook.me/), or you won’t be able to use your booked slot. You should book your induction first, to happen before any laser booking. Please contact us at hello@doesliverpool.com if you need to ask for another induction time.
 
-To make a booking first check the availability of the laser cutters in their calendars; 
-* [Sophia the Small](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London)
-* [Gerald the Gigantic](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) 
+ * [Check laser cutter availability](https://doesliverpool.com/laser-cutter-calendar/)
 
 Then make your booking at https://doesliverpool.youcanbook.me/  
 
