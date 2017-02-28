@@ -1,5 +1,5 @@
 # Adobe Illustrator 
-Illustrator is something lots of artists and designers occassionally use. We would still recommended Inkscape as it does everything Illustrator except its free and cross platform and makes alot of sense especially if youre an artist or educator wanting something everyone can use. If you insist on using Illustrator that's ok! Follow the guide below. This guide was written in CS6 so other versions may differ.
+Illustrator is something lots of artists and designers occassionally use. We would still recommended Inkscape as it does everything Illustrator does except its free and cross platform. Inkscape makes alot of sense especially if you're an artist or educator wanting something everyone can use. If you insist on/need to use Illustrator that's ok! Follow the guide below. This guide was written in CS6 so other versions may differ.
 
 ## Lasercut artwork in Illustrator
 
