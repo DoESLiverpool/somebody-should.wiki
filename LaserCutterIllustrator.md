@@ -24,8 +24,8 @@ When saving a file for use with lasercutting, you can export your `.ai` file to 
 Options
 * Check Maximum Editability and leave other options unchecked
 
-1. And if these options come up:
-1. Uncheck "...ROBO-Master..."
-1. Check "...LWPOLYLINE..."
+And if these options come up:
+* Uncheck "...ROBO-Master..."
+* Check "...LWPOLYLINE..."
 
 You should also save a copy of the main file in Illustrators native format `.ai` but you can also save as `.svg` and then you can share with Inkscape users
