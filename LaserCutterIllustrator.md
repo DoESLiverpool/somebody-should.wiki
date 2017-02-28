@@ -14,18 +14,18 @@ The best way to get illustrator designs into our machines is to EXPORT to `.dxf`
 
 ### Straight to .dxf 
 When saving a file for use with lasercutting, you can export your `.ai` file to `.dxf` by following this process
-Select File/Export...
-Choose AutoCAD Version R14/LT98/LT97
-Set "Artwork Scale" to "Scale: 1" "Millimeters" "=" 1 "Unit(s)"
-"Color & File Format"
-"Number of Colors" 256
-"Raster File Format" to PNG
+* Select File/Export...
+* Choose AutoCAD Version R14/LT98/LT97
+* Set "Artwork Scale" to "Scale: 1" "Millimeters" "=" 1 "Unit(s)"
+* "Color & File Format"
+* "Number of Colors" 256
+* "Raster File Format" to PNG
 
 Options
-Check Maximum Editability and leave other options unchecked
+* Check Maximum Editability and leave other options unchecked
 
-And if these options come up:
-Uncheck "...ROBO-Master..."
-Check "...LWPOLYLINE..."
+1. And if these options come up:
+1. Uncheck "...ROBO-Master..."
+1. Check "...LWPOLYLINE..."
 
 You should also save a copy of the main file in Illustrators native format `.ai` but you can also save as `.svg` and then you can share with Inkscape users
