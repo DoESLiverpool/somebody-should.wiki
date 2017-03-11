@@ -1,6 +1,8 @@
 # Issues tracking
 
-... Is here: https://github.com/DoESLiverpool/Tosca/issues
+Old issues are here: https://github.com/DoESLiverpool/Tosca/issues
+
+New issues are proposed to put into the general list here: https://github.com/DoESLiverpool/somebody-should/labels/Tosca
 
 # Current instructions:
 
@@ -27,10 +29,13 @@ and execute the two lines to enable the eqeps:
 5) go to http://192.168.0.45/static/polarmotion.html
 With the websocket connected, see how you can drag the yellow disk and have the red disk follow it
 
+6) **We have text drawing capability!** Write text, click on [plot text], then drag it to where you want, and click on [convtospiral], and then click on [followspiral]
 
 # Current code
 
-All the code is running on the Beaglebone itself so you don't need any of your own.  However, it is backed up at: https://bitbucket.org/goatchurch/bbhquad
+All the code is running on the Beaglebone itself so you don't need any of your own.  The best place to hack it is through the ide.  Don't forget that there are symbolic links from the repo code (where the python server thing is running) to the static/html directory so that the default BB server serves them.
+
+The code is backed up at: https://bitbucket.org/goatchurch/bbhquad
 
 
 # Dimensions
