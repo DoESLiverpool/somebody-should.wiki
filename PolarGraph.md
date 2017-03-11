@@ -30,7 +30,7 @@ With the websocket connected, see how you can drag the yellow disk and have the 
 
 # Current code
 
-All the code is running on the Beaglebone itself so you don't need any of your own.  However, it is backed up at: https://github.com/DoESLiverpool/Tosca/tree/master/beaglehbridge
+All the code is running on the Beaglebone itself so you don't need any of your own.  However, it is backed up at: https://bitbucket.org/goatchurch/bbhquad
 
 
 # Dimensions
