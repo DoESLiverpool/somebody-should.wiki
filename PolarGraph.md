@@ -1,42 +1,39 @@
-# DRBO PolarGraph
-
-The slightly strange drawing machine hanging on the wall is a [DRBO PolarGraph](http://stuartchilds.com/drbo/).
-
 # Issues tracking
 
 ... Is here: https://github.com/DoESLiverpool/Tosca/issues
 
+# Current instructions:
 
-## Instructions for using it
- 
- * Installing the software.  Either:
-  * Follow the instructions from http://www.instructables.com/id/Polargraph-Drawing-Machine/step11/Controller-software-install/ 
-  (particularly on Windows and Mac, where there are pre-built binaries)
-  * Or...
-   1. Install Processing
-   1. Download the source and unpack it somewhere
-   1. Copy the Processing Libraries into the relevant location for your Processing install (by default it's in your sketchbook folder in a sub-directory you create called "libraries")
-   1. Rename the source folder in either applications.windows32 or applications.macosx (whichever you think is closer to your system, but it shouldn't matter) to "polargraphcontroller"
-   1. Start Processing
-   1. Open the polargraphcontroller.pde from inside the polargraphcontroller folder that you just renamed
-   1. Run it.
-  * Use the DoES Samsung Netbook, which already has it installed.
+Current instructions: (taken from https://github.com/DoESLiverpool/Tosca/issues/53 )
 
- * Using the software
-  * Follow the steps from http://www.instructables.com/id/Polargraph-Drawing-Machine/step18/Finish-configuring-your-controller/ 
-  using the page size, etc. from below
+1) Turn on the switch at the mains that powers the BB through its microUSB lead.
 
-## Tips and Tricks 
+2) Find the ip-number:
+sudo arp-scan 192.168.0.0/24 | grep 84:eb
+ssh machinekit@192.168.0.67
+password: machinekit
 
- * If you find that the buttons on the controller software don't seem to do anything, or if they seem to drag the buttons around the screen, 
- try pressing the Alt key and trying again.  If you Alt-Tab to a different application it seems to get the UI in a weird state, 
- and you have to hit Alt again to reset it.
- * If the images are skewed, check the machine size, etc.
+3) Go to http://192.168.0.45:3000/ide.html 
+and using the shell command line window go to the directory:
+    /var/lib/cloud9/bbhquad/polarcode
 
-## Sizing 
+and execute the two lines to enable the eqeps:
+    echo bone_eqep0 > /sys/devices/bone_capemgr_/slots
+    echo bone_eqep1 > /sys/devices/bone_capemgr_/slots
 
-The size should be downloaded from the Polargraph's Arduino, but in case it's not, these are the important settings (as tested on Polargraph v1.2.5)
+4) Run the webserver system:
+    /usr/local/opt/python-3.4.5/bin/python3.4 mainpolar.py
 
+5) go to http://192.168.0.45/static/polarmotion.html
+With the websocket connected, see how you can drag the yellow disk and have the red disk follow it
+
+
+# Current code
+
+All the code is running on the Beaglebone itself so you don't need any of your own.  However, it is backed up at: https://github.com/DoESLiverpool/Tosca/tree/master/beaglehbridge
+
+
+# Dimensions
 |      A    |   B      |
 |-----------|----------|
 | Machine Width (on the whiteboard) | 1180 |
@@ -48,5 +45,3 @@ The size should be downloaded from the Polargraph's Arduino, but in case it's no
 | mm per rev | 91 |
 | Steps per rev | 200 |
 | Step multiplier | 8?  Maybe needs to be 16 (that was what it was set to before I started playing with it recently) |
-
-TODO: Add the settings for the speed, etc., and machine size and suggested page size
