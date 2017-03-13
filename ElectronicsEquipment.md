@@ -15,7 +15,7 @@ This page is a non-exhaustive list of the things it's stocked with.  It is mainl
  * Thurlby 1503 bench multimeter.  Donated by NOC, needs a power supply.  
  http://www.ko4bb.com/Manuals/09%29_Misc_Test_Equipment/Thurlby/Sinclair_Thurlby_1503-1504_Multimeter_Service_Manual.pdf 
  suggests it'll take something between 6.3 and 15VDC.  Needs 6x C cell batteries, and some probes.
- * **Oscilloscopes** Tektronix 2232 DSO 100MHz (with manual) donated by NOC.
+ * **Oscilloscopes** Tektronix 2232 DSO 100MHz (with manual) donated by NOC. Tektronix TDS 210 60MHz on loan from Alex Lennon (@embedded_iot)
 
 ### Miscellaneous 
  * **GPS repeater** in "Sensor Boards" drawer, right hand side of workshop under Vinyl cutter. The bit with the USB power connector is the transmitter and sits inside. The other bit sits outside. The USB power connector goes in a USB socket (although an improvement is seen even when unpowered) (loan from @ajlennon)
