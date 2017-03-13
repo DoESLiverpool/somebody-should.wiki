@@ -29,7 +29,7 @@ Here's a map of where we are in Liverpool
  * Maker Night (free)
  * Maker Day (free)
  * evening events (normally free to attend)
- * Friends of DoES £9
+ * [Friends of DoES £9](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=BRUNZE5MJKPFY)
  * Friends with Benefits £15 (a box in the workshop)
  * Hotdesking
    * £10 day,
