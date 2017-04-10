@@ -1,8 +1,11 @@
-Wearables tech is about incorporating sensors, lights, and other electronic gizmos into clothing and other items worn on your person for measurements, costumes, life enhancement.  
+The Wearable Tech group meets  **at 7pm on the second and fourth Monday** of each month at DoES. There is a a dedicated box of wearable-related items, including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.  Think of it as a themed Makernight.  
 
-The group currently meets on the **second and fourth Monday** of each month in Dinky at **7pm** and works on practical things.   Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
+Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
-There is a a dedicated box of wearable related items, including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.  Think of it as a themed Makernight.  
+The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitoring using sensors. using sensors.
+
+Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. Alternatively, if you're working on an interesting project that you'd like to share with other enthusiasts, then bring it along.
+
 
 For more inspiration, look at some of the well-documented projects at [Adafruit](https://learn.adafruit.com/category/wearables), [Kobakant/DIY](http://www.kobakant.at/DIY/), or come along with your own ideas.  
 
