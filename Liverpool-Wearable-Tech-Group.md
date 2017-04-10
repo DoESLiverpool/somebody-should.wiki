@@ -1,4 +1,4 @@
-The Wearable Tech group meets  **at 7pm on the second and fourth Monday** of each month at DoES. There is a a dedicated box of wearable-related items, including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.  Think of it as a themed Makernight.  
+The Wearable Tech group meets  **at 7pm on the second and fourth Monday** of each month at DoES. We have a dedicated box of wearable-related items, including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.  Think of it as a themed Makernight.  
 
 Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
