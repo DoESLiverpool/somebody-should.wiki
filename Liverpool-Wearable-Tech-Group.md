@@ -3,6 +3,7 @@
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitors incorporating biometric sensors.
 
 ![Neopixels sewn in to cloth](./img/cloth-wearable.png) ![Conductive thread and wool](./img/conductive-yarn.png)
+_Left: Flashing neopixels (LED lights) sewn in to cloth. Right: Conductive thread and wool._
 
 ### When do we do it?
 
@@ -15,6 +16,7 @@ Everyone is welcome - if you've never stitched a circuit before then come along 
 ### Current projects
 
 ![Circuit Playground](./img/circuit-playground.png) ![Wearable magnetometer](./img/wearable-sensor.png)
+_Left: Circuit Playground wearable. Right: Wearable sensor to help with physical exercise._
 
 * Help us get a copy of [Softwear](http://softwear.cc/) in English
 * Drumming glove - using piezo electric pressure sensors
