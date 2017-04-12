@@ -18,13 +18,10 @@ For more inspiration, look at some of the well-documented projects at [Adafruit]
 * Skirt with LEDs
 
 ### A list of useful wearables links from Laura
-[Kitronik] 
-(https://www.kitronik.co.uk/)  Kitronik sell a lot of e-textiles products really good for beginners & for educational projects  
-(https://www.kitronik.co.uk/blog/resources/e-textiles-tutorials-resources/) Beginner to advanced guides, including basic e-textiles circuits, switches & buttons.   – uk based 
 
-[Adafruit] 
-(https://learn.adafruit.com/category/wearables) lots of tutorials for Gemma and Flora projects   (https://www.adafruit.com/) site for adafruit products – U.S based 
-(http://www.adafruit.com/datasheets/HandcraftingSensors.pdf) downloadable resource for making sensors  
+* [Kitronik](https://www.kitronik.co.uk/) (UK) sell a lot of e-textiles products really good for beginners & for educational projects (see also: [Tutorials](https://www.kitronik.co.uk/blog/resources/e-textiles-tutorials-resources/) - beginner to advanced guides, including basic e-textiles circuits, switches & buttons).
+
+* [Adafruit Wearables](https://learn.adafruit.com/category/wearables) (USA) lots of wearable components, all with extensive tutorials (see also: [Handcrafting sensors](http://www.adafruit.com/datasheets/HandcraftingSensors.pdf)).
  
 [Pimoroni] 
 (https://shop.pimoroni.com/collections/adafruit?gclid=Cj0KEQiAjpGyBRDgrtLqzbHayb 8BEiQANZauh4D-vzGX8a8eIPTCp-2ZMn8H68zUHMZrTqNm10c1eEaAtTF8P8HAQ) Sell a wide variety of electronics etc, including e-textiles /wearables including some from Adafruit and Kitronik - uk based 
