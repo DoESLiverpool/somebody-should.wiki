@@ -28,7 +28,7 @@ _Left: Circuit Playground wearable. Right: Wearable sensor to help with physical
 
 * [Kitronik](https://www.kitronik.co.uk/) (UK) sell a lot of e-textiles products really good for beginners & for educational projects (see also: [Tutorials](https://www.kitronik.co.uk/blog/resources/e-textiles-tutorials-resources/) - beginner to advanced guides, including basic e-textiles circuits, switches & buttons).
 
-* [Adafruit Wearables](https://learn.adafruit.com/category/wearables) (USA) lots of wearable components, all with extensive tutorials (see also: [Handcrafting sensors](http://www.adafruit.com/datasheets/HandcraftingSensors.pdf)). **Note: You may have to pay import duties as they ship from USA**
+* [Adafruit Wearables](https://www.adafruit.com/category/65) (USA) lots of wearable components, all with [extensive tutorials](https://learn.adafruit.com/category/wearables) (see also: [Handcrafting sensors](http://www.adafruit.com/datasheets/HandcraftingSensors.pdf)). **Note: You may have to pay import duties as they ship from USA**
 
 * [Pimoroni](https://shop.pimoroni.com/collections/adafruit) (UK) sell a wide variety of electronics etc, including e-textiles /wearables including some from Adafruit and Kitronik
 
