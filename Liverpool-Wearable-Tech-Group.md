@@ -42,4 +42,4 @@ _Left: Circuit Playground wearable. Right: Wearable sensor to help with physical
 
 * [E-textile Lounge](http://etextilelounge.com/) have lots of tutorials and guides from basic to advanced.
 
-* [Eyebeam computational fashion(https://eyebeam.org/sites/default/files/Computational%20Fashion%20publication%20 6x9%20as%20of%2001-06-15.pdf) - some good resources on wearables.
+* [Eyebeam computational fashion](https://eyebeam.org/sites/default/files/Computational%20Fashion%20publication%20 6x9%20as%20of%2001-06-15.pdf) - some good resources on wearables.
