@@ -10,11 +10,11 @@ Everyone is welcome - if you've never stitched a circuit before then come along 
 
 ### When do we do it?
 
-The **Wearable Tech group** meets  **at 7pm on the second and fourth Monday** of each month at [DoES Liverpool](https://doesliverpool.com/location/).
+The **Wearable Tech group** meets at **7pm** on the **second and fourth Monday** of each month, at [DoES Liverpool](https://doesliverpool.com/location/).
 
 Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
-_Note: Not to be confused with the [Liverpool Sewing club](Liverpool-Sewing-club) which meets on the first and third Monday of each month, although if you like wearables you might be interested in that group also._ :)
+_Note: Not to be confused with the [Liverpool Sewing club](Liverpool-Sewing-club) which meets on the **first and third Monday** of each month, although if you like wearables you might be interested in that group also._ :)
 
 ### What are we currently doing?
 
