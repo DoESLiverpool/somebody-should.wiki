@@ -4,6 +4,8 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitoring using sensors.
 
+![Neopixels sewn in to cloth](/img/cloth-wearable.png)
+
 Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. Alternatively, if you're working on an interesting project that you'd like to share with other enthusiasts, then bring it along.
 
 
