@@ -30,7 +30,7 @@ _Left: Circuit Playground wearable. Right: Wearable sensor to help with physical
 
 * [Adafruit Wearables](https://learn.adafruit.com/category/wearables) (USA) lots of wearable components, all with extensive tutorials (see also: [Handcrafting sensors](http://www.adafruit.com/datasheets/HandcraftingSensors.pdf)). **Note: You may have to pay import duties as they ship from USA**
 
-* [Pimoroni](https://shop.pimoroni.com/collections/adafruit?gclid=Cj0KEQiAjpGyBRDgrtLqzbHayb 8BEiQANZauh4D-vzGX8a8eIPTCp-2ZMn8H68zUHMZrTqNm10c1eEaAtTF8P8HAQ) (UK) sell a wide variety of electronics etc, including e-textiles /wearables including some from Adafruit and Kitronik
+* [Pimoroni](https://shop.pimoroni.com/collections/adafruit) (UK) sell a wide variety of electronics etc, including e-textiles /wearables including some from Adafruit and Kitronik
 
 * [Proto-Pic](https://proto-pic.co.uk/) (UK) sell a wide variety of e-textiles / wearable electronics, good source of Velostat (pressure sensitive sheet), spools of conductive thread, conductive fabric and thermochromic pigment.  Also sells Adafruit products.
 
