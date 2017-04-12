@@ -6,25 +6,32 @@ The group work on a variety of projects from decorative pieces using sewable LED
 
 _Left: Flashing neopixels (LED lights) sewn in to cloth. Right: Conductive thread and wool._
 
+Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. We have a box of wearable-related items you can experiment with - including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.
+
 ### When do we do it?
 
-The **Wearable Tech group** meets  **at 7pm on the second and fourth Monday** of each month at DoES. We have a dedicated box of wearable-related items, including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.  Think of it as a themed Makernight.  
+The **Wearable Tech group** meets  **at 7pm on the second and fourth Monday** of each month at [DoES Liverpool](https://doesliverpool.com/location/).
 
 Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
-Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. Alternatively, if you're working on an interesting project that you'd like to share with other enthusiasts, then bring it along.
+_Note: Not to be confused with the [Liverpool Sewing club][Liverpool Sewing club] which meets on the first and third Monday of each month, although if you like wearables you might be interested in that group also._ :)
 
-### Current projects
+### What are we currently doing?
+
+Some of the projects our group is currently working on are listed below, and we'd love to see any projects you're working on too!
+
+* Make some exhibits for [Liverpool Make Fest](https://lpoolmakefest.org/) which is on 24th June 2017 at Liverpool Central Library
+* Help us get a copy of [Softwear](http://softwear.cc/) in English
+* Drumming glove - using piezo electric pressure sensors
+* Skirt with LEDs
 
 ![Circuit Playground](./img/circuit-playground.png) ![Wearable magnetometer](./img/wearable-sensor.png)
 
 _Left: Circuit Playground wearable. Right: Wearable sensor to help with physical exercise._
 
-* Help us get a copy of [Softwear](http://softwear.cc/) in English
-* Drumming glove - using piezo electric pressure sensors
-* Skirt with LEDs
-
 ### Lauras' Useful Links
+
+Here's some helpful resources, feel free to add your own!
 
 * [Kitronik](https://www.kitronik.co.uk/) (UK) sell a lot of e-textiles products really good for beginners & for educational projects (see also: [Tutorials](https://www.kitronik.co.uk/blog/resources/e-textiles-tutorials-resources/) - beginner to advanced guides, including basic e-textiles circuits, switches & buttons).
 
