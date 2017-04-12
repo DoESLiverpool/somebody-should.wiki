@@ -4,10 +4,11 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitoring using sensors.
 
-![Neopixels sewn in to cloth](./img/cloth-wearable.png)
+![Neopixels sewn in to cloth](./img/cloth-wearable.png) ![Conductive thread and wool](./img/conductive-yarn.png)
 
 Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. Alternatively, if you're working on an interesting project that you'd like to share with other enthusiasts, then bring it along.
 
+![Circuit Playground](./img/circuit-playground.png) ![Wearable magnetometer](./img/wearable-sensor.png)
 
 For more inspiration, look at some of the well-documented projects at [Adafruit](https://learn.adafruit.com/category/wearables), [Kobakant/DIY](http://www.kobakant.at/DIY/), or come along with your own ideas.  
 
