@@ -3,10 +3,10 @@
 * Financials
 
 * Recent Events
- * Maker Faire
+  * Maker Faire
 
 * Upcoming Events
- * Make Fest
+  * Make Fest
    
 * Building Move
 
