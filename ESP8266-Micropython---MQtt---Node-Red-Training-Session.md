@@ -25,6 +25,11 @@ Q What would such a tutorial involve? Thoughts.
 - use of AP mode.
 - use of WebRepl to access over WiFi.
 
+## Development environments and transferring scripts
+
+- options for different IDEs
+- use of PyMakr to connect to board, debug and transfer files
+
 ## Real world example Temperature sensor +  MQtt messaging + node-red
 
 - connecting up a one-wire DS18B20 temperature sensor
