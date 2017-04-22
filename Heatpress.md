@@ -2,7 +2,7 @@
 
 **CAUTION: heat presses get very hot in use, including along the outside edges, so take care for yourself and others who are in the workshop.**
 
-**We currently have two working heat presses (thanks to everyone at Maker night esp. JR and Paul). We need to decide which one to keep, after which we can name it. We've used the older looking heat press with heat transfer vinyl. Wikipedia also mentions the following: Printable Heat Transfer Vinyl, Inkjet Transfer Paper, Laser Transfer Paper, Plastisol Transfers, Sublimation (needs a dedicated printer and special sublimation inks). They can also be used to soften acrylic for shaping.**
+**So far we've used the heat press with heat transfer vinyl. Wikipedia also mentions the following: Printable Heat Transfer Vinyl, Inkjet Transfer Paper, Laser Transfer Paper, Plastisol Transfers, Sublimation (needs a dedicated printer and special sublimation inks). They can also be used to soften acrylic for shaping.**
 
 ### Cutting
 
