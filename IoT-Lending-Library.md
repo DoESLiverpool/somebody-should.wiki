@@ -1,5 +1,7 @@
 # IoT Lending Library
 
+## Checking out and returning items
+
 The IoT lending library is a DoES resource for use of the DoES maker community
 
 It is located in the DoES workshop and looks like this.
@@ -28,3 +30,13 @@ If for any reason you can't find the QR code sticker, go to the iot-lending-libr
 Have fun and let us know what you got up to!
 
 If you have any questions ask Alex Lennon or email ajlennon@dynamicdevices.co.uk
+
+## What's currently in the Lending Library?
+
+### Items on long term loan from Dynamic Devices Ltd
+
+DD-001 Apachie 3D Virtual Reality Headset
+
+# How to add your own items to the Lending Library
+
+[ TBD ]
