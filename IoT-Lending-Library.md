@@ -47,6 +47,38 @@ NXP i.MX6 UltraLite based. Runs Android things, embedded Linux
 
 NXP Bluetooth BLE development board
 
+- DD-004 CHiP Linux board
+
+The $9 Linux computer - https://getchip.com/pages/chip
+
+- DD-005 Boundary Devices Nitrogen6 Lite
+
+NXP i.MX6 Linux capable board - https://boundarydevices.com/product/nitrogen6_lite
+
+- DD-006 SI Blue Gecko BLE Starter Kit
+
+Bluetooth BLE Development
+
+- DD-007 Intel Galileo
+
+Supports Linux and Arduino emulation - https://software.intel.com/en-us/iot/hardware/galileo
+ 
+- DD-008 NXP FRDM-KW40Z Bluetooth DK
+
+Single chip bluetooth DK - http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/nxp-freedom-development-platform-for-kinetis-kw40z-30z-20z-mcus:FRDM-KW40Z
+
+- DD-009 NXP USB-KW40Z BLE Wireless sniffer 
+
+Used with DD-008
+
+- DD-010 NXP FRDM-KL26Z KL26Z DK
+
+Low power basic ARM board - http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freedom-development-platform-for-kinetis-kl16-and-kl26-mcus-up-to-128-kb-flash:FRDM-KL26Z
+
+- DD-011 Adafruit Bluefruit LE friend
+
+USB nRF51822 BLE Sniffer - https://www.adafruit.com/product/2267
+
 # How to add your own items to the Lending Library
 
 [ TBD ]
