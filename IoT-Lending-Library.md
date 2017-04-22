@@ -11,7 +11,10 @@ You are free to borrow anything in the drawers to develop, learn or just play, b
 To check out an item from the lending library please follow this process:
 
 - decide on the item you wish to check out
-- locate the QR code sticker on the device.
+- locate the QR code sticker on the item. it looks like this:
+
+[TBD: Picture goes here]
+
 - scan the QR code with your phone which will open an issue on the DoES lending library page.
 
 If for any reason you can't find the QR code sticker, go to the iot-lending-library space [here](https://github.com/DoESLiverpool/iot-lending-library/issues) and create a new issue manually
