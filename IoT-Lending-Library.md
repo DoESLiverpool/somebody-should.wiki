@@ -16,7 +16,7 @@ To check out an item from the lending library please follow this process:
 
 If for any reason you can't find the QR code sticker, go to the iot-lending-library space [here](https://github.com/DoESLiverpool/iot-lending-library/issues) and create a new issue manually
 
-- find the issue on the DoES lending library page here (the newest!). 
+- find the issue on the DoES lending library page [here](https://github.com/DoESLiverpool/iot-lending-library/issues) (it will be the newest!). 
 - leave your name on the issue and the reason for borrowing (just because it's interesting!)
 - If you have a GitHub user associated with DoeS then set yourself as "Assignee".
 
