@@ -1,7 +1,5 @@
 # IoT Lending Library
 
-## Checking out and returning items
-
 The IoT lending library is a DoES resource for use of the DoES maker community
 
 It is located in the DoES workshop and looks like this.
@@ -9,6 +7,8 @@ It is located in the DoES workshop and looks like this.
 ![IoT Lending Library](https://ibin.co/3JyGZTseH7DX.jpg)
 
 You are free to borrow anything in the drawers to develop, learn or just play, but please return after use so others can have the benefit of this resource.
+
+## Checking out and returning items
 
 To check out an item from the lending library please follow this process:
 
