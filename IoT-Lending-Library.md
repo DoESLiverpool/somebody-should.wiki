@@ -35,9 +35,13 @@ If you have any questions ask Alex Lennon or email ajlennon@dynamicdevices.co.uk
 
 ### Items on long term loan from Dynamic Devices Ltd
 
+### Miscellaneous
+
 - DD-001 Apachie 3D Virtual Reality Headset
 
 Lots of fun with YouTube 360 degree videos on your mobile phone. 
+
+### Development Boards
 
 - DD-002 PICO-IMX6UL Wandboard 
 
@@ -78,6 +82,34 @@ Low power basic ARM board - http://www.nxp.com/products/software-and-tools/hardw
 - DD-011 Adafruit Bluefruit LE friend
 
 USB nRF51822 BLE Sniffer - https://www.adafruit.com/product/2267
+
+- DD-012 Arduino Mega
+
+https://www.arduino.cc/en/Main/arduinoBoardMega
+
+- DD-013 Arduino Mega 2560
+
+https://www.arduino.cc/en/Main/arduinoBoardMega2560
+
+- DD-014 Nordic nRF52 BLE DK
+
+https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF52-Preview-DK
+
+- DD-015 NXP i.MX6Q-SABRESD
+
+NXP Linux/Android Capable Quad Core reference platform
+
+http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/arm-mcus-and-mpus/i.mx-application-processors/i.mx-6-processors/sabre-board-for-smart-devices-based-on-the-i.mx-6quad-applications-processors:RD-IMX6Q-SABRE
+
+- DD-016 NXP i.MX6 SoloLite DK
+
+http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/arm-mcus-and-mpus/i.mx-application-processors/i.mx-6-processors/i.mx-6sololite-evaluation-kit:IMX6SLEVK
+
+### Sensors / IO
+
+- DD-101 Neopixel RGB LEDs
+
+- DD-102 Ultrasonic Distance Sensors
 
 # How to add your own items to the Lending Library
 
