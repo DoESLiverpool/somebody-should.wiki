@@ -17,7 +17,7 @@ To check out an item from the lending library please follow this process:
 If for any reason you can't find the QR code sticker, go to the iot-lending-library space [here](https://github.com/DoESLiverpool/iot-lending-library/issues) and create a new issue manually
 
 - leave your name on the issue and the reason for borrowing (just because it's interesting!)
-- when you return the item go back to the page and close the issue.
+- when you return the item go back to the page and close the issue so we can keep track.
 
 Have fun!
 
