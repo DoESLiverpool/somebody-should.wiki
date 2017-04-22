@@ -35,7 +35,17 @@ If you have any questions ask Alex Lennon or email ajlennon@dynamicdevices.co.uk
 
 ### Items on long term loan from Dynamic Devices Ltd
 
-DD-001 Apachie 3D Virtual Reality Headset
+- DD-001 Apachie 3D Virtual Reality Headset
+
+Lots of fun with YouTube 360 degree videos on your mobile phone. 
+
+- DD-002 PICO-IMX6UL Wandboard 
+
+NXP i.MX6 UltraLite based. Runs Android things, embedded Linux
+
+- DD-003 NXP FRDM-KW41Z 
+
+NXP Bluetooth BLE development board
 
 # How to add your own items to the Lending Library
 
