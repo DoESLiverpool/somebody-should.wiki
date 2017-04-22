@@ -6,7 +6,7 @@ The IoT lending library is a DoES resource for use of the DoES maker community
 
 It is located in the DoES workshop and looks like this.
 
-[TBD: Picture goes here!]
+![IoT Lending Library](https://ibin.co/3JyGZTseH7DX.jpg)
 
 You are free to borrow anything in the drawers to develop, learn or just play, but please return after use so others can have the benefit of this resource.
 
@@ -15,7 +15,7 @@ To check out an item from the lending library please follow this process:
 - decide on the item you wish to check out
 - locate the QR code sticker on the item. it looks like this:
 
-[TBD: Picture goes here]
+![QR Code Example](https://ibin.co/3JyHarSNdKCh.jpg)
 
 - scan the QR code with your phone which will open an issue on the DoES lending library page.
 
