@@ -36,7 +36,7 @@ Not many people here were in the last meeting, so we're leaving this for today.
 ### Maker Faire
 
  - Knitic and Made invaders are very popular. 
- - It there is a reasonable cost of attendance, which can put people off. 
+ - There is a cost of attendance, which can put people off. 
  - Although the minibus hire did help.
  - JR mentioned at the event that it might be possible to get a DoES discount for a hotel, and will look into the options for next year.
  - December 2017 would be a good time to revisit this. 
