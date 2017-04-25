@@ -16,6 +16,12 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 _Note: Not to be confused with the [Liverpool Sewing club](Liverpool-Sewing-club) which meets on the **first and third Monday** of each month, although if you like wearables you might be interested in that group also._ :)
 
+### How to contact us?
+
+* Twitter: [`@laura_pullig`](https://twitter.com/laura_pullig) or [`@jackie_pease`](https://twitter.com/jackie_pease) or [`@DoESLiverpool`](https://twitter.com/doesliverpool)
+* Email: [`hello@doesliverpool.com`](mailto:hello@doesliverpool.com)
+* Google Group: [`does-liverpool`](https://groups.google.com/forum/#!forum/does-liverpool)
+
 ### What are we currently doing?
 
 Some of the projects our group is currently working on are listed below, and we'd love to see any projects you're working on too!
