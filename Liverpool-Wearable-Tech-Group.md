@@ -6,7 +6,9 @@ The group work on a variety of projects from decorative pieces using sewable LED
 
 _Left: Flashing neopixels (LED lights) sewn in to cloth. Right: Conductive thread and wool._
 
-Everyone is welcome - if you've never stitched a circuit before then come along and someone will be happy to show you how. We have a box of wearable-related items you can experiment with - including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.
+Everyone is welcome - it's free!
+
+If you've never stitched a circuit before then come along and someone will be happy to show you how. We have a box of wearable-related items you can experiment with - including fabrics, wearable microcontrollers, conductive thread, sewable LEDs, and interesting sensors.
 
 ### When do we do it?
 
