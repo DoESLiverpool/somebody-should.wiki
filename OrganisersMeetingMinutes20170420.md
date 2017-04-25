@@ -22,7 +22,7 @@ Not many people here were in the last meeting, so we're leaving this for today.
  - DoES now gets small business rates relief from this year. 
  - Sean is on a crusade to increase usage of the space. 
  - We're seeing pressure from pure co-working spaces as there are now more in the city, and DoES really needs to decide on and publicise it's USP. 
- - Alex talks about he only found DoES almost by accident, asks about the options of a "visit DoES day"/"open day".
+ - Guy talks about he only found DoES almost by accident, asks about the options of a "visit DoES day"/"open day".
  - Discussion about how the website should very clear about DoES's offering, and 
  - Guy offered to find some options for re-theming the website.
  - The suggestion is raised that the social media/website/public facing areas should be more coherent.
