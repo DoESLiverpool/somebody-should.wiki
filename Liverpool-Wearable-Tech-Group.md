@@ -38,6 +38,8 @@ _Left: Circuit Playground wearable. Right: Wearable sensor to help with physical
 
 Here's some helpful resources, feel free to add your own!
 
+* [Hackster.io Wearables Group](https://www.hackster.io/wearables) (internet) is an online group of wearable tech folks working on a wide range of projects.
+
 * [Kitronik](https://www.kitronik.co.uk/) (UK) sell a lot of e-textiles products really good for beginners & for educational projects (see also: [Tutorials](https://www.kitronik.co.uk/blog/resources/e-textiles-tutorials-resources/) - beginner to advanced guides, including basic e-textiles circuits, switches & buttons).
 
 * [Adafruit Wearables](https://www.adafruit.com/category/65) (USA) lots of wearable components, all with [extensive tutorials](https://learn.adafruit.com/category/wearables) (see also: [Handcrafting sensors](http://www.adafruit.com/datasheets/HandcraftingSensors.pdf)). **Note: You may have to pay import duties as they ship from USA**
