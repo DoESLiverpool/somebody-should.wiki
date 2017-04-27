@@ -50,6 +50,7 @@ If you have problems importing a .dxf file from Inkscape into the Laser cutter s
  * ~~The [Eggbot software](http://code.google.com/p/eggbotcode/) has some nice extensions for Inkscape with CNC output - e.g. the Hershey text extension provides some new fonts which draw the font as a stroke rather than in the fill~~ - See the laser friendly fonts below
  * https://github.com/hellerbarde/inkscape-boxmaker - a tabbed box generator extension
  * http://boxmaker.rahulbotics.com/ - another tabbed box generator (not Inkscape-specific)
+ * http://makeabox.io/ - and another (also not Inkscape-specific)
  * Not an extension as such, but http://www.cambam.co.uk/forum/index.php?topic=1557.0 has a nice collection of single stroke fonts
  * https://github.com/Neon22/inkscape-jigsaw - an extension to create jigsaw puzzles and pieces
 
