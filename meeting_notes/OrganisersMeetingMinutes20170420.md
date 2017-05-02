@@ -26,7 +26,7 @@ Not many people here were in the last meeting, so we're leaving this for today. 
  - Discussion about how the website should very clear about DoES's offering, and 
  - Guy offered to find some options for re-theming the website.
  - The suggestion is raised that the social media/website/public facing areas should be more coherent.
- - We've agreed that we will look at the website as being more forward facing, and Guy (and Lu) will make those updates coordinated by Steve.
+ - We've agreed that we will look at the website as being more forward facing, and Guy (and Lu) and Steve will make those updates coordinated by Steve.
  - DoES currently has 15 different event groups each month, which several people in the meeting (and in new users outside) are not very aware of. 
  - Guy to have a talk with Sean afterwards about some of the possibilities of how training events might work.
  - Alex points out how moneysavingexpert has been very successful with having a very clear funding policy, and that this might then be a benefit for DoES.
