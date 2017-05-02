@@ -13,7 +13,7 @@ Steve gives the intro about keeping short, regular meetings.
 
 # Review of/actions from last meeting (review list and new actions from the meeting should be raised as issues straight away rather than minuted-and-then-raised-afterwards)
 
-Not many people here were in the last meeting, so we're leaving this for today.
+Not many people here were in the last meeting, so we're leaving this for today. (We couldn't find the previous minutes and hadn't prepared.  If there are actions to carry forward, please send them in for the next meeting.)
 
 ## Financials
 
