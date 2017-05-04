@@ -7,7 +7,6 @@ When a regular event gets its own page, you might want to keep a note on it abou
 ## Current happenings
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and second Saturday each month.
  * [[Liverpool Wearable Tech group]]: tech to decorate yourself with on Mondays two times a month
- * [[Liverpool Sewing club]]: 6:30pm onwards in Dinky first and third Monday of each month
  * [IoT Liverpool](https://twitter.com/IoTLiverpool): Once a month on a Wednesday, with pizza, a speaker with an organized presentation.
  * [Liverpool Friends of the Earth](http://liverpoolfoe.org.uk/get-involved/): 7pm third Wednesday each month in Dinky michael@liverpoolfoe.org.uk 
  * [JavaScript User Group](http://www.meetup.com/Liverpool-Javascript-user-group-client-server-side-JS/): 
