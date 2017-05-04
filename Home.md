@@ -5,7 +5,6 @@ DoES at its heart is all about making, and we like our kit, so naturally the DoE
 
 ## Selected projects
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
- * [[Liverpool Sewing club]]: holds court in Dinky on the other two Mondays of each month
  * IoT Liverpool: Once a month, see https://twitter.com/IoTLiverpool
  * **For more, see the complete list at [[things going on]]**
 
