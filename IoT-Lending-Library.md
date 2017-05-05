@@ -105,6 +105,13 @@ http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/
 
 http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/arm-mcus-and-mpus/i.mx-application-processors/i.mx-6-processors/i.mx-6sololite-evaluation-kit:IMX6SLEVK
 
+- DD-017 BBC Microbit Go Development Kit
+- DD-018 BBC Microbit Go Development Kit
+- DD-019 BBC Microbit Go Development Kit
+- DD-020 BBC Microbit Go Development Kit
+
+http://microbit.org/code/
+
 ### Sensors / IO
 
 - DD-101 Neopixel RGB LEDs
