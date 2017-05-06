@@ -43,6 +43,10 @@ Lots of fun with YouTube 360 degree videos on your mobile phone.
 
 ### Development Boards
 
+- JP-001 MagPi DIY AI Kit
+
+https://aiyprojects.withgoogle.com/
+
 - DD-002 PICO-IMX6UL Wandboard 
 
 NXP i.MX6 UltraLite based. Runs Android things, embedded Linux
