@@ -50,7 +50,7 @@ Let's get started...
 
 > primarily for drills, mills, routers, cutters - anything that poses serious risk of injury or will break horribly if misused
 
-<summary of dangers?>
+summarise dangers
 
 * [[Workshop Tools Safety Guidelines]]
 
