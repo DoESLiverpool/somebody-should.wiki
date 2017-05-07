@@ -44,9 +44,20 @@ Drag and drop an STL file into the window and position it on the bed.
 
 Go to "3D Print" -> "Print" (leave all settings alone) to slice and download the shape to print.  The time to completion is pretty accurate.  
 
+# Minimising waste
+
+### Use less resources
+
+* Avoid: Don't print useless stuff.
+* Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
+* Recycle: Depending on the plastic used, it can go in the recycling bins near the kitchen.
+* Disposal: If all else fails, put waste in the workshop bin
+
+_It would be nice if we could create a [Precious Plastic](https://preciousplastic.com/en/) recycling system._
+
 # Troubleshooting
 
-### My print is curling up off the bed during printing.
+### The print is curling up off the bed
 
 Set the platform to pre-heat:
 
@@ -55,7 +66,7 @@ Set the platform to pre-heat:
 * Using the a cover (upside-down box) will help, but you'll probably still only get it to around 105&deg;C
 * Follow the instructions in the UP Plus 2 user manual (see link at top of this page)
 
-### I only have Linux on my computer
+### Printing from Linux
 
 Use a Virtualbox VM with Windows installed on it. Before the Windows version will see the printer, you'll have to enable USB sharing:
 
