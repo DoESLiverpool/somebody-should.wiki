@@ -10,20 +10,24 @@ _This is a work in progress_
 
 Describe to a newbie, in one paragraph or less, what this machine does.
 
-## History
-
-Optional: Where we got it from and any other relevant historic background.
-
-## How it works
+### How it works
 
 Optional: A more lengthy summary about the key stages from using the machine to applying the resulting produce.
 
-## What you'll need
+### Specifications
+
+Any machine specific specifications that are worth noting.
+
+### What you'll need
 
 Explain what the machine eats.
 
 * links to
 * sources and/or vendors
+
+### History
+
+Optional: Where we got it from and any other relevant historic background.
 
 # Using the machine
 
@@ -35,17 +39,17 @@ To use this machine, you will need to:
 * of
 * steps
 
-## Step 1: Whatever
+### Step 1: Whatever
 
 * Do this
 * Then this
 * ...
 
-## Step 2: ...
+### Step 2: ...
 
 ...
 
-## Tips
+### Tips
 
 > You can put hints and tips anywhere in the text, preferably highlighting them in a block like this.
 
@@ -65,7 +69,7 @@ Explain how to properly dispose of any unwanted/unusable waste.
 
 If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
 
-## some issue
+### some issue
 
 how to resolve that issue
 
