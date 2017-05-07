@@ -30,8 +30,6 @@ The Z height is only approximate as it depends on the length of your bit, height
 
 # Usage
 
-_**This section needs updating.  Some of Stefano's notes in the Experiments Log, particularly the images and descriptions, should go here**_
-
 [[MillingPrintedCircuitBoardsOnTheProxxon]] details the process for using the Proxxon mill to create PCBs.
 
 
