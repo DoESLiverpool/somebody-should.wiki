@@ -24,7 +24,7 @@ As you might imagine this can be very delicate, and you’ll want to think caref
     * We recommend 610mm width, in any length you require; if in doubt, contact us before buying
 2. **A vector image:**
     * This defines the shape that will be cut on the vinyl. We recommend designing this on your own computer before visiting DoES
-    * Use [SVG files](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+    * For best results, use [SVG file format](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
     * We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
         * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
         * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
