@@ -166,6 +166,10 @@ This is normal, it means it's run out of numbers (defined by your vector image) 
 
 * [Nottinghack](https://wiki.nottinghack.org.uk) have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server. Find out more on their [wiki page](https://wiki.nottinghack.org.uk/wiki/Signmaker)
 
+# Maintenance
+
+_TO-DO_
+
 # Archived material
 
 This info purely for archival purposes and can probably be deleted...
