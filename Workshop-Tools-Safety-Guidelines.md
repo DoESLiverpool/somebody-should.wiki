@@ -24,6 +24,6 @@
 # If you sustain an injury
 
 * There is a green first aid kit near the machine
-* If the wound is serious seek assistance and call 999 for ambulance
+* If the wound is serious, seek assistance and call 999 for ambulance
     * The workshop address is [on the website](https://doesliverpool.com/postal-address/)
 * Ensure a note is made in the accident log
