@@ -1,58 +1,71 @@
 ![Ultimaker 2](./img/tools/ultimaker-2.png) ![Ultimaker 2 Extended](./img/tools/ultimaker-2-extended.png)
 
-| Make | Model | Manual | Issues | Status |
-| ---- | ----- | ------ | ------ | ------ |
-| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 | TBC | [ Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
-| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 Extended | TBC | [ Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
+| Make | Model | Manual | Issue Tracker | Status |
+| ---- | ----- | ------ | ------------- | ------ |
+| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 | [PDF] | [ Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
+| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 Extended | [PDF] | [ Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
 
+# Overview
 
-To use our [Ultimaker 2 Extended](https://ultimaker.com/en/products/ultimaker-2-extended) you need to install the software [Cura](https://ultimaker.com/en/products/cura-software)
+These machines print physical 3D objects, making them ideal for prototyping product designs.
 
-# Basic Instructions
+### How it works
 
-1. Start [Cura software](https://ultimaker.com/en/products/cura-software) on your computer.  
+You design an object using 3D modelling software, then load it in to Cura and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it start printing the physical 3D object. It does this by heating filament (plastic thread) until it melts then spitting small dots (like plastic pixels) iteratively, layer by layer, to build up a 3-dimensional object.
 
-1. Open your STL file in Cura.
+You often need to control the print speed, temperature and several other factors to get the best results.
 
-1. Take the SD card from the front slot of the Ultimaker and push into your computer
+### What you'll need
 
-1. Click Print to save the G-code file onto the SD card
+1. A 3D model
+    * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
+    * It can import most of the common 3D file formats fairly reliably
+2. Printer filament
+    * We have spools of several common types of filament in the workshop:
+        * We charge based on the length and type of filament used
+        * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
+    * Or, you can buy your own filament and bring it with you to the workshop:
+        * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
+        * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
 
-1. Put the SD card back in the front slot of the Ultimaker
+> Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine. 
 
-1. Use the dial on the front select your file and click go.
+# Using the machine
+
+### Step 1: Create the G-code file
+
+* Load Cura and open (STL file) or import the 3D model
+* Get the SD card from the front slot in the Ultimaker, and put it in your computer
+    * If your computer doesn't have an SD card slot, use one of the computers in the workshop
+* From the menu: `File` > `Print`
+    * This creates the G-code file
+    * Save it to the SD card
+
+### Step 2: Print!
+
+* Put the SD card back in the front slot of the Ultimaker
+* Use the dial on the front select your file, then press `GO`.
 
 # Hints and tips
 
-## Running the ultimaker
-1. If your part gets unstuck because it has a small contact area, you can you can spread a dash of pritstick onto it to help stick it down
+* [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
+* Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
+* Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
 
-1. You can adjust the speed and temperature of the plastic extrusion while it is running, if you are getting too much threading or the material is too thin
+# Troubleshooting
 
+If the advice below doesn't solve the problem, try [Ultimaker troubleshooting](https://ultimaker.com/en/resources/troubleshooting). If all else fails, please [create a new issue](https://ultimaker.com/en/resources) to let us know.
 
-## Cura
-1. You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
+### The object isn't sticking to the printer base
 
-## Unloading and reloading filament
+If your doesn't stick to the printer base panel, usually because it has a small contact area, you can you can spread a dash of pritstick on to help stick it down
 
-Follow the instructions on the machine.  Make sure you don't put the wrong filament in.  It should be XXmm thick and be PLA
+### Too much threading / printing too thin
 
-# Getting more filament
+You can adjust the speed and temperature of the plastic extrusion while it is running, if you are getting too much threading or the material is too thin.
 
-The reels of filament are stacked randomly on the counter mixed in with many full reels of the wrong stuff, so be careful.  
+# Maintenance
 
-Post up an issue when you run out or want more colours.
+Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. If we need more parts, try [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts).
 
-A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).  We want 2.85mm PLA filament.  (If it's listed as 3mm, check whether it's really 2.85mm.  It often is - e.g. with Faberdashery - but not always).  
-
-Filament can come on a coil rather than a roll, so you will need to roll it up on one of the empty spools before you can use it.  Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can.  Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.  
-
-# Spares
-Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers.
-
-## Places to order more spares
- * https://www.imakr.com/en/160-ultimaker-spare-parts
-
-# Upgrades
-
-We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2, because it allows removing the nozzle (for changing OR cleaning) without having to remove the entire heater block.
+We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
