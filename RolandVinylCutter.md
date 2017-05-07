@@ -162,13 +162,13 @@ Try reseating the parallel cable between the PC and the vinyl cutter.
 
 This is normal, it means it's run out of numbers (defined by your vector image) to print and thus stopped printing.
 
-# See also
-
-* [Nottinghack](https://wiki.nottinghack.org.uk) have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server. Find out more on their [wiki page](https://wiki.nottinghack.org.uk/wiki/Signmaker)
-
 # Maintenance
 
 _TO-DO_
+
+# See also
+
+* [Nottinghack](https://wiki.nottinghack.org.uk) have the smaller version of our cutter, and are using it with an HP JetDirect 300 network print server. Find out more on their [wiki page](https://wiki.nottinghack.org.uk/wiki/Signmaker)
 
 # Archived material
 
