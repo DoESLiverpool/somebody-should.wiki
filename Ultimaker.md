@@ -46,16 +46,7 @@ To use this machine, you'll need to:
 * It can import most of the common 3D file formats fairly reliably
 * Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
-Step 2: Printer filament
-
-* We have spools of several common types of filament in the workshop:
-    * We charge based on the length and type of filament used
-    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
-* Or, you can buy your own filament and bring it with you to the workshop:
-    * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
-    * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
-
-### Step 3: Create the G-code file
+### Step 2: Create the G-code file
 
 * Load Cura and open (STL file) or import the 3D model
 * Get the SD card from the front slot in the Ultimaker, and put it in your computer
@@ -63,6 +54,15 @@ Step 2: Printer filament
 * From the menu: `File` > `Print`
     * This creates the G-code file
     * Save it to the SD card
+
+### Step 3: Printer filament
+
+* We have spools of several common types of filament in the workshop:
+    * We charge based on the length and type of filament used
+    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
+* Or, you can buy your own filament and bring it with you to the workshop:
+    * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
+    * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
 
 ### Step 4: Print!
 
