@@ -37,10 +37,6 @@ To use our [Ultimaker 2 Extended](https://ultimaker.com/en/products/ultimaker-2-
 
 Follow the instructions on the machine.  Make sure you don't put the wrong filament in.  It should be XXmm thick and be PLA
 
-# Issues
-
-Here are the [open and closed issues so far](https://github.com/DoESLiverpool/somebody-should/issues?utf8=%E2%9C%93&q=ultimaker+)
-
 # Getting more filament
 
 The reels of filament are stacked randomly on the counter mixed in with many full reels of the wrong stuff, so be careful.  
