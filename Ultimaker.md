@@ -2,8 +2,8 @@
 
 | Make | Model | Manual | Issue Tracker | Status |
 | ---- | ----- | ------ | ------------- | ------ |
-| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 | [PDF] | [ Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
-| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 Extended | [PDF] | [ Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
+| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2) | [ Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
+| [Ultimaker B.V.](https://ultimaker.com/en/products) | Ultimaker 2 Extended | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2-extended) | [ Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
 
 # Overview
 
