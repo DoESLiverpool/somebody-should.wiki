@@ -12,9 +12,20 @@ Describe to a newbie, in one paragraph or less, what this machine does.
 
 ## History
 
-Where we got it from and any other relevant historic background.
+Optional: Where we got it from and any other relevant historic background.
 
-# How to use it
+## How it works
+
+Optional: A more lengthy summary about the key stages from using the machine to applying the resulting produce.
+
+## What you'll need
+
+Explain what the machine eats.
+
+* links to
+* sources and/or vendors
+
+# Using the machine
 
 > Training required: Explain how/where/when to get it. (delete this block if not applicable)
 
@@ -23,14 +34,6 @@ To use this machine, you will need to:
 * summary
 * of
 * steps
-
-## Consumables
-
-Explain what this machine eats.
-
-* links
-* to
-* sources / vendors
 
 ## Step 1: Whatever
 
@@ -42,9 +45,21 @@ Explain what this machine eats.
 
 ...
 
-## Waste management
+## Tips
 
-Explain how to re-use, upcycle, recycle or dispose of waste.
+> You can put hints and tips anywhere in the text, preferably highlighting them in a block like this.
+
+* Any useful tips
+* for using the machine
+* go here
+
+# Minimising waste
+
+If possible, explain how to reduce amount of waste created by machine.
+
+If possible, explain how to re-use or upcycle waste in to something useful.
+
+Explain how to properly dispose of any unwanted/unusable waste.
 
 # Troubleshooting
 
