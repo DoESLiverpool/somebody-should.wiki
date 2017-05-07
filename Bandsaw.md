@@ -85,7 +85,7 @@ Usually a sheet of wood or acrylic to cut:
 * Once you have finished cutting, turn off the machine immediately - even if you plan to do more cutting later
 * Never leave the blade running when the machine is unattended or not in use
 
-### Tips
+### Hints & Tips
 
 The 3D printed duct below the table can be pushed into the vacuum cleaner to get rid of the dust.  The duct design can be downloaded via [onshape](https://cad.onshape.com/documents/ee1f049945b84074ba240d2a/w/2755af56a84d4adf9d519569/e/e6ca4bbfeec24ffea334a88a). _Would be great if someone could download this and store it [here](https://github.com/DoESLiverpool/wiki)._
 
