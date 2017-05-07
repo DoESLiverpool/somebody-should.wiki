@@ -31,22 +31,31 @@ You might need to control the print speed, temperature and several other factors
 * **Operating heated bed temperature:** 50°C – 100°C
 * **Printing technology:** Fused Filament Fabrication (FFF)
 
-### What you'll need
-
-1. A 3D model
-    * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
-    * It can import most of the common 3D file formats fairly reliably
-2. Printer filament
-    * We have spools of several common types of filament in the workshop:
-        * We charge based on the length and type of filament used
-        * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
-    * Or, you can buy your own filament and bring it with you to the workshop:
-        * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
-        * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
-
 # Using the machine
 
-### Step 1: Create the G-code file
+To use this machine, you'll need to:
+
+* Design a 3D object
+* Get some printer filament
+* Convert your 3D model to a G-Code file
+* Print the object
+
+### Step 1: Make a 3D model
+
+* We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
+* It can import most of the common 3D file formats fairly reliably
+* Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
+
+Step 2: Printer filament
+
+* We have spools of several common types of filament in the workshop:
+    * We charge based on the length and type of filament used
+    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
+* Or, you can buy your own filament and bring it with you to the workshop:
+    * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
+    * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
+
+### Step 3: Create the G-code file
 
 * Load Cura and open (STL file) or import the 3D model
 * Get the SD card from the front slot in the Ultimaker, and put it in your computer
@@ -55,7 +64,7 @@ You might need to control the print speed, temperature and several other factors
     * This creates the G-code file
     * Save it to the SD card
 
-### Step 2: Print!
+### Step 4: Print!
 
 * Put the SD card back in the front slot of the Ultimaker
 * Use the dial on the front select your file, then press `GO`.
@@ -63,11 +72,10 @@ You might need to control the print speed, temperature and several other factors
 ### Hints and tips
 
 * Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.
-* [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
 * Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
 
-# Minimising waste
+### Minimising waste
 
 * Avoid: Don't print useless stuff.
 * Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
@@ -97,6 +105,7 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
     * If parts need purchasing, add `Shopping` label
 * Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. 
 * [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts) sell spare parts
+* [Faberdashery](http://www.faberdashery.co.uk/products-page/) sell printer filament
 * We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
 
 # See also
