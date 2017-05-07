@@ -74,13 +74,13 @@ Let's get started...
 
 ### Minimising waste
 
-* Avoid: <don't create useless stuff>
-* Reduce: <how to minimuse materials used?>
-* Reuse: <can waste be reused?>
-* Upcycle: <can waste be upcycled to something else?>
-* Recycle: <specific waste> can be recycled in the bins near the kitchen.
-* Disposal: For any remaining waste, please put it in the workshop bin.
-* [[Waste, recycling and cleaning up]]
+* **Avoid:** <don't create useless stuff>
+* **Reduce:** <how to minimuse materials used?>
+* **Reuse:** <can waste be reused?>
+* **Upcycle:** <can waste be upcycled to something else?>
+* **Recycle:** <specific waste> can be recycled in the bins near the kitchen.
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
+* **General:** [[Waste, recycling and cleaning up]]
 
 # Troubleshooting
 
