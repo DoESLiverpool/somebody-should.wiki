@@ -16,6 +16,8 @@ Where we got it from and any other relevant historic background.
 
 # How to use it
 
+> Training required: Explain how/where/when to get it. (delete this block if not applicable)
+
 To use this machine, you will need to:
 
 * summary
