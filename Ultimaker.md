@@ -38,7 +38,7 @@ You might need to control the print speed, temperature and several other factors
 To use this machine, you'll need to:
 
 * Design 3D object
-* Convert model to G-Code
+* Convert to G-Code
 * Set printer filament
 * Print the object
 
@@ -48,9 +48,9 @@ To use this machine, you'll need to:
 * It can import most of the common 3D file formats fairly reliably
 * Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
-### Step 2: Convert model to G-Code
+### Step 2: Convert to G-Code
 
-* Load Cura and open (STL file) or import the 3D model
+* Load Cura and open (STL file) or import your 3D model
 * Get the SD card from the front slot in the Ultimaker, and put it in your computer
     * If your computer doesn't have an SD card slot, use one of the computers in the workshop
 * From the menu: `File` > `Print`
