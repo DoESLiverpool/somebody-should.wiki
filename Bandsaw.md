@@ -1,5 +1,7 @@
 ![Ferm FLZ 275](./img/tools/ferm-bandsaw.png)
 
+Quick links: [[Usage|Bandsaw#using the machine]] • [[Troubleshooting|Bandsaw#troubleshooting]] • [[Maintenance|Bandsaw#maintenance]]
+
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
 | | [FERM B.V.](http://www.ferm.com/en_/) | FLZ 275 | workshop | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Bandsaw-Ferm-FLZ-275.pdf) | [Tool: Bandsaw - Ferm FLZ-275](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Ferm%20FLZ-275) | TBC |
@@ -18,14 +20,6 @@ The blade used by the saw is a belt tensioned around two wheels. When the machin
 
 * **Maximum cutting capacity:** 80mm
 * **Table dimensions:** 290mm x 290mm
-
-### What you'll need
-
-1. A sheet of wood or acrylic to cut
-    * You can bring these in yourself
-    * There's usually some available in the workshop (possible fee to use it?)
-2. Safety equipment / clothing
-    * See _Safety First_ section below for details
 
 ### History
 
@@ -63,11 +57,19 @@ If you sustain an injury:
     * The workshop address is [on the website](https://doesliverpool.com/postal-address/)
 * Ensure a note is made in the accident log
 
-### Step 1: Start the machine
+### Step 1: Material to cut
+
+Usually a sheet of wood or acrylic to cut:
+
+* There's usually some materials in the workshop (_fee to use them?_)
+* 30mm thickness for soft materials
+* Harder materials require smaller thickness (_anyone have details?_)
+
+### Step 2: Start the machine
 
 * _TO-DO_
 
-### Step 2: Glide your sheet in to the saw
+### Step 3: Glide your sheet in to the saw
 
 * Place the sheet of material on to the bed of the machine
 * If it's a large sheet, get someone to help you to ensure it remains steady
@@ -76,7 +78,7 @@ If you sustain an injury:
     * If you want to go round corners or curves, you must use a narrower blade - failure to do so could cause the blade to snap causing serious injury to you and damage to the machine
 * Be careful of any cut pieces of the sheet falling to the floor or flipping upwards in to the path of the blade
 
-### Step 3: Turn off the machine
+### Step 4: Turn off the machine
 
 > :warning: The blade takes a long time to come to rest after turning off the machine.
 
@@ -89,7 +91,7 @@ The 3D printed duct below the table can be pushed into the vacuum cleaner to get
 
 If you want it to go round corners you will need a narrower blade. There are usually some blades in the drawer near the machine; if in doubt ask for help.
 
-# Minimising waste
+### Minimising waste
 
 _TO-DO_
 
