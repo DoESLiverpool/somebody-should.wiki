@@ -18,22 +18,20 @@ As you might imagine this can be very delicate, and you’ll want to think caref
 
 ### What you'll need
 
-Vinyl sheet or roll:
-
-* We have some scraps of Vinyl lying around, which you are free to use and test with, however we suggest you buy your own for any extensive work
-* [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
-* We recommend 610mm width, in any length you require; if in doubt, contact us before buying
-
-A vector image; this defines the shape that will be cut on the vinyl. We recommend designing this on your own computer before visiting DoES:
-
-* Download and install [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
-    * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
-* It uses [SVG files](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
-    * You can [import other formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
-    * Importing to Inkscape can change vector dimensions and cause other issues, so we highly recommend that you download Inkscape yourself and ensure your vector is correct in Inkscape before you come to DoES.
-* Your Inkscape vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
-* Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
-* Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
+1. **Vinyl sheet or roll:**
+    * We have some scraps of Vinyl lying around, which you are free to use and test with, however we suggest you buy your own for any extensive work
+    * [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
+    * We recommend 610mm width, in any length you require; if in doubt, contact us before buying
+2. **A vector image:**
+    * This defines the shape that will be cut on the vinyl. We recommend designing this on your own computer before visiting DoES
+    * Use [SVG files](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+    * We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
+        * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
+        * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
+        * Importing to Inkscape can change vector dimensions and cause other issues, so we highly recommend that you download Inkscape yourself and ensure your vector is correct in Inkscape before you come to DoES.
+    * Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
+    * Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
+    * Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
 
 # Using the machine
 
