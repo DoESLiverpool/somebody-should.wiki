@@ -31,6 +31,15 @@ _TO-DO_
 
 # Using the machine
 
+To use the machine, you'll need to:
+
+* Design your object
+* Obtain materials (filament)
+* Set filament in printer
+* Position and print
+
+Let's get started...
+
 ### Step 1: Design your object
 
 _TO-DO_
