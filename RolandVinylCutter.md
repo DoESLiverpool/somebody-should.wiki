@@ -160,7 +160,7 @@ There is a small light sensor on the left front of the machine, which must be co
 
 Try reseating the parallel cable between the PC and the vinyl cutter.
 
-## After printing, machine says "Wrong numbers"
+### After printing, machine says "Wrong numbers"
 
 This is normal, it means it's run out of numbers (defined by your vector image) to print and thus stopped printing.
 
