@@ -22,7 +22,7 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 
 >There is a small light sensor on the left front of the machine, which must be covered by the vinyl, in order for the cutter to function.  On very bright days, the sun may shine through light coloured vinyl resulting in the machine reporting as no roll present.  To counter this you can create a shadow by standing in the right place, or stick something over the light sensor.
 
-###Preparing your vector graphic
+### Preparing your vector graphic
 
 *	We cut with Inkscape, which uses SVG files as default, but it can import a range of files.  [See here](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F).  
 *	Importing to Inkscape can change vector dimensions and cause other issues, and so we highly recommend that you download Inkscape youself (free for multiple platforms), and ensure your vector is correct in inkscape before you come to DoES.
@@ -31,7 +31,7 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	Set your page to be the size of your vector. (File> Document Properties. ‘Resize page to drawing or selection’)
 *	You **height** cannot be bigger than the number shown on the machine, giving the available cutting width.  This is always smaller than the width of your roll.
 
-###Using the computer
+### Using the computer
 
 >If the laptop screen doesn’t display, you’ll need to angle it at about 30 degrees, and reboot to get it working.
 
@@ -45,7 +45,7 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 *	Ensure the box ‘Rotate 90 degrees’ is ticked.
 *	Save properties, and Print
 
-###The actual Cutting
+### The actual Cutting
 
 *	As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and begin to cut.
 *	It will now cut your shape.
@@ -54,13 +54,13 @@ We have some older scraps of Vinyl lying around, which you are free to use.  We 
 
 >The cut will start from the very highest point of your vector on the *screen*, regardless of whether that highest part of the shape is on the left or the right.  Because of the 90 degree rotate, on the *machine* this highest point is now the left-most point of your cut.  The cut will start from the exact highest point, and move left or right, depending on your shape.  (So if the highest point is at the centre of your image, it will need space to move both sides.  If your highest point is on the left of the image, it will only move right from the starting point.  Try and visualise your image rotated on the vinyl.)
 
-###Hacking to save vinyl
+### Hacking to save vinyl
 
 The cutter can be quite wasteful in terms of where it prints, so you can hack it slightly, to get better use of the material.
 *	As soon as you’ve hit print, once the vinyl starts being moved around, press the enter key.  This will pause the cutter  once it’s done positioning.  You can now see where it is planning to start cutting.
 *	You can now use the lever to lift the rollers, and reposition your Vinyl to a better position.  Ensure that the light sensor is still covered and that you’ve left enough room for your full cut (bearing in mind the explanation above).  Drop the rollers back onto the vinyl and press enter again to unpause.
 
-###Applying the cut vinyl
+### Applying the cut vinyl
 
 *	If you find the cuts are not quite right you may need to replace the blades; ask someone for help.
 *	Give yourself some clear workspace
