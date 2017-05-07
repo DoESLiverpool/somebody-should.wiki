@@ -1,6 +1,6 @@
 ![Ultimaker 2](./img/tools/ultimaker-2.png) ![Ultimaker 2 Extended](./img/tools/ultimaker-2-extended.png)
 
-Quick links: [[Usage|Ultimaker#Using the machine]] • [[Troubleshooting|Ultimaker#Troubleshooting]] • [[Maintenance|Ultimaker#Maintenance]]
+Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimaker#troubleshooting]] • [[Maintenance|Ultimaker#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
