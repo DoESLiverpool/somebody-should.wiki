@@ -1,1 +1,1 @@
-Quick Links: [Website](https://doesliverpool.com/) • [[Groups]] • [Issue Tracker](https://github.com/DoESLiverpool/somebody-should/issues) • [Contact](https://groups.google.com/forum/#!forum/DoES-Liverpool)
+Quick Links: [Website](https://doesliverpool.com/) • [[Groups]] • [[Equipment]] • [Issue Tracker](https://github.com/DoESLiverpool/somebody-should/issues) • [Contact](https://groups.google.com/forum/#!forum/DoES-Liverpool)
