@@ -6,7 +6,7 @@
 
 ![Make & Model](./img/tools/filename.png)
 
-Quick links: [[Usage|PageName#using the machine]] • [[Troubleshooting|PageName#troubleshooting]] • [[Maintenance|PageName#maintenance]]
+Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine]] • [[Troubleshooting|PageName#troubleshooting]] • [[Maintenance|PageName#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
@@ -30,6 +30,10 @@ A brief summary of the key tasks the end-user needs to do to achieve their goal 
 
 Optional: Where we got it from and any other relevant historic background.
 
+# Booking
+
+> only required for machines that need booking prior to use
+
 # Using the machine
 
 > Training required: Explain how/where/when to get it. (delete this block if not applicable)
@@ -44,9 +48,9 @@ Let's get started...
 
 ### Safety precautions
 
-> primarily for drills, mills, routers - anything that poses serious risk of injury
+> primarily for drills, mills, routers, cutters - anything that poses serious risk of injury or will break horribly if misused
 
-This is a dangerous tool <because>.
+<summary of dangers>.
 
 * [[Workshop Tools Safety Guidelines]]
 
