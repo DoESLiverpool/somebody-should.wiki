@@ -1,4 +1,4 @@
-See the [Equipment Operating Status](http://status.doesliverpool.com/).  Please report/track all problems/requests on the "somebody-should" ***[Issues list](https://github.com/DoESLiverpool/somebody-should/issues)***.
+See the [Equipment Operating Status](http://status.doesliverpool.com/) ([currently broken](https://github.com/DoESLiverpool/somebody-should/issues/490) lol).  Please report/track all problems/requests on the "somebody-should" ***[Issues list](https://github.com/DoESLiverpool/somebody-should/issues)***.
 
 ### 2D Cutting
 * [[LaserCutting]]: Introduction to booking and using our laser-cutters
