@@ -47,8 +47,12 @@ This is a dangerous tool as the blade - which is very sharp and fast - is not co
 Usually a sheet of wood or acrylic to cut:
 
 * There's usually some materials in the workshop (_fee to use them?_)
-* 30mm thickness for soft materials
-* Harder materials require smaller thickness (_anyone have details?_)
+* Maximum material thickness depends on how rigid/dense the material is:
+* 80mm - very soft materials, eg. balsa wood
+* 50mm - moderately soft materials, eg. plywood
+* 30mm - moderately hard materials, eg. MDF
+* 20mm - hard or brittle materials, eg. acrylic
+* Metals - uhm, probably nope.
 
 ### Step 2: Start the machine
 
