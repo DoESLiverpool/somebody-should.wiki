@@ -1,9 +1,8 @@
 ![Proxxon MICRO miller MF 70](./img/tools/proxxon-cnc.png)
 
-| Make | Model | Manual | Issues | Status |
-| ---- | ----- | ------ | ------ | ------ |
-| [Proxxon Gmbh](https://www.rolanddg.co.uk/products/vinyl-cutters) | MICRO miller MF 70 | TBC | [Tool: CNC Mill - Proxxon](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Proxxon) | TBC |
-
+| Make | Model | Where? | Manual | Issues | Status |
+| ---- | ----- | ------ | ------ | ------ | ------ |
+| [Proxxon Gmbh](https://www.rolanddg.co.uk/products/vinyl-cutters) | MICRO miller MF 70 | Workshop | TBC | [Tool: CNC Mill - Proxxon](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Proxxon) | TBC |
 
 # CNCMill
 
