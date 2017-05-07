@@ -6,7 +6,7 @@ _This is a work in progress_
 | ---- | ----- | ----- | ------ | ------ | ------ |
 | [company name](https://website.com) | model number | room | link | link | link |
 
-# About
+# Overview
 
 Describe to a newbie, in one paragraph or less, what this machine does.
 
