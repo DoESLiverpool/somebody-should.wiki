@@ -1,29 +1,30 @@
-_This is a work in progress_
+> This is the rough template I've been using for wiki pages that describe equipment (mostly in the workshop)
+>  
+> * Check all the links after saving your page, particularly the quick links near the top
+> * User guides should be stored in `somewhere-safe` repo
+> * Issue tracker labels can be found [here](https://github.com/DoESLiverpool/somebody-should/labels)
 
 ![Make & Model](./img/tools/filename.png)
 
-| Make | Model | Where | Manual | Issues | Status |
-| ---- | ----- | ----- | ------ | ------ | ------ |
-| [company name](https://website.com) | model number | room | link | link | link |
+Quick links: [[Usage|PageName#using the machine]] • [[Troubleshooting|PageName#troubleshooting]] • [[Maintenance|PageName#maintenance]]
+
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+| "Name" | [company name](https://website.com) | model number | room | link | link | link |
 
 # Overview
 
 Describe to a newbie, in one paragraph or less, what this machine does.
 
+Summarise what it's best suited for, and what alternatives to use for different requirements.
+
 ### How it works
 
-Optional: A more lengthy summary about the key stages from using the machine to applying the resulting produce.
+A brief summary of the key tasks the end-user needs to do to achieve their goal with the machine.
 
 ### Specifications
 
-Any machine specific specifications that are worth noting.
-
-### What you'll need
-
-Explain what the machine eats.
-
-* links to
-* sources and/or vendors
+* Optional: Any machine specific specifications that are worth noting.
 
 ### History
 
@@ -33,11 +34,21 @@ Optional: Where we got it from and any other relevant historic background.
 
 > Training required: Explain how/where/when to get it. (delete this block if not applicable)
 
-To use this machine, you will need to:
+To use this machine, you'll need to:
 
 * summary
 * of
 * steps
+
+Let's get started...
+
+### Safety precautions
+
+> primarily for drills, mills, routers - anything that poses serious risk of injury
+
+This is a dangerous tool <because>.
+
+* [[Workshop Tools Safety Guidelines]]
 
 ### Step 1: Whatever
 
@@ -49,7 +60,7 @@ To use this machine, you will need to:
 
 ...
 
-### Tips
+### Hints & Tips
 
 > You can put hints and tips anywhere in the text, preferably highlighting them in a block like this.
 
@@ -57,13 +68,14 @@ To use this machine, you will need to:
 * for using the machine
 * go here
 
-# Minimising waste
+### Minimising waste
 
-If possible, explain how to reduce amount of waste created by machine.
-
-If possible, explain how to re-use or upcycle waste in to something useful.
-
-Explain how to properly dispose of any unwanted/unusable waste.
+* Avoid: <don't create useless stuff>
+* Reduce: <how to minimuse materials used?>
+* Reuse: <can waste be reused?>
+* Upcycle: <can waste be upcycled to something else?>
+* Recycle: <specific waste> can be recycled in the bins near the kitchen.
+* Disposal: For any remaining waste, please put it in the workshop bin.
 
 # Troubleshooting
 
@@ -73,6 +85,17 @@ If the advice below doesn't solve the problem, please [create a new issue](https
 
 how to resolve that issue
 
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `<label name>` as applicable
+    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts or consumables need purchasing, add `Shopping` label
+* <where spare parts are stored>
+* <where to buy spare parts>
+* <where to buy consumables>
+
 # See also
 
-* link to associated things (eg. similar machines)
+* link to associated things (eg. similar machines, wikipedia, etc)
