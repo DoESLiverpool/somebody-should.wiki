@@ -96,7 +96,3 @@ The blade may cut too deep so you will have to **decrease** the force, or it won
 - Press 'MENU/PARAM' to apply the force selected, the cursor will move back to the right
 - Hold the 'TEST' for half a second to see the results
 - Repeat above process as necessary 
-
-### User manual
-
-The manual is stored on the desktop of the cutter PC and also [available here](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/cx-12-24_use_manual_r5.pdf)
