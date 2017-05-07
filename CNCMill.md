@@ -16,7 +16,7 @@ Whereas a 3D printer starts with nothing and iteratively adds stuff to get the d
 
 It's a bit more complex to use, however. For example, depending on the hardness of the material being milled, and the desired resolution of the milling, you have to manually choose a specific drill bit.
 
-# Specifications
+### Specifications
 
 * Bed size: 92mm (X) x 83mm (Y) x ~70mm (Z)
 * The Z height is only approximate; it depends on the length of your bit, height of the sacrificial bed, etc.
