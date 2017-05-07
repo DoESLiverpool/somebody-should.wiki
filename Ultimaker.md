@@ -9,11 +9,27 @@
 
 These machines print physical 3D objects, making them ideal for prototyping product designs.
 
+The machines are good at replicating a design, but printing can take a long time. If you need high volume, consider using resin or injection moulding instead (you can use a 3D-printed object to cast the moulds).
+
 ### How it works
 
 You design an object using 3D modelling software, then load it in to Cura and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it start printing the physical 3D object. It does this by heating filament (plastic thread) until it melts then spitting small dots (like plastic pixels) iteratively, layer by layer, to build up a 3-dimensional object.
 
-You often need to control the print speed, temperature and several other factors to get the best results.
+You might need to control the print speed, temperature and several other factors to get the best results.
+
+### Specifications
+
+* **Layer resolution:** Up to 20 microns
+* **Build volume:**
+    * Ultimaker 2: 22.3 cm (W) × 22.3 cm (H) × 20.5 cm (D)
+    * Ultimaker 2 Extended: 22.3 cm (W) × 22.3 cm (H) × 30.5 cm (D)
+* **Print speed:** 30 - 300 mm/s
+* **Travel speed:** 30 - 350 mm/s
+* **Filament diameter:** 2.85 mm recommended
+* **Nozzle diameter:** 0.4 mm swappable
+* **Operating nozzle temperature:** 180°C - 260°C
+* **Operating heated bed temperature:** 50°C – 100°C
+* **Printing technology:** Fused Filament Fabrication (FFF)
 
 ### What you'll need
 
@@ -27,8 +43,6 @@ You often need to control the print speed, temperature and several other factors
     * Or, you can buy your own filament and bring it with you to the workshop:
         * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
         * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
-
-> Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine. 
 
 # Using the machine
 
@@ -48,13 +62,12 @@ You often need to control the print speed, temperature and several other factors
 
 ### Hints and tips
 
+* Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.
 * [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
 * Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
 
 # Minimising waste
-
-### Use less resources
 
 * Avoid: Don't print useless stuff.
 * Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
@@ -77,6 +90,20 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
 
 # Maintenance
 
-Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. If we need more parts, try [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts).
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: 3D Printer - Ultimaker 2` or `Tool: 3D Printer - Ultimaker 2 Extended` as applicable
+    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts need purchasing, add `Shopping` label
+* Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. 
+* [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts) sell spare parts
+* We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
 
-We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
+# See also
+
+* [Wikipedia: 3D Printing](https://en.wikipedia.org/wiki/3D_printing)
+* Tool: 3D Printer - RepRap
+* Tool: 3D Printer - UP3 (Rose)
+* Tool: 3D Printer - UP3 (Violet)
+* Tool: CNC Mill - Proxxon
+* Tool: CNC Mill - Arcitype
