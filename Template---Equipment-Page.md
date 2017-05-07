@@ -50,7 +50,7 @@ Let's get started...
 
 > primarily for drills, mills, routers, cutters - anything that poses serious risk of injury or will break horribly if misused
 
-<summary of dangers>.
+<summary of dangers...>.
 
 * [[Workshop Tools Safety Guidelines]]
 
@@ -97,9 +97,9 @@ how to resolve that issue
     * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts or consumables need purchasing, add `Shopping` label
-* <where spare parts are stored>
-* <where to buy spare parts>
-* <where to buy consumables>
+* <where spare parts are stored?>
+* <where to buy spare parts?>
+* <where to buy consumables?>
 
 # See also
 
