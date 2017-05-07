@@ -14,14 +14,14 @@
 * Do not wear loose clothing or jewellery - it can get caught in the machine
 * Wear non-slip shoes
 
-Also:
+# General safety precautions
 
 * Ensure there is at least one other person in the room who can assist in case of injury
 * Do not use if the workshop is busy or the area around the machine is cluttered
 * Do not use if you suffer any condition that might lead to lack of concentration
 * Do not use the machine in poor lighting conditions
 
-If you sustain an injury:
+# If you sustain an injury
 
 * There is a green first aid kit near the machine
 * If the wound is serious seek assistance and call 999 for ambulance
