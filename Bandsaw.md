@@ -28,36 +28,19 @@ The blade used by the saw is a belt tensioned around two wheels. When the machin
 To use the machine, you'll need to:
 
 * Follow safety precautions
+* Obtain material to cut
 * Turn on the machine
-* Glide the material to be cut through the path of the blade
+* Cut material
 * Turn off the machine
 
-### Safety First
+### Safety precautions
 
 This is a dangerous tool as the blade - which is very sharp and fast - is not covered. Also, if using the normal blade, any twisting of the material being cut risks shattering the blade = painful death and destruction.
 
-Wear protective clothing:
+* [[Workshop Tools Safety Guidelines]]
+* [Safety in the use of narrow band saws](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Safety/wis31%20-%20bandsaw.pdf)
 
-* Safety goggles - ensure they have the `CE` mark on them!
-* A dust mask is highly recommended, particularly if cutting chipboard, MDF or plastic sheets
-* Do not wear loose clothing or jewellery - it can get caught in the machine
-* Wear non-slip shoes
-
-Also:
-
-* Ensure there is at least one other person in the room who can assist in case of injury
-* Do not use if the workshop is busy or the area around the machine is cluttered
-* Do not use if you suffer any condition that might lead to lack of concentration
-* Do not use the machine in poor lighting conditions
-
-If you sustain an injury:
-
-* There is a green first aid kit near the machine
-* If the wound is serious seek assistance and call 999 for ambulance
-    * The workshop address is [on the website](https://doesliverpool.com/postal-address/)
-* Ensure a note is made in the accident log
-
-### Step 1: Material to cut
+### Step 1: Obtain material to cut
 
 Usually a sheet of wood or acrylic to cut:
 
@@ -69,7 +52,7 @@ Usually a sheet of wood or acrylic to cut:
 
 * _TO-DO_
 
-### Step 3: Glide your sheet in to the saw
+### Step 3: Cut material
 
 * Place the sheet of material on to the bed of the machine
 * If it's a large sheet, get someone to help you to ensure it remains steady
