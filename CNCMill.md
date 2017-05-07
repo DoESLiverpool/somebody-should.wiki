@@ -1,8 +1,8 @@
 ![Proxxon MICRO miller MF 70](./img/tools/proxxon-cnc.png)
 
-| Make | Model | Where? | Manual | Issues | Status |
-| ---- | ----- | ------ | ------ | ------ | ------ |
-| [Proxxon Gmbh](http://www.proxxon.com/en/micromot/lathe_and_milling_systems.php) | MICRO miller MF 70 | Workshop | TBC | [Tool: CNC Mill - Proxxon](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Proxxon) | TBC |
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
+| | [Proxxon Gmbh](http://www.proxxon.com/en/micromot/lathe_and_milling_systems.php) | MICRO miller MF 70 | Workshop | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Proxxon%20MICRO%20miller%20MF%2070.pdf) | [Tool: CNC Mill - Proxxon](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Proxxon) | TBC |
 
 # About
 
