@@ -46,11 +46,22 @@ You often need to control the print speed, temperature and several other factors
 * Put the SD card back in the front slot of the Ultimaker
 * Use the dial on the front select your file, then press `GO`.
 
-# Hints and tips
+### Hints and tips
 
 * [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
 * Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
+
+# Minimising waste
+
+### Use less resources
+
+* Avoid: Don't print useless stuff.
+* Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
+* Recycle: Depending on the plastic used, it can go in the recycling bins near the kitchen.
+* Disposal: If all else fails, put waste in the workshop bin
+
+_It would be nice if we could create a [Precious Plastic](https://preciousplastic.com/en/) recycling system._
 
 # Troubleshooting
 
