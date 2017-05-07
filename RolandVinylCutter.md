@@ -8,7 +8,7 @@
 
 This machine is used to create vinyl transfers, which can then be applied to (usually flat) surfaces.
 
-## How it works
+### How it works
 
 You create your design using vector image editing software, and then "print" that design on to the vinyl using the cutter. Vinyl cutting works by cutting through just the vinyl layer, while leaving the backing untouched. This is accomplished by very precise blade positioning prior to starting your print job.
 
@@ -16,7 +16,7 @@ After printing (cutting your shapes in the vinyl), you remove any unwanted vinyl
 
 As you might imagine this can be very delicate, and you’ll want to think carefully about the sections of your design and how you will apply it. Bigger and simpler shapes are much easier to work with than smaller, more intricate, shapes.
 
-## What you'll need
+### What you'll need
 
 Vinyl sheet or roll:
 
@@ -45,7 +45,7 @@ To use this machine, you will need to:
 
 Let's get started...
 
-## Step 1: Insert and position the vinyl
+### Step 1: Insert and position the vinyl
 
 * Turn the vinyl cutter machine on via the switch on the left.
 * Push down the roller lever at the very back right of the machine to release the rollers.
@@ -63,7 +63,7 @@ Let's get started...
     * It's approximately the width between the rollers; the cutter is unable to pull and cut outside the region where the material is held down.
     * The vinyl width determines the `page height` in _Step 3: Scale and print the vector_.
 
-## Step 2: Test the blade force
+### Step 2: Test the blade force
 
 Different materials will require different force from the blade in order to cut properly, so you should do some testing to get the best results:
 
@@ -85,7 +85,7 @@ If you need to change the blade force...
 
 If you find the cuts are still not quite right, the blades might need replacing; ask someone for help.
 
-## Step 3: Scale and print the vector
+### Step 3: Scale and print the vector
 
 The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/wiki/wiki/PC-Systems) next to the cutter:
 
@@ -108,7 +108,7 @@ As soon as you hit print, the machine will feed through the roll, back and forth
 
 # Minimising waste
 
-The cutter can be quite wasteful in terms of where it prints, so you can hack it slightly, to get better use of the material.
+The cutter can be quite wasteful in terms of where it prints, so you can hack it, slightly, to get better use of the material.
 
 The cut will start from the very highest point of your vector on the *computer screen*, regardless of whether that highest part of the shape is on the left or the right. Because of the 90 degree rotate, on the *cutter machine* this highest point is now the left-most point of your cut. The cut will start from the exact highest point, and move left or right, depending on your shape. For example, if the highest point is at the centre of your image, it will need space to move both sides. If your highest point is on the left of the image, it will only move right from the starting point. Try and visualise your image rotated on the vinyl.
 
@@ -142,18 +142,21 @@ Now you can apply it to a surface:
 
 # Troubleshooting
 
-## I need to reset the vinyl cutter
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+
+
+### I need to reset the vinyl cutter
 
 To reset the cutting head to its original position:
 
 * Press the button to the **left** of `Enter`
 * Then press the `Enter` button, twice
 
-## Machine says "No roll present"
+### Machine says "No roll present"
 
 There is a small light sensor on the left front of the machine, which must be covered by the vinyl, in order for the cutter to function. On very bright days, the sun may shine through light coloured vinyl resulting in the machine reporting as no roll present.  To counter this you can create a shadow by standing in the right place, or stick something over the light sensor.
 
-## Printing failed
+### Printing failed
 
 Try reseating the parallel cable between the PC and the vinyl cutter.
 
