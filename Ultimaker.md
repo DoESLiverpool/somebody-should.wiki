@@ -71,7 +71,7 @@ To use this machine, you'll need to:
 * Put the SD card back in the front slot of the Ultimaker
 * Use the dial on the front select your file, then press `GO`.
 
-### Hints and tips
+### Hints & tips
 
 * Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
