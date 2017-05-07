@@ -21,10 +21,10 @@ You might need to control the print speed, temperature and several other factors
 
 ### Specifications
 
-* **Layer resolution:** Up to 20 microns
 * **Build volume:**
     * Ultimaker 2: 22.3 cm (W) × 22.3 cm (H) × 20.5 cm (D)
     * Ultimaker 2 Extended: 22.3 cm (W) × 22.3 cm (H) × 30.5 cm (D)
+* **Layer resolution:** Up to 20 microns
 * **Print speed:** 30 - 300 mm/s
 * **Travel speed:** 30 - 350 mm/s
 * **Filament diameter:** 2.85 mm recommended
