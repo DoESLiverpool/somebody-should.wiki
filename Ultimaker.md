@@ -35,18 +35,18 @@ You might need to control the print speed, temperature and several other factors
 
 To use this machine, you'll need to:
 
-* Design a 3D object
-* Get some printer filament
-* Convert your 3D model to a G-Code file
+* Design 3D object
+* Convert model to G-Code
+* Set printer filament
 * Print the object
 
-### Step 1: Make a 3D model
+### Step 1: Design 3D object
 
 * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
 * It can import most of the common 3D file formats fairly reliably
 * Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
-### Step 2: Create the G-code file
+### Step 2: Convert model to G-Code
 
 * Load Cura and open (STL file) or import the 3D model
 * Get the SD card from the front slot in the Ultimaker, and put it in your computer
@@ -55,7 +55,7 @@ To use this machine, you'll need to:
     * This creates the G-code file
     * Save it to the SD card
 
-### Step 3: Printer filament
+### Step 3: Set printer filament
 
 * We have spools of several common types of filament in the workshop:
     * We charge based on the length and type of filament used
@@ -64,7 +64,7 @@ To use this machine, you'll need to:
     * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
     * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
 
-### Step 4: Print!
+### Step 4: Print the object
 
 * Put the SD card back in the front slot of the Ultimaker
 * Use the dial on the front select your file, then press `GO`.
