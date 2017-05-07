@@ -2,7 +2,7 @@
 
 | Make | Model | Manual | Issues | Status |
 | ---- | ----- | ------ | ------ | ------ |
-| Roland DG Corporation | CAMM-1 CX-24/12 | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/cx-12-24_use_manual_r5.pdf) | [Tool: Vinyl Cutter & Plotter (Roland Rat)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Roland%20Rat%29) | TBC |
+| [Roland DG Corporation](https://www.rolanddg.co.uk/products/vinyl-cutters) | CAMM-1 CX-24/12 | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/cx-12-24_use_manual_r5.pdf) | [Tool: Vinyl Cutter & Plotter (Roland Rat)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Roland%20Rat%29) | TBC |
 
 # RolandVinylCutter User Guide
 
