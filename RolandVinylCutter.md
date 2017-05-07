@@ -1,5 +1,7 @@
 ![Roland CAMM-1 CX-24](./img/tools/roland-rat.png)
 
+Quick links: [[Usage|RolandVinylCutter#using the machine]] • [[Troubleshooting|RolandVinylCutter#troubleshooting]] • [[Maintenance|RolandVinylCutter#maintenance]]
+
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | "Roland Rat" | [Roland DG Corporation](https://www.rolanddg.co.uk/products/vinyl-cutters) | CAMM-1 CX-24 | Workshop | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/cx-12-24_use_manual_r5.pdf) | [Tool: Vinyl Cutter & Plotter (Roland Rat)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Roland%20Rat%29) | TBC |
@@ -16,34 +18,40 @@ After printing (cutting your shapes in the vinyl), you remove any unwanted vinyl
 
 As you might imagine this can be very delicate, and you’ll want to think carefully about the sections of your design and how you will apply it. Bigger and simpler shapes are much easier to work with than smaller, more intricate, shapes.
 
-### What you'll need
-
-1. **Vinyl sheet or roll:**
-    * We have some scraps of Vinyl lying around, which you are free to use and test with, however we suggest you buy your own for any extensive work
-    * [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
-    * We recommend 610mm width, in any length you require; if in doubt, contact us before buying
-2. **A vector image:**
-    * This defines the shape that will be cut on the vinyl. We recommend designing this on your own computer before visiting DoES
-    * For best results, use [SVG file format](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
-    * We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
-        * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
-        * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
-        * Importing to Inkscape can change vector dimensions and cause other issues, so we highly recommend that you download Inkscape yourself and ensure your vector is correct in Inkscape before you come to DoES.
-    * Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
-    * Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
-    * Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
-
 # Using the machine
 
 To use this machine, you will need to:
 
-1. insert and position the vinyl on the cutter,
-2. test the blade force, altering it it necessary,
-3. scale and then print the vector image.
+1. Design your shape
+2. Obtain materials
+3. Place vinyl in cutter
+4. Test the blade force
+5. Scale and print the vector
+6. Apply your vinyl to a surface
 
 Let's get started...
 
-### Step 1: Insert and position the vinyl
+### Step 1: Design your shape
+
+A vector image is used to instruct the cutter where to cut:
+
+* We recommend designing this on your own computer before visiting DoES
+* For best results, use [SVG file format](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+* We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
+    * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
+    * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
+    * Importing to Inkscape can change vector dimensions and cause other issues, so we highly recommend that you download Inkscape yourself and ensure your vector is correct in Inkscape before you come to DoES.
+* Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
+* Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
+* Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
+
+### Step 2: Obtain materials
+
+* We have some scraps of Vinyl lying around, which you are free to use and test with, however we suggest you buy your own for any extensive work
+* [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
+* We recommend 610mm width, in any length you require; if in doubt, contact us before buying
+
+### Step 3: Place vinyl in cutter
 
 * Turn the vinyl cutter machine on via the switch on the left.
 * Push down the roller lever at the very back right of the machine to release the rollers.
@@ -59,16 +67,16 @@ Let's get started...
 * Click the `Enter` button; the machine will scan the width of the vinyl.
     * It will display a number like `140mm` or `400mm`
     * It's approximately the width between the rollers; the cutter is unable to pull and cut outside the region where the material is held down.
-    * The vinyl width determines the `page height` in _Step 3: Scale and print the vector_.
+    * The vinyl width determines the `page height` in _Step 5: Scale and print the vector_.
 
-### Step 2: Test the blade force
+### Step 4: Test the blade force
 
 Different materials will require different force from the blade in order to cut properly, so you should do some testing to get the best results:
 
 * Use the `arrow keys` on the front panel to position the vinyl and the plotter head
 * Hold the `TEST` button for half a second and a small circle will be cut in your vinyl
     * You should be able to peel off the circle easily, leaving a square.
-    * If it works as expected, proceed to _Step 3: Scale and print the vector_
+    * If it works as expected, proceed to _Step 5: Scale and print the vector_
 
 If you need to change the blade force...
 
@@ -83,7 +91,7 @@ If you need to change the blade force...
 
 If you find the cuts are still not quite right, the blades might need replacing; ask someone for help.
 
-### Step 3: Scale and print the vector
+### Step 5: Scale and print the vector
 
 The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/wiki/wiki/PC-Systems) next to the cutter:
 
@@ -96,7 +104,7 @@ When printing, you'll need to set orientation and page size:
 _There was lots of conflicting guidance in this section so I cleaned it up as best I can but it might be incorrect - please edit and correct this wiki page if required_
 
 * From the menu: `File` > `Document Properties`, then `Resize page to drawing or selection`
-    * The `height` must be less than or equal to the vinyl width from _Step 1: Insert and position the vinyl_.
+    * The `height` must be less than or equal to the vinyl width from _Step 3: Place vinyl in cutter_.
     * The `width` is the width of your vector
     * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
 * `Save` the properties
@@ -104,22 +112,7 @@ _There was lots of conflicting guidance in this section so I cleaned it up as be
 
 As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
 
-# Minimising waste
-
-The cutter can be quite wasteful in terms of where it prints, so you can hack it, slightly, to get better use of the material.
-
-The cut will start from the very highest point of your vector on the *computer screen*, regardless of whether that highest part of the shape is on the left or the right. Because of the 90 degree rotate, on the *cutter machine* this highest point is now the left-most point of your cut. The cut will start from the exact highest point, and move left or right, depending on your shape. For example, if the highest point is at the centre of your image, it will need space to move both sides. If your highest point is on the left of the image, it will only move right from the starting point. Try and visualise your image rotated on the vinyl.
-
-* As soon as you’ve hit print, once the vinyl starts being moved around, press the `Enter` key; this will pause the cutter once it’s done positioning so you can see where it is planning to start cutting.
-* You can now use the lever to lift the rollers, and reposition your Vinyl to a better position.
-* Ensure that the light sensor is still covered and that you’ve left enough room for your full cut (bearing in mind the explanation above).
-* Drop the rollers back onto the vinyl and press `Enter` again to resume printing.
-
-If you end up with any large unwanted pieces of unused vinyl, please leave them in the workshop for others to use.
-
-For small offcuts that are unusable, please dispose of them in the workshop bin.
-
-# Applying your cut vinyl
+### Step 6: Apply your vinyl to a surface
 
 First, you need to prepare it:
 
@@ -138,10 +131,24 @@ Now you can apply it to a surface:
 * You can press down smaller sections of vinyl using the back of a spoon, or appropriate object
 * Finally, gently remove the application tape
 
+### Minimising waste
+
+The cutter can be quite wasteful in terms of where it prints, so you can hack it, slightly, to get better use of the material.
+
+The cut will start from the very highest point of your vector on the *computer screen*, regardless of whether that highest part of the shape is on the left or the right. Because of the 90 degree rotate, on the *cutter machine* this highest point is now the left-most point of your cut. The cut will start from the exact highest point, and move left or right, depending on your shape. For example, if the highest point is at the centre of your image, it will need space to move both sides. If your highest point is on the left of the image, it will only move right from the starting point. Try and visualise your image rotated on the vinyl.
+
+* As soon as you’ve hit print, once the vinyl starts being moved around, press the `Enter` key; this will pause the cutter once it’s done positioning so you can see where it is planning to start cutting.
+* You can now use the lever to lift the rollers, and reposition your Vinyl to a better position.
+* Ensure that the light sensor is still covered and that you’ve left enough room for your full cut (bearing in mind the explanation above).
+* Drop the rollers back onto the vinyl and press `Enter` again to resume printing.
+
+If you end up with any large unwanted pieces of unused vinyl, please leave them in the workshop for others to use.
+
+For small offcuts that are unusable, please dispose of them in the workshop bin.
+
 # Troubleshooting
 
 If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
-
 
 ### I need to reset the vinyl cutter
 
@@ -160,11 +167,16 @@ Try reseating the parallel cable between the PC and the vinyl cutter.
 
 ### After printing, machine says "Wrong numbers"
 
-This is normal, it means it's run out of numbers (defined by your vector image) to print and thus stopped printing.
+This is normal, it means it's run out of numbers (defined by your vector image) to print; printing is complete.
 
 # Maintenance
 
-_TO-DO_
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: Vinyl Cutter & Plotter (Roland Rat)`
+    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts or consumables need purchasing, add `Shopping` label
+* [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock vinyl
 
 # See also
 
