@@ -42,6 +42,8 @@ To use this machine, you'll need to:
 * Set printer filament
 * Print the object
 
+Let's get started...
+
 ### Step 1: Design 3D object
 
 * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
