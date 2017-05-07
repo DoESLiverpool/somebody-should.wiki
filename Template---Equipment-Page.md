@@ -80,6 +80,7 @@ Let's get started...
 * Upcycle: <can waste be upcycled to something else?>
 * Recycle: <specific waste> can be recycled in the bins near the kitchen.
 * Disposal: For any remaining waste, please put it in the workshop bin.
+* [[Waste, recycling and cleaning up]]
 
 # Troubleshooting
 
