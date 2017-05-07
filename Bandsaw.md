@@ -10,7 +10,7 @@ Quick links: [[Usage|Bandsaw#using the machine]] • [[Troubleshooting|Bandsaw#t
 
 This saw is used to cut thin wood and acrylic, usually in straight lines but it can do curves if you use a smaller blade.
 
-Because it's a manually operated machine, it's ideal for low volume, basic cutting. If you need to do more advanced or higher volume cutting, use a laser cutter instead.
+Because it's a manually operated machine, it's ideal for low volume, basic freeform cutting. If you need to do more advanced or higher volume cutting, use a laser cutter instead.
 
 ### How it works
 
