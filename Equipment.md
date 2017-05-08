@@ -1,8 +1,8 @@
 ### Before you start
 
 * Check [Equipment Operating Status](http://status.doesliverpool.com/) ([currently broken](https://github.com/DoESLiverpool/somebody-should/issues/490))
-* Learn about [[Workshop Safety]], and always read the wiki page associated with equipment before using it
-* Report any problems in the [`somebody should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
+* Read [[Workshop Safety]] before visiting workshop
+* Report problems in [`somebody should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
 
 ### 2D Cutting
 * [[LaserCutting]]: Introduction to booking and using our laser-cutters
