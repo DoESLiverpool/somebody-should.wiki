@@ -8,11 +8,11 @@ Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpre
 
 # Overview
 
-This machine imprints a transfer usually on to a garment, such as a t-shirt. It works the same way as iron-on transfers, only it's a bit quicker and easier to use. It also seems capable of softening acrylic for shaping.
+This machine imprints a transfer usually on to a garment, such as a t-shirt. It works the same way as iron-on transfers, only it's a bit quicker and easier to use. 
 
 ### How it works
 
-You design a logo or graphic and use it to create a transfer (for example, using our vinyl cutter). You then put the target material (eg. t-shirt) on to the bed of the heat press, making sure it's as flat as possible. The transfer is then placed on top, facing downwards. In many cases, it is desirable to put a protective layer on top of the transfer, such as a teflon sheet, to prevent it from getting too hot or sticking to the top of the heat press if something goes wrong. Then, you close the heat press and wait until the transfer has been imprinted on the material below it - the amount of time taken usually depends on the type of transfer. The heat press is then opened, and after allowing it to cool, you should now have your design imprinted on the target material.
+You design a logo or graphic and use it to create a transfer (for example, using our vinyl cutter). You then put the substrate (eg. t-shirt) on to the bed of the heat press, making sure it's as flat as possible. The transfer is then placed on top, facing downwards. In many cases, it is desirable to put a protective layer on top of the transfer, such as a teflon sheet, to prevent it from getting too hot or sticking to the top of the heat press if something goes wrong. Then, you close the heat press and wait until the transfer has been imprinted on the material below it - the amount of time taken usually depends on the type of transfer. The heat press is then opened, and after allowing it to cool, you should now have your design imprinted on the substrate.
 
 ### Specifications
 
@@ -70,22 +70,22 @@ So far we've used the heat press with heat-transfer vinyl:
 
 ### Step 2: Apply the transfer
 
-* Decide where you want the transfer (eg. vinyl design) to go on the target material (eg. t-shirt) and mark out with pencil
+* Decide where you want the transfer (eg. vinyl design) to go on the substrate (eg. t-shirt)
 * Switch on the heat press and set it to the correct temperature for the vinyl:
-    * Different vinyls have different temperatures and times
+    * Different vinyls have different temperatures and times, follow the guidelines from the material manufacturer,
     * You can find some information [here](https://www.mdpsupplies.co.uk/datasheets/garmentfilmsettings.pdf)
     * Alternatively, test with a small piece of scrap vinyl
-    * Using the wrong time/temperature can burn the glue, so start with a lower temperature and work your way up if in doubt
-* Once the heat press has reached the required temperature, place the target material on the base plate, with the surface you want to apply the transfer to facing upwards
-* The, place the transfer on top of the target material:
+    * Using the wrong time/temperature can melt or scorch, so start with a lower temperature and work your way up if in doubt
+* Once the heat press has reached the required temperature, place the substrate on top of a non-stick sheet on the base plate, with the surface you want to apply the transfer to facing upwards
+* The, place the transfer on top of the substrate:
     * If using heat-transfer vinyl, this means with the glue side down
 * Now, cover with a non-stick sheet (woven or paper).
-    * Make sure there are no creases anywhere in the three layers (target material, transfer, non-stick sheet)
-* Close the heat press and leave for the required time:
-    * The heat press has a timer, but it has not yet been tested so take care
+    * Make sure there are no creases anywhere in the four layers (non-stick sheet, substrate, transfer, non-stick sheet)
+* Close the heat press and wait for the required time (30–60 seconds):
+    * The heat press has a timer, but it has not yet been tested so take care, and ***never*** leave the heat press unattended. 
 * Open the heat press carefully as the top part can spring up
 * Take out the contents and carefully peel off the transfer carrier sheet
-* Switch off the heat press and leave to cool down - this can take a long time
+* Switch off the heat press and wait to cool down - this can take a long time, stay with the press until it is safe to touch.
 
 ### Hints & Tips
 
@@ -99,7 +99,7 @@ Some initial experimentation indicates that the heat press can be used to shape 
 * Quickly remove the acrylic with oven gloves and bend round a buck/former
 * The thinner the sheet, the more quickly it will cool down, and the shorter the time you have to work
     * It can get extremely hot, especially thicker pieces
-* Switch off the heat press and leave to cool down - this can take a long time
+* Switch off the heat press and wait to cool down - this can take a long time, stay with the press until it is safe to touch.
 
 ### Minimising waste
 
