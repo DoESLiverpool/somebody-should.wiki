@@ -48,7 +48,7 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
  * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
  * [OpenSCAD](http://www.openscad.org/): CAD by code.
  * [[LaserCutterInkscape]]
- * [[JavasciptToSVG]]: Help with programatically generating shapes for 2D cutting
+ * [[JavascriptToSVG]]: Help with programatically generating shapes for 2D cutting
 
 ### Infrastructure
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
