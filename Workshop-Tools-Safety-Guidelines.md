@@ -1,35 +1,74 @@
-> These guidelines relate to anything with a cutting blade, saw, mill or drill.
->  
-> Applicable machines include, but not limited to:
->  
-> * Tool: Bandsaw - Ferm FLZ-275
-> * Tool: Bandsaw - Startrite 301 S
-> * Tool: CNC Mill - Arcitype
-> * Tool: CNC Mill - Proxxon
-
 # Risk classification
 
 Our equipment and tools are categorised in to three groups based on [[Risk Assessment]]:
 
-[![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment) [![Class Orange Equipment](./img/risk/class-orange.png)](./Risk%20Assessment) [![Class Green Equipment](./img/risk/class-green.png)](./Risk%20Assessment)
+![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
 
-# Wear protective clothing
+### Class Red
 
-* Safety goggles - ensure they have the `CE` mark on them!
-* Wear a dust mask, particularly if cutting chipboard, MDF or plastic sheets
-* Do not wear loose clothing or jewellery - it can get caught in the machine
-* Wear non-slip shoes
+> High risk of personal injury or moderate or higher risk of damage to equipment from untrained use.
+>  
+> The device is NOT TO BE USED unless you have been through and passed the induction plan for the device.
 
-# General safety precautions
-
-* Ensure there is at least one other person in the room who can assist in case of injury
 * Do not use if the workshop is busy or the area around the machine is cluttered
 * Do not use if you suffer any condition that might lead to lack of concentration
 * Do not use the machine in poor lighting conditions
 
-# If you sustain an injury
+### Class Orange
+
+> Low to moderate risk of personal injury
+>  
+> These are the types of devices that most DoES members will likely already be familiar with and have used at some point. Members can be ‘asked’ to attend training if they are seen to be struggling, but the expectation is people will know their limits and be responsible and ask for help.
+
+* Training optional, but you must feel confident in the use of the device and have read the related wiki page.
+* If you are in any way unsure, you must stop and ask for help.
+
+### Class Green
+
+> Negligible Risk
+>  
+> Devices that represent low to no risk. If you need help with one of these, just grab the nearest member and ask.
+
+* No formal safety training offered, but most members will be able to assist you should you need help.
+
+# General workshop safety
+
+* Learn locations of fire extinguishers and first aid kits; ask someone if you are not sure
+* Ensure there is at least one other person in the room who can assist in case of incident
+* Do not wear loose clothing, gloves or jewellery; it can get caught in the machines
+* Wear non-slip shoes to avoid slipping, and maintain an upright stance (not leaning over) with legs slightly apart to aid balance
+* Read safety precaution information on equipment wiki page before use
+* Turn off equipment when not in use; reduces risk and helps the environment too
+* [[Keep the workshop tidy|Waste, recycling and cleaning up]]
+
+# Using saws, mills, drills, routers
+
+* Safety goggles must be worn - ensure they have the `CE` mark on them!
+* Wear a dust mask, particularly if cutting chipboard, MDF or plastic sheets (see _Use of materials_ section below)
+* Keep hands away from blades, drills, etc., at all times - assume something will go wrong
+
+# Use of materials
+
+* MDF and some hard woods produce carcinogenic particulate or fumes:
+    * Use vacuum extractor if present
+    * Wear a dust mask
+    * Ensure good ventilation (windows open or exhausts working properly)
+    * Avoid using if the workshop is busy
+* Acrylic should not be melted or heated:
+    * It releases carbon monoxide and formaldehyde
+    * Never use this material in a laser cutter
+* Vinyl should not be melted or heated:
+    * It releases chlorine gas which is both noxious and corrosive
+    * Never use this material in a laser cutter
+* Metals can damage or break machines:
+    * Our laser cutters aren't powerful enough to cut metal
+    * There are limits to what our other equipment can do with metal
+    * Always ask a member of staff for guidance before working with metal
+
+# If you sustain or witness an injury
 
 * There is a green first aid kit near the machine
+* Alert a member of staff as soon as possible
 * If the wound is serious, seek assistance and call 999 for ambulance
     * The workshop address is [on the website](https://doesliverpool.com/postal-address/)
-* Ensure a note is made in the accident log
+* Ensure the incident is recorded in the accident log
