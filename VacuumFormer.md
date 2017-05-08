@@ -38,6 +38,8 @@ Let's get started...
 
 ### Safety precautions
 
+[[![Class Orange Equipment](./img/risk/class-orange.png)|Risk Assessment]]
+
 When in use, the heated roof of the vacuum former gets hot and remains hot for a while after the machine has been turned off.
 
 * [[Workshop Tools Safety Guidelines]]
