@@ -20,14 +20,15 @@ As you might imagine this can be very delicate, and you’ll want to think caref
 
 # Using the machine
 
-To use this machine, you will need to:
+To use this machine, you'll need to:
 
-1. Design your shape
-2. Obtain materials
-3. Place vinyl in cutter
-4. Test the blade force
-5. Scale and print the vector
-6. Apply your vinyl to a surface
+* Follow safety precautions
+* Design your shape
+* Obtain materials
+* Place vinyl in cutter
+* Test the blade force
+* Scale and print the vector
+* Apply your vinyl to a surface
 
 Let's get started...
 
