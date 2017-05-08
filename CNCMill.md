@@ -29,7 +29,9 @@ The machine has since been upgraded to facilitate [CNC milling](https://en.wikip
 
 # How to use it
 
-???
+https://github.com/DoESLiverpool/wiki/wiki/Proxxon-Upgrade-to-CNC ???
+
+Yeah, good luck with that :)
 
 ### Safety precautions
 
@@ -41,9 +43,9 @@ The CNC Mill is a dangerous tool and poses serious risk of injury if improperly 
 
 ### Reducing waste
 
-* Reduce: Ensure your original block of material is as close to the dimensions of the desired 3D object as possible
-* Recycle: Depending on the material being milled, it might be possible to recycle it in the recycle bins near the kitchen.
-* Disposal: For any remaining waste, please put it in the workshop bin.
+* **Reduce:** Make your original block of material is as close to the dimensions of the desired 3D object as possible to reduce milling waste
+* **Recycle:** Depending on the material being milled, it might be possible to recycle it in the recycle bins near the kitchen.
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
 
 # Troubleshooting
 
