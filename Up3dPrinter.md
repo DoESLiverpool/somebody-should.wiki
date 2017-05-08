@@ -4,8 +4,8 @@ Quick links: [[Usage|Up3dPrinter#using the machine]] • [[Troubleshooting|Up3dP
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
-| "Rose" | [Beijing Tiertime Technology Co., Ltd.](http://www.tiertime.com/products/desktop_3d_printer) | UP Plus 2 | Workshop | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/UP%20Plus%202%20users%204.6.5.pdf) | [Tool: 3D Printer - UP3 (Rose)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20UP3%20%28Rose%29) | TBC |
-| "Violet" | [Beijing Tiertime Technology Co., Ltd.](http://www.tiertime.com/products/desktop_3d_printer) | UP Plus 2 | Workshop | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/UP%20Plus%202%20users%204.6.5.pdf) | [Tool: 3D Printer - UP3 (Violet)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20UP3%20%28Violet%29) | TBC |
+| "Rose" | [Beijing Tiertime Technology Co., Ltd.](http://www.tiertime.com/products/desktop_3d_printer) | UP Plus 2 | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/UP%20Plus%202%20users%204.6.5.pdf) | [Tool: 3D Printer - UP3 (Rose)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20UP3%20%28Rose%29) | TBC |
+| "Violet" | [Beijing Tiertime Technology Co., Ltd.](http://www.tiertime.com/products/desktop_3d_printer) | UP Plus 2 | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/UP%20Plus%202%20users%204.6.5.pdf) | [Tool: 3D Printer - UP3 (Violet)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20UP3%20%28Violet%29) | TBC |
 
 # Overview
 
