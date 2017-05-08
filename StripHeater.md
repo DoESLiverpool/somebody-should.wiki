@@ -1,6 +1,6 @@
 ![C R Clarke & Co. Model CR500 Mk 3](./img/tools/strip-heater.png)
 
-Quick links: [[Usage|PageName#using the machine]] • [[Troubleshooting|PageName#troubleshooting]] • [[Maintenance|PageName#maintenance]]
+Quick links: [[Usage|StripHeater#using the machine]] • [[Troubleshooting|StripHeater#troubleshooting]] • [[Maintenance|StripHeater#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
