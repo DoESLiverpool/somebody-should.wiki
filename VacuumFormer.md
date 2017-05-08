@@ -120,7 +120,7 @@ If the advice below doesn't solve the problem, see Section 7 in [Vacuum Forming 
 * Insufficient vacuum - check the plastic sheet completely covered the hole, check the vacuums and fuses
 * Air pockets between buck and plastic sheet - consider making some air holes in the buck so air can be sucked out when forming
 
-### Plastic is thinning over buck when formed
+### Plastic thinning over buck when formed
 
 * Plastic sheet too thin - use thicker plastic
 * Sheet cooled whilst forming - _no idea what this means_
