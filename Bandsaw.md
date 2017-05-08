@@ -37,7 +37,9 @@ To use the machine, you'll need to:
 
 ### Safety precautions
 
-This is a dangerous tool as the blade - which is very sharp and fast - is not covered. Also, if using the normal blade, any twisting of the material being cut risks shattering the blade = painful death and destruction.
+Bandsaws are dangerous tools and pose serious risk of injury if misused or broken. Training is mandatory prior to using this machine.
+
+[![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment)
 
 * [[Workshop Tools Safety Guidelines]]
 * [Safety in the use of narrow band saws](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Safety/wis31%20-%20bandsaw.pdf)
