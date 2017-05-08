@@ -4,7 +4,9 @@ Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| ? | [NuTool Group](http://nutool.pl/gb/16-nutool) | CH10 | [[Workshop|Rooms]] | link | [Tool: Drill - Nutool CH10](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Drill%20-%20Nutool%20CH10) | TBC |
+| ? | [NuTool Group](http://nutool.pl/gb/16-nutool) | CH10 | [[Workshop|Rooms]] | see note below | [Tool: Drill - Nutool CH10](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Drill%20-%20Nutool%20CH10) | TBC |
+
+> We couldn't find a manual for this make and model, but there's a Draper drill that looks very similar, so [here's the manual for that](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/draper-nutool-ch10.pdf). If you can find the proper manual, please let us know!
 
 # Overview
 
