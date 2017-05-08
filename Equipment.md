@@ -2,7 +2,7 @@
 
 * Check [Equipment Operating Status](http://status.doesliverpool.com/) ([currently broken](https://github.com/DoESLiverpool/somebody-should/issues/490))
 * Read [[Workshop Safety]] before visiting workshop
-* Report problems in [`somebody should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
+* Report problems in [`somebody-should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
 
 ### 2D Cutting
 * [[LaserCutting]] - read first before using them!
