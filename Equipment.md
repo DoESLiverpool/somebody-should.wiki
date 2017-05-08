@@ -6,10 +6,10 @@
 
 ### 2D Cutting
 * [[LaserCutting]] - read first before using them!
-    * [[LaserCutterSophia]] (small laser cutter) • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
-    * [[LaserCutterGerald]] (big laser cutter) • [[Etch Settings|CutEtchSettingsGerald]]
-    * [[LaserCutterTraining]]
-    * [[LasersSensor]] - current & temp sensors
+    * [[Sophia|LaserCutterSophia]] (small laser cutter) • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
+    * [[Gerald|LaserCutterGerald]] (big laser cutter) • [[Etch Settings|CutEtchSettingsGerald]]
+    * [[Training|LaserCutterTraining]]
+    * [[Sensors|LasersSensor]] - current & temp sensors
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[Bandsaw]] - manual rigid material cutter
 * [[Pillar drill]] - make holes in stuff
