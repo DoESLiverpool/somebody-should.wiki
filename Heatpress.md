@@ -1,40 +1,122 @@
-# Heat Press User Guide
+![heatpress](./img/tools/heatpress.png)
 
-**CAUTION: heat presses get very hot in use, including along the outside edges, so take care for yourself and others who are in the workshop.**
+Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpress#troubleshooting]] • [[Maintenance|Heatpress#maintenance]]
 
-**So far we've used the heat press with heat transfer vinyl. Wikipedia also mentions the following: Printable Heat Transfer Vinyl, Inkjet Transfer Paper, Laser Transfer Paper, Plastisol Transfers, Sublimation (needs a dedicated printer and special sublimation inks). They can also be used to soften acrylic for shaping.**
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+| ? | ? | ? | [[Workshop|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press) | TBC |
 
-### Cutting
+# Overview
 
-*	It may be feasible to cut by hand, but generally we've used a vinyl cutter
-*	Create cutting files using Inkscape or similar and then cut with the Roland vinyl cutter (user guide here: https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter. The settings should be the same as for standard sign vinyl. Some thicker vinyls may need slightly higher pressure
-*	Heat transfer vinyl consists of a thin vinyl layer with a matte glue backing which is either clear or white. Unlike standard sign vinyl, the carrier sheet is on the front and is clear and glossy
-*	You need to cut from the back of the vinyl (the matte glue side) which means that **the image needs to be reversed before printing** (in Inkscape, choose Edit - Select All, then Object - Flip Horizontal)
-*	Weed out the unwanted vinyl using a scalpel or weeding tool, leaving the image on the carrier sheet (if you do this carefully you may be able to create another image from the "waste" vinyl, depending on the design)
+This machine imprints a transfer usually on to a garment, such as a t-shirt. It works the same way as iron-on transfers, only it's a bit quicker and easier to use. It also seems capable of softening acrylic for shaping.
 
-### Applying the vinyl
+### How it works
 
-*	Decide where you want the vinyl to go on the t-shirt and mark out with pencil
-*	Switch on the heat press and set it to the correct temperature for the vinyl. Different vinyls have different temperatures and times so follow the instructions for the particular vinyl you are using (datasheet for garment vinyls from MDP here: https://www.mdpsupplies.co.uk/datasheets/garmentfilmsettings.pdf), or test with a small piece of scrap vinyl. Using the wrong time/temperature can burn the glue
-*	Once the heat press has reached the required temperature, place the t-shirt on the base plate, with the surface you want to apply the vinyl to facing upwards
-*	Place the vinyl transfer on the t-shirt with the glue side down and cover with a non-stick sheet (woven or paper). Make sure there are no creases
-*	Close the heat press and leave for the required time. The heat presses have timers, but these have not yet been tested so take care
-*	Open the heat press carefully as the top part can spring up. Take out the t-shirt and peel off the carrier sheet
-*	Switch off the heat press and leave to cool down - this can take a long time
-*	Done!
+You design a logo or graphic and use it to create a transfer (for example, using our vinyl cutter). You then put the target material (eg. t-shirt) on to the bed of the heat press, making sure it's as flat as possible. The transfer is then placed on top, facing downwards. In many cases, it is desirable to put a protective layer on top of the transfer, such as a teflon sheet, to prevent it from getting too hot or sticking to the top of the heat press if something goes wrong. Then, you close the heat press and wait until the transfer has been imprinted on the material below it - the amount of time taken usually depends on the type of transfer. The heat press is then opened, and after allowing it to cool, you should now have your design imprinted on the target material.
 
-### Supplies
+### Specifications
 
-*	As with sign vinyl, we've used MDP supplies on the Wirral: https://www.mdpsupplies.co.uk/categories/clothing-vinyl.asp
-*	MDP also have a range of clothing, bags, hats etc. which seem very cheap (remember to add VAT): http://www.mdpsupplies.co.uk/garments.asp
-*	There is a small amount of garment vinyl and some t-shirts left over from Make:Shift:Do. Please make a small donation if you use these (it's with the other vinyl - if you can't tell which is which then please ask)
+_TO-DO_
 
-### Shaping acrylic
-I've experimented to a limited extent, and it seems feasible to use the heat press to shape acrylic sheet around a surface (but use the strip heater https://github.com/DoESLiverpool/wiki/wiki/StripHeater to bend along a straight line)
+### History
+
+_TO-DO_
+
+# Using the machine
+
+> Training required: Explain how/where/when to get it. (delete this block if not applicable)
+
+To use this machine, you'll need to:
+
+* Follow safety precautions
+* Create a transfer
+* Apply the transfer
+
+Let's get started...
+
+### Safety precautions
+
+The heat press gets very hot in use, including along the outside edges, and it takes a long time to cool down -
+ so take care for yourself and others who are in the workshop.
+
+![Code Orange](./img/risk/code-orange.png)
+
+* [[Workshop Tools Safety Guidelines]]
+
+### Create a transfer
+
+So far we've used the heat press with heat-transfer vinyl:
+
+* It may be feasible to cut by hand, but generally we've used the [[vinyl cutter|RolandVinylCutter]]
+    * The blade force should be the same as for standard sign vinyl. Some thicker vinyls may need slightly higher pressure.
+* Heat transfer vinyl consists of a thin vinyl layer with a matte glue backing which is either clear or white. Unlike standard sign vinyl, the carrier sheet is on the front and is clear and glossy
+    * There is a small amount of garment vinyl and some t-shirts left over from Make:Shift:Do. Please make a small donation if you use these (it's with the other vinyl - if you can't tell which is which then please ask)
+* You need to cut from the back of the vinyl (the matte glue side):
+    * The image needs to be reversed before printing
+    * In Inkscape, from the menu: `Edit` > `Select All`, then `Object` > `Flip Horizontal`
+* After cutting, remove unwanted vinyl using a scalpel or weeding tool, leaving the image on the carrier sheet
+
+> Wikipedia lists some alternative transfer materials: Printable Heat Transfer Vinyl, Inkjet Transfer Paper, Laser Transfer Paper, Plastisol Transfers, Sublimation (needs a dedicated printer and special sublimation inks).
+
+### Step 2: Apply the transfer
+
+* Decide where you want the transfer (eg. vinyl design) to go on the target material (eg. t-shirt) and mark out with pencil
+* Switch on the heat press and set it to the correct temperature for the vinyl:
+    * Different vinyls have different temperatures and times
+    * You can find some information [here](https://www.mdpsupplies.co.uk/datasheets/garmentfilmsettings.pdf)
+    * Alternatively, test with a small piece of scrap vinyl
+    * Using the wrong time/temperature can burn the glue, so start with a lower temperature and work your way up if in doubt
+* Once the heat press has reached the required temperature, place the target material on the base plate, with the surface you want to apply the transfer to facing upwards
+* The, place the transfer on top of the target material:
+    * If using heat-transfer vinyl, this means with the glue side down
+* Now, cover with a non-stick sheet (woven or paper).
+    * Make sure there are no creases anywhere in the three layers (target material, transfer, non-stick sheet)
+* Close the heat press and leave for the required time:
+    * The heat press has a timer, but it has not yet been tested so take care
+* Open the heat press carefully as the top part can spring up
+* Take out the contents and carefully peel off the transfer carrier sheet
+* Switch off the heat press and leave to cool down - this can take a long time
+
+### Hints & Tips
+
+Some initial experimentation indicates that the heat press can be used to shape acrylic sheet around a surface:
+
+> Note: If you want to shape around a straight edge, use the [[StripHeaater]] instead
+
 * Place a sheet of silicone paper, followed by the acrylic, on the base plate of the heat press
 * Cover with another sheet of silicone paper and close the heat press (only use the woven non-stick sheet if you want its texture imprinted on the acrylic)
-* Heat until the acrylic goes soft and rubbery (I used temperature of 160C, but probably needs more experimentation)
-* Quickly remove the acrylic with oven gloves and bend round former. The thinner the sheet, the more quickly it will cool down, and the shorter the time you have to work. **It can get extremely hot, especially thicker pieces**
+* Heat until the acrylic goes soft and rubbery (roughly 160&deg;C; needs more experimentation)
+* Quickly remove the acrylic with oven gloves and bend round a buck/former
+* The thinner the sheet, the more quickly it will cool down, and the shorter the time you have to work
+    * It can get extremely hot, especially thicker pieces
 * Switch off the heat press and leave to cool down - this can take a long time
-* Done!
 
+### Minimising waste
+
+* **Avoid:** 
+* **Reduce:** 
+* **Reuse:** 
+* **Upcycle:** 
+* **Recycle:** 
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
+* **General:** [[Waste, recycling and cleaning up]]
+
+# Troubleshooting
+
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+
+_TO-DO_
+
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: Heat Press` as applicable
+    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts or consumables need purchasing, add `Shopping` label
+* <where spare parts are stored?>
+* MDP supplies sell [clothing vinyl](https://www.mdpsupplies.co.uk/categories/clothing-vinyl.asp) and also [cheap garments](http://www.mdpsupplies.co.uk/garments.asp) (remember to add VAT)
+
+# See also
+
+* [Wikipedia: Heat Press](https://en.wikipedia.org/wiki/Heat_press)
