@@ -4,7 +4,9 @@
 * Read [[Workshop Safety]] before visiting workshop
 * Report problems in [`somebody-should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
 
-### 2D Cutting
+### Cutters
+
+2D:
 * [[LaserCutting]] - read first before using them!
     * [[Sophia|LaserCutterSophia]] (small laser cutter) • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
     * [[Gerald|LaserCutterGerald]] (big laser cutter) • [[Etch Settings|CutEtchSettingsGerald]]
@@ -14,27 +16,31 @@
 * [[Bandsaw]] - manual rigid material cutter
 * [[Pillar drill]] - make holes in stuff
 
-For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
+3D:
+* [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
+* [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 
-### 2D Printing / Forming
+### Printing
+
+2D:
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
-* [[Heatpress]] - imprint vinyl transfers on fabric
+
+3D:
+* [[Ultimaker]] - most widely supported printer
+* [[Up3dPrinter]] - easy to use for beginners
+* [[MakerbotCupCake]] - more of a museum piece these days
+* [[RepRapPrusaMendel]] - more of a museum piece these days
+
+## Heat Formers
+
 * [[StripHeater]] - bend/fold plastic
-
-### 3D Printing / Forming
- * [[Ultimaker]] - most widely supported printer
- * [[Up3dPrinter]] - easy to use for beginners
- * [[VacuumFormer]] - mould plastic over top surface of an object
- * [[MakerbotCupCake]] - more of a museum piece these days
- * [[RepRapPrusaMendel]] - more of a museum piece these days
-
-### 3D Cutting
- * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
- * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
+* [[Heatpress]] - imprint vinyl transfers on fabric
+* [[VacuumFormer]] - mould plastic over top surface of an object
 
 ### Misc
+ * For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
  * [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
  * [[PC Systems]] - computers in the workshop
 
