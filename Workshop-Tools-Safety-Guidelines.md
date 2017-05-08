@@ -1,6 +1,6 @@
 # Risk classification
 
-Our equipment and tools are categorised in to three groups based on [[Risk Assessment]]:
+Our equipment and tools are categorised in to three groups based on risk potential:
 
 ![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
 
