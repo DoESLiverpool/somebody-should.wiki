@@ -88,7 +88,11 @@ You'll now have a moulded piece of plastic in the shape of your buck, surrounded
 
 ### Hints & Tips
 
+DO NOT use to cook pizza.
+
 Have fun and don't be upset if the first one doesn't work - its like making pancakes, you have to get a feel for it first.
+
+DO NOT use to cook pancakes.
 
 ### Minimising waste
 
