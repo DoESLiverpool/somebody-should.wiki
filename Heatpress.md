@@ -42,6 +42,7 @@ The heat press gets very hot in use, including along the outside edges, and it
 ![Class Orange Equipment](./img/risk/class-orange.png)
 
 * [[Workshop Safety]]
+* For this specific machine, oven gloves are likely to improve safety
 
 ### Create a transfer
 
