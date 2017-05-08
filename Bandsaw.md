@@ -37,7 +37,7 @@ To use the machine, you'll need to:
 
 ### Safety precautions
 
-Bandsaws are dangerous tools and pose serious risk of injury if misused or broken. Training is mandatory prior to using this machine.
+Bandsaws are dangerous tools and pose serious risk of injury if improperly used or damaged. Training is mandatory prior to using this machine.
 
 [![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment)
 
