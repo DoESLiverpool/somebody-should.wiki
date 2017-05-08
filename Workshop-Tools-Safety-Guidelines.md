@@ -9,27 +9,27 @@ Our equipment and tools are categorised in to three groups based on [[Risk Asses
 > High risk of personal injury or moderate or higher risk of damage to equipment from untrained use.
 >  
 > The device is NOT TO BE USED unless you have been through and passed the induction plan for the device.
-
-* Do not use if the workshop is busy or the area around the machine is cluttered
-* Do not use if you suffer any condition that might lead to lack of concentration
-* Do not use the machine in poor lighting conditions
+>  
+> * Do not use if the workshop is busy or the area around the machine is cluttered
+> * Do not use if you suffer any condition that might lead to lack of concentration
+> * Do not use the machine in poor lighting conditions
 
 ### Class Orange
 
 > Low to moderate risk of personal injury
 >  
 > These are the types of devices that most DoES members will likely already be familiar with and have used at some point. Members can be ‘asked’ to attend training if they are seen to be struggling, but the expectation is people will know their limits and be responsible and ask for help.
-
-* Training optional, but you must feel confident in the use of the device and have read the related wiki page.
-* If you are in any way unsure, you must stop and ask for help.
+>  
+> * Training optional, but you must feel confident in the use of the device and have read the related wiki page.
+> * If you are in any way unsure, you must stop and ask for help.
 
 ### Class Green
 
 > Negligible Risk
 >  
 > Devices that represent low to no risk. If you need help with one of these, just grab the nearest member and ask.
-
-* No formal safety training offered, but most members will be able to assist you should you need help.
+>  
+> * No formal safety training offered, but most members will be able to assist you should you need help.
 
 # General workshop safety
 
