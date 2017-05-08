@@ -50,11 +50,11 @@ Usually a sheet of wood or acrylic to cut:
 
 * There's usually some materials in the workshop (_fee to use them?_)
 * Maximum material thickness depends on how rigid/dense the material is:
-* 80mm - very soft materials, eg. balsa wood
-* 50mm - moderately soft materials, eg. plywood
-* 30mm - moderately hard materials, eg. MDF
-* 20mm - hard or brittle materials, eg. acrylic
-* Metals - uhm, probably nope.
+    * 80mm - very soft materials, eg. balsa wood
+    * 50mm - moderately soft materials, eg. plywood
+    * 30mm - moderately hard materials, eg. MDF
+    * 20mm - hard or brittle materials, eg. acrylic
+* DO NOT try and cut metal in this machine
 
 ### Step 2: Start the machine
 
@@ -80,11 +80,17 @@ Usually a sheet of wood or acrylic to cut:
 
 The 3D printed duct below the table can be pushed into the vacuum cleaner to get rid of the dust.  The duct design can be downloaded via [onshape](https://cad.onshape.com/documents/ee1f049945b84074ba240d2a/w/2755af56a84d4adf9d519569/e/e6ca4bbfeec24ffea334a88a). _Would be great if someone could download this and store it [here](https://github.com/DoESLiverpool/wiki)._
 
-If you want it to go round corners you will need a narrower blade. There are usually some blades in the drawer near the machine; if in doubt ask for help.
+If you want it to go round corners you will need a narrower blade. There are usually some blades in the drawer near the machine (be careful not to mix up with the Startrite bandsaw blades); if in doubt ask for help.
 
 ### Minimising waste
 
-_TO-DO_
+* **Avoid:** _don't create useless stuff!_
+* **Reduce:** _how to minimise materials used?_
+* **Reuse:** _can waste be reused?_
+* **Upcycle:** _can waste be upcycled to something else?_
+* **Recycle:** Depending on the material, you might be able to recycle it in the bins near the kitchen.
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
+* **General:** [[Waste, recycling and cleaning up]]
 
 # Troubleshooting
 
@@ -105,7 +111,7 @@ See _Maintenance_ section below for details.
     * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts need purchasing, add `Shopping` label
-* Refer to manual liked at top of this page before servicing the machine
+* Refer to manual linked at top of this page before servicing the machine
 * There are usually some spare belts and blades in the draw near the machine
 * A list of spare part numbers can be found in the manual linked at the top of this page, however many are no longer available...
 * [Axminster Tools & Machinery](http://www.axminster.co.uk/) provide affordable compatible replacement parts
