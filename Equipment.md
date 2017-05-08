@@ -14,20 +14,21 @@
     * [[Sensors|LasersSensor]] - current & temp sensors
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[Bandsaw]] - manual rigid material cutter
-* [[Pillar drill]] - make holes in stuff
 
-3D:
+### Drilling & Milling
+
+* [[Pillar drill]] - make holes in stuff
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 
 ### Printing
 
-2D:
+2D office printers:
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
 
-3D:
+3D printers:
 * [[Ultimaker]] - most widely supported printer
 * [[Up3dPrinter]] - easy to use for beginners
 * [[MakerbotCupCake]] - more of a museum piece these days
@@ -40,7 +41,6 @@
 * [[VacuumFormer]] - mould plastic over top surface of an object
 
 ### Misc
- * For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
  * [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
  * [[PC Systems]] - computers in the workshop
 
@@ -57,6 +57,8 @@
  * [[JavascriptToSVG]]: Help with programatically generating shapes for 2D cutting
 
 ### Infrastructure
+
+* For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
 * [DoES Screen](https://github.com/DoESLiverpool/doesscreens): The display of information next to the door.
 * [Coffeebot](https://github.com/DoESLiverpool/CoffeeBot/wiki): Check the coffee pot stock levels.
