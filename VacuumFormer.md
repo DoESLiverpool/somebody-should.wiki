@@ -51,7 +51,7 @@ The stencil object can be made however you choose - just make sure it doesn't me
 
 ### Step 2: Obtain plastic sheets
 
-* Suppliers include: [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) and [Technology Supplies](http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html]
+* Suppliers include: [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) and [Technology Supplies](http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html)
 * Some guides that might help:
     * [Introduction to Thermoforming - Plastic Materials](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/Plastic%20materials.pdf)
     * Section 4 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
@@ -114,7 +114,7 @@ If the advice below doesn't solve the problem, please [create a new issue](https
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts or consumables need purchasing, add `Shopping` label
 * [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) sell plastic sheet consumables
-* [Technology Supplies](http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html] sell spare parts, and also plastic sheet consumables (the Cambridge Makespace used their food-grade plastic to make Easter Egg moulds)
+* [Technology Supplies](http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html) sell spare parts, and also plastic sheet consumables (the Cambridge Makespace used their food-grade plastic to make Easter Egg moulds)
 
 
 # See also
