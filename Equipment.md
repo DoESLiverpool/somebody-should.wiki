@@ -39,14 +39,10 @@
 * [[Heatpress]] - imprint vinyl transfers on fabric
 * [[VacuumFormer]] - mould plastic over top surface of an object
 
-### Misc
- * [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
- * [[PC Systems]] - computers in the workshop
+### Electronics
 
-### Wishlist
- * _[[Hot air rework station]] - work in progress
- * [[Microscope]]
- * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
+* [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
+* [[PC Systems]] - computers in the workshop
 
 ### CAD/CAM Software
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
@@ -65,3 +61,8 @@
 * [Toaster and Egg Steamer](https://github.com/DoESLiverpool/wiki/wiki/Toaster-&-Egg-steamer)  Quick instructions.
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
+
+### Wishlist
+ * _[[Hot air rework station]] - work in progress
+ * [[Microscope]]
+ * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
