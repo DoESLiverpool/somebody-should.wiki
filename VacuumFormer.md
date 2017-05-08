@@ -1,32 +1,122 @@
-# DoES Vacuum Former Information
+![C R Clarke & Co. Model 917](./img/tools/vac-former.png)
 
-A vacuum former so we can make interestingly shaped plastic things :-)
+Quick links: [[Usage|VacuumFormer#using the machine]] • [[Troubleshooting|VacuumFormer#troubleshooting]] • [[Maintenance|VacuumFormer#maintenance]]
 
-It's a Model 917 from C R Clarke & Co.  They're still going (though I doubt their phone number is still the "(0269) 2329" printed on the machine...) 
-and have some PDFs explaining vacuum forming basics at https://web.archive.org/web/20160119174520/http://www.crclarke.co.uk/products/VF/VF.html  The bed size seems to be 9" x 17".
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+| "Victor" | [C R Clarke & Co.](http://crclarke.co.uk/products/vacuum-formers) | Model 917 | [[Workshop|Rooms]] | TBC | [Tool: Vac-Former (Victor)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vac-Former%20%28Victor%29) | TBC |
 
-## Instructions 
-1) Place the thing (known as the 'buck') that you want to vacuum form onto the wooden platform.
+# Overview
 
-2) Lower the platform as low as it will go by pulling out the round black knob at the bottom of the control panel.
+This machine takes a plastic sheet and moulds it over a physical object, known as a "buck".
 
-3) Take the plastic and place it over the hole.
+Depending on the type of plastic sheet used, you can create anything from plant pots to face masks to easter egg moulds.
 
-4) Lower the black metal frame and use the orange handled clamps to lock it down tight onto the plastic.
+### How it works
 
-5) Lower the heater over the top and turn it on full.
+You create a buck out of something that won't melt or cause fumes when hot, then place it on the wooden bed in the vacuum former. Next, you cover it with your plastic sheet and close the lid of the vacuum former - this causes the machine to suck the air out, which makes the plastic sheet snugly hug your buck, and then a heater element in the lid of the machine cures the plastic sheet (makes it solid) so it retains the shape of the buck.
 
-6) Watch through the side. As the plastic heats up it will begin to sag. It is ready to form when it sags between 30 and 45 degrees down into the hole. This should take between 6 and 12 minutes depending on the thickness of the plastic. If you notice the plastic bubbling at the corners reduce the heat a little.
+### Specifications
 
-7) When the plastic is ready turn the vacuum on and raise the platform hard up into the plastic. Lift the heater up and keep the vacuum on until the plastic cools into shape. 
+_TO-DO_
 
-8) Blowing can help release the plastic from the buck. Unclamp the metal frame and lift the plastic off. You can use a flathead screwdiver and/or some baby oil to help release the buck.
+### History
 
-9) Have fun and don't be upset if the first one doesn't work - its like making pancakes, you have to get a feel for it first.
+CR Clarke & Company was founded by Chris Clarke, in 1974, after being approached by a former colleague to build a simple heating machine to use with plastics in school workshops. Production started in the outbuildings of the family home, and by 1977 a small range of strip heaters and vacuum forming machines had been developed - including the Model 917.
 
-## General Info
+# Using the machine
 
-We've found these suppliers of consumables (please add any more you find/use):
+To use this machine, you'll need to:
 
- * Hindleys https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html
- * Technology Supplies http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html  Used by some of the Cambridge Makespace crew, particularly for the food-grade plastic to let you make Easter egg moulds...
+* Follow safety precautions
+* Create stencil object
+* Obtain plastic sheets
+* Mould plastic over stencil
+* Trim unwanted plastic
+
+Let's get started...
+
+### Safety precautions
+
+When in use, the heated roof of the vacuum former gets hot and remains hot for a while after the machine has been turned off.
+
+* [[Workshop Tools Safety Guidelines]]
+
+### Step 1: Create stencil object
+
+The stencil object can be made however you choose - just make sure it doesn't melt or release fumes when heated during the forming process.
+
+* See Section 5 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
+* You could probably use one of our milling machines, such as the Proxxon or Arcitype, to create bucks out of metal or wood.
+
+### Step 2: Obtain plastic sheets
+
+* Suppliers include: [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) and [Technology Supplies|http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html]
+* Some guides that might help:
+    * [Introduction to Thermoforming - Plastic Materials](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/Plastic%20materials.pdf)
+    * Section 4 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
+
+### Step 3: Mould plastic over stencil
+
+For background information, see:
+
+* [Introduction to Thermoforming - Vacuum Forming](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/Vaccum%20forming.PDF)
+* Section 3 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
+
+Instructions specific to the Clarke Model 917:
+
+* Place the buck onto the wooden platform
+* Lower the platform as low as it will go by pulling out the round black knob at the bottom of the control panel
+* Take the plastic sheet and place it over the hole
+* Lower the black metal frame and use the orange handled clamps to lock it down tight onto the plastic
+* Lower the heater over the top and turn it on full
+* Watch through the side:
+    * As the plastic heats up it will begin to sag - this usually takes 6-12 minutes, depending on plastic used
+    * It is ready to form when it sags between 30 - 45 degrees down into the hole
+    * If you notice the plastic bubbling at the corners reduce the heat a little
+* When the plastic is ready, turn the vacuum on and raise the platform hard up into the plastic
+* Lift the heater up, but keep the vacuum on until the plastic cools into shape
+* Unclamp the metal frame and lift the plastic off
+    * Blowing can help release the plastic from the buck
+    * You can use a flathead screwdriver and/or some baby oil to help release the buck
+
+### Step 4: Trim unwanted plastic
+
+You'll now have a moulded piece of plastic in the shape of your buck, surrounded by a flat sheet of plastic that needs trimming away.
+
+* See Section 6 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
+
+### Hints & Tips
+
+Have fun and don't be upset if the first one doesn't work - its like making pancakes, you have to get a feel for it first.
+
+### Minimising waste
+
+* **Avoid:** Please try and make useful stuff so as not to waste plastic
+* **Reduce:** The plastic sheet has to cover the whole hole in order for the vacuum to work - if your buck is small, try putting multiple bucks in the tray at the same time so a single sheet of plastic will form over several bucks
+* **Reuse:** It's possible that larger pieces of plastic could be cut in to shapes on a milling machine.
+* **Upcycle:** Think of alternate uses for your formed plastic objects - could they be used as a desk tidy, flower pot, something else?
+* **Recycle:** Depending on the plastic used, the trimmings can be recycled in the bins near the kitchen.
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
+* **General:** [[Waste, recycling and cleaning up]]
+
+# Troubleshooting
+
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+
+* See Section 7 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf) for solutions to general problems experienced when vacuum forming
+
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: Vac-Former (Victor)` as applicable
+    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts or consumables need purchasing, add `Shopping` label
+* [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) sell plastic sheet consumables
+* [Technology Supplies|http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html] sell spare parts, and also plastic sheet consumables (the Cambridge Makespace used their food-grade plastic to make Easter Egg moulds)
+
+
+# See also
+
+_TO-DO_
