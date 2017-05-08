@@ -1,6 +1,6 @@
 ![NuTool Group CH10](./img/tools/nutool-ch10.png)
 
-Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine]] • [[Troubleshooting|PageName#troubleshooting]] • [[Maintenance|PageName#maintenance]]
+Quick links: [[Usage|Pillar drill#using the machine]] • [[Troubleshooting|Pillar drill#troubleshooting]] • [[Maintenance|Pillar drill#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
