@@ -6,7 +6,6 @@
 
 ### Cutters
 
-2D:
 * [[LaserCutting]] - read first before using them!
     * [[Sophia|LaserCutterSophia]] (small laser cutter) • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
     * [[Gerald|LaserCutterGerald]] (big laser cutter) • [[Etch Settings|CutEtchSettingsGerald]]
