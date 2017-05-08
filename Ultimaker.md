@@ -37,12 +37,21 @@ You might need to control the print speed, temperature and several other factors
 
 To use this machine, you'll need to:
 
+* Follow safety precautions
 * Design 3D object
 * Convert to G-Code
 * Set printer filament
 * Print the object
 
 Let's get started...
+
+### Safety precautions
+
+The machine is generally safe to use, but there is a risk of injury if you start poking around inside the printing chamber.
+
+![Class Green Equipment](./img/risk/class-green.png)
+
+* [[Workshop Safety]]
 
 ### Step 1: Design 3D object
 
