@@ -7,6 +7,12 @@
 > * Tool: CNC Mill - Arcitype
 > * Tool: CNC Mill - Proxxon
 
+# Risk classification
+
+Our equipment and tools are categorised in to three groups based on [[Risk Assessment]]:
+
+[![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment) [![Class Orange Equipment](./img/risk/class-orange.png)](./Risk%20Assessment) [![Class Green Equipment](./img/risk/class-green.png)](./Risk%20Assessment)
+
 # Wear protective clothing
 
 * Safety goggles - ensure they have the `CE` mark on them!
