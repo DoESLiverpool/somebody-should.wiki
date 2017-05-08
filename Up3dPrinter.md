@@ -33,12 +33,21 @@ _TO-DO_
 
 To use the machine, you'll need to:
 
+* Follow safety precautions
 * Design your object
 * Obtain materials (filament)
 * Set filament in printer
 * Position and print
 
 Let's get started...
+
+### Safety precautions
+
+The machine is generally safe to use, but there is a risk of injury if you start poking around inside the printing chamber.
+
+![Class Green Equipment](./img/risk/class-green.png)
+
+* [[Workshop Safety]]
 
 ### Step 1: Design your object
 
