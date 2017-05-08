@@ -35,9 +35,9 @@ The machine has since been upgraded to facilitate [CNC milling](https://en.wikip
 
 The CNC Mill is a dangerous tool and poses serious risk of injury if improperly used or damaged. Training is mandatory prior to using this machine.
 
-[![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment)
+![Class Red Equipment](./img/risk/class-red.png)
 
-* [[Workshop Tools Safety Guidelines]]
+* [[Workshop Safety]]
 
 ### Reducing waste
 
