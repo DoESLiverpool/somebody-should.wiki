@@ -39,10 +39,19 @@ Let's get started...
 The heat press gets very hot in use, including along the outside edges, and it takes a long time to cool down -
  so take care for yourself and others who are in the workshop.
 
-![Class Orange Equipment](./img/risk/class-orange.png)
+![Class Red Equipment](./img/risk/class-red.png)
+
+:warning: This safety information is under review by @red-violet and is not complete :warning: 
 
 * [[Workshop Safety]]
-* For this specific machine, oven gloves are likely to improve safety
+* The hotplates on this machine are hotter than an iron, and could cause serious burns,
+* The machine ***must always be attended*** while on, 
+* Ensure the area around and inside the machine is ***completely clear before turning on*** (marked area),
+* While it might seem that oven gloves would make this equipment safer, they will reduce dexterity and increase the chance of an injury occurring,
+* Do not use if the workshop is busy,
+* Always leave the machine open and turned off at the wall when not in use, 
+* To preserve the hot plates, always use a non-stick sheet between each hot plates and material inside, one for the bottom and one for the top plate. 
+
 
 ### Create a transfer
 
