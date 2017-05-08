@@ -20,17 +20,19 @@
 
 For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 
-### 2D Printing
+### 2D Printing / Forming
 * [[A4 laser printer|OfficePrinters]]: It's double-sided and Black and White.
 * [[A3 ink jet colour printer|OfficePrinters]]: Use sparingly.  It has a scanner too.
 * [[Sticky Label printer]]: Short page of description there
 * [[Heatpress]]: For applying heat transfer vinyl to T-shirts, bags etc.
+* [[StripHeater]]: For bending/folding thermoplastic sheets along a straight line
 
-### 3D Printing
+### 3D Printing / Forming
  * [[MakerbotCupCake]]: details of the 3D-printer (we don't really use this one these days, as the others produce better prints)
  * [[RepRapPrusaMendel]]: details of the other 3D-printer
  * [[Up3dPrinter]]: details of the other other 3D-printer
  * [[Ultimaker]]: the new one that's getting all the attention
+ * [[VacuumFormer]]: info on the vac former
 
 ### 3D Cutting
  * [[Arcitype]]: Details of the large experimental CNC mill
@@ -39,12 +41,9 @@ For want of a better location for it, there are some details of [[MaterialsSuppl
 ### Misc
  * [[ElectronicsEquipment]]: details of the various tools, meters, etc. around the electronics workbench
  * [[PC Systems]]: details on setup & software installation for workshop PC systems
- * [[VacuumFormer]]: info on the vac former
  * _[[Hot air rework station]]_: We don't have one yet.  Please pledge support.
  * [[Microscope]]
  * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
- * [[StripHeater]]: For bending/folding thermoplastic sheets along a straight line
-
 
 ### CAD/CAM
  * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
