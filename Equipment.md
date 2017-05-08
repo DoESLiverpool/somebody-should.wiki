@@ -6,14 +6,14 @@
 
 ### 2D Cutting
 * [[LaserCutting]]: Introduction to booking and using our laser-cutters
-* [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
-  * [[UserGuideSophia]]: complete guide to using Sophia by Becka Lawson
-  * [[CutEtchSettingsSophia]]: settings for materials that have been cut/etched with Sophia
-  * [[MaintenanceSophia]]: Maintenance information for Sophia
-* [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
-  * [[CutEtchSettingsGerald]]: settings for materials that have been cut/etched with Gerald
-* [[LaserCutterTraining]]
-* [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
+    * [[LaserCutterSophia]]: details of the bed-size, materials, etc. for Sophia the Smaller laser-cutter
+        * [[UserGuideSophia]]: complete guide to using Sophia by Becka Lawson
+        * [[CutEtchSettingsSophia]]: settings for materials that have been cut/etched with Sophia
+        * [[MaintenanceSophia]]: Maintenance information for Sophia
+    * [[LaserCutterGerald]]: details of Gerald the Gigantic laser-cutter
+        * [[CutEtchSettingsGerald]]: settings for materials that have been cut/etched with Gerald
+    * [[LaserCutterTraining]]
+    * [[LasersSensor]]: details of current and temperature sensors for the two laser cutters
 * [[RolandVinylCutter]]: details of the Roland Vinyl cutter plotter
 * [[Bandsaw]]: For when you're too lazy to use the laser
 * [[Pillar drill]]: Give me holes now!
