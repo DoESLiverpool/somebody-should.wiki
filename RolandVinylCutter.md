@@ -35,7 +35,9 @@ Let's get started...
 
 The machine is generally safe to use, but there is a risk of injury if you fingers get near the cutting blade.
 
-[![Class Green Equipment](./img/risk/class-green.png)](./Risk%20Assessment)
+![Class Green Equipment](./img/risk/class-green.png)
+
+* [[Workshop Safety]]
 
 ### Step 1: Design your shape
 
