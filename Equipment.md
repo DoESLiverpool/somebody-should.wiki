@@ -33,7 +33,7 @@
 * [[MakerbotCupCake]] - more of a museum piece these days
 * [[RepRapPrusaMendel]] - more of a museum piece these days
 
-## Heat Formers
+### Heat Formers
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl transfers on fabric
