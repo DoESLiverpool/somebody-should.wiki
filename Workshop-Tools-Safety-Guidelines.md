@@ -46,6 +46,8 @@ Our equipment and tools are categorised in to three groups based on [[Risk Asses
 * Safety goggles must be worn - ensure they have the `CE` mark on them!
 * Wear a dust mask, particularly if cutting chipboard, MDF or plastic sheets (see _Use of materials_ section below)
 * Keep hands away from blades, drills, etc., at all times - assume something will go wrong
+* Place the heel of your hands on the table edge so that you cannot easily be pushed into the cutting instrument
+* Stand in a well balanced position facing the blade
 
 # Use of materials
 
