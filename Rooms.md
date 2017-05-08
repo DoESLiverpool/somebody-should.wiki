@@ -1,5 +1,7 @@
 There are three rooms with [[key fob|Membership and access]] access to members: **Main**, **Workshop**, and **Dinky**.  Workshop members can get access to **Workshop** and **Dinky**, but not the **Main**.  Please help with any [[waste, recycling and cleaning up]].
 
+![Floor plan](./img/DoES%20Floor%204.png)
+
 # Main hot desking room 
 
 It's the big one you see in the corner of the two hallways.  Workshop members do not have access to this room with their 
