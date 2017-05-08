@@ -13,6 +13,7 @@
     * [[Sensors|LasersSensor]] - current & temp sensors
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[Bandsaw]] - manual rigid material cutter
+* [[Startrite Bandsaw]] - ditto
 
 ### Drilling & Milling
 
