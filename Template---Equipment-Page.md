@@ -40,19 +40,19 @@ Optional: Where we got it from and any other relevant historic background.
 
 To use this machine, you'll need to:
 
-* summary
-* of
-* steps
+* Follow safety precautions
+* summary of steps (based on level 3 `Step: ...` headings below)
 
 Let's get started...
 
 ### Safety precautions
 
-> primarily for drills, mills, routers, cutters - anything that poses serious risk of injury or will break horribly if misused
-
 summarise dangers
 
+![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
+
 * [[Workshop Tools Safety Guidelines]]
+* anything else
 
 ### Step 1: Whatever
 
@@ -74,11 +74,11 @@ summarise dangers
 
 ### Minimising waste
 
-* **Avoid:** <don't create useless stuff!>
-* **Reduce:** <how to minimuse materials used?>
-* **Reuse:** <can waste be reused?>
-* **Upcycle:** <can waste be upcycled to something else?>
-* **Recycle:** <can be recycled in the bins near the kitchen?>
+* **Avoid:** _don't create useless stuff!_
+* **Reduce:** _how to minimise materials used?_
+* **Reuse:** _can waste be reused?_
+* **Upcycle:** _can waste be upcycled to something else?_
+* **Recycle:** Depending on the material, you might be able to recycle it in the bins near the kitchen.
 * **Disposal:** For any remaining waste, please put it in the workshop bin.
 * **General:** [[Waste, recycling and cleaning up]]
 
@@ -97,9 +97,9 @@ how to resolve that issue
     * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts or consumables need purchasing, add `Shopping` label
-* <where spare parts are stored?>
-* <where to buy spare parts?>
-* <where to buy consumables?>
+* _where spare parts are stored?_
+* _where to buy spare parts?_
+* _where to buy consumables?_
 
 # See also
 
