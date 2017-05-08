@@ -51,7 +51,7 @@ summarise dangers
 
 ![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
 
-* [[Workshop Tools Safety Guidelines]]
+* [[Workshop Safety]]
 * anything else
 
 ### Step 1: Whatever
