@@ -40,9 +40,9 @@ Let's get started...
 
 When in use, the heated roof of the vacuum former gets very hot, and remains hot for a while after the machine has been turned off. Likewise, the buck and formed plastic will be very hot prior to and during forming, and will take a while to cool once formed.
 
-[![Class Orange Equipment](./img/risk/class-orange.png)](./Risk%20Assessment)
+![Class Orange Equipment](./img/risk/class-orange.png)
 
-* [[Workshop Tools Safety Guidelines]]
+* [[Workshop Safety]]
 
 ### Step 1: Create stencil object
 
