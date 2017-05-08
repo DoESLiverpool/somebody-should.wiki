@@ -82,7 +82,7 @@ So far we've used the heat press with heat-transfer vinyl:
 
 Some initial experimentation indicates that the heat press can be used to shape acrylic sheet around a surface:
 
-> Note: If you want to shape around a straight edge, use the [[StripHeaater]] instead
+> Note: If you want to shape around a straight edge, use the [[StripHeater]] instead
 
 * Place a sheet of silicone paper, followed by the acrylic, on the base plate of the heat press
 * Cover with another sheet of silicone paper and close the heat press (only use the woven non-stick sheet if you want its texture imprinted on the acrylic)
