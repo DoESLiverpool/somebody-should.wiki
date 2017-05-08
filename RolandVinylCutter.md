@@ -31,6 +31,12 @@ To use this machine, you will need to:
 
 Let's get started...
 
+### Safety precautions
+
+The machine is generally safe to use, but there is a risk of injury if you fingers get near the cutting blade.
+
+[![Class Green Equipment](./img/risk/class-green.png)](./Risk%20Assessment)
+
 ### Step 1: Design your shape
 
 A vector image is used to instruct the cutter where to cut:
