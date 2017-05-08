@@ -31,7 +31,15 @@ The machine has since been upgraded to facilitate [CNC milling](https://en.wikip
 
 ???
 
-# Reducing waste
+### Safety precautions
+
+The CNC Mill is a dangerous tool and poses serious risk of injury if improperly used or damaged. Training is mandatory prior to using this machine.
+
+[![Class Red Equipment](./img/risk/class-red.png)](./Risk%20Assessment)
+
+* [[Workshop Tools Safety Guidelines]]
+
+### Reducing waste
 
 * Reduce: Ensure your original block of material is as close to the dimensions of the desired 3D object as possible
 * Recycle: Depending on the material being milled, it might be possible to recycle it in the recycle bins near the kitchen.
