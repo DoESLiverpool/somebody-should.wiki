@@ -106,9 +106,39 @@ DO NOT use to cook pancakes.
 
 # Troubleshooting
 
-If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+If the advice below doesn't solve the problem, see Section 7 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf) for solutions to general problems experienced when vacuum forming. If all else fails, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
 
-* See Section 7 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf) for solutions to general problems experienced when vacuum forming
+### Plastic is webbing on the buck
+
+* Material is too hot - lower temperature or reduce heating time
+* Insufficient vacuum - check the plastic sheet completely covered the hole, check the vacuums and fuses
+* Poor mould design - see Section 5 in [Vacuum Forming Guide](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/ClarkeModel917/formechvacuumguide.pdf)
+
+### Mould has low resolution compared to buck
+
+* Material or mould too cold - heat for longer
+* Insufficient vacuum - check the plastic sheet completely covered the hole, check the vacuums and fuses
+* Air pockets between buck and plastic sheet - consider making some air holes in the buck so air can be sucked out when forming
+
+### Plastic is thinning over buck when formed
+
+* Plastic sheet too thin - use thicker plastic
+* Sheet cooled whilst forming - _no idea what this means_
+* Mould design with insufficient draft angles - _no idea what this means_
+* Pre-stretch required - _no idea what this means_
+* Plug assist required - _no idea what this means_
+
+### Plastic is bubbling or pitting when heated
+
+* If using Hygroscopic material, it needs to be pre-dried before forming
+* Overheating of the plastic - reduce temperature or heating time
+* Mould or plastic sheet too dusty - use clean sheet
+
+### Plastic stuck to the mould
+
+* Mould not fixed on wooden board - _is this valid for our machine?_
+* Insufficient draft - _no idea what this means_
+* Mould undercuts - _no idea what this means_
 
 # Maintenance
 
@@ -119,7 +149,6 @@ If the advice below doesn't solve the problem, please [create a new issue](https
     * If parts or consumables need purchasing, add `Shopping` label
 * [Hindleys](https://hindleys.com/index.php/perspex-design-materials/perspex-plastics-foam/sheet-materials/vacuum-forming-sheets.html) sell plastic sheet consumables
 * [Technology Supplies](http://www.technologysupplies.co.uk/materials/vacuum-forming-sheets.html) sell spare parts, and also plastic sheet consumables (the Cambridge Makespace used their food-grade plastic to make Easter Egg moulds)
-
 
 # See also
 
