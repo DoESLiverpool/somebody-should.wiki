@@ -52,8 +52,7 @@ The heat press gets very hot in use, including along the outside edges, and it
 * Always leave the machine open and turned off at the wall when not in use, 
 * To preserve the hot plates, always use a non-stick sheet between each hot plates and material inside, one for the bottom and one for the top plate. 
 
-
-### Create a transfer
+### Step 1: Create a transfer
 
 So far we've used the heat press with heat-transfer vinyl:
 
