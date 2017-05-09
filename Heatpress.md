@@ -39,7 +39,7 @@ Let's get started...
 The heat press gets very hot in use, including along the outside edges, and it takes a long time to cool down -
  so take care for yourself and others who are in the workshop.
 
-![Class Red Equipment](./img/risk/class-red.png)
+![Class Orange Equipment](./img/risk/class-orange.png)
 
 :warning: This safety information is under review by @red-violet and is not complete :warning: 
 
