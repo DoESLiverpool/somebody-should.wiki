@@ -39,7 +39,7 @@ To use the machine, you'll need to:
 
 Bandsaws are dangerous tools and pose serious risk of injury if improperly used or damaged. Training is mandatory prior to using this machine.
 
-![Class Red Equipment](./img/risk/class-red.png)
+![Class Orange Equipment](./img/risk/class-orange.png)
 
 * [[Workshop Safety]]
 * [Safety in the use of narrow band saws](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Safety/wis31%20-%20bandsaw.pdf)
