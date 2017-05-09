@@ -48,7 +48,7 @@ Let's get started...
 
 With a high speed rotating drill bit, this machine poses serious risk of injury.
 
-![Class Red Equipment](./img/risk/class-red.png)
+![Class Orange Equipment](./img/risk/class-orange.png)
 
 * [[Workshop Safety]]
 * Always turn off the drill when not in use
