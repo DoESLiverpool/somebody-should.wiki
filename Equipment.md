@@ -51,6 +51,7 @@
  * [OpenSCAD](http://www.openscad.org/): CAD by code.
  * [[LaserCutterInkscape]]
  * [[JavascriptToSVG]]: Help with programatically generating shapes for 2D cutting
+ * [SVGnest](http://svgnest.com/) - rotates and moves SVG shapes so they take up least space possible
 
 ### Infrastructure
 
