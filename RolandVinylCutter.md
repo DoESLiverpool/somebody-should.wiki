@@ -151,6 +151,8 @@ The cut will start from the very highest point of your vector on the *computer s
 * Ensure that the light sensor is still covered and that you’ve left enough room for your full cut (bearing in mind the explanation above).
 * Drop the rollers back onto the vinyl and press `Enter` again to resume printing.
 
+Another trick is to use [SVGnest](http://svgnest.com/) - it takes the SVG shapes and crams them in to smallest are possible by rotating and rearranging them. Same shapes, less space.
+
 If you end up with any large unwanted pieces of unused vinyl, please leave them in the workshop for others to use.
 
 For small offcuts that are unusable, please dispose of them in the workshop bin.
