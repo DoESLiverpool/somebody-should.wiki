@@ -8,34 +8,32 @@ Quick links: [[Booking|LaserCutterSophia#booking]] • [[Usage|LaserCutterSophia
 
 # Overview
 
-This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making.
-
-See [a video](https://youtu.be/uBhYgjeMwEA) of the laser cutter in action (note: never leave the lid open whilst cutting; this video was made by manufacturer not DoES).
+This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making. See [a video](https://youtu.be/uBhYgjeMwEA) of what it looks like inside the laser cutter in action.
 
 It's great for replicating complex designs in various materials. If you want to work with larger materials, use the bigger laser cutter - Gerald. If you want to work with materials that aren't compatible with laser cutters, we have some drilling and milling machines that you can use as an alternative.
 
 ### How it works
 
-You create a design in InkScape, then load it in the laser cutter software which allows you to select which bits of the design to process, and the speed and intensity of the laser for those bits - this defines the amount to which the laser will burn in to your material. A low power will etch, a high power will cut. You then place your material in the laser cutter, send the commands to it from the software and it starts etching and cutting your design.
+You create a vector design and load a DXF of it in the laser cutter software, which allows you to select the speed and power of the laser for each group of cuts, line engraving and fill engravings. You then place your material in the laser cutter, upload the cut file from the LaserCut software and can etch and cut your design.
 
 ### Specifications
 
-* **Cutting Depth:** 0 - 8 mm acrylic
+* **Cutting Depth:** 0 - 6 mm acrylic
 * **Cutting Speed:** 400 mm/s
 * **Engraving Depth:** 0 - 1.5 mm acrylic
 * **Engraving Speed:** 800 mm/s
-* **Kerf:**  0.15 mm (width of cut made by the laser)
+* **Kerf:**  0.2 mm (width of cut made by the laser)
 * **Minimum Character Size:** 1.5mm by 1.5mm
-* **Positioning Precision:** 0.01mm
+* **Positioning Precision:** ±0.25mm
 * **Work Area:** 420 x 300 mm _...ish, see notes below_
 
-The work area (bed size) is supposedly A3, but due to some "features" of its layout we can only fit specific sizes of material:
+The work area (bed size) is supposedly A3, but because the bed adjustment posts encroach on the work area, we can only fit specific sizes of material:
 
 ![Sophia Material Sizes](./lasercut.png)
 
 * Resting on the outer edges does mean that the material is raised from the honeycomb by a very small amount
-* The posts holding the bed up mean that the bed is a fair bit smaller than it looks
-* This diagram shows the size of material that will fit on the bed. Please note that there are small areas on the lower and right area which the laser does not reach which are not displayed on the image above.
+* The posts holding the bed up mean that the cut area is smaller than the overall bed size
+* This diagram shows the size of material that will fit on the bed. 
 
 ### History
 
@@ -43,7 +41,7 @@ _TO-DO_
 
 # Booking
 
-This is one of the most widely used machines in the workshop, so you need to book it in advance if you want to use it.
+This is one of the most widely used machines in the workshop, so you need to book it in advance if you want to use it, and you must have had an induction before making a booking.
 
 For more information, see the [[Booking Guide|LaserCutting#Booking]] and then head over to the [booking page](https://doesliverpool.youcanbook.me/) to book a session with Sophia.
 
@@ -51,37 +49,41 @@ For more information, see the [[Booking Guide|LaserCutting#Booking]] and then he
 
 # Using the machine
 
-> ⚠️  **YOU MUST RECEIVE TRAINING BEFORE USING THIS MACHINE**
+> :warning: **YOU MUST RECEIVE AN INDUCTION BEFORE USING THIS MACHINE**
 >  
-> If you have not had training yet, speak to a member of the DoES team.
+> If you have not had training yet, [book online](https://doesliverpool.com/laser-cutter-calendar/), speak to one of the organisers.
 >  
-> You will not be allowed to use the machine prior to completing training, even if you have a paid booking.
+> You will not be allowed to use the machine prior to completing training, even if you have a booking.
 
 To use this machine, you'll need to:
 
 * Follow safety precautions
-* Crate your design
+* Create your design
 * Obtain materials
-* Turn on 5 minutes before use
 * Prepare and Cut
 
 Let's get started...
 
 ### Safety precautions
 
-The laser cutter, if not used and monitored properly, can be a very dangerous machine to you and others in the building.
+The laser cutter, if not used and monitored properly, carries a continuous risk of igniting the work piece being cut. 
 
 ![Class Red Equipment](./img/risk/class-red.png)
 
 * [[Workshop Safety]]
-* DoES Workshop Rule Zero: DO NOT BE ON FIRE!
-* RISK OF FIRE: Do not leave the laser cutter unattended, monitor at all times during use.
-* RISK OF BLINDING: Do not open the cover while the laser is active.
 * See also: [[LaserCutterTraining]]
+
+Hazard | Who might be harmed an how? | What is already being done?
+-----|---------------------|--------------------
+Fire | Laser cutter user, other people in the workshop | Must be attended while in use. Users trained before use, or only under direct supervision of another trained user.
+Burn, skin or eye damage | Laser cutter user, other people in the workshop | Only to be used after induction. Operated in a reflection enclosed box. Safety interlock on the main door (laser will not fire unless the door is closed).
+
 
 ### Step 1: Create your design
 
-We use InkScape, for more information and specific guidance on designing for use with a laser cutter, please see [[Laser Cutter Inkscape|LaserCutterInkscape]].
+Vector image files (in DXF, version R14/2004, in mm) can be created from most CAD software and vector image software. If required, there is an older version of Corel Draw (X4, the same age as the cutter software) that can convert from lots of file formats into DXF.
+
+Many users create vector drawings in Inkscape, as it is free and available for Windows, Mac and Linux. For more information and specific guidance on using Inkscape for designing for laser cutting, please see [[Laser Cutter Inkscape|LaserCutterInkscape]].
 
 ### Step 2: Obtain materials
 
@@ -89,11 +91,11 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 
 > #### ⚠️  **DO NOT USE THE FOLLOWING MATERIALS!** ⚠️ 
 >  
-> * **PVC or Vinyl** - they release harmful gasses that could be fatal if inhaled, and can also significantly damage the laser cutter
+> * **PVC or Vinyl** - they release harmful gasses that are known to be corrosive to lung tissue if inhaled, and can also significantly damage the laser cutter
 > * **Metals** - Sophia isn't powerful enough to cut metals, and they can reflect the laser beam causing significant damage
 > * Anything not known to be safe: Ask a member of DoES team first!
 >  
-> See also: Hackaday has a [tutorial](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how to determine if other materials are safe or dangerous for laser cutting.
+> See also: Hackaday has a [starting point](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how start identifying an unknown plastic.
 
 ### Step 3: Turn on 5 minutes before use
 
@@ -103,7 +105,6 @@ A list of materials suitable for laser cutting and suppliers can be found on the
     * If it beeps press `Escape` to reset
 * Place exhaust tube out of window pointing **up**
     * If you point it down then the smoke goes straight into the office below!
-    * Do not put anything in the black bin with a lit on it, as it is used to help ventillation
 
 ### Step 4: Prepare and Cut
 
@@ -111,7 +112,7 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 
 * Make sure layers are in the correct order, i.e. etching before cutting
 * Make sure you have specified the correct settings for each layer:
-    * Cut vs. Engrave
+    * Cut (follow the line) vs. Engrave (pass backwards and forwards and fire the laser inside an enclosed area)
     * Power & Speed
     * See: [[Cut & Etch Settings|CutEtchSettingsSophia]] for more information
 * Place material in laser cutter and then **focus laser**, top of "ruler" should be level with flat metal part of laser head
