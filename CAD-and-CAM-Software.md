@@ -16,6 +16,9 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [OpenSCAD](http://www.openscad.org/)
 * Programmatically create 3D models
 
+### [Processing](https://processing.org/)
+* Programatically create 3D models (and many other things too)
+
 # Vector graphics
 
 ### Inkscape
