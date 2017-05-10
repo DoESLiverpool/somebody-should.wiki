@@ -1,75 +1,168 @@
-This page is for the smaller laser cutter which most people will use.  The [[Sticky Label printer]] is on the same computer.
+![HPC Laser LS3040](./img/tools/sophia.png)
 
-### Booking
-See [[LaserCutting#Booking]] for details on how to book the laser.  Here are quicklinks to the 
-[Sophia Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London) and the [booking page](https://doesliverpool.youcanbook.me/) where you can please book only one day at a time.  
+Quick links: [[Booking|LaserCutterSophia#booking]] • [[Usage|LaserCutterSophia#using the machine]] • [[Troubleshooting|LaserCutterSophia#troubleshooting]] • [[Maintenance|LaserCutterSophia#maintenance]]
 
-## General Info & Size 
-The DoES Liverpool Laser Cutter is an [LS3040 from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=80)
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+| "Sophia" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=128) | LS3040 | [[Workshop|Rooms]] | [[Wiki|UserGuideSophia]] | [Tool: Laser Cutter - Small (Sophia)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Small%20%28Sophia%29) | TBC |
 
-The kerf (width of cut made by the laser) is 0.15mm (usually this doesn't make any difference, but it's handy to know).
+# Overview
 
-The bed size is supposedly A3 but due to some "features" of its layout we can only fit specific sizes of material, this diagram illustrates:
+This machine uses a laser to etch and/or cut sheets of wood and plastic to a design of your making.
 
-![](https://raw.githubusercontent.com/wiki/DoESLiverpool/wiki/lasercut.png)
+It's particularly useful for consistently applying complex designs and shapes to your material. If you want to work with larger materials, use the bigger laser cutter - Gerald. If you want to work with materials that aren't compatible with laser cutters, we have some milling machines that you can use as an alternative.
 
- * Resting on the outer edges does mean that the material is raised from the honeycomb by a very small amount
- * The posts holding the bed up mean that the bed is a fair bit smaller than it looks
- * This diagram shows the size of material that will fit on the bed. Please note that there are small areas on the lower and right area which the laser does not reach which are not displayed on the image above.
+### How it works
 
+You create a design in InkScape, then load it in the laser cutter software which allows you to select which bits of the design to process, and the speed and intensity of the laser for those bits - this defines the amount to which the laser will burn in to your material. A low power will etch, a high power will cut. You then place your material in the laser cutter, send the commands to it from the software and it starts etching and cutting your design.
 
-## Check list
-##### General prep
- 1. Turn laser on 5 minutes before cutting.
- 1. Place exhaust tube out of window pointing **up** (if you point it down then the smoke goes straight into the office below!)
+### Specifications
 
-##### For each cut
-  1. Make sure layers are in the correct order, i.e. etching before cutting
-  1. Make sure you have specified the correct settings for each layer: cut vs engrave, and power & speed settings.
-  1. Place material in laser cutter and then **focus laser**, top of "ruler" should be level with flat metal part of laser head.
-  1. **REMOVE BED ADJUSTMENT TOOL** 
-  1. _**CHECK TO MAKE SURE THAT YOU REMOVED BED ADJUSTMENT TOOL**_
-  1. Check that you've set the Laser Origin (blue diamond/dot on the screen around t to the place you expect. TOP-LEFT is usually set: Observe the TOP and LEFT labels on Sophia's bed so you can predict where it will cut from.
-  1. Click "Download" in software, "Delete All" and "Download Current"
-  1. Click "Test" button to make sure your cut will fit on your material.
-  1. Close lid
-  1. Press Start to start cutting.
+* **Cutting Depth:** 0 - 8 mm acrylic
+* **Cutting Speed:** 400 mm/s
+* **Engraving Depth:** 0 - 1.5 mm acrylic
+* **Engraving Speed:** 800 mm/s
+* **Kerf:**  0.15 mm (width of cut made by the laser)
+* **Minimum Character Size:** 1.5mm by 1.5mm
+* **Positioning Precision:** 0.01mm
+* **Work Area:** 420 x 300 mm (...ish, see notes below)
 
-A more detailed [[UserGuideSophia]].
+The work area (bed size) is supposedly A3, but due to some "features" of its layout we can only fit specific sizes of material:
 
-Some [[LaserCutterTraining]] information.
+![Sophia Material Sizes](./lasercut.png)
 
-There is a separate page on [[LaserCutterInkscape]].
+* Resting on the outer edges does mean that the material is raised from the honeycomb by a very small amount
+* The posts holding the bed up mean that the bed is a fair bit smaller than it looks
+* This diagram shows the size of material that will fit on the bed. Please note that there are small areas on the lower and right area which the laser does not reach which are not displayed on the image above.
 
-## Materials
-For power and speed settings for materials cut on Sophia see [[CutEtchSettingsSophia]]  
-General details of materials suitable for laser cutting and suppliers are listed in [[LaserMaterials]].
+### History
 
-## "Do Not Cut" Materials
-You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
+_TO-DO_
 
-http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
+# Booking
 
+This is one of the most widely used machines in the workshop, so you need to book it in advance if you want to use it. For more information, see the [[Booking Guide|LaserCutting#Booking]] and then head over to the [booking page](https://doesliverpool.youcanbook.me/) to book a session with Sophia.
 
-## Reporting Problems
+> Internal use: Bookings are registered on the [Sophia Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London).
 
-Should you have a problem when using the laser cutter and the technician, or another suitable organiser is not available to look at the machine at the time, you should report what's happened, and the state of the cutter on the DoES Liverpool [Issues list](https://github.com/DoESLiverpool/somebody-should/issues Issues List). (requires a github account)
+# Using the machine
 
-You should:
- 1. Make a quick summary of the problem in the title,
- 1. Provide details of the chain of events that caused the problem (detailed enough that someone can recreate the same conditions again),
- 1. Mark the issue with the label of the cutter, i.e. **Sophia the Smaller Laser Cutter** or **Gerald the Gigantic Laser Cutter**,
- 1. If the cutter in question is not suitable for anyone to use, mark the issue with the label **Broken**, otherwise mark it **Bug**,
- 1. If the problem has been caused by a particular cut file, save it to the **Error** folder on the respective cutter's computer and give the name in the issue.
+> ⚠️  **YOU MUST RECEIVE TRAINING BEFORE USING THIS MACHINE**
+>  
+> If you have not had training yet, speak to a member of the DoES team. You will not be allowed to use the machine prior to completing training, even if you have a paid booking.
 
-## Common Problems 
+To use this machine, you'll need to:
 
- * Reports "Soft Stop" on the control panel with double beep: 
-  * Generally you have placed the origin in the wrong place in **Immediate mode** or the artwork is bigger than the work area. (Note that someone else may have changed the origin from where you expect it to be)
- * Won't seem to Datum properly; head plate continues past Datum point and makes grinding noise.
-  * Hit stop and check the metal bar at the back end of the mirror/cut head plate clears the screw at the top of the bed in the top-left corner; if it hits or scrapes the screw it wont hit the datum point. A gentle bend upwards should allow it to clear the screw.
- * If a dxf file or folder path contains non-ascii characters, the import process may fail silently, i.e. when importing, the file will appear to open, but no cutting shapes appear. Renaming the offending file/folder will fix the issue. 
+* Follow safety precautions
+* Turn on 5 minutes before use
+* Prepare and Cut
 
-## Maintenance
-For maintenance notes see [[MaintenanceSophia]]
+Let's get started...
 
+### Safety precautions
+
+The laser cutter, if not used and monitored properly, can be a very dangerous machine to you and others in the building.
+
+![Class Red Equipment](./img/risk/class-red.png)
+
+* [[Workshop Safety]]
+* DoES Workshop Rule Zero: DO NOT BE ON FIRE!
+* RISK OF FIRE: Do not leave the laser cutter unattended, monitor at all times during use.
+* RISK OF BLINDING: Do not open the cover while the laser is active.
+* See also: [[LaserCutterTraining]]
+
+### Step 1: Create your design
+
+We use InkScape, for more information and specific guidance on designing for use with a laser cutter, please see [[Laser Cutter Inkscape|LaserCutterInkscape]].
+
+### Step 2: Obtain materials
+
+A list of materials suitable for laser cutting and suppliers can be found on the [[Laser Materials|LaserMaterials]] page.
+
+> #### ⚠️  **DO NOT USE THE FOLLOWING MATERIALS!** ⚠️ 
+>  
+> * Vinyl - it releases chlorine gas which can be fatal if inhaled and also significantly damage the laser cutter
+> * Metals - Sophia isn't powerful enough to cut metals, and they can reflect the laser beam causing significant damage
+> * Anything not know to be safe: Ask a member of DoES team first!
+>  
+> See also: Hackaday has a [tutorial](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how to determine if other materials are safe or dangerous for laser cutting.
+
+The power and speed settings depend on material being used, for guidance see [[Cut & Etch Settings|CutEtchSettingsSophia]].
+
+### Step 3: Turn on 5 minutes before use
+
+* Turn laser on 5 minutes before cutting
+* Place exhaust tube out of window pointing **up** (if you point it down then the smoke goes straight into the office below!)
+
+### Step 4: Prepare and Cut
+
+> ℹ️  **You need to do this before each cut!**
+
+* Make sure layers are in the correct order, i.e. etching before cutting
+* Make sure you have specified the correct settings for each layer:
+    * Cut vs. Engrave
+    * Power & Speed
+* Place material in laser cutter and then **focus laser**, top of "ruler" should be level with flat metal part of laser head
+* **REMOVE BED ADJUSTMENT TOOL** 
+* _**CHECK TO MAKE SURE THAT YOU REMOVED BED ADJUSTMENT TOOL**_
+* Check that you've set the Laser Origin (blue diamond/dot on the screen around `t` to the place you expect.
+    * TOP-LEFT is usually set
+    * Observe the TOP and LEFT labels on Sophia's bed so you can predict where it will cut from.
+* Click `Download` in software, `Delete All` and `Download Current`
+* Click `Test` button to make sure your cut will fit on your material
+* Close the lid of the laser cutter
+* Press Start to start cutting.
+
+### Hints & Tips
+
+_TO-DO_
+
+### Minimising waste
+
+* **Reduce:** The online site [SVGnest](http://svgnest.com/) can help pack shapes in to a smaller layout
+* **Reuse:** If there are sufficiently large pieces of material left after cutting, store them so others can use them
+* **Upcycle:** _can waste be upcycled to something else?_
+* **Recycle:** Depending on the material, you might be able to recycle it in the bins near the kitchen.
+* **Disposal:** For any remaining waste, please put it in the workshop bin.
+* **General:** [[Waste, recycling and cleaning up]]
+
+# Troubleshooting
+
+Solutions to common problems are listed further down this page - if they don't help, please [create an issue ticket](https://github.com/DoESLiverpool/somebody-should/issues/new) and:
+
+* Provide details of the chain of events that caused the problem
+    * sufficient detail for someone to recreate the problem
+* Add a label (via option in sidebar) of `Tool: Laser Cutter - Small (Sophia)`
+* Add a label `Broken` if it's a serious problem and nobody should use the machine until it's fixed
+    * Otherwise, add a label `Bug`
+* If the problem has been caused by a particular cut file, save it to the `Error` folder on the PC you were printing from, and mention the filename in the issue ticket
+
+### Shows `Soft Stop` on the control panel and emits double beep sound
+
+* Generally you have placed the origin in the wrong place in **Immediate mode** or the artwork is bigger than the work area. (Note that someone else may have changed the origin from where you expect it to be)
+
+### Won't Datum properly; head plate continues past Datum point and makes grinding noise
+
+* Hit `Stop` and check the metal bar at the back end of the mirror/cut head plate clears the screw at the top of the bed in the top-left corner; if it hits or scrapes the screw it won't hit the datum point...
+* A gentle bend upwards should allow it to clear the screw
+
+### After importing a `.dxf` file, no cutting shapes appear
+
+* Check your filename and folder names in the path to that file to make sure they are using only basic alphanumeric (a-z, A-Z, 0-9) characters; non-ASCII characters cause the problem (it will look like it's imported, but no shapes appear)
+* Renaming the offending file/folder to use basic characters will fix the issue
+
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `<label name>` as applicable
+    * If broken, add `Broken` label, otherwise add the `Bug` label
+    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If parts or consumables need purchasing, add `Shopping` label
+* See [[MaintenanceSophia]] for guidance on common maintenance tasks
+* _where to buy spare parts?_
+* Consumables: [[Laser Materials|LaserMaterials]]
+
+# See also
+
+* [[Gerald|LaserCutterGerald]] - the gigantic laser cutter
+* The [[Sticky Label printer]] is on the computer that's connected to Sophia
