@@ -18,14 +18,10 @@ You create a vector design and load a DXF of it in the laser cutter software, wh
 
 ### Specifications
 
-* **Cutting Depth:** 0 - 6 mm acrylic
-* **Cutting Speed:** 400 mm/s
-* **Engraving Depth:** 0 - 1.5 mm acrylic
-* **Engraving Speed:** 800 mm/s
-* **Kerf:**  0.2 mm (width of cut made by the laser)
-* **Minimum Character Size:** 1.5mm by 1.5mm
-* **Positioning Precision:** ±0.25mm
-* **Work Area:** 420 x 300 mm _...ish, see notes below_
+* Cutting Depth: up to 6 mm wood and acrylic _thinner is better_
+* Kerf:  0.2 mm (width of cut made by the laser)
+* Positioning Precision: ±0.25mm
+* Work Area: 420 x 300 mm _...ish, see notes below_
 
 The work area (bed size) is supposedly A3, but because the bed adjustment posts encroach on the work area, we can only fit specific sizes of material:
 
