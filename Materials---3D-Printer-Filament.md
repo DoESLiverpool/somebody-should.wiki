@@ -22,8 +22,9 @@ Got good links explaining the difference between different types of filament? Li
 
 ## Suppliers
 
-* [Faberdashery](http://www.faberdashery.co.uk/products-page/)
-* [iMakr](https://www.imakr.com/en/13-consumables)
-* [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp)
-* [rigid.ink](https://rigid.ink/)
-* [MatterHackers](https://www.matterhackers.com)
+* [Faberdashery](http://www.faberdashery.co.uk/products-page/) - UK
+* [iMakr](https://www.imakr.com/en/13-consumables) - UK
+* [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp) - UK
+* [rigid.ink](https://rigid.ink/) - UK
+* [MatterHackers](https://www.matterhackers.com) - USA
+* [Dream3D](https://www.dream3d.co.uk/3d-printer-filament/) - UK
