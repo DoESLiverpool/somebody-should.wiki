@@ -20,6 +20,12 @@ Got good links explaining the difference between different types of filament? Li
 * [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare) - great primer guide
 * [All3DP](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/) - summary chart followed by in-depth info on each one
 
+## DoES Filament Stock
+
+* We have spools of several common types of filament in the workshop:
+    * We charge based on the length and type of filament used
+    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
+
 ## Suppliers
 
 * [Faberdashery](http://www.faberdashery.co.uk/products-page/) - UK
