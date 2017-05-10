@@ -102,7 +102,7 @@ The power and speed settings depend on material being used, for guidance see [[C
 
 ### Step 4: Prepare and Cut
 
-> ℹ️  **You need to do this before each cut!**
+> ℹ️  **You need to do this for each cut!**
 
 * Make sure layers are in the correct order, i.e. etching before cutting
 * Make sure you have specified the correct settings for each layer:
