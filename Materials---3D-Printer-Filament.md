@@ -1,4 +1,4 @@
-## Filament Summary
+## Printer Summary
 
 The type of filament you can use depends on the printer, here's a summary:
 
@@ -12,6 +12,12 @@ The type of filament you can use depends on the printer, here's a summary:
 | ? | Makerbot Cupcake | 3mm | ABS, PLA | Fused Filament Fabrication |
 
 > Note: The RepRap and Makerbot are old printers and don't get used much any more.
+
+## Filament Guide
+
+Got good links explaining the difference between different types of filament? List them here!
+
+* [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare)
 
 ## Suppliers
 
