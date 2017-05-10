@@ -46,12 +46,8 @@
 * [[PC Systems]] - computers in the workshop
 
 ### CAD/CAM Software
- * [OnShape](https://www.onshape.com/): Browser-based full CAD system as good as solidworks.  See Julian for help
- * [Autodesk Fusion](http://www.autodesk.com/products/fusion-360/overview): 3D CAD that can generate toolpaths.  See Martin.
- * [OpenSCAD](http://www.openscad.org/): CAD by code.
- * [[LaserCutterInkscape]]
- * [[JavascriptToSVG]]: Help with programatically generating shapes for 2D cutting
- * [SVGnest](http://svgnest.com/) - rotates and moves SVG shapes so they take up least space possible
+
+* See [[CAD and CAM Software]]
 
 ### Infrastructure
 
