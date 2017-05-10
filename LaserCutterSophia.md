@@ -162,7 +162,7 @@ Solutions to common problems are listed further down this page - if they don't h
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
     * Label the issue: `<label name>` as applicable
     * If broken, add `Broken` label, otherwise add the `Bug` label
-    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If general maintenance required, add `Maintenance` label
     * If parts or consumables need purchasing, add `Shopping` label
 * See [[MaintenanceSophia]] for guidance on common maintenance tasks
 * _where to buy spare parts?_
