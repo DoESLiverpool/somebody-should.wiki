@@ -51,7 +51,9 @@ For more information, see the [[Booking Guide|LaserCutting#Booking]] and then he
 
 > ⚠️  **YOU MUST RECEIVE TRAINING BEFORE USING THIS MACHINE**
 >  
-> If you have not had training yet, speak to a member of the DoES team. You will not be allowed to use the machine prior to completing training, even if you have a paid booking.
+> If you have not had training yet, speak to a member of the DoES team.
+>  
+> You will not be allowed to use the machine prior to completing training, even if you have a paid booking.
 
 To use this machine, you'll need to:
 
