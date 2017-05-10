@@ -87,9 +87,9 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 
 > #### ⚠️  **DO NOT USE THE FOLLOWING MATERIALS!** ⚠️ 
 >  
-> * Vinyl - it releases chlorine gas which can be fatal if inhaled and also significantly damage the laser cutter
-> * Metals - Sophia isn't powerful enough to cut metals, and they can reflect the laser beam causing significant damage
-> * Anything not know to be safe: Ask a member of DoES team first!
+> * **Vinyl** - it releases chlorine gas which can be fatal if inhaled and also significantly damage the laser cutter
+> * **Metals** - Sophia isn't powerful enough to cut metals, and they can reflect the laser beam causing significant damage
+> * Anything not known to be safe: Ask a member of DoES team first!
 >  
 > See also: Hackaday has a [tutorial](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how to determine if other materials are safe or dangerous for laser cutting.
 
