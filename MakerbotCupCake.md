@@ -1,6 +1,8 @@
-Makerbot CupCake 3D Printer
+> This page is currently being reconstructed after an accidental overwrite last year. Lots of the info is outdated.
+>  
+> New software/firmware: http://www.thingiverse.com/thing:32084
 
-New software: http://www.thingiverse.com/thing:32084
+Makerbot CupCake 3D Printer
 
 The 3D printer at DoES Liverpool is a [http://wiki.makerbot.com/cupcake Makerbot CupCake]. It connects to your computer via USB and controlled via the ReplicatorG software.
 
