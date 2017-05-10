@@ -98,7 +98,12 @@ The power and speed settings depend on material being used, for guidance see [[C
 ### Step 3: Turn on 5 minutes before use
 
 * Turn laser on 5 minutes before cutting
-* Place exhaust tube out of window pointing **up** (if you point it down then the smoke goes straight into the office below!)
+    * Turn key (on the right side of the machine) to start laser cutter
+    * It makes a lot of noise so you'll know when it's on
+    * If it beeps press `Escape` to reset
+* Place exhaust tube out of window pointing **up**
+    * If you point it down then the smoke goes straight into the office below!
+    * Do not put anything in the black bin with a lit on it, as it is used to help ventillation
 
 ### Step 4: Prepare and Cut
 
