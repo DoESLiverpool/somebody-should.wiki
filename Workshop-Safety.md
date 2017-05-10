@@ -51,24 +51,24 @@ Our equipment and tools are categorised in to three groups based on risk potenti
 
 # Use of materials
 
-* MDF and some hard woods produce carcinogenic particulate when using high speed cutting tools:
+* **MDF and some hard woods** produce carcinogenic particulate when using high speed cutting tools:
     * MDF such ***should not be cut with power tools*** in our mixed-use workshop,
     * MDF is safe to cut in the laser cutter, although non-laser grade may produce small amounts of formaldehyde when laser cut,
     * Use vacuum extractor if present
     * Wear a dust mask
     * Ensure good ventilation (windows open or exhausts working properly)
     * Avoid using if the workshop is busy
-* Any PVC or Vinyl should not be melted or heated to thermal breakdown:
+* Any **PVC or Vinyl** should not be melted or heated to thermal breakdown:
     * It releases hydrogen chloride/vinyl chloride/chlorine gas which are corrosive to lungs and machines. 
     * ***Never*** use these material in a laser cutter
-* Polycarbonate and ABS do not cut well in the laser cutter:
+* **Polycarbonate and ABS** do not cut well in the laser cutter:
    * Both leave sticky brown residue in the cut that limits efficiency,
    * Thicker materials (>1mm) don't cut through at all, 
-   * Polycarbonate releases trace amounts of benzine when laser cut. 
-* Other plastics may not be safe to cut in the laser:
+   * Polycarbonate releases trace amounts of benzine when laser cut
+* **Other plastics** may not be safe to cut in the laser:
    * The Manufacturer's Data Sheet (MSDS) is the gold standard for determining if a material is safe to laser cut, 
-   * look specifically for the chemicals produced during thermal breakdown. 
-* Metals can damage or break machines:
+   * Look specifically for the chemicals produced during thermal breakdown. 
+* **Metals** can damage or break machines:
     * Our laser cutters aren't powerful enough to cut metal, have no reflection shielding, and is the wrong wavelength laser light for metals,
     * There are limits to what our other equipment can do with metal
     * Always ask a member of staff for guidance before working with metal
