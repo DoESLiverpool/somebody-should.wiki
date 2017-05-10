@@ -21,7 +21,7 @@ _TO-DO_
 * **Layer resolution:** 0.15, 0.20, 0.25, 0.30, 0.35, 0.40mm
 * **Print speed:** ?
 * **Travel speed:** ?
-* **Filament diameter:** 1.75 mm
+* **Filament diameter:** _not sure which: 1.75 mm or 2.85?_
 * **Nozzle diameter:** ?
 * **Operating nozzle temperature:** ? - 260°C
 * **Operating heated bed temperature:** ?
