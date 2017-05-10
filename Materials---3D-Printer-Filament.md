@@ -17,7 +17,8 @@ The type of filament you can use depends on the printer, here's a summary:
 
 Got good links explaining the difference between different types of filament? List them here!
 
-* [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare)
+* [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare) - great primer guide
+* [All3DP](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/) - summary chart followed by in-depth info on each one
 
 ## Suppliers
 
