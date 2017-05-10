@@ -58,6 +58,8 @@ For more information, see the [[Booking Guide|LaserCutting#Booking]] and then he
 To use this machine, you'll need to:
 
 * Follow safety precautions
+* Crate your design
+* Obtain materials
 * Turn on 5 minutes before use
 * Prepare and Cut
 
