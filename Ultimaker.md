@@ -59,7 +59,11 @@ The machine is generally safe to use, but there is a risk of injury if you start
 * It can import most of the common 3D file formats fairly reliably
 * Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
-### Step 2: Convert to G-Code
+### Step 2: Obtain materials
+
+See [[Materials 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
+
+### Step 3: Convert to G-Code
 
 * Load Cura and open (STL file) or import your 3D model
 * Get the SD card from the front slot in the Ultimaker, and put it in your computer
@@ -67,15 +71,6 @@ The machine is generally safe to use, but there is a risk of injury if you start
 * From the menu: `File` > `Print`
     * This creates the G-code file
     * Save it to the SD card
-
-### Step 3: Set printer filament
-
-* We have spools of several common types of filament in the workshop:
-    * We charge based on the length and type of filament used
-    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
-* Or, you can buy your own filament and bring it with you to the workshop:
-    * Use 2.85mm PLA filament (it's often listed as 3mm on websites)
-    * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/).
 
 ### Step 4: Print the object
 
@@ -118,7 +113,7 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
     * If parts need purchasing, add `Shopping` label
 * Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. 
 * [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts) sell spare parts
-* [Faberdashery](http://www.faberdashery.co.uk/products-page/) sell printer filament
+* Consumables: [[Materials 3D Printer Filament]]
 * We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
 
 # See also
