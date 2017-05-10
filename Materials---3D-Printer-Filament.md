@@ -25,3 +25,4 @@ Got good links explaining the difference between different types of filament? Li
 * [iMakr](https://www.imakr.com/en/13-consumables)
 * [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp)
 * [rigid.ink](https://rigid.ink/)
+* [MatterHackers](https://www.matterhackers.com)
