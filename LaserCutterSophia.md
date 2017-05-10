@@ -126,7 +126,7 @@ _TO-DO_
 ### Minimising waste
 
 * **Reduce:** The online site [SVGnest](http://svgnest.com/) can help pack shapes in to a smaller layout
-* **Reuse:** If there are sufficiently large pieces of material left after cutting, store them so others can use them
+* **Reuse:** Put any sufficiently large offcuts in the top drawer under the laser cutter so others can use them
 * **Upcycle:** _can waste be upcycled to something else?_
 * **Recycle:** Depending on the material, you might be able to recycle it in the bins near the kitchen.
 * **Disposal:** For any remaining waste, please put it in the workshop bin.
