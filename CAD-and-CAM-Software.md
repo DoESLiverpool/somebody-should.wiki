@@ -36,3 +36,9 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [SVGnest](http://svgnest.com/)
 * Rotates and moves shapes so they take up least space possible
 * Result = Less material used in your projects!
+
+# Electronics
+
+### [DesignSpark PCB](https://www.rs-online.com/designspark/pcb-software)
+* Free
+* Can create Gerbers, etc.
