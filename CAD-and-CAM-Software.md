@@ -18,6 +18,8 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 
 ### [Processing](https://processing.org/)
 * Programatically create 3D models (and many other things too)
+* It is possible to generate 3D forms for STL export
+* See John O'Shea for help
 
 # Vector graphics
 
