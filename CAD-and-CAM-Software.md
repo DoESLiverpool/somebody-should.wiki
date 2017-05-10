@@ -2,6 +2,8 @@ This page lists some of the common CAD and CAM software that DoES members use.
 
 # 3D Graphics
 
+If you're new to 3D modelling, here's a [series of video tutorials](https://www.onshape.com/learn/learn-cad) that teach you the basics.
+
 ### [OnShape](https://www.onshape.com/)
 * Browser-based
 * As good as solidworks!
