@@ -13,8 +13,9 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * Can generate toolpaths
 * See Martin for help
 
-### [Google SketchUp](https://www.sketchup.com/)
+### [SketchUp](https://www.sketchup.com/)
 * Can create STL files (might need a plugin - not checked recently)
+* [Wikipedia: SketchUp](https://en.wikipedia.org/wiki/SketchUp)
 
 ### [OpenSCAD](http://www.openscad.org/)
 * Programmatically create 3D models
