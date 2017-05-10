@@ -25,7 +25,7 @@ You create a design in InkScape, then load it in the laser cutter software which
 * **Kerf:**  0.15 mm (width of cut made by the laser)
 * **Minimum Character Size:** 1.5mm by 1.5mm
 * **Positioning Precision:** 0.01mm
-* **Work Area:** 420 x 300 mm (...ish, see notes below)
+* **Work Area:** 420 x 300 mm _...ish, see notes below_
 
 The work area (bed size) is supposedly A3, but due to some "features" of its layout we can only fit specific sizes of material:
 
