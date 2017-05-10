@@ -93,8 +93,6 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 >  
 > See also: Hackaday has a [tutorial](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how to determine if other materials are safe or dangerous for laser cutting.
 
-The power and speed settings depend on material being used, for guidance see [[Cut & Etch Settings|CutEtchSettingsSophia]].
-
 ### Step 3: Turn on 5 minutes before use
 
 * Turn laser on 5 minutes before cutting
@@ -113,6 +111,7 @@ The power and speed settings depend on material being used, for guidance see [[C
 * Make sure you have specified the correct settings for each layer:
     * Cut vs. Engrave
     * Power & Speed
+    * See: [[Cut & Etch Settings|CutEtchSettingsSophia]] for more information
 * Place material in laser cutter and then **focus laser**, top of "ruler" should be level with flat metal part of laser head
 * **REMOVE BED ADJUSTMENT TOOL** 
 * _**CHECK TO MAKE SURE THAT YOU REMOVED BED ADJUSTMENT TOOL**_
