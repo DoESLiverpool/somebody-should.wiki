@@ -3,9 +3,12 @@ There are plenty of materials that can be safely cut on our Laser Cutters such a
 
 ## "Do Not Cut" Materials
 While we encourage using unusual materials in our cutters there are some materials which should never be cut. 
-**You can not cut vinyl on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter.** You also can not cut metal on our particular laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
 
-http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/ has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it's unsafe to cut.
+ * **Do not cut vinyl or PVC** on a laser cutter as it releases chlorine gas which is both noxious and corrosive so is dangerous to inhale and seriously damages the laser cutter. 
+ * **Do not cut metal** on our CO2 laser cutter as it is not powerful enough and reflects the beam, damaging the cutter.
+ * **Do not cut multiple stacked sheets** as they are _very likely_ to ignite. Corrugated cardboard is a particularly sensitive material, and is quite likely to set it's self on fire without cutting all the way through.
+
+[Hackaday](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) has some instructions on how to perform a hot-wire test to check what an unidentified material contains to see if it is specifically unsafe to cut. But you should always know that the material you are cutting is laser safe before using the cutter. The Manufacturer's Data Sheet (MSDS) is the gold standard for this information.
 
 ## Suppliers
 We keep a small stock of 300mm square Acrylic and Birch Plywood (3mm) that you can buy to use, and you are welcome to anything in the offcuts drawer. Otherwise you will need to bring your own materials.
