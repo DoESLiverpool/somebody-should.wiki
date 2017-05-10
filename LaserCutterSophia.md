@@ -10,7 +10,9 @@ Quick links: [[Booking|LaserCutterSophia#booking]] • [[Usage|LaserCutterSophia
 
 This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making.
 
-It's particularly useful for consistently applying complex designs and shapes to your material. If you want to work with larger materials, use the bigger laser cutter - Gerald. If you want to work with materials that aren't compatible with laser cutters, we have some milling machines that you can use as an alternative.
+https://youtu.be/uBhYgjeMwEA
+
+It's great for replicating complex designs in various materials. If you want to work with larger materials, use the bigger laser cutter - Gerald. If you want to work with materials that aren't compatible with laser cutters, we have some drilling and milling machines that you can use as an alternative.
 
 ### How it works
 
