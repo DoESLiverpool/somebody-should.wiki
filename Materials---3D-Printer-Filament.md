@@ -18,3 +18,4 @@ The type of filament you can use depends on the printer, here's a summary:
 * [Faberdashery](http://www.faberdashery.co.uk/products-page/)
 * [iMakr](https://www.imakr.com/en/13-consumables)
 * [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp)
+* [rigid.ink](https://rigid.ink/)
