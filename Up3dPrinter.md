@@ -55,14 +55,7 @@ _TO-DO_
 
 ### Step 2: Obtain materials
 
-The printer consumes filament:
-
-* We have spools of several common types of filament in the workshop:
-    * We charge based on the length and type of filament used
-    * If you've used up a reel of filament, or want more colours, [create an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know so we can order some
-* Or, you can buy your own filament and bring it with you to the workshop:
-    * Use 2.85mm ABS, ABS+ or PLA filament (it's sometimes listed as 3mm on websites)
-    * A good supplier is [Faberdashery](http://www.faberdashery.co.uk/products-page/)
+See [[Materials 3D Printer Filament]] - you'll need 2.85mm ABS, ABS+ or PLA filament.
 
 ### Step 3: Set filament in printer
 
