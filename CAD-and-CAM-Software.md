@@ -1,0 +1,27 @@
+This page lists some of the common CAD and CAM software that DoES members use.
+
+# 3D Graphics
+
+### [OnShape](https://www.onshape.com/)
+* Browser-based
+* As good as solidworks!
+* See Julian for help
+
+### [Autodesk Fusion 360](http://www.autodesk.com/products/fusion-360/overview)
+* Can generate toolpaths
+* See Martin for help
+
+### [OpenSCAD](http://www.openscad.org/)
+* Programmatically create 3D models
+
+# Vector graphics
+
+### Inkscape
+* Our tool of choice for [[laser cutters|LaserCutterInkscape]] and [[vinyl cutter|RolandVinylCutter]]
+
+### [[JavascriptToSVG]]
+* Programatically generate shapes for 2D cutting
+
+### [SVGnest](http://svgnest.com/)
+* Rotates and moves shapes so they take up least space possible
+* Result = Less material used in your projects!
