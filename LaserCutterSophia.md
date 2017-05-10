@@ -41,7 +41,9 @@ _TO-DO_
 
 # Booking
 
-This is one of the most widely used machines in the workshop, so you need to book it in advance if you want to use it. For more information, see the [[Booking Guide|LaserCutting#Booking]] and then head over to the [booking page](https://doesliverpool.youcanbook.me/) to book a session with Sophia.
+This is one of the most widely used machines in the workshop, so you need to book it in advance if you want to use it.
+
+For more information, see the [[Booking Guide|LaserCutting#Booking]] and then head over to the [booking page](https://doesliverpool.youcanbook.me/) to book a session with Sophia.
 
 > Internal use: Bookings are registered on the [Sophia Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_uf4b6b79iq6dd7to8rsm8egpgs%40group.calendar.google.com&ctz=Europe/London).
 
