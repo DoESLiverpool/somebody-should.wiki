@@ -7,8 +7,8 @@
 ### Cutters
 
 * [[LaserCutting]] - read first before using them!
-    * [[Sophia|LaserCutterSophia]]the Small • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
-    * [[Gerald|LaserCutterGerald]]the Gigantic • [[Etch Settings|CutEtchSettingsGerald]]
+    * [[Sophia|LaserCutterSophia]] the Small • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
+    * [[Gerald|LaserCutterGerald]] the Gigantic • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Training|LaserCutterTraining]]
     * [[Sensors|LasersSensor]] - current & temp sensors
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
