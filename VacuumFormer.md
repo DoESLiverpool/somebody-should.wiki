@@ -10,7 +10,10 @@ Quick links: [[Usage|VacuumFormer#using the machine]] • [[Troubleshooting|Vacu
 
 This machine takes a plastic sheet and moulds it over a physical object, known as a "buck".
 
-Depending on the type of plastic sheet used, you can create anything from plant pots to face masks to easter egg moulds.
+Why would you want to do this? Some examples:
+
+* [Prototyping product design](https://youtu.be/nAGFji23ZZk) (youtube vid)
+* [Shrink wrapping, making moulds](https://youtu.be/cS-pt3WlwAo) (youtube vid)
 
 ### How it works
 
