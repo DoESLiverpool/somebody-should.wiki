@@ -74,7 +74,6 @@ summarise dangers
 
 ### Minimising waste
 
-* **Avoid:** _don't create useless stuff!_
 * **Reduce:** _how to minimise materials used?_
 * **Reuse:** _can waste be reused?_
 * **Upcycle:** _can waste be upcycled to something else?_
@@ -93,9 +92,9 @@ how to resolve that issue
 # Maintenance
 
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
-    * Label the issue: `<label name>` as applicable
-    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
-    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * Label the issue: `<label name>`
+    * If broken, add `Broken` label
+    * If maintenance required, add `Maintenance` label
     * If parts or consumables need purchasing, add `Shopping` label
 * _where spare parts are stored?_
 * _where to buy spare parts?_
