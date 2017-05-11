@@ -61,7 +61,7 @@ This is a consumer-oriented machine, so it's very safe to use. Just be careful o
 
 ### Step 2: Obtain materials
 
-See [[Materials 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
+See [[Materials: 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
 
 ### Step 3: Convert to G-Code
 
@@ -112,7 +112,7 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
     * If parts need purchasing, add `Shopping` label
 * Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers. 
 * [iMakr](https://www.imakr.com/en/160-ultimaker-spare-parts) sell spare parts
-* Consumables: [[Materials 3D Printer Filament]]
+* Consumables: [[Materials: 3D Printer Filament]]
 * We've been recommended to upgrade to an [Olsen Block](https://www.dream3d.co.uk/product/ultimaker-2-olsson-block/) for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
 
 # See also
