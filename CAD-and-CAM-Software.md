@@ -30,7 +30,7 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 
 # Vector graphics
 
-### Inkscape
+### [Inkscape](https://inkscape.org/en/)
 * Our tool of choice for [[laser cutters|LaserCutterInkscape]] and [[vinyl cutter|RolandVinylCutter]]
 
 ### [[JavascriptToSVG]]
