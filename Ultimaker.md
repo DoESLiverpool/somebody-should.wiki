@@ -85,8 +85,7 @@ See [[Materials 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
 
 ### Minimising waste
 
-* Avoid: Don't print useless stuff.
-* Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
+* Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament, so consider reducing the infill (side effect: reduces rigidity of object).
 * Recycle: Depending on the plastic used, it can go in the recycling bins near the kitchen.
 * Disposal: If all else fails, put waste in the workshop bin
 
