@@ -14,3 +14,10 @@ There's a good video from Dangerous Prototypes showing the model down from that 
 |-------------|-----------|-------|---------|
 |AdrianMcEwan | £500      | No    |         |
 
+## We could make our own?
+
+* https://hackaday.com/tag/pick-and-place/
+* https://hackaday.com/tag/pick-and-place-machines/
+* https://hackaday.io/project/5200-pick-and-place-machine
+* https://hackaday.io/projects/tag/Pick%20and%20place
+* https://www.hackster.io/search?i=projects&q=pick%20and%20place
