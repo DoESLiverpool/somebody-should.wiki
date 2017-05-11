@@ -13,12 +13,13 @@ The type of filament you can use depends on the printer, here's a summary:
 
 > Note: The RepRap and Makerbot are old printers and don't get used much any more.
 
-## Filament Guide
+## Filament Guides
 
-Got good links explaining the difference between different types of filament? List them here!
+Articles explaining different filament types:
 
 * [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare) - great primer guide
 * [All3DP](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/) - summary chart followed by in-depth info on each one
+* [Shore Hardness Scale](https://www.smooth-on.com/page/durometer-shore-hardness-scale/) - how soft/rubbery/flexible is a filament?
 
 ## DoES Filament Stock
 
