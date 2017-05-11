@@ -55,7 +55,7 @@ _TO-DO_
 
 ### Step 2: Obtain materials
 
-See [[Materials 3D Printer Filament]] - you'll need 2.85mm ABS, ABS+ or PLA filament.
+See [[Materials: 3D Printer Filament]] - you'll need 2.85mm ABS, ABS+ or PLA filament.
 
 ### Step 3: Set filament in printer
 
@@ -77,7 +77,6 @@ Filament can come on a coil, rather than a roll, so you will need to roll it up 
 
 ### Minimising waste
 
-* Avoid: Don't print useless stuff.
 * Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament.
 * Recycle: Depending on the plastic used, it can go in the recycling bins near the kitchen.
 * Disposal: If all else fails, put waste in the workshop bin
@@ -116,10 +115,10 @@ Obviously, from time to time our filament will run out - either that, or you mig
 
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
     * Label the issue: `Tool: 3D Printer - UP3 (Rose)` or `Tool: 3D Printer - UP3 (Violet)` as applicable
-    * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
-    * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
+    * If broken, add `Broken` label
+    * If maintenance required, add `Maintenance` label
     * If parts or consumables need purchasing, add `Shopping` label
-* [Faberdashery](http://www.faberdashery.co.uk/products-page/) sell printer filament
+* Consumables: [[Materials: 3D Printer Filament]]
 
 # See also
 
