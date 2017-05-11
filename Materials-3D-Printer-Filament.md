@@ -34,5 +34,6 @@ Articles explaining different filament types:
 * [iMakr](https://www.imakr.com/en/13-consumables) - UK
 * [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp) - UK
 * [rigid.ink](https://rigid.ink/) - UK
-* [MatterHackers](https://www.matterhackers.com) - USA
+* [MatterHackers](https://www.matterhackers.com) - USA - huge selection, and some very unique speciality filaments
 * [Dream3D](https://www.dream3d.co.uk/3d-printer-filament/) - UK
+* [Deamon3Dprint](https://www.daemon3dprint.com/3d-printer-supplies/filaments.html) - UK - fairly small selection
