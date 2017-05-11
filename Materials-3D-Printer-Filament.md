@@ -44,3 +44,4 @@ Articles explaining different filament types:
 * [Global FSD](http://globalfsd.com/all-filaments-14-c.asp) - UK - sells small quantities of lots of filaments, also worst website ever
 * [Unicofil](http://www.unicofil.de/en/) - Rainbow coloured filament!!
 * [3DPrima](http://www.3dprima.com/en/filaments-for-3d-printers/) - SE
+* [Algix3D](http://algix3d.com/) - USA - Algae-based filament!
