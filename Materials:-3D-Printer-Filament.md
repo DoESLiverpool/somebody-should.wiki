@@ -1,6 +1,6 @@
 ## Filament Guides
 
-> Note: A summary of our 3D printers and what filaments they use is at the bottom of this page.
+> Note: A [[summary of our 3D printers|Materials: 3D Printer Filament#printer-summary]] and what filaments they use is at the bottom of this page.
 
 Articles explaining different filament types:
 
