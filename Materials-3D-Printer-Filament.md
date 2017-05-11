@@ -43,3 +43,4 @@ Articles explaining different filament types:
 * [ToyBuilder Labs](https://www.toybuilderlabs.com/collections/all) - USA - some of the best prices on speciality filaments (although postage would probably eradicate any savings)
 * [Global FSD](http://globalfsd.com/all-filaments-14-c.asp) - UK - sells small quantities of lots of filaments, also worst website ever
 * [Unicofil](http://www.unicofil.de/en/) - Rainbow coloured filament!!
+* [3DPrima](http://www.3dprima.com/en/filaments-for-3d-printers/) - SE
