@@ -34,6 +34,7 @@
 * [[Up3dPrinter]] - easy to use for beginners
 * [[MakerbotCupCake]] - more of a museum piece these days
 * [[RepRapPrusaMendel]] - more of a museum piece these days
+* Consumables: [[Materials: 3D Printer Filament]]
 
 ### Heat Formers
 
