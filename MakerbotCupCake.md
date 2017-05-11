@@ -76,7 +76,7 @@ _TO-DO_
 
 ### Step 3: Obtain materials
 
-See [[Materials 3D Printer Filament]], you'll need 3mm ABS or PLA.
+See [[Materials: 3D Printer Filament]], you'll need 3mm ABS or PLA.
 
 ### Step 4: Turn on the printer
 
@@ -142,7 +142,7 @@ If the advice below doesn't solve the problem, please [create a new issue](https
     * If parts or consumables need purchasing, add `Shopping` label
 * _where spare parts are stored?_
 * _where to buy spare parts?_
-* Consumables: [[Materials 3D Printer Filament]]
+* Consumables: [[Materials: 3D Printer Filament]]
 
 # See also
 
