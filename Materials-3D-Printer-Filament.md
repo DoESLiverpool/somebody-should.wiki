@@ -19,6 +19,7 @@ Articles explaining different filament types:
 
 * [MatterHackers](https://www.matterhackers.com/3d-printer-filament-compare) - great primer guide
 * [All3DP](https://all3dp.com/best-3d-printer-filament-types-pla-abs-pet-exotic-wood-metal/) - summary chart followed by in-depth info on each one
+* [rigid.ink](https://rigid.ink/pages/filament-comparison-guide) - another great comparison chart followed by in-depth explanations of each material type
 * [Shore Hardness Scale](https://www.smooth-on.com/page/durometer-shore-hardness-scale/) - how soft/rubbery/flexible is a filament?
 
 ## DoES Filament Stock
