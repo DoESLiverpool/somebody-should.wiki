@@ -37,3 +37,4 @@ Articles explaining different filament types:
 * [MatterHackers](https://www.matterhackers.com) - USA - huge selection, and some very unique speciality filaments
 * [Dream3D](https://www.dream3d.co.uk/3d-printer-filament/) - UK
 * [Deamon3Dprint](https://www.daemon3dprint.com/3d-printer-supplies/filaments.html) - UK - fairly small selection
+* [MakerGeeks](http://www.makergeeks.com/index.html) - USA - they care about environment and have some unique filaments
