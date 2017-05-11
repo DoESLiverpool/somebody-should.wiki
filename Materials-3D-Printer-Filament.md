@@ -40,3 +40,4 @@ Articles explaining different filament types:
 * [MakerGeeks](http://www.makergeeks.com/index.html) - USA - they care about environment and have some unique filaments
 * [Pongo](https://www.pongostore.com/shop-front/) - UK - small selection of mostly bright neon colours
 * [Create3D](http://www.desktop3dprinter.com/3d-printer-consumables.html) - UK
+* [ToyBuilder Labs](https://www.toybuilderlabs.com/collections/all) - USA - some of the best prices on speciality filaments (although postage would probably eradicate any savings)
