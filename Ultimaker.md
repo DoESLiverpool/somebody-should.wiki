@@ -47,7 +47,7 @@ Let's get started...
 
 ### Safety precautions
 
-The machine is generally safe to use, but there is a risk of injury if you start poking around inside the printing chamber.
+This is a consumer-oriented machine, so it's very safe to use. Just be careful of the "hot end" that does the printing, it gets... hot.
 
 ![Class Green Equipment](./img/risk/class-green.png)
 
