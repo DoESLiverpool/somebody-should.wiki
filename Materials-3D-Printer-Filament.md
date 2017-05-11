@@ -28,7 +28,7 @@ Got good links explaining the difference between different types of filament? Li
 
 ## Suppliers
 
-* [Faberdashery](http://www.faberdashery.co.uk/products-page/) - UK
+* [Faberdashery](http://www.faberdashery.co.uk/products-page/) - UK - huge range of PLA colours in 1.75mm and 3mm
 * [iMakr](https://www.imakr.com/en/13-consumables) - UK
 * [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp) - UK
 * [rigid.ink](https://rigid.ink/) - UK
