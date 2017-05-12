@@ -33,7 +33,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [Inkscape](https://inkscape.org/en/)
 * Our tool of choice for [[laser cutters|LaserCutterInkscape]] and [[vinyl cutter|RolandVinylCutter]]
 
-### [[JavascriptToSVG]]
+### [Adobe Illustrator](http://www.adobe.com/uk/products/illustrator.html)
+* A paid-for product, but for those who already have it, it's a good alternative to Inkscape
+
+### [[JavascriptToSVG]], [OpenSCAD](http://www.openscad.org/)
 * Programatically generate shapes for 2D cutting
 
 ### [SVGnest](http://svgnest.com/)
