@@ -23,8 +23,8 @@ and using the shell command line window go to the directory:
 
 and execute the two lines to enable the eqeps:
 ```
-    echo bone_eqep0 > /sys/devices/bone_capemgr_/slots
-    echo bone_eqep1 > /sys/devices/bone_capemgr_/slots
+    echo bone_eqep0 > /sys/devices/bone_capemgr*/slots
+    echo bone_eqep1 > /sys/devices/bone_capemgr*/slots
 ```
 4) Run the webserver system:
 ```
