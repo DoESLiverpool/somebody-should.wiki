@@ -28,6 +28,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * It is possible to generate 3D forms for STL export
 * See John O'Shea for help
 
+### Libraries of 3D Things:
+* [GrabCAD](https://grabcad.com/library)
+* [Thingverse](http://www.thingiverse.com/)
+
 # Vector graphics
 
 ### [Inkscape](https://inkscape.org/en/)
