@@ -32,6 +32,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * [GrabCAD](https://grabcad.com/library)
 * [Thingverse](http://www.thingiverse.com/)
 
+### [Simplify3D](https://www.simplify3d.com/)
+* Expensive $149 USD
+* Useful for complex prints and more control over slicing
+
 # Vector graphics
 
 ### [Inkscape](https://inkscape.org/en/)
