@@ -33,6 +33,7 @@ Articles explaining different filament types:
 * [3DPrima](http://www.3dprima.com/en/filaments-for-3d-printers/) - SE
 * [Algix3D](http://algix3d.com/) - USA - Algae-based filament!
 * [3DXTECH](http://www.3dxtech.com/) - USA - lots of speciality filament
+* [3d4makers](https://www.3d4makers.com/) - USA - PEEK, Hemp and some other interesting filaments
 
 ## Printer Summary
 
