@@ -32,6 +32,7 @@ Articles explaining different filament types:
 * [Unicofil](http://www.unicofil.de/en/) - Rainbow coloured filament!!
 * [3DPrima](http://www.3dprima.com/en/filaments-for-3d-printers/) - SE
 * [Algix3D](http://algix3d.com/) - USA - Algae-based filament!
+* [3DXTECH](http://www.3dxtech.com/) - USA - lots of speciality filament
 
 ## Printer Summary
 
