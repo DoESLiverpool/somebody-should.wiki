@@ -34,6 +34,7 @@ Articles explaining different filament types:
 * [Algix3D](http://algix3d.com/) - USA - Algae-based filament!
 * [3DXTECH](http://www.3dxtech.com/) - USA - lots of speciality filament
 * [3d4makers](https://www.3d4makers.com/) - USA - PEEK, Hemp and some other interesting filaments
+* [3DFuel](http://www.3dfuel.com/materials/) - USA, IE - potato starch, coffee, beer and other interesting filaments
 
 ## Printer Summary
 
