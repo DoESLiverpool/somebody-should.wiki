@@ -6,7 +6,7 @@
  - Guy and Seán to discuss possibility of training events
  - Seán to lead promotion initiative in conjunction with new website
  - Seán to confirm extent of DoES' insurance cover
- - 
+
 
 ## Financials
 
