@@ -79,6 +79,7 @@ See [[Materials: 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
 
 ### Hints & tips
 
+* Here's an [online troubleshooting guide](https://www.simplify3d.com/support/print-quality-troubleshooting/) for the most common 3D printing problems.
 * Filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it the tighter curvature so it doesn't spring loose when you feed it into the machine.
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
 * Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
