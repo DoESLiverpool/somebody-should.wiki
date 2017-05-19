@@ -1,0 +1,17 @@
+# There's a landline in the office with number 0151 703 0081
+
+It's advertised on our [website](https://doesliverpool.com/contact-us/): "We do have a phone but it gets lots of spam calls. Twitter and email are really the best ways to get in touch but if you really need it our number is 0151 703 0081"
+
+## Some general tips:
+
+* Answer saying it is DoES Liverpool.
+* If you're new, explain that you're new and you might not be able to answer their query, it's best to use email or people's mobiles, but you'll try.
+* If you've no idea ask the office with the request ;) e.g. "Who can help with a question about the laser cutter?"
+
+## Some specific things
+
+* New user who wants to use equipment - make sure they know about maker night and maker day, and help them find when next one is using calendar on our home page
+* Laser cutter repair/maintenance - find Patrick or Ross DL
+* New person who wants to cowork - ???
+
+
