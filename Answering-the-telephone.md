@@ -2,6 +2,10 @@
 
 It's advertised on our [website](https://doesliverpool.com/contact-us/): "We do have a phone but it gets lots of spam calls. Twitter and email are really the best ways to get in touch but if you really need it our number is 0151 703 0081"
 
+# Please do answer the phone
+
+Even if all you do is say we don't really use the phone, please email instead, it still gives a better impression of us.
+
 ## Some general tips:
 
 * Answer saying it is DoES Liverpool.
