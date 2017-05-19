@@ -10,14 +10,17 @@ Current instructions: (taken from https://github.com/DoESLiverpool/Tosca/issues/
 
 1) Turn on the switch at the mains that powers the BB through its microUSB lead.
 
-2) Find the ip-number:
+2a) Find the ip-number:
 ``` 
  sudo arp-scan 192.168.0.0/24 | grep 84:eb
- ssh machinekit@192.168.0.67
+
+2b) Apparently the ipnumber is fixed at the router to 61
+
+ ssh machinekit@192.168.0.61
  password: machinekit
 ```
 
-3) Go to http://192.168.0.45:3000/ide.html 
+3) Go to http://192.168.0.61:3000/ide.html 
 and using the shell command line window go to the directory:
     /var/lib/cloud9/bbhquad/polarcode
 
@@ -26,6 +29,11 @@ and execute the two lines to enable the eqeps:
     echo bone_eqep0 > /sys/devices/bone_capemgr*/slots
     echo bone_eqep1 > /sys/devices/bone_capemgr*/slots
 ```
+
+(I've attempted to get this to happen at startup, see /lib/systemd/system/eqep.service
+but can't right now get it to work.  That service is supposed to call the script 
+/var/lib/cloud9/bbhquad/polarcode/)
+
 4) Run the webserver system:
 ```
     /usr/local/opt/python-3.4.5/bin/python3.4 mainpolar.py
