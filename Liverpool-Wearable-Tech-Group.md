@@ -57,3 +57,6 @@ Here's some helpful resources, feel free to add your own!
 * [E-textile Lounge](http://etextilelounge.com/) have lots of tutorials and guides from basic to advanced.
 
 * [Eyebeam computational fashion](http://archive.eyebeam.org/sites/default/files/Computational%20Fashion%20publication%206x9%20as%20of%2001-06-15.pdf) - takes a while to load, but has some good information on various aspects of wearable technology including fabrics, energy and sensors.
+
+* [How to program Digispark boards - (cheap Chinese version of a Lily Tiny)]
+(https://digistump.com/wiki/digispark/tutorials/connecting) - We have some of these in the Wearables box
