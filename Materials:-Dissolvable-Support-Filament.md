@@ -1,4 +1,4 @@
-Dissolvable filaments allow you to print more complex objects, but you'll need a dual-extruder 3D printer to use them:
+Dissolvable filaments allow you to 3D print more complex objects, but you'll need a dual-extruder to use them:
 
 * One extruder is devoted to your primary printing material (eg. PLA or ABS)
 * The other is devoted to the dissolvable support material (eg. PVA or HIPS)
@@ -39,3 +39,5 @@ Some other filament types can be dissolved, but often require nasty chemicals - 
 * `HIPS` dissolves in `D-limonene`
 * `ABS` dissolves in `Acetone`
 * `PLA` partly dissolves in `Ethyl Acetate`, fully dissolves in `Weld-On #5`
+
+There are other ways to create 3D objects - such as CNC milling machines, SLA printers, etc.
