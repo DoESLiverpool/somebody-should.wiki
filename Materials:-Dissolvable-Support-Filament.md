@@ -14,12 +14,14 @@ But... It's a bit of a nightmare to work with:
 * It has somewhat erratic extrusion
     * Lots of experimentation is required to get it working well with your printer
     * There is lots of variation between different brands of PVA
+    * Increasing extrusion rate (and, consequently, retraction rate) often helps
 * It's very sensitive to changes in temperature
     * You might need to open the 3D printer enclosure to reduce ambient temperature
     * Do NOT use internal cooling fan
 * It doesn't adhere to print beds very well
-    * Use glue, hairspray or heated bed to improve adhesion
+    * Use glue, hairspray and/or heated bed to improve adhesion
 * It doesn't adhere to PLA very well
+    * If using rafts, print them in PVA rather than PLA
 
 If you can find the settings sweet spot for it, however, you'll be able to create some spectacular PLA objects.
 
