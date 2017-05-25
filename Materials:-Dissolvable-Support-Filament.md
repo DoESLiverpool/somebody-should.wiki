@@ -5,25 +5,59 @@ Dissolvable filaments allow you to 3D print more complex objects, but you'll nee
 
 ## PVA
 
-PVA (Polyvinyl Alcohol) is primarily used as a support for PLA. When placed in water, the PVA will dissolve away leaving just the PLA.
+PVA (Polyvinyl Alcohol) is primarily used as a support for PLA. When placed in water, the PVA will dissolve away leaving just the PLA. It's not the easiest filament to work with, however.
 
-But... It's a bit of a nightmare to work with:
+#### Storage
 
-* It absorbs moisture from the air
-    * Keep in a sealed airtight bag, ideally with some silica gel desiccant, when not in use
-* It has somewhat erratic extrusion
-    * Lots of experimentation is required to get it working well with your printer
-    * There is lots of variation between different brands of PVA
-    * Increasing extrusion rate (and, consequently, retraction rate) often helps
-* It's very sensitive to changes in temperature
-    * You might need to open the 3D printer enclosure to reduce ambient temperature
-    * Do NOT use internal cooling fan
-* It doesn't adhere to print beds very well
-    * Use glue, hairspray and/or heated bed to improve adhesion
-* It doesn't adhere to PLA very well
-    * If using rafts, print them in PVA rather than PLA
+By design, it absorbs moisture - so keep it wrapped up with some silica gel desiccant in a sealed bag when not in use.
 
-If you can find the settings sweet spot for it, however, you'll be able to create some spectacular PLA objects.
+Many brands also seem to be UV sensitive, as well as heat sensitive. Keep in a cool dry place out of direct sunlight.
+
+Consider creating [one of these](https://www.thingiverse.com/thing:1371130), or even [one of these](https://www.thingiverse.com/thing:2119644).
+
+#### Slicing
+
+Most modern slicers will allow you to specify which extruder (or Tool / print head) to use for various aspects of the print which should suffice for basic use of PVA (eg. rafts, supports, etc). Remember that PVA is more easily removable, so you might want to use tighter settings than usual for your supports to get the best print possible.
+
+If you're looking to use PVA in more advanced ways, for example creating "impossible designs" ([like this](https://www.youtube.com/watch?v=LCpp6SmvlJo)), the general approach is to use the same process as you would when printing with two different PLA filaments - usually that means having two models loaded in to your slicer, and selecting which extruder to use for each model.
+
+#### Pre-print
+
+> **Pro Tip:** Start by printing a PVA raft and just a couple of layers of your PLA object - and get that working first.
+>  
+> The PVA raft should stick to the bed, and be clean and tidy. The PLA should stick to the raft, and have a well defined outline and fill.
+
+PVA extrusion is usually erratic in comparison to PLA, it will likely take lots of experimentation to get it extruding reliably - don't give up! Try increasing extrusion rate, and/or decreasing print speed when printing the PVA. If you increase the extrusion rate, remember to check and tune the retraction rates.
+
+Part of the problem with the extrusion is that the PVA won't be printing the whole time. If you've done multi-extruder printing before, this will be obvious - but for me using PVA was be first legitimate reason to use multi-extruder printing ...it's not just the PVA that will need tuning for correct extrusion; you'll need to tune your PLA extrusion as well, particularly if it's not printing infill or ooze shields properly.
+
+PVA often struggles to adhere to other surfaces, including PLA:
+
+* If you have a heated bed, use it - a temperature of 40-80&deg;C should help, depending on which PVA brand you're using.
+
+* Alternatively, try using hairspray or glue (ideally PVA-based) to make the bed stickier
+
+* A PVA raft can solve lots of frustration while you're tuning your settings
+
+* Reducing PVA print speed when printing supports usually helps too
+
+#### Printing
+
+Most brands are overly sensitive to ambient temperature. For best results, open your printer enclosure to let excess heat out. Conversely, don't get it too cold either - if your printer has a filament cooling fan, turn it off because if the printing PVA cools too quick it becomes brittle and won't adhere to whatever it's being printed on.
+
+Keep a close eye on the print. It's not just the PVA settings you need to get right, but also the PLA settings that work alongside them:
+
+* You will often find one or both extruders are oozing too much between tool changes; using an ooze shield should mostly mitigate this issue
+
+* Even with an ooze shield, you should still try and tune your tool change retraction rates to prevent the nozzles from drooling in the first place
+
+* On the first few prints it might help to have some long tweezers to hand so you can quickly pluck unwanted mess from the print area
+
+#### Post-print
+
+Yes, PVA dissolves in water - but it's a bit messy and can take a while. So, see if you can pull or cut away some of the excess PVA first. I personally found that a PVA raft would remove easily and with some patience I could also remove all the PVA supports without damaging my PLA object - remember, PVA isn't great at bonding to most PLAs. I've got in to the habit of removing most of the PVA from a print by hand, and only then putting it in water to dissolve any last tiny traces of PVA.
+
+Your PLA object will likely have some water in it, even if there's no noticeable holes, so be mindful of where you place it after dissolving the PVA.
 
 ## HIPS
 
