@@ -36,6 +36,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * Expensive $149 USD
 * Useful for complex prints and more control over slicing
 
+### See also:
+
+* [List of many 3D apps, slicers, mesh editors, etc](https://all3dp.com/1/best-free-3d-printing-software-3d-printer-program/)
+
 # Vector graphics
 
 ### [Inkscape](https://inkscape.org/en/)
@@ -53,7 +57,7 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 
 # Electronics
 
-### [Circuits.io[(https://circuits.io/)
+### [Circuits.io](https://circuits.io/)
 * Browser-based
 * Design for electronics, circuits and PCBs
 
