@@ -29,7 +29,7 @@ If you're looking to use PVA in more advanced ways, for example creating "imposs
 
 PVA extrusion is usually erratic in comparison to PLA, it will likely take lots of experimentation to get it extruding reliably - don't give up! Try increasing extrusion rate, and/or decreasing print speed when printing the PVA. If you increase the extrusion rate, remember to check and tune the retraction rates.
 
-Part of the problem with the extrusion is that the PVA won't be printing the whole time. If you've done multi-extruder printing before, this will be obvious - but for me using PVA was be first legitimate reason to use multi-extruder printing ...it's not just the PVA that will need tuning for correct extrusion; you'll need to tune your PLA extrusion as well, particularly if it's not printing infill or ooze shields properly.
+Part of the problem with the extrusion is that the PVA won't be printing the whole time. If you've done multi-extruder printing before, this will be obvious - but for me using PVA was the first legitimate reason to use multi-extruder printing; and it's not just the PVA that will need tuning for correct extrusion - you'll need to tune your PLA extrusion as well, particularly if it's not printing infill or ooze shields properly.
 
 PVA often struggles to adhere to other surfaces, including PLA:
 
