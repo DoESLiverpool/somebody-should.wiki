@@ -23,7 +23,7 @@ If you're looking to use PVA in more advanced ways, for example creating "imposs
 
 #### Pre-print
 
-> **Pro Tip:** Start by printing a PVA raft and just a couple of layers of your PLA object - and get that working first.
+> **Pro Tip:** Start by printing a PVA raft and just a couple of layers of your PLA object - and get that working first before worrying about other stuff, otherwise you will end up going round in circles.
 >  
 > The PVA raft should stick to the bed, and be clean and tidy. The PLA should stick to the raft, and have a well defined outline and fill.
 
