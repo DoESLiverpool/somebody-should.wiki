@@ -31,6 +31,7 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### Libraries of 3D Things:
 * [GrabCAD](https://grabcad.com/library)
 * [Thingverse](http://www.thingiverse.com/)
+* [MyMiniFactory](https://www.myminifactory.com)
 
 ### [Simplify3D](https://www.simplify3d.com/)
 * Expensive $149 USD
