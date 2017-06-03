@@ -18,6 +18,8 @@ Articles explaining different filament types:
 
 ## Suppliers
 
+> Check that the printer is able to use the filament before buying - specifically: filament width, nozzle temperature and bed temperature.
+
 * [Faberdashery](http://www.faberdashery.co.uk/products-page/) - UK - huge range of PLA colours in 1.75mm and 3mm
 * [iMakr](https://www.imakr.com/en/13-consumables) - UK
 * [3dfilaprint](http://shop.3dfilaprint.com/filaments-169-c.asp) - UK
@@ -37,6 +39,7 @@ Articles explaining different filament types:
 * [3d4makers](https://www.3d4makers.com/) - USA - PEEK, Hemp and some other interesting filaments
 * [3DFuel](http://www.3dfuel.com/materials/) - USA, IE - potato starch, coffee, beer and other interesting filaments
 * [Plastic2Print](https://www.plastic2print.com/) - NL - custom PLA colours and some advanced materials including PEEK, FPE, FEP
+* [ApiumTec](https://apiumtec.com/en/filaments/) - some advanced materials such as PEEK, PEI, PVDF, POM-C ESD
 
 ## Printer Summary
 
