@@ -77,5 +77,6 @@ Some other filament types can be dissolved, but often require nasty chemicals - 
 * `HIPS` dissolves in `D-limonene`
 * `ABS` dissolves in `Acetone`
 * `PLA` partly dissolves in `Ethyl Acetate`, fully dissolves in `Weld-On #5`
+* `PEEK` dissolves in conc. `Sulphuric Acid` (note: using PEEK as a support material would be insane)
 
-There are other ways to create 3D objects - such as CNC milling machines, SLA printers, etc.
+There are other ways to create 3D objects to consider - such as CNC milling machines, SLA printers, etc.
