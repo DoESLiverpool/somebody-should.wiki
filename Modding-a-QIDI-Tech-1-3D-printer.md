@@ -2,9 +2,9 @@
 
 ## Overview
 
-Considering it's price point (under £600), the printer is a bargain. It has dual extruder which allows dual-filament prints, and it's construction is solid and reliable. Prints are generally very good.
+Considering it's price point (under £600), the printer is a bargain. It's a dual extruder so you can do two-colour prints or or use dissolvable supports, and it's construction is solid and reliable. Prints are generally very good, but tuning settings can be more cumbersome compared to more expensive printers.
 
-However, after a while you might want to print more exotic filaments or take print quality to the next level. The three upgrades listed below aren't cheap, but they'll enable you to print in a huge rang of materials in very high quality with much less hassle.
+After a while you might want to print more exotic filaments or take print quality to the next level. The three upgrades listed below aren't cheap, but they'll enable you to print in a huge rang of materials in very high quality with much less hassle. You'll be looking at a total cost, including the printer, of about £1,000 after doing all three upgrades.
 
 ## Upgrade 1: Flexion Dual HT Extruders
 
@@ -45,3 +45,17 @@ Widely regarded as the best print surface by experienced users, these glass plat
 > Note: The borosilicate will take a little longer to heat up (depending on its thickness) than other print surfaces.
 
 Assuming you've done Upgrade 2, attach the borosilicate to a metal spring plate (using [with 468MP adhesive](https://www.amazon.co.uk/d/Business-Industry-Science/468MP-Adhesive-Transfer-Sheets-5-Pack/B01JPWSY6A/)) so you can easily remove it from the printer.
+
+## Upgrade 4: Finishing Tools
+
+Although not technically an upgrade to the printer, having some touch-up tools helps smooth over any last glitches in your prints. There's two that I know of:
+
+* [Modifi3D](http://www.modifi3d.co.uk/) - 4 heated attachments
+* [Retouch3D](https://retouch3d.com/) - only just released so not tested; more expensive but has temperature control + 6 heated attachments
+
+In either case, having these tools will make it easier to recover glitched prints.
+
+Other tools I've found useful are:
+
+* [Midnight Hacker](https://www.adafruit.com/product/36) - like a Swiss Army Knife, but aimed at makers - the pliers are really useful for removing rafts and supports
+* [ESD-safe tweezers](https://www.amazon.co.uk/Mudder-Anti-static-Tweezer-Non-magnetic-Tweezers/dp/B01A0WTMJC/) - extremely useful for grabbing dregs of extruded filament, even mid-print!
