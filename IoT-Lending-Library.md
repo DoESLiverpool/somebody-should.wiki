@@ -124,4 +124,15 @@ http://microbit.org/code/
 
 # How to add your own items to the Lending Library
 
-[ TBD ]
+- Device on a two character prefix for your contributed items (e.g. DD or JP)
+- Determine a code for your item based on this. (e.g. XX-001)
+- Add this to the appropriate section of this wiki page above with some descriptive text and links.
+- Run the QR Codifier application on the DoES Sophia PC in the workshop.
+- Fill in the text fields with the IOTLL title, your item description, and a link of the format given, 
+  where XX-001 is replaced with your item code
+
+e.g.
+
+DoES Liverpool Lending Library
+[Your item description]
+http://tr.im/iotll?item=XX-001
