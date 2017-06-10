@@ -134,5 +134,7 @@ http://microbit.org/code/
 e.g.
 
 DoES Liverpool Lending Library
+
 [Your item description]
+
 http://tr.im/iotll?item=XX-001
