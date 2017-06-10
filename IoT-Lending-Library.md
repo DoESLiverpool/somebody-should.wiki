@@ -116,6 +116,10 @@ http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/
 
 http://microbit.org/code/
 
+- DO-001 Estimote Beacons Development Kit
+
+http://developer.estimote.com/
+
 ### Sensors / IO
 
 - DD-101 Neopixel RGB LEDs
