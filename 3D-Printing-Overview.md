@@ -6,6 +6,7 @@ Notes on how to get started with 3D printing go here.
 
 - [Onshape](https://www.onshape.com/)
 - [TinkerCAD](https://www.tinkercad.com/)
+- [OpenSCAD](http://www.openscad.org/)
 
 ### To create GeoCode for printer
 
