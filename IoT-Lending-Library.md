@@ -42,7 +42,8 @@ If you have any questions ask Alex Lennon or email ajlennon@dynamicdevices.co.uk
 Lots of fun with YouTube 360 degree videos on your mobile phone. 
 
 ### Development Boards
-- PG-001 Arduino
+- PG-001 Arduino Uno R3
+
 http://www.arduino.cc
 
 - JP-001 MagPi DIY AI Kit
