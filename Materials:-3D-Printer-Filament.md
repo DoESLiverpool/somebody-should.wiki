@@ -40,6 +40,7 @@ Articles explaining different filament types:
 * [3DFuel](http://www.3dfuel.com/materials/) - USA, IE - potato starch, coffee, beer and other interesting filaments
 * [Plastic2Print](https://www.plastic2print.com/) - NL - custom PLA colours and some advanced materials including PEEK, FPE, FEP
 * [ApiumTec](https://apiumtec.com/en/filaments/) - some advanced materials such as PEEK, PEI, PVDF, POM-C ESD
+* [igus](http://www.igus.co.uk/3d-print-material/3d-print-filament) (UK) - small range of industrial filaments, eg. water resistant, or huge operational temperature range
 
 ## Printer Summary
 
