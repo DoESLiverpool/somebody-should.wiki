@@ -43,6 +43,7 @@ Articles explaining different filament types:
 * [igus](http://www.igus.co.uk/3d-print-material/3d-print-filament) - UK - small range of industrial filaments, eg. water resistant, or huge operational temperature range
 * [MakerShop3D](https://www.makershop3d.com/14-3d-filaments) - France - huge range of filaments, including lots of speciality/advanced filaments, with very good search filters
 * [Forefront](http://www.forefrontfilament.co.uk/shop) - UK - [Watertight](http://www.forefrontfilament.co.uk/blog/2016/9/22/watertight-screw-cap-container) filaments
+* [Filamentive](https://www.filamentive.com/shop/) - UK - Recycled filaments (and [20% discount if you return empty spools](https://www.filamentive.com/recycle-your-empty-3d-printing-spools-reels/))
 
 ## Printer Summary
 
