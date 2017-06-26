@@ -44,6 +44,7 @@ Articles explaining different filament types:
 * [MakerShop3D](https://www.makershop3d.com/14-3d-filaments) - France - huge range of filaments, including lots of speciality/advanced filaments, with very good search filters
 * [Forefront](http://www.forefrontfilament.co.uk/shop) - UK - [Watertight](http://www.forefrontfilament.co.uk/blog/2016/9/22/watertight-screw-cap-container) filaments
 * [Filamentive](https://www.filamentive.com/shop/) - UK - Recycled filaments (and [20% discount if you return empty spools](https://www.filamentive.com/recycle-your-empty-3d-printing-spools-reels/))
+* [ProtoParadigm](http://www.protoparadigm.com/professional-3d-printing/) - USA - Some interesting PLA materials (watertight, dishwasher-safe) and colours
 
 ## Printer Summary
 
