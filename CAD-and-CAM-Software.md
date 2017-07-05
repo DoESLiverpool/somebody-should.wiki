@@ -9,6 +9,9 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * As good as solidworks!
 * See Julian for help
 
+### [FreeCAD](https://www.freecadweb.org/)
+* Open source
+
 ### [Autodesk Fusion 360](http://www.autodesk.com/products/fusion-360/overview)
 * Can generate toolpaths
 * See Martin for help
