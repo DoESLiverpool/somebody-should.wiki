@@ -58,6 +58,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 
 # Electronics
 
+### [KiCAD PCB](http://kicad-pcb.org/)
+* Free, Open source
+* Windows, Mac, Linux
+
 ### [Circuits.io](https://circuits.io/)
 * Browser-based
 * Design for electronics, circuits and PCBs
