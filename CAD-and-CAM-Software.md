@@ -1,4 +1,4 @@
-This page lists some of the common CAD and CAM software that DoES members use - including 3D, 2D and PCB design.
+This page lists some of the common CAD and CAM software that DoES members use - including 3D, 2D and electronics (schematic and PCB).
 
 # 3D Graphics
 
