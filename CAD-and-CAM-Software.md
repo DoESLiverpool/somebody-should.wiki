@@ -72,3 +72,12 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [DesignSpark PCB](https://www.rs-online.com/designspark/pcb-software)
 * Free
 * Can create Gerbers, etc.
+
+### [EagleCAD](https://www.autodesk.com/products/eagle/overview)
+* Free version available, but limited
+* Desktop schematic and PCB workbench
+* Mac, Linux, Windows
+
+### [Fritzing](http://fritzing.org/)
+* Desktop schematic and PCB workbench
+* Open source
