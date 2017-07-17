@@ -81,3 +81,6 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [Fritzing](http://fritzing.org/)
 * Desktop schematic and PCB workbench
 * Open source
+
+### [Altium CircuitMaker](https://circuitmaker.com/)
+* Free PCB design tool
