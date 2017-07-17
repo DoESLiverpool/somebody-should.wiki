@@ -12,5 +12,15 @@ This makes noises when you turn it on.
 
 The specifications are at: [HP Officejet 7510 A3 All-in-One Printer](http://store.hp.com/UKStore/Merch/Product.aspx?id=G3J47A&opt=A80&sel=PRN)
 
+### White A4 Colour double-sided Laser Printer, with in-built Scanner/Copier
+
+Shows up as Oki ES5462.
+
+Working drivers (including network installation) can be found [here](http://www.oki.com/uk/printing/support/drivers-and-utilities/?id=46379601FZ01&tab=drivers-and-utilities&productCategory=colour-multifunction&sku=44952254)
+
+Currently (17/07/17) this shows up on IP address 192.168.0.81. Installer requires this to be provided as network scan did not work for me (AJL)
+
+Currently (17/07/17) there are warnings about the belt needing to be replaced and the toner being low 
+
 #### Notes
 Paper is in the stationery cupboard in the Fridge room.
