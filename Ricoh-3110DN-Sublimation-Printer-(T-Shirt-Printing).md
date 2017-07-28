@@ -1,4 +1,4 @@
-[Placeholder page whilst I get my thoughts in order. This is all trial and error on my part and any advice and input from thos who know about sublimation printing in more depth would be appreciated - AJL]
+[Placeholder page whilst I get my thoughts in order. This is all trial and error on my part and any advice and input from those who know about sublimation printing in more depth would be appreciated - AJL]
 
 # Overview
 
