@@ -98,7 +98,7 @@ The heat press currently doesn't seem to match the input temperature setting (by
 
 Orient your t-shirt so it is straight in the press and the print area is appropriate for where you wish the design to display on your chest.
 
-We were advised to to a quick 5 second press to iron out any wrinkles in the t-shirt.
+We were advised to do a quick 5 second press to iron out any wrinkles in the t-shirt.
 
 There an under sheet and an over sheet which should go beneath and above the t-shirt in the press (do we need these??)
 
