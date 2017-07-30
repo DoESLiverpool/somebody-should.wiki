@@ -2,7 +2,7 @@
 
 # Overview
 
-The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items.
+The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items. Also acrylic-based fabrics such as satin and faux suede, and acrylic sheet.
 
 # Costs
 
@@ -21,13 +21,13 @@ You will need to supply your own blank T-Shirts. These can be obtained at a good
 
 **For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost aboout £5**
 
-I have tried a black t-shirt and that did not work for me. At present the advice is to use white t-shirts.
+I have tried a black t-shirt and that did not work for me. At present the advice is to use white t-shirts (JP: Nerdy Gift Company do black t-shirts. I think they print on to another substrate, and then heat press that to the t-shirt).
 
 # Printer Setup
 
 The printer commissioned at DoES is set up for sublimation printing (i.e. sublimation inks and sublimation printer are loaded into the paper). As such it is **not** suitable for non-sublimation printing, but there are plenty of other [office printers](https://github.com/DoESLiverpool/wiki/wiki/OfficePrinters) around for that!
 
-At present (28/07/2017) the printer is on the DoES internal network at IP address **192.178.0.174**
+At present (30/07/2017) the printer is on the DoES internal network at IP address **192.168.0.27**
 
 # Driver installation
 
@@ -63,7 +63,7 @@ The PowerDriver printer driver appears to only support certain applications or a
 
 I tried Inkscape and GIMP 2 and both print attempts failed. This needs to be investigated further.
 
-Word however does work. 
+Word however does work. Also works with Microsoft Paint and Photos.
 
 # Printing Process
 
@@ -88,7 +88,7 @@ Once printed you are ready to press onto the T-Shirt.
 
 As above t-shirts must be **high polyester content** for this to work.
 
-Advice is that the pressing should be at about 200 degrees C for about 60 minutes. This seems to work for me. 
+Advice is that the pressing should be at about 200 degrees C for about 60 seconds. This seems to work for me. 
 
 **IMPORTANT WARNING**
 
@@ -105,5 +105,7 @@ There an under sheet and an over sheet which should go beneath and above the t-s
 After ironing the t-shirt place the transfer sheet ink side down in the appropriate position on the t-shirt, place the over sheet on top, and press down for the 60s period.
 
 Lift up and hey presto... A printed t-shirt!
+
+JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Will investigate printing onto acrylic sheet(http://sawgrasseurope.indigofiles.com/education/EN07_-_How_to_Sublimate_Acrylic_Panels_In_A_Flat_Heat_Press.pdf) and wood (using spray on coating: http://www.digicoat.com).
 
 **Ensure to turn off the heat press after use. Close the heat press after use and warn anybody in the workshop that it will remain hot for some time**
