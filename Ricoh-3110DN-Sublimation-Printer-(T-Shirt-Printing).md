@@ -27,7 +27,7 @@ I have tried a black t-shirt and that did not work for me. At present the advice
 
 The printer commissioned at DoES is set up for sublimation printing (i.e. sublimation inks and sublimation printer are loaded into the paper). As such it is **not** suitable for non-sublimation printing, but there are plenty of other [office printers](https://github.com/DoESLiverpool/wiki/wiki/OfficePrinters) around for that!
 
-At present (30/07/2017) the printer is on the DoES internal network at IP address **192.168.0.27**
+At present (03/08/2017) the printer is on the DoES internal network at IP address **192.168.0.15**
 
 # Driver installation
 
