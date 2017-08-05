@@ -110,7 +110,7 @@ JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep th
 
 **Ensure to turn off the heat press after use. Close the heat press after use and warn anybody in the workshop that it will remain hot for some time**
 
-# Heat Press Settings (check first if possible as different materials varied)
+# Heat Press Settings (check first if possible as materials varied e.g. between colours)
 
 | Material      | Temperature (C)      | Time (s) |Notes          |
 | ------------- |---------------------:| --------:|:-------------:|
