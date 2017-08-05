@@ -109,3 +109,12 @@ Lift up and hey presto... A printed t-shirt!
 JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Will investigate printing onto acrylic sheet(http://sawgrasseurope.indigofiles.com/education/EN07_-_How_to_Sublimate_Acrylic_Panels_In_A_Flat_Heat_Press.pdf) and wood (using spray on coating: http://www.digicoat.com).
 
 **Ensure to turn off the heat press after use. Close the heat press after use and warn anybody in the workshop that it will remain hot for some time**
+
+# Heat Press Settings (check first if possible as different materials varied)
+
+| Material      | Temperature (C)      | Time (s) |Notes          |
+| ------------- |---------------------:| --------:|:-------------:|
+| Polyester t-shirts| 200 | 60 ||
+| Polyester Satin | 200 | 60 ||
+| Acrylic felt | 200 | 50 ||
+| 3mm Acrylic sheet | 180 | 180 | NEEDS MORE EXPERIMENTATION - Some started melting; also would be good to cool down in machine to prevent warping |
