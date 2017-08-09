@@ -119,6 +119,14 @@ http://www.nxp.com/products/automotive-products/microcontrollers-and-processors/
 
 http://microbit.org/code/
 
+- DD-0021 Pocket CHiP
+
+Linux CHiP computer, keyboard and display for you to program!
+
+![Pocket CHiP](https://cdn.shopify.com/s/files/1/1065/9514/t/35/assets/pcoverview.jpg?4379995296835993283)
+
+https://getchip.com/pages/pocketchip
+
 - DO-001 Estimote Beacons Development Kit
 
 http://developer.estimote.com/
