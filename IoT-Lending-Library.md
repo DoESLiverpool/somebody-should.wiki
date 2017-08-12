@@ -137,6 +137,8 @@ http://developer.estimote.com/
 
 - DD-102 Ultrasonic Distance Sensors
 
+- JG-001 Misc small sensors and microcontrollers in a plastic box
+
 # How to add your own items to the Lending Library
 
 - Device on a two character prefix for your contributed items (e.g. DD or JP)
