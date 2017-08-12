@@ -1,5 +1,3 @@
-# Regular Tasks
-
 A page outlining some regular tasks that need to be done to maintain DoES Liverpool.
 
 ## Main Space
