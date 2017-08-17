@@ -3,7 +3,7 @@
 * Check [Equipment Operating Status](http://status.doesliverpool.com/) ([currently broken](https://github.com/DoESLiverpool/somebody-should/issues/490))
 * Read [[Workshop Safety]] before visiting workshop
 * Report problems in [`somebody-should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
-* If you want to discuss anything, head over to the [Forums](https://doesliverpool.discoursehosting.net/) :)
+* If you want to discuss anything, head over to the [Google Group](https://doesliverpool.com/get-involved/) :)
 
 ### Cutters
 
