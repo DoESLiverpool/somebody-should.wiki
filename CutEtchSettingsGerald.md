@@ -8,6 +8,7 @@
 | 3mm Acrylic       |             |             | 10 | 70 (70) |
 | 1.3mm Mountboard (bought downstairs) | |      | 70 | 60 (60) |
 | 1.5mm Laminated Perspex (AMc's Tested Settings - etches through to next colour) | 200 | 15 | 25 | 50(30) |
+| 24mm Plastazote Foam | 250 | 25 | 18 | 70(70) |
 | General  Walnut veneer |       |              | 50 | 22 |
 | Fine Detail  Walnut veneer |   |              | 25 | 20 |
 | 6mm   MDF         |            |              | 4  | 50 (40)  | 11/4/2014  |
