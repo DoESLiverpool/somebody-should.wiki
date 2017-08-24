@@ -59,6 +59,9 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * Rotates and moves shapes so they take up least space possible
 * Result = Less material used in your projects!
 
+### [LaserPlacer](https://goatchurch.bitbucket.io/svgraph.html)
+* @goatchurch's in-browser line segment collector and drag and placer
+
 # Electronics
 
 ### [KiCAD PCB](http://kicad-pcb.org/)
