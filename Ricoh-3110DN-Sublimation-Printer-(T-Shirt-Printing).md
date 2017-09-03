@@ -2,7 +2,7 @@
 
 # Overview
 
-The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items. Also acrylic-based fabrics such as satin and faux suede, and acrylic sheet.
+The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items. Also acrylic- or polyester-based fabrics such as satin and faux suede, and acrylic sheet.
 
 # Costs
 
@@ -69,9 +69,11 @@ Word however does work. Also works with Microsoft Paint and Photos.
 
 # Printing Process
 
-Edit the graphic in an editor of choice, e.g. Inkscape. I've been doing this on an A4 landscape document size.
+Edit the graphic in an editor of choice, e.g. Inkscape. I've been doing this on an A4 landscape document size. You can export the graphic in .png format.
 
-Then create a new document with Word. I found it best to create an A4 page size and reduce the margins to zero so I can then copy and paste an image from Inkscape.
+You can print .bmp, .png, or .jpeg files from programs such as Microsoft Photos or Paint. Make sure that the print options are set up correctly so that it doesn't reduce the size of the print to A5, for example.
+
+It is also possible to print from Word: First create a new document. I found it best to create an A4 page size and reduce the margins to zero so I can then copy and paste an image from Inkscape.
 
 It may be that the 3110DN needs a minimal margin or not. This needs investigating but I haven't yet had problems.
 
@@ -108,7 +110,7 @@ After ironing the t-shirt place the transfer sheet ink side down in the appropri
 
 Lift up and hey presto... A printed t-shirt!
 
-JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Will investigate printing onto acrylic sheet(http://sawgrasseurope.indigofiles.com/education/EN07_-_How_to_Sublimate_Acrylic_Panels_In_A_Flat_Heat_Press.pdf) and wood (using spray on coating: http://www.digicoat.com).
+JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Printing on acrylic sheet also works well (see settings below).(http://sawgrasseurope.indigofiles.com/education/EN07_-_How_to_Sublimate_Acrylic_Panels_In_A_Flat_Heat_Press.pdf) and wood (using spray on coating: http://www.digicoat.com).
 
 **Ensure to turn off the heat press after use. Close the heat press after use and warn anybody in the workshop that it will remain hot for some time**
 
@@ -119,4 +121,4 @@ JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep th
 | Polyester t-shirts| 200 | 60 ||
 | Polyester Satin | 200 | 60 ||
 | Acrylic felt | 200 | 50 ||
-| 3mm Acrylic sheet | 180 | 180 | NEEDS MORE EXPERIMENTATION - Some started melting; also would be good to cool down in machine to prevent warping |
+| 3mm Acrylic sheet | 180 | 120| NEEDS MORE EXPERIMENTATION - Some started melting; also would be good to cool down in machine to prevent warping |
