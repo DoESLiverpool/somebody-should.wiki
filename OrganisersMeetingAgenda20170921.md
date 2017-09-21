@@ -1,18 +1,18 @@
-##Review of/actions from last meeting
+## Review of/actions from last meeting
 
 Vote on whether to record meetings.
 
-##Recent Events
+## Recent Events
 
 Start Up day
 
-##Upcoming Events
+## Upcoming Events
 
-##Building Move
+## Building Move
 
-##High Priority Somebody-Should's
+## High Priority Somebody-Should's
 
-##AOB
+## AOB
 Rebranding of meeting
 
-##Confirm time & date of next meeting
+## Confirm time & date of next meeting
