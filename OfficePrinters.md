@@ -10,7 +10,9 @@ The specifications are at: [HP LaserJet Pro M402dn Printer](http://store.hp.com/
 
 This makes noises when you turn it on.  
 
-The specifications are at: [HP Officejet 7510 A3 All-in-One Printer](http://store.hp.com/UKStore/Merch/Product.aspx?id=G3J47A&opt=A80&sel=PRN)
+The specifications are at: [HP Officejet 7510 A3 All-in-One Printer](http://www8.hp.com/uk/en/products/printers/product-detail.html?oid=7127211#!tab=oas)
+
+(Insert details of what cartridges it needs, how much they cost, where they are stored, and how to replace.)
 
 ### White A4 Colour double-sided Laser Printer, with in-built Scanner/Copier
 
