@@ -46,6 +46,7 @@
 
 * [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
 * [[PC Systems]] - computers in the workshop
+* [[Microscope]]
 
 ### CAD/CAM Software
 
@@ -64,5 +65,4 @@
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
- * [[Microscope]]
  * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
