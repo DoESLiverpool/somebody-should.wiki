@@ -3,14 +3,14 @@ There are three rooms with [[key fob|Membership and access]] access to members: 
 ![Floor plan](./img/DoES%20Floor%204.png)
 _For list of machines numbered on diagram, see [[Equipment]]_
 
-# Main hot desking room 
+# Main co-working room 
 
-It's the big one you see in the corner of the two hallways.  Workshop members do not have access to this room with their 
+It's the big one you see in the corner of the two hallways.  Workshop members do not have access to this room with their RFID fobs. This room is used for desk usage both by daily hot desk users and monthly "permanent" desk users. This room should remain locked outside office hours unless you are willing to take responsibility for security of the desks and property within.
 
-### Fridge room 
+### "Fridge" room 
 Through the door behind Adrian's desk by the window.  Good for corporate meetings visitors for a bit of privacy or noisy conference calls.  There's a big TV screen on the wall you can use for such thing.  This room has the highest window-to-radiator ratio, so it can be cold -- which is a good thing to keep your meetings short.
 
-### Permanent desk room  
+### Room 29 - Lockable office
 Behind the other door in the main room is an office for permanent desks in an area that can be locked by those who have such desks and don't want their things disturbed.  You can see into it from the Fridge room.
 
 # Workshop area 
@@ -21,9 +21,9 @@ The [[Kitchen]] is off to one side with free tea, coffee and squash, toaster and
 
 # Dinky
 
-This very attractive meeting room is diagonally opposite from the main hotdesking room, which is sometimes used as a breakout for hot-deskers when there are no events happening.  
+This very attractive meeting room is diagonally opposite from the main hotdesking room, and is sometimes used as a breakout for hot-deskers when there are no events or meetings happening.  
 
-See [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to claim the room.  
+See [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to book the room.  
 
 Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) contact the administrator for rates.
 
@@ -33,8 +33,19 @@ There is a whiteboard and a flipchart.
 
 There is a large flat screen TV at one end that can be used for conference calls or video.  
 
-There is a projector can only take VGA and can't do HDMI. [issue 433](https://github.com/DoESLiverpool/somebody-should/issues/433).
+There is a projector which can only take VGA although we do have a HDMI adapter
 
 There is a **large broom cupboard** behind the door where the [[Arcitype]] milling machine lives.
 
+# Room Dimensions
 
+* Main co-working room - 8m x 7m
+ * Room 29 - 6m x 3.5m
+ * Fridge - 3.6m x 3.8m
+* Workshop - 8.5m x 5.5m
+ * Kitchen - 2.3m x 3.7m
+* Dinky - 5m x 8m
+ * Off-Dinky Storage - 3.6m x 3m
+
+These dimensions were taken by John McKerrell using RoomScan Pro iPhone app.
+ 
