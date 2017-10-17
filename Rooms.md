@@ -47,5 +47,7 @@ There is a **large broom cupboard** behind the door where the [[Arcitype]] milli
 * Dinky - 5m x 8m
  * Off-Dinky Storage - 3.6m x 3m
 
-These dimensions were taken by John McKerrell using RoomScan Pro iPhone app.
+Ceiling height is 3.1m (taken using a laser distance finder).
+
+Room dimensions were taken by John McKerrell using RoomScan Pro iPhone app.
  
