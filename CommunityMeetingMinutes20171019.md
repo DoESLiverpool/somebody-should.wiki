@@ -1,4 +1,4 @@
-Attendees: Zarino , Patrick, Alex, Seán
+Attendees: Zarino Zappia, Patrick Fenner, Alex Lennon, John McKerrell, Seán Gleeson
 
 ## Review of/actions from last meeting
 A new issue has been raised to create an 'Actions' tag to make it easier to find meeting actions.
