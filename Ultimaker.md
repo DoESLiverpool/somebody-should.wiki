@@ -33,7 +33,7 @@ You might need to control the print speed, temperature and several other factors
 * **Operating heated bed temperature:** 50°C – 100°C
 * **Printing technology:** Fused Filament Fabrication (FFF)
 
-* **Note: Prints Adam now has an Olsson block, which aims to make it easier to change the nozzle. There are additional nozzles (0.25, 0.6, 0.8mm) and a replacement thermostat in the 3DP supplies cupboard. Instructions for changing the nozzle are here: https://ultimaker.com/en/resources/50623-change-the-nozzle, although it is expected that people will carry on using the 0.4mm nozzle as a default.
+**Note:** Prints Adam now has an Olsson block, which aims to make it easier to change the nozzle. There are additional nozzles (0.25, 0.6, 0.8mm) and a replacement thermostat in the 3DP supplies cupboard. Instructions for changing the nozzle are here: https://ultimaker.com/en/resources/50623-change-the-nozzle, although it is expected that people will carry on using the 0.4mm nozzle as a default.
 
 # Using the machine
 
