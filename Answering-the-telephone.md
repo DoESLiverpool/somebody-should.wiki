@@ -19,6 +19,5 @@ Even if all you do is say we don't really use the phone, please email instead, i
 
 * New user who wants to use equipment - make sure they know about maker night and maker day, and help them find when next one is using calendar on our home page
 * Laser cutter repair/maintenance - find Patrick or Ross DL
-* New person who wants to cowork - ???
-
+* New person who wants to cowork - inform them of the office hours, mention that they can book online although it's not required they can also just drop in. First day free if they bring cake or other snacks to share.
 
