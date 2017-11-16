@@ -1,4 +1,4 @@
-Attendees: 
+Attendees: Due to a low turnout, we postponed this meeting.
 
 ## Review of/actions from last meeting
 
