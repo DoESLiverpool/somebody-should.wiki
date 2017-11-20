@@ -62,6 +62,12 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [LaserPlacer](https://goatchurch.bitbucket.io/laserplacer.html)
 * @goatchurch's in-browser line segment collector and drag and placer
 
+### [JSCut](http://jscut.org/)
+* fully made up in-browser CAM system
+
+### [MakerCAM](http://www.makercam.com/)
+* runs in a the browser in Flash, and at least one person uses it for their router
+
 # Electronics
 
 ### [KiCAD PCB](http://kicad-pcb.org/)
