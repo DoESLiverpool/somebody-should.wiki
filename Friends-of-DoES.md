@@ -3,6 +3,6 @@ A few years back Francis Irving suggested we had a "Friends of DoES" option for 
 ## Bank Details
 > * Sort Code: 089299
 > * Account Number: 65487257
-> * Reference: <YourName>
+> * Reference: \<YourName\>
 
 If you set this up it will also be useful if you can let us know so that we can keep an eye out for your payment.
