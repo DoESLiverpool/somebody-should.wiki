@@ -50,4 +50,8 @@ There is a **large broom cupboard** behind the door where the [[Arcitype]] milli
 Ceiling height is 3.1m (taken using a laser distance finder).
 
 Room dimensions were taken by John McKerrell using RoomScan Pro iPhone app.
- 
+
+# Toilets
+
+The toilets are located on the 3rd floor in the direction of the arrow on the map above.
+There are additional toilets on the 1st floor on the left as you walk from the lift area.
