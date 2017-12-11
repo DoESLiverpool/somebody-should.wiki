@@ -12,7 +12,7 @@ This makes noises when you turn it on.
 
 The specifications are at: [HP Officejet 7510 A3 All-in-One Printer](http://www8.hp.com/uk/en/products/printers/product-detail.html?oid=7127211#!tab=oas)
 
-(Insert details of what cartridges it needs, how much they cost, where they are stored, and how to replace.)
+Spare cartridges are kept in the stationery cupboard (in the Fridge meeting room).  [Raise an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) if you take the last of any of them so we can reorder more (and for extra points, find where we last ordered from in the [closed issues for this printer](https://github.com/DoESLiverpool/somebody-should/issues?q=label%3A%22Tool%3A+Colour+Inkjet+Printer%22+is%3Aclosed) and order more - we'll reimburse the expense)
 
 ### White A4 Colour double-sided Laser Printer, with in-built Scanner/Copier
 
