@@ -41,6 +41,7 @@
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl transfers on fabric
 * [[VacuumFormer]] - mould plastic over top surface of an object
+* [[Injection moulder]] - to be used one day
 
 ### Electronics
 
