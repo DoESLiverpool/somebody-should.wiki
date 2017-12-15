@@ -1,8 +1,7 @@
 
-There isn't a rigid style for DoES, but the ethos is generally "looks good, works with the surrounding area, 
-and is made using the facilities we have here at DoES Liverpool".
+There isn't a rigid style for DoES, but the ethos is generally: _Looks good, works with the surrounding area, and is made using the facilities we have here at DoES Liverpool._
 
-Please store the design of each sign in github and link to it from here so people can easily hack and repurpose it in the future.  
+There are some sign designs at https://github.com/DoESLiverpool/signage, while we have hope to find the rest due to https://github.com/DoESLiverpool/somebody-should/issues/621, and the most complete list (without designs) is at https://github.com/DoESLiverpool/somebody-should/issues/20. 
 
 Some rules of thumb for signs around the space to notify people of things
 
