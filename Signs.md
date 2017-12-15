@@ -1,9 +1,8 @@
 
-How to make things that fit in with the DoES look and feel.  
-As you'll see, there isn't a rigid style for DoES, but the ethos is generally "looks good, works with the surrounding area, 
+There isn't a rigid style for DoES, but the ethos is generally "looks good, works with the surrounding area, 
 and is made using the facilities we have here at DoES Liverpool".
 
-## Signs 
+Please store the design of each sign in github and link to it from here so people can easily hack and repurpose it in the future.  
 
 Some rules of thumb for signs around the space to notify people of things
 
