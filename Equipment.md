@@ -42,6 +42,7 @@
 * [[Heatpress]] - imprint vinyl transfers on fabric
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
+* [[Glues and solvents]] - it doesn't create heat or form anything
 
 ### Electronics
 
