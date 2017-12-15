@@ -17,7 +17,9 @@ Behind the other door in the main room is an office for permanent desks in an ar
 
 The laser cutters and most of the ***[[Equipment]]*** are in this place.  Big workbench in the middle of room and surfaces along all sides, so it can get a bit crowded.  
 
-The [[Kitchen]] is off to one side with free tea, coffee and squash, toaster and communal fridge.  Crisps and cans require a contribution to the kitty.  You can take anything that has an "Eat me" label at your own risk as we're not able to keep track of everything that gets left in the fridge.  Use a [[Sticky label printer]] to inform yourself and others about what is your responsibility.
+# Kitchen
+
+This room has two real fridges, two dodgy sinks, a kettle, a [[Toaster and Egg steamer]], and the free [[Coffee]], tea and squash.  See [[Kitchen supplies]] for more details about the conditions and what is in the fridge.
 
 # Dinky
 
