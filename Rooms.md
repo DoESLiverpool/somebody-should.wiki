@@ -19,7 +19,9 @@ The laser cutters and most of the ***[[Equipment]]*** are in this place.  Big wo
 
 # Kitchen
 
-This room has two real fridges, two dodgy sinks, a kettle, a [[Toaster and Egg steamer]], and the free [[Coffee]], tea and squash.  See [[Kitchen supplies]] for more details about the conditions and what is in the fridge.
+This room has two _real_ fridges, two dodgy sinks, a kettle, a micrwave oven, a [[Toaster and Egg steamer]], and the free filter [[Coffee]], tea and squash.  
+
+See [[Kitchen supplies]] for more details about the conditions and what is in the fridge.
 
 # Dinky
 
