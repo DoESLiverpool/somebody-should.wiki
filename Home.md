@@ -18,7 +18,7 @@ DoES at its heart is all about making, and we like our kit, so naturally the DoE
  * [[FreshStaleLastChance]] boxes: FREE STUFF! You just have to take it away...
  * [[PublicEngineering]] Ross Dalziel's exchange between DoES and [Das Labor](http://das-labor.org/wiki/PublicEngineering)
  * [[DoESCentralHeating]]
- * [[DoESStyleGuide]]
+ * [[Signs]]: We need them, they're good to have, and they are in service for years.
 
 ### More content
 This has been quickly ported over from the old wiki pages, listed at the bottom of **[Issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97)**.  Some of it is here only to be committed, and then archived to be deleted because it might be useful to go back over some of it.
