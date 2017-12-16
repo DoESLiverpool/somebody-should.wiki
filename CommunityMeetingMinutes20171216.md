@@ -10,6 +10,7 @@ Make:Shift: Do
 
 ## Building Move
 
+## Equality
 
 ## High Priority Somebody-Should's
 
