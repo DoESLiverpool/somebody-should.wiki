@@ -1,10 +1,10 @@
-![heatpress](./img/tools/heatpress.png)
+![mugpress](./img/tools/mugpress.png)
 
 Quick links: [[Usage|Mug Heat Press#using the machine]] • [[Troubleshooting|Mug Heat Press#troubleshooting]] • [[Maintenance|Heatpress#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Hettie | ? | WER160 | [[Workshop|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
+| Hettie | ? | WER160 | Workshop |[Example manual](https://www.printerowners.co.uk/docs/df1manual.pdf) | [Tool: Mug Press (Hettie)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
 
 # Overview
 
