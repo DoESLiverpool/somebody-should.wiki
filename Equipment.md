@@ -16,11 +16,12 @@
 * [[Bandsaw]] - manual rigid material cutter
 * [[Startrite Bandsaw]] - ditto
 
-### Drilling & Milling
+### Drilling, Milling and Poking
 
 * [[Pillar drill]] - make holes in stuff
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
+* [[Sewing machines]] - We've got two interesting ones
 
 ### Printing
 
