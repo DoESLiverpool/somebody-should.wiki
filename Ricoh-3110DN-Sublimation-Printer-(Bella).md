@@ -19,7 +19,7 @@ You will need to supply your own blank T-Shirts. These can be obtained at a good
 
 **For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost about £6**
 
-Tee shirts need to be a pale colour or the sublimation dye won't show up. White is generally best. If you use another colour tee shirt you may need to adjust the print colour (e.g. if you want green and are printing on a blue tee shirt you may need the print to be more yellow).
+T-shirts need to be a pale colour or the sublimation dye won't show up. White is generally best. If you use another colour tee shirt you may need to adjust the print colour (e.g. if you want green and are printing on a blue tee shirt you may need the print to be more yellow).
 
 # Printer Setup
 
@@ -32,7 +32,7 @@ The printer driver is now set up on Gerald, so it's probably easiest to copy you
 Download a PC driver from the Ricoh site and install the PCL6 driver
 [http://support.ricoh.com/bb/html/dr_ut_e/re2/model/sg3110dn/sg3110dn.htm?lang=en](http://support.ricoh.com/bb/html/dr_ut_e/re2/model/sg3110dn/sg3110dn.htm?lang=en)
 
-This may or may not be necessary. However it **should not** be the driver used for actual printing as there is a better driver available I believe...
+This may or may not be necessary. However it **should not** be the driver used for actual printing as there is a better driver available...
 
 Next download the PowerDriver from this site
 
