@@ -42,6 +42,7 @@
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
+* [Mug Heat Press (Hettie)](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)) -imprint sublimation transfers on to mugs
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
