@@ -1,5 +1,3 @@
-[Placeholder page whilst I get my thoughts in order. This is all trial and error on my part and any advice and input from those who know about sublimation printing in more depth would be appreciated - AJL]
-
 # Overview
 
 The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items. Also acrylic- or polyester-based fabrics such as satin and faux suede, and acrylic sheet.
@@ -8,7 +6,7 @@ The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation
 
 The inks are expensive. 
 
-Work needs to be done to determine a fair pricing model for consumables but at present the suggestion is:
+Current pricing is:
 
 - £0.50. Printing onto up to half of one A4 page (including ink + paper)
 - £1.00. Printing onto up to one complete A4 page (including ink + paper)
@@ -19,28 +17,19 @@ You will need to supply your own blank T-Shirts. These can be obtained at a good
 
 [http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
 
-**For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost aboout £5**
+**For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost about £6**
 
-I have tried a black t-shirt and that did not work for me. At present the advice is to use white t-shirts (JP: Nerdy Gift Company do black t-shirts. I think they print on to another substrate, and then heat press that to the t-shirt).
+Tee shirts need to be a pale colour or the sublimation dye won't show up. White is generally best. If you use another colour tee shirt you may need to adjust the print colour (e.g. if you want green and are printing on a blue tee shirt you may need the print to be more yellow).
 
 # Printer Setup
 
 The printer commissioned at DoES is set up for sublimation printing (i.e. sublimation inks and sublimation printer are loaded into the paper). As such it is **not** suitable for non-sublimation printing, but there are plenty of other [office printers](https://github.com/DoESLiverpool/wiki/wiki/OfficePrinters) around for that!
 
-PRINTER DRIVER IS NOW SET UP ON GERALD PC, OR INSTALL ON YOUR PC AS FOLLOWS:
+The printer driver is now set up on Gerald, so it's probably easiest to copy your design and print it from there. At present (03/08/2017) the printer is on the DoES internal network at IP address **192.168.0.15**.
 
-At present (03/08/2017) the printer is on the DoES internal network at IP address **192.168.0.15**
+## To install the printer driver on your own machine
 
-# Driver installation
-
-(Note: Mac installation procedure to follow at some point)
-
-I had more trouble than expected setting up printer drivers for a Windows 8.1 PC
-
-This seems to be because the printer is relatively old and there are requirements for colour profiles to ensure that the printed colours match the on-screen design.
-
-First I downloaded a PC driver from the Ricoh site and installed. The PCL6 driver.
-
+Download a PC driver from the Ricoh site and install the PCL6 driver
 [http://support.ricoh.com/bb/html/dr_ut_e/re2/model/sg3110dn/sg3110dn.htm?lang=en](http://support.ricoh.com/bb/html/dr_ut_e/re2/model/sg3110dn/sg3110dn.htm?lang=en)
 
 This may or may not be necessary. However it **should not** be the driver used for actual printing as there is a better driver available I believe...
