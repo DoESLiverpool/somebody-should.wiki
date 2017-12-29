@@ -25,7 +25,7 @@
 
 ### Printing
 
-2D office printers:
+2D printers:
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
