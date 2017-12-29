@@ -4,7 +4,7 @@ Quick links: [[Usage|Mug Heat Press#using the machine]] • [[Troubleshooting|Mu
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Hettie | ? | ? | [[Workshop|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
+| Hettie | ? | WER160 | [[Workshop|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
 
 # Overview
 
@@ -12,7 +12,7 @@ This machine imprints a transfer on to a mug. The mug have to be of a specific s
 
 ### How it works
 
-You design a logo or graphic and use it to create a transfer (for example, using our vinyl cutter). You then put the substrate (eg. t-shirt) on to the bed of the heat press, making sure it's as flat as possible. The transfer is then placed on top, facing downwards. In many cases, it is desirable to put a protective layer on top of the transfer, such as a teflon sheet, to prevent it from getting too hot or sticking to the top of the heat press if something goes wrong. Then, you close the heat press and wait until the transfer has been imprinted on the material below it - the amount of time taken usually depends on the type of transfer. The heat press is then opened, and after allowing it to cool, you should now have your design imprinted on the substrate.
+You design a logo or graphic and use it to create a transfer using the sublimation printer. You then attach the transfer to the mug and put the mug into the mug press to apply heat.
 
 ### Specifications
 
