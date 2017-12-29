@@ -41,7 +41,7 @@
 ### Heat Formers
 
 * [[StripHeater]] - bend/fold plastic
-* [[Heatpress]] - imprint vinyl transfers on fabric
+* [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
