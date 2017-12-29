@@ -62,7 +62,7 @@ Use the sublimation printer to create a transfer on special paper. Instructions 
 
 ### Hints & Tips
 
-We're still experimenting with settings at the moment. MDP has an instruction sheet for a similar looking mug press which may contain useful information: [MDP Mug Press Manual](http://www.mdpsupplies.co.uk/datasheets/mugpressmanual.pdf)
+See the manual link above. We're still experimenting with settings at the moment. MDP has an instruction sheet for a similar looking mug press which may contain useful information: [MDP Mug Press Manual](http://www.mdpsupplies.co.uk/datasheets/mugpressmanual.pdf)
 
 ### Minimising waste
 
