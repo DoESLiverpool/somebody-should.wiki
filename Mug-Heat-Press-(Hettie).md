@@ -1,5 +1,4 @@
-![heatpress](./img/tools/heatpress.png)
-
+![Mug Heat Press](https://ibin.co/3mMm6sSfZToh.jpg)
 Quick links: [[Usage|Mug Heat Press#using the machine]] • [[Troubleshooting|Mug Heat Press#troubleshooting]] • [[Maintenance|Heatpress#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
