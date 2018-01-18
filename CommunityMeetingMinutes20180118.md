@@ -47,6 +47,18 @@ HC mentioned that there is a meeting planned to discuss the latest updates to th
 
 Had some feedback about why people choose DoES over other places, which is useful.
 
+## Important Github Issues
+
+Sophia needs a servicing, and some new tubing. PF has suggested that there is enough give in the pipe that is there to fix this without buying a new pipe.
+
+SG left a message on the issue regarding the internet in the new space.
+
+Look into Nottinghack's procedures for lone working.
+
+We need to start implementing the costs for storage.
+
+Must DoES labels need looking at to make sure they're still 'Must'able. Similarly, Move labels should be checked to ensure that they are related to the Move, and not things that happen once we're in. SG to do.
+
 
 ## Confirm time & date of next meeting
 15th February at 1pm.
