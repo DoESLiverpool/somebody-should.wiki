@@ -20,11 +20,7 @@ As you might imagine this can be very delicate, and you’ll want to think caref
 
 # Using the machine
 
-There is a useful manual on the Roland site: 
-
-http://support.rolanddga.com/docs/documents/departments/technical%20services/manuals%20and%20guides/cx-12-24_use_manual_r5.pdf
-
-This has lots of information that isn't yet included in this wiki e.g. see page 38 for pen plotting.
+Jackie 30/01/2017 - Currently experimenting with pen plotting - see page 38 of the user manual. Set force to around 60 (should be around 150 for cutting). Set offset to 0 (Pen) - was set to 0.25. There is an option to select "Piece" instead of "Roll", which seems to be good for sheets of paper. 
 
 To use this machine, you'll need to:
 
