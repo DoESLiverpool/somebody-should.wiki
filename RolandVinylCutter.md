@@ -8,7 +8,7 @@ Quick links: [[Usage|RolandVinylCutter#using the machine]] • [[Troubleshooting
 
 # About
 
-This machine is used to create vinyl transfers, which can then be applied to (usually flat) surfaces.
+This machine is used to create vinyl transfers, which can then be applied to (usually flat) surfaces. It can also be used for plotting on paper (using a special pen).
 
 ### How it works
 
@@ -19,6 +19,12 @@ After printing (cutting your shapes in the vinyl), you remove any unwanted vinyl
 As you might imagine this can be very delicate, and you’ll want to think carefully about the sections of your design and how you will apply it. Bigger and simpler shapes are much easier to work with than smaller, more intricate, shapes.
 
 # Using the machine
+
+There is a useful manual on the Roland site: 
+
+http://support.rolanddga.com/docs/documents/departments/technical%20services/manuals%20and%20guides/cx-12-24_use_manual_r5.pdf
+
+This has lots of information that isn't yet included in this wiki e.g. see page 38 for pen plotting.
 
 To use this machine, you'll need to:
 
