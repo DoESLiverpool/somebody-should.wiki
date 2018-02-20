@@ -1,6 +1,6 @@
-We have --(recently acquired)-- a "RepRap" Prusa Mendel.
+We have a "RepRap" Prusa Mendel printer which is quite an old model. However Ming Chu has recently been working on providing it with Octoprint capabilities. His instructions are here: https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Rep%20Rap%20Octoprint%20instructions%20(Ming%20Chu).docx.
 
-She is currently assembled, her motors and electrics all work and has been running prints for a while with some good sucesses.
+The printer is currently assembled, her motors and electrics all work and has been running prints for a while with some good successes. This printer might be better for printing with flexible filament than the Ultimakers.
 
 See [Calibration](#reprapprusamendel-calibration) for tips on how to choose the correct settings for a new filament colour or type.
 
