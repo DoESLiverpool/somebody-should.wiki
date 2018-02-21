@@ -1,0 +1,18 @@
+DoES Liverpool has a board of directors that meets once a month to consider the health of the DoES Liverpool company and community and discuss legal matters and future plans. We aim to publish the entire minutes here but do occasionally record confidential minutes for matters relating to personal privacy.
+
+_**We've previously just posted links to the Google Group mailing list. We will be adding them to this wiki page in the future and back-filling as we get time.**_
+
+## 2018
+ * [February](https://docs.google.com/document/d/1F_d6MlZn1TzXBEJGAdBJROI4AzRiIx-N8V4m0GxgW_s/edit?usp=sharing)
+ * [January](https://docs.google.com/document/d/1EvYyB3RpE1LswaheMAZfbwnsfoF6NaFxOLMH4iOGxs8/edit?usp=sharing)
+
+## 2017
+ * [December](https://docs.google.com/document/d/17ZGjl3G20wszrOEIvDKlNonpgDdP8t-mUxg96hNdHxs/edit?usp=sharing)
+ * 2017-11
+ * 2017-10
+ * 2017-09
+ * 2017-08
+ * [July](https://docs.google.com/document/d/1GxKCEQf1r0dUbbGFbs0tlaUmoVRCLincqbf6j9XcP9w/edit)
+ * 2017-06
+ * 2017-05
+ * [April](https://docs.google.com/document/d/1HoqzKXONs0UJYxBy21lgtles_k9J_FAzWt6xaU6I6N4/edit)
