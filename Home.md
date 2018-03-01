@@ -7,7 +7,7 @@ DoES at its heart is all about making, and we like our kit, so naturally the DoE
 
 If you want to discuss anything, head over to the [Google Group](https://doesliverpool.com/get-involved/) :)
 
-You can also [[Join our Github organisation|Joining DoES Liverpool on Github]] and raise issues on [the "Somebody Should" list](https://github.com/DoESLiverpool/somebody-should/issues/).
+You can also [[Join our Github organisation|Joining DoES Liverpool on Github]] and take charge of issues on [the "Somebody Should" list](https://github.com/DoESLiverpool/somebody-should/issues/).
 
 ## Selected projects
  * [[Maker-night]]: Regular open night, free use of the equipment and community get together every Thursday and one Saturday a month
