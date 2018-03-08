@@ -36,7 +36,9 @@ This may or may not be necessary. However it **should not** be the driver used f
 
 Next download the PowerDriver from this site
 
+This link is no longer working. The product has been updated to Virtuoso
 [http://www.sawgrassink.com/Products/Software/PowerDriver](http://www.sawgrassink.com/Products/Software/PowerDriver)
+[https://www.sawgrassink.com/Portal/Tech-Support/Tech-Support-Pages/VPM/SG400-800-SubliJet-HD/Color-Management-Download.aspx](https://www.sawgrassink.com/Portal/Tech-Support/Tech-Support-Pages/VPM/SG400-800-SubliJet-HD/Color-Management-Download.aspx)
 
 You will need to register on the site, install the driver, then register with the site to obtain a registration key for the driver.
 
