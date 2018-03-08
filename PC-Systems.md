@@ -38,6 +38,8 @@ Corel Draw X5: unlicensed trial - license needs to be found
 
 Corel Draw X4: license key is DR14R22-TJ4SD4U-E7ZQY39-5X8BUUU
 
+Sublimation Printer "Bella" drivers - follow procedure [here](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)) 
+
 # Device Support Software
 
 Laser Cut 5.0: used with "old" security dongle for Gerald
