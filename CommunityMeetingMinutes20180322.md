@@ -1,4 +1,4 @@
-Attending: AM, JP, CT, SG
+Attending: AM, JP, CT, SG, DF
 
 ## Review of/actions from last meeting
 
