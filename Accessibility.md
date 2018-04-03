@@ -3,6 +3,7 @@ We're committed to accessibility, and want to be as open as possible to disabled
 ### Items we've implemented:
 
 - Step-free access,
+- Floors within the space are accessible, with few minor variations in height,
 - A lift,
 - Doors wide enough to accommodate standard wheelchairs,
 - Space within the workshops to allow wheelchair users to get around as independently as possible,
