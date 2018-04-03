@@ -1,3 +1,7 @@
+# This page is outdated!
+
+### This page refers to our old premises in Gostins Building and will be updated to [reflect our new location in Kempston Street](https://doesliverpool.com/business/does-liverpool-has-moved/) soon
+
 There are three rooms with [[key fob|Membership and access]] access to members: **Main**, **Workshop**, and **Dinky**.  Workshop members can get access to **Workshop** and **Dinky**, but not the **Main**.  Please help with any [[waste, recycling and cleaning up]].
 
 ![Floor plan](./img/DoES%20Floor%204.png)
