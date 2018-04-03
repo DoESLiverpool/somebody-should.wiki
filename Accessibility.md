@@ -1,1 +1,10 @@
-Placeholder
+DoES is committed to accessibility, and wants to be as open as possible to disabled people.
+
+To that end, we have:
+
+- Step-free access,
+- A lift,
+- Doors wide enough to accommodate standard wheelchairs,
+- An accessible toilet on the ground floor, and a toilet on our floor which is almost big enough to legally be accessible, and which should accommodate most.
+
+We're aware that there are needs we haven't yet accommodated or can't accommodate. Accessibility is always a work in progress, but we're always willing to help or listen to suggestions. Please don't hesitate to ask for help when you need it, and to let us know if we've missed something obvious.
