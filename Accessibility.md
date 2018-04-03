@@ -1,4 +1,4 @@
-DoES is committed to accessibility, and wants to be as open as possible to disabled people.
+We're committed to accessibility, and want to be as open as possible to disabled people.
 
 ### Items we've implemented:
 
