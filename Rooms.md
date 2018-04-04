@@ -6,6 +6,8 @@ Here's a rough (though outdated) floor plan of the new space in the Tapestry.
 
 # The Tapestry
 
+There are four main areas, the "main room", the workshops, the event space, and a dedicated co-working room.
+
 ## Main Room
 
 ### Co-working
