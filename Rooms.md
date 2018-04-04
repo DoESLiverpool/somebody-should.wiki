@@ -1,6 +1,82 @@
-# This page is outdated!
+_**This Page Is a Work in Progress**_
 
-### This page refers to our old premises in Gostins Building and will be updated to [reflect our new location in Kempston Street](https://doesliverpool.com/business/does-liverpool-has-moved/) soon
+Here's a rough (though outdated) floor plan of the new space:
+
+[<img width="500px" src="https://user-images.githubusercontent.com/739624/36536096-a7bdc66e-17c3-11e8-870d-4ed601761569.png">](https://user-images.githubusercontent.com/739624/36536096-a7bdc66e-17c3-11e8-870d-4ed601761569.png)
+
+# The Tapestry
+
+## Main Room
+
+### Co-working
+
+The main area contains tables for hot desking.
+
+### Workbenches
+
+As well as workbenches.
+
+### Relaxing Area
+
+A relaxing area.
+
+### Kitchen
+
+With a fridge, sink, kettle, microwave oven, [[Toaster and Egg steamer]], and the free filter [[Coffee]], tea and squash.  
+
+See [[Kitchen supplies]] for more details about the conditions and what is in the fridge.
+
+### Meeting Nook
+
+### Other As Yet Unnamed Area
+
+## Workshops
+
+The workshops are split into two main areas
+
+The laser cutters and most of the ***[[Equipment]]*** are in them place. 
+There are also workbenches in the main room.
+
+### Metal Workshop
+
+_todo_
+
+### Wood Workshop
+
+_todo_
+
+## Meeting Room - Dinky 2.0
+
+This very attractive meeting room is separate from the main area and probably going to be used as a breakout for hot-deskers when there are no meetings happening.  
+
+Once updated, see [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to book the room.  
+
+Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) contact the administrator for rates.
+
+Capacity needs assessing.
+
+## Event Space - No Name
+
+In our new building we have a dedicated events space, once they've been updated you'll be able to book the room.
+
+Capacity needs assessing.
+
+## Coworking - Room 29.2
+
+An office for permanent desks in an area that can be locked by those who have such desks and don't want their things disturbed.
+
+
+
+
+***
+
+
+
+
+### This section refers to our old premises in Gostins Building and will be updated to [reflect our new location in Kempston Street](https://doesliverpool.com/business/does-liverpool-has-moved/) soon
+
+## Gostins Building
+
 
 There are three rooms with [[key fob|Membership and access]] access to members: **Main**, **Workshop**, and **Dinky**.  Workshop members can get access to **Workshop** and **Dinky**, but not the **Main**.  Please help with any [[waste, recycling and cleaning up]].
 
