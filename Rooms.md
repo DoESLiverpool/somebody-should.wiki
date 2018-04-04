@@ -63,11 +63,11 @@ Open events are generally free to book, but if you have a private event (eg a co
 
 Capacity needs assessing.
 
-## Event Space - No Name
+## Event Space - As Yet Unnamed
 
-In our new building we have a dedicated events space, once they've been updated you'll be able to book the room.
+In our new building we have a dedicated events space, once our booking systems have been updated you'll be able to book the room.
 
-Capacity needs assessing.
+Capacity and size needs assessing.
 
 ## Coworking - Room 29.2
 
