@@ -69,8 +69,9 @@ Capacity needs assessing.
 
 An office for permanent desks in an area that can be locked by those who have such desks and don't want their things disturbed.
 
+## Toilets
 
-
+There are two gender-neutral toilets located just off the main room. One smaller and one larger and accessible - though formally the latter is unfortunately not the full size required to be officially "accessible".
 
 ***
 
