@@ -53,7 +53,7 @@ _todo_
 
 _I think these were planned to hold noisy workshop machines, but I don't have the latest_
 
-## Meeting Room - Dinky 2.0
+## Meeting Room - Dinky 3.0
 
 This very attractive meeting room is separate from the main area.
 
@@ -79,10 +79,9 @@ There are two gender-neutral toilets located just off the main room. One smaller
 
 ***
 
+# This section refers to our old premises in Gostins Building and will be updated to [reflect our new location in Kempston Street](https://doesliverpool.com/business/does-liverpool-has-moved/) soon
 
-
-
-### This section refers to our old premises in Gostins Building and will be updated to [reflect our new location in Kempston Street](https://doesliverpool.com/business/does-liverpool-has-moved/) soon
+***
 
 ## Gostins Building
 
