@@ -49,7 +49,7 @@ _todo_
 
 ## Meeting Room - Dinky 2.0
 
-This very attractive meeting room is separate from the main area and probably going to be used as a breakout for hot-deskers when there are no meetings happening.  
+This very attractive meeting room is separate from the main area.
 
 Once updated, see [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to book the room.  
 
