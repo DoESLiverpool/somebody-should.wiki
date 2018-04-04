@@ -1,6 +1,6 @@
 _**This Page Is a Work in Progress**_
 
-Here's a rough (though outdated) floor plan of the new space:
+Here's a rough (though outdated) floor plan of the new space in the Tapestry.
 
 [<img width="500px" src="https://user-images.githubusercontent.com/739624/36536096-a7bdc66e-17c3-11e8-870d-4ed601761569.png">](https://user-images.githubusercontent.com/739624/36536096-a7bdc66e-17c3-11e8-870d-4ed601761569.png)
 
@@ -27,6 +27,8 @@ With a fridge, sink, kettle, microwave oven, [[Toaster and Egg steamer]], and th
 See [[Kitchen supplies]] for more details about the conditions and what is in the fridge.
 
 ### Meeting Nook
+
+A small out of the way space for phone calls/standup meetings.
 
 ### Other As Yet Unnamed Area
 
