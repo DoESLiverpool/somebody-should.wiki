@@ -49,6 +49,10 @@ _todo_
 
 _todo_
 
+### Unnamed Soundproof Room
+
+_I think these were planned to hold noisy workshop machines, but I don't have the latest_
+
 ## Meeting Room - Dinky 2.0
 
 This very attractive meeting room is separate from the main area.
