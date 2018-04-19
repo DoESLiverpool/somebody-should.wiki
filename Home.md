@@ -21,7 +21,6 @@ You can also [[Join our Github organisation|Joining DoES Liverpool on Github]] a
  * [[FlightsOfFancy]]: ideas for future of DoES
  * [[FreshStaleLastChance]] boxes: FREE STUFF! You just have to take it away...
  * [[PublicEngineering]] Ross Dalziel's exchange between DoES and [Das Labor](http://das-labor.org/wiki/PublicEngineering)
- * [[DoESCentralHeating]]
  * [[Signs]]: We need them, they're good to have, and they are in service for years.
 
 ### More content
