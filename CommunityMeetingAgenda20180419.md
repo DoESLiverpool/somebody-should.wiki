@@ -24,6 +24,8 @@ Fabric District Festival 10 - 12 May 2018
 
 ## DoES Job Roles
 
+## Membership Benefits
+
 ## Equality
 
 ## AOB
