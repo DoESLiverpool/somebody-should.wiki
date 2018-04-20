@@ -1,6 +1,6 @@
 # There's a landline in the office with number 0151 703 0081
 
-This phone is used for access to the space so should be answered if you hear it ringing.
+This phone is used for access to the space so should be answered if you hear it ringing. If it is someone at the intercom asking for entry then you would dial **3** to open the shutter.
 
 The main phone is cordless, and lives in its recharge bay in the events room on top of the safe. Calls will also go through to a mobile phone which is currently living on the floor by the centre wall of the main space (next to the kitchen). The main phone has a jolly "The Entertainer" ringtone, the mobile phone has a "ding dong" ringtone. As stated, please do answer the phone as it may be someone trying to get in.
 
