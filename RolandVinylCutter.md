@@ -120,6 +120,7 @@ _There was lots of conflicting guidance in this section so I cleaned it up as be
     * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
 * `Save` the properties
 * From the menu: `File` > `Print`
+* Choose `Properties`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_.
 
 As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
 
