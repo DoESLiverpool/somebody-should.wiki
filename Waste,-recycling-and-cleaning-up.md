@@ -13,7 +13,7 @@ We don't have a way to recycle any laser cut waste (any ideas?) so the only solu
 Although there are several hoards of PLA and ABS printed scrap plastic, there is currently no recycling for them.  Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
 
 ## Dustbins
-Empty them before they overflow.  There are big bins in the workshop area and dinky, smaller ones in the main room, and a robot one in the kitchen.  There is a large grey wheelie bin in the hall to put the bags into when full and closed.  
+Empty them before they overflow.  There are big bins in the workshop area and dinky, smaller ones in the main room, and a robot one in the kitchen.  There is a [metal wheelie bin](https://flic.kr/p/25G6n65) in the yard to put the bags into when full and closed.  To get to the yard, leave via the fire escape by the toilets (open the shutter fully first, using the switch to the left of the door).
 
 The bin bags are stored in one of the drawers in the kitchen.  Use black ones for the general waste bins, and the green ones for the recycling bins.
 
