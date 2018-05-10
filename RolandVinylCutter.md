@@ -54,6 +54,7 @@ A vector image is used to instruct the cutter where to cut:
     * Importing to Inkscape can change vector dimensions and cause other issues, so we highly recommend that you download Inkscape yourself and ensure your vector is correct in Inkscape before you come to DoES.
 * Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
 * Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
+* If cutting t-shirt vinyl you will need to mirror your design horizontally.
 * Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
 
 ### Step 2: Obtain materials
@@ -67,13 +68,14 @@ A vector image is used to instruct the cutter where to cut:
 * Turn the vinyl cutter machine on via the switch on the left.
 * Push down the roller lever at the very back right of the machine to release the rollers.
     * If you look inside the front of the machine, you will see the rollers lift.
-* If you look at the rollers, you'll see some areas of the machine directly above them are shaded in blocks of white/silver:
-    * This is where you can position the rollers depending in the size of your vinyl sheet/roll.
+* If you look at the rollers, you'll see some areas of the machine directly above them are shaded in blocks of white or silver:
+    * The white areas are where you can position the rollers depending on the size of your vinyl sheet/roll.
     * You can only position these when the rollers are lifted.
     * The large block of white on the left must have a roller under it.
     * You can position the other under any block you like.
     * The machine will only cut between the two rollers.
-* Put your roll of Vinyl into the machine from behind, and position it under the rollers.  
+* Put your roll of Vinyl into the machine from behind, and position it under the rollers.
+ * T-shirt vinyl should be placed in the machine coloured side down. Vinyl to be applied to surfaces will be placed in coloured side up.
 * Pull the lever up to lower the rollers.
 * Click the `Enter` button; the machine will scan the width of the vinyl.
     * It will display a number like `140mm` or `400mm`
@@ -114,16 +116,17 @@ When printing, you'll need to set orientation and page size:
 
 _There was lots of conflicting guidance in this section so I cleaned it up as best I can but it might be incorrect - please edit and correct this wiki page if required_
 
-* From the menu: `File` > `Document Properties`, then `Resize page to drawing or selection`
+* From the menu: `File` > `Document Properties`, then click `+ Resize pad to content...` then  `Resize page to drawing or selection`
     * The `height` must be less than or equal to the vinyl width from _Step 3: Place vinyl in cutter_.
     * The `width` is the width of your vector
-* `Save` the properties
+* `Save` the properties (probably auto-saved, just close the dialog)
 * From the menu: `File` > `Print`
     * Choose `Preferences`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_. The `Height` should be just enough to fit the width of your design but not a lot more as the cutter will roll to the other end of it.
     * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
+        * This depends somewhat on your design, you want to use the least amount of the vinyl roll but you need your design to fit on the page. You want the widest edge to be the width on the material, but only if it'll fit.
 
 
-As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
+When you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
 
 ### Step 6: Apply your vinyl to a surface
 
