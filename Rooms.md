@@ -49,9 +49,9 @@ _todo_
 
 _todo_
 
-### Unnamed Soundproof Room
+### Soundproof User Testing Lab
 
-_I think these were planned to hold noisy workshop machines, but I don't have the latest_
+This room is being rented to Find Out Digital who are going to set up a soundproof user testing lab within it. It is currently being used to store things.
 
 ## Meeting Room - Dinky 3.0
 
