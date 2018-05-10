@@ -4,7 +4,7 @@ Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpre
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| St Margaret | ? | ? | [[Workshop|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press) | TBC |
+| St Margaret | ? | ? | [[Workshop\|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press) | TBC |
 
 # Overview
 
