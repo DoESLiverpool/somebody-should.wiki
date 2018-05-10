@@ -91,12 +91,12 @@ Different materials will require different force from the blade in order to cut 
 
 If you need to change the blade force...
 
-* With the material loaded, rotate the dial until the left hand of the display reads `FORCE`
+* With the material loaded, rotate the dial until the left hand of the display reads `FORCE` (try both directions)
 * Press `MENU/PARAM` to move the cursor to the right hand side of the display.
 * Rotate the dial to amend the grams of force:
     * Cutting too deep? **Decrease** the force.
     * Cutting too shallow? **Increase** the force.
-* Press `MENU/PARAM` to apply the force selected, the cursor will move back to the right
+* Press `ENTER` to apply the force selected, the cursor will move back to the right (`MENU/PARAM` will cancel your change)
 * Hold the `TEST` for half a second to see the results
 * Repeat above process as necessary 
 
