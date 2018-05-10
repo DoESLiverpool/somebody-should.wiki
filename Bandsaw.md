@@ -4,7 +4,7 @@ Quick links: [[Usage|Bandsaw#using the machine]] • [[Troubleshooting|Bandsaw#t
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| | [FERM B.V.](http://www.ferm.com/en_/) | FLZ 275 | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Bandsaw-Ferm-FLZ-275.pdf) | [Tool: Bandsaw - Ferm FLZ-275](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Ferm%20FLZ-275) | TBC |
+| | [FERM B.V.](http://www.ferm.com/en_/) | FLZ 275 | [[Workshop\|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Bandsaw-Ferm-FLZ-275.pdf) | [Tool: Bandsaw - Ferm FLZ-275](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Ferm%20FLZ-275) | TBC |
 
 # Overview
 
