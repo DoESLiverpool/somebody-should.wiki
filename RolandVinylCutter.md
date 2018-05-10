@@ -117,10 +117,11 @@ _There was lots of conflicting guidance in this section so I cleaned it up as be
 * From the menu: `File` > `Document Properties`, then `Resize page to drawing or selection`
     * The `height` must be less than or equal to the vinyl width from _Step 3: Place vinyl in cutter_.
     * The `width` is the width of your vector
-    * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
 * `Save` the properties
 * From the menu: `File` > `Print`
-* Choose `Properties`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_.
+    * Choose `Preferences`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_. The `Height` should be just enough to fit the width of your design but not a lot more as the cutter will roll to the other end of it.
+    * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
+
 
 As soon as you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
 
