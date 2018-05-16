@@ -1,5 +1,7 @@
 There is an experimental triangular machine tool in the large broom cupboard behind the door in Dinky that can cut steel, aluminium, resin, plastic, PCBs and moves very fast.  It is under-going continual technical development.  No one really knows how to use it, but see Julian (@goatchurch) for details.  
 
+## undergoing rebuild now: https://github.com/DoESLiverpool/somebody-should/issues/795
+
 # How to log on and make it work
 The machine is connected to the router in Dinky via a ethernet cable.  It's mac address is 84:eb:18:e2:72:17.  Find it by either:
 
