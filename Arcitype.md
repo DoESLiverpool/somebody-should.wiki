@@ -3,15 +3,15 @@ There is an experimental triangular machine tool in the large broom cupboard beh
 # How to log on and make it work
 The machine is connected to the router in Dinky via a ethernet cable.  It's mac address is 84:eb:18:e2:72:17.  Find it by either:
 
-    sudo arp-scan 192.168.0.0/24 | grep 84:eb
+     sudo arp-scan 10.0.29.0/24 | grep 84:eb
 
-or 
+(or 
 
-    nmap -p22 192.168.0.255/24
+    nmap -p22 10.0.29.255/24
 
 and look for an open port.  Then logon (using the correct IPnumber) with:
 
-    ssh -X machinekit@192.168.0.96
+    ssh -X machinekit@10.0.29.153
 
 The welcome message will provide you with the password.  The '-X' is to enable the machinekit X-Windows interface to tunnel through your ssh connection.  Now type the following commands (the '.' is important in the second command):
 
