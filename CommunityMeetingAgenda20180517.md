@@ -1,5 +1,3 @@
-### Meeting Postponed Due To Lack of Attendees
-
 ## Review of/actions from last meeting
 
 Alex to investigate streaming options - Still ongoing
@@ -10,15 +8,17 @@ IoT Liverpool
 
 Mini Make Fest
 
+Maker Faire Newcastle
+
+Fabric District Launch
+
 ## Upcoming Events
 
 Liverpool Make Fest 30 June 2018
 
-Maker Faire in Newcastle 28 – 29 April 2018
-
-Fabric District Festival 10 - 12 May 2018
-
 ## Building Move & Crowdfunding
+
+Reward creation and distribution
 
 ## Finances
 
