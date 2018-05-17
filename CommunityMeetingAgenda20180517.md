@@ -16,6 +16,8 @@ Fabric District Launch
 
 Liverpool Make Fest 30 June 2018
 
+Birthday Party - confirm a date
+
 ## Building Move & Crowdfunding
 
 Reward creation and distribution
