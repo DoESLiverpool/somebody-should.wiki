@@ -22,9 +22,11 @@ Our system of controlling entry to the rooms and tracking who's coming in when (
 
 The maintenance of the access list is not automated enough [issue 166](https://github.com/DoESLiverpool/somebody-should/issues/166).
 
-
 ## Twitter
 I think Adrian manages https://twitter.com/doesliverpool account and tries to post up events
+
+## MQTT
+There is an attempt to monitor and control the space using [[MQTT services]] now.
 
 ## Calendars and booking
 The front page website has some embedded calendars: https://doesliverpool.com/calendar/
