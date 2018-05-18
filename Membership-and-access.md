@@ -2,7 +2,9 @@ DoESLiverpool is a self-funded independent hack-space [incorporated as a communi
 
 For an idea of who we are and how this place is run, please consult the [[partial list of members]] and the [[digital infrastructure]] pages respectively.
 
-You are welcome to come for free during any [[Maker night]] (Thursday nights) or Maker Day (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details). We also host a monthly Jelly event on a Thursday giving free access to hot desk usage, again see the calendar for details.
+You are welcome to come for free during any [[Maker night]] (Thursday nights) or Maker Day (Saturdays once a month, see [calendar](https://doesliverpool.com/calendar/) for details). 
+
+We also host a [Jelly event](https://jellyliverpool.com/) on one Thursday a month giving free access to hot desk usage.  (See [calendar](https://doesliverpool.com/calendar/) for details.)
 
 _Please drop by any time for a look around if you can't make it on [[Maker night]]_.
 
