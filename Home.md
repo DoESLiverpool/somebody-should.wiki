@@ -13,3 +13,9 @@ Maker-night is free and open to all.  For other times, see [[Membership and acce
 
 **Prices** - We currently offer two pricing bands, one for Members and one for Non-Members.
  * Membership costs £10 per calendar month.
+ * A monthly desk is £165 (£180 for non-members)
+ * Monthly workshop access is £50 (£65)
+ * Out of hours workshop access is £25 (£35). Out of hours access allows usage before 9:30am and after 5:30pm, and all day at weekends. Any time used during regular business hours is still charged at the normal day rate.
+ * Hotdesking/Daily workshop use is £10 per day/£5 per half day (£12/£6)
+ * Flexi Desking is £70 pcm (£80). This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
+ * Registered Address and Mailbox is £79 (£99)
