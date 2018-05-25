@@ -10,13 +10,13 @@ This page outlines our policies and suggestions for working out of hours at DoES
 * In case of fire
     * Follow the fire evacuation procedure
     * Dial 999 using the DoES Liverpool cordless phone, or a mobile phone, and request the fire service
-    * When you are safe, call the DoES Liverpool emergency number to inform the Directors.
+    * When you are safe, call the DoES Liverpool emergency number 0151 660 6999 to inform the Directors.
 * In case of injury
     * Deal with your injury first, this is the most important thing. Proceed to The Royal Hospital on Prescot Street if possible or dial 999 from a DoES Liverpool phone, or a mobile phone, and request an ambulance.
-    * When you are safe and able, or if someone else can do it, call the DoES Liverpool emergency number to inform the Directors.
+    * When you are safe and able, or if someone else can do it, call the DoES Liverpool emergency number 0151 660 6999 to inform the Directors.
 * In case of a threat to personal safety
     * If you are concerned about other people within the building, if you think your safety is at risk or that burglary is being committed then dial 999 from a DoES Liverpool phone, or a mobile phone, and request the police.
-    * When you are safe and able, call the DoES Liverpool emergency number to inform the Directors.
+    * When you are safe and able, call the DoES Liverpool emergency number 0151 660 6999 to inform the Directors.
 * The DoES Liverpool emergency number will go directly to the mobile numbers of multiple Directors of DoES Liverpool. It should not be used to report problems with machinery, lack of consumables or spilt milk.
     * The most obvious time to use the emergency number other than for fire, injury or a threat to personal safety (for all of which you should call the emergency services first) is if you have issues securing the building.
     * If for some reason you are not able to secure the building you may use the emergency number.
