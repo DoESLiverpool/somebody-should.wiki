@@ -1,0 +1,35 @@
+# Out of Hours Working
+
+# *DRAFT*
+
+This page outlines our policies and suggestions for working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
+
+**You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here <INSERT LINK>
+
+## IN CASE OF EMERGENCIES - THIS IS A DRAFT
+* In case of fire
+    * Follow the fire evacuation procedure
+    * Dial 999 using the DoES Liverpool cordless phone, or a mobile phone, and request the fire service
+    * When you are safe, call the DoES Liverpool emergency number to inform the Directors.
+* In case of injury
+    * Deal with your injury first, this is the most important thing. Proceed to The Royal Hospital on Prescot Street if possible or dial 999 from a DoES Liverpool phone, or a mobile phone, and request an ambulance.
+    * When you are safe and able, or if someone else can do it, call the DoES Liverpool emergency number to inform the Directors.
+* In case of a threat to personal safety
+    * If you are concerned about other people within the building, if you think your safety is at risk or that burglary is being committed then dial 999 from a DoES Liverpool phone, or a mobile phone, and request the police.
+    * When you are safe and able, call the DoES Liverpool emergency number to inform the Directors.
+* The DoES Liverpool emergency number will go directly to the mobile numbers of multiple Directors of DoES Liverpool. It should not be used to report problems with machinery, lack of consumables or spilt milk.
+    * The most obvious time to use the emergency number other than for fire, injury or a threat to personal safety (for all of which you should call the emergency services first) is if you have issues securing the building.
+    * If for some reason you are not able to secure the building you may use the emergency number.
+    * If you leave your key fob inside the space and get trapped in the communal areas you may consider using the emergency number. Please consider whether the inconvenience of waking someone up would be greater than you having to return the following morning to retrieve your belongings. If you have your house keys and coat and could safely return home that might be a better option. If you have no coat, no money and no keys then of course you will need to call the emergency number.
+
+## General Rules
+
+* No sleeping in the space. Respect the space and the people within it, this is not your personal private space (even if you’re the only person there at the time!) Also respect our neighbours both within the building and in neighbouring buildings.
+* The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
+     * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
+     * When you are in the space **after 9pm** you should close the shutter. If other people within the building are still operating and would rather leave it open that's fine but you should check once an hour to see if it is still open and whether it needs to be.
+* You are responsible for anyone that you allow into the space. You should not allow people in through the intercom out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure you can ignore the door. If you bring someone into the space then you are responsible for them.
+* You should save the emergency number in your mobile phone.
+* You are responsible for your own fob. Out of hours that will be your only way to gain access.
+* Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
+* Don’t take the piss.
