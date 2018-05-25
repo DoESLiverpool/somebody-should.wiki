@@ -3,6 +3,8 @@ DoES Liverpool has a board of directors that meets once a month to consider the 
 _**We've previously just posted links to the Google Group mailing list. We will be adding them to this wiki page in the future and back-filling as we get time.**_
 
 ## 2018
+ * [May](https://docs.google.com/document/d/1GzhrF9r6WG_QPMnldZ6m9dONFyUHeFEGvP9XPtdrMkU/edit?usp=sharing)
+ * [April](https://docs.google.com/document/d/1dGQJpw7rLQ86ReN3ixOTspoQiSLvhLlTMVk-S3k6dXI/edit)
  * [March](https://docs.google.com/document/d/1rIenX0ugL3bHvkxXmNGdSNHFamB2jhJr13p9Q_4MnVM/edit?usp=sharing)
  * [February](https://docs.google.com/document/d/1F_d6MlZn1TzXBEJGAdBJROI4AzRiIx-N8V4m0GxgW_s/edit?usp=sharing)
  * [January](https://docs.google.com/document/d/1EvYyB3RpE1LswaheMAZfbwnsfoF6NaFxOLMH4iOGxs8/edit?usp=sharing)
