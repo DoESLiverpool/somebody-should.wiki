@@ -11,7 +11,6 @@
     * [[Sophia the Small|LaserCutterSophia]] • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Training|LaserCutterTraining]]
-    * [[Sensors|LasersSensor]] - current & temp sensors
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[Bandsaw]] - manual rigid material cutter
 * [[Startrite Bandsaw]] - ditto
