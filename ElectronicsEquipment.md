@@ -16,10 +16,10 @@ Aside from basics, like wire strippers and pliers, there's a whole bunch of usef
 #### Oscilloscopes
  * Tektronix 2232 DSO 100MHz (with manual) donated by NOC. 
  * Tektronix TDS 210 60MHz on loan from Alex Lennon (@embedded_iot)
- * [Espotek Labrador Board](https://www.crowdsupply.com/espotek/labrador) a handy one board oscilliscope and signal generator with UI on your computer
+ * [Espotek Labrador Board](https://www.crowdsupply.com/espotek/labrador) a handy one board oscilloscope and signal generator with UI on your computer
 
 #### Bench power supplies
- * Blue one <insert output ratings here> (long-term loan from AdrianMcEwen)
+ * Blue one 5V @ 3A, 5V @ 1A and +/-12V @ 1A (long-term loan from AdrianMcEwen)
  * Grey QW-MS3010D DC power supply <rated 30V, 10A> (long-term loan from @ajlennon)
 
 #### Miscellaneous 
