@@ -3,16 +3,16 @@
 Aside from basics, like wire strippers and pliers, there's a whole bunch of useful stuff.  Julian has put a lot of spare components in the 4-sided drawer pillar to be used for anything interesting.
 
 #### Soldering Irons 
- * Weller (blue power supply),  (long-term loan from AdrianMcEwen)
- * Weller. TCP3-FE wand
- * Maplin adjustable
- * 3 Silverline adjustable
+ * Weller 50W (blue power supply),  (long-term loan from AdrianMcEwen)
+ * Thermaltronics TMT-2000S 50W Soldering Station,  (long-term loan from AdrianMcEwen)
+ * Hakko 858D Hot air system (Monty)
 
 #### Multimeters
  * Orange and black handheld multimeter (long-term loan from JohnMcKerrell)
  * Thurlby 1503 bench multimeter.  Donated by NOC, needs a power supply.  
  http://www.ko4bb.com/Manuals/09%29_Misc_Test_Equipment/Thurlby/Sinclair_Thurlby_1503-1504_Multimeter_Service_Manual.pdf 
  suggests it'll take something between 6.3 and 15VDC.  Needs 6x C cell batteries, and some probes.
+
 #### Oscilloscopes
  * Tektronix 2232 DSO 100MHz (with manual) donated by NOC. 
  * Tektronix TDS 210 60MHz on loan from Alex Lennon (@embedded_iot)
