@@ -4,7 +4,7 @@
 
 This page outlines our policies and suggestions for working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
 
-**You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here <INSERT LINK>
+**You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here \<INSERT LINK\> (Draft questions at the bottom of this page)
 
 ## IN CASE OF EMERGENCIES - THIS IS A DRAFT
 * In case of fire
