@@ -25,15 +25,15 @@ This page outlines our policies and suggestions for working out of hours at DoES
 ## General Rules
 
 * No sleeping in the space. Respect the space and the people within it, this is not your personal private space (even if you’re the only person there at the time!) Also respect our neighbours both within the building and in neighbouring buildings.
- * Sleeping in the space is a fire risk and is not covered under our insurance or the landlord's insurance.
+     * Sleeping in the space is a fire risk and is not covered under our insurance or the landlord's insurance.
 * The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When you are in the space **after 9pm** you should close the shutter. If other people within the building are still operating and would rather leave it open that's fine but you should check once an hour to see if it is still open and whether it needs to be.
-* You are responsible for anyone that you allow into the space. You should not allow people in through the intercom out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure you can ignore the door. If you bring someone into the space then you are responsible for them.
+* You are responsible for anyone that you allow into the space. You should not allow people in through the intercom out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure then you are welcome to ignore the intercom. If you bring someone into the space then you are responsible for them while they are in the space.
 * You should save the emergency number in your mobile phone.
-* You are responsible for your own fob. Out of hours that will be your only way to gain access.
+* You are responsible for your own key fob or other relevant RFID devices. Out of business hours that will be your only way to gain access.
 * Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
-* Don’t take the piss.
+* Don’t take the mickey.
 
 
 ## Draft Induction Questions
