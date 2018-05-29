@@ -25,6 +25,7 @@ This page outlines our policies and suggestions for working out of hours at DoES
 ## General Rules
 
 * No sleeping in the space. Respect the space and the people within it, this is not your personal private space (even if you’re the only person there at the time!) Also respect our neighbours both within the building and in neighbouring buildings.
+ * Sleeping in the space is a fire risk and is not covered under our insurance or the landlord's insurance.
 * The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When you are in the space **after 9pm** you should close the shutter. If other people within the building are still operating and would rather leave it open that's fine but you should check once an hour to see if it is still open and whether it needs to be.
@@ -33,3 +34,20 @@ This page outlines our policies and suggestions for working out of hours at DoES
 * You are responsible for your own fob. Out of hours that will be your only way to gain access.
 * Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
 * Don’t take the piss.
+
+
+## Draft Induction Questions
+
+* Name
+* Email address
+* Mobile phone number
+* Are you aware what to do in case of fire? (copy and paste text from above)
+* Are you aware what to do in case of injury? (copy and paste text from above)
+* Are you aware what to do in case of risk to personal safety? (copy and paste text from above)
+* You understand that you must not sleep in the space?
+* Do you know when the external shutter should be closed and how to operate it?
+* You are aware that you are responsible for anybody that you let into the space outside business hours or DoES Liverpool organised events?
+* You are aware of the DoES Liverpool emergency number and have saved it somewhere safe and accessible, ideally in your mobile phone?
+* You understand that the DoES Liverpool emergency number should only be used in case of actual emergencies?
+* You understand that your access to the space out of hours will be dependent on you having a valid key fob or other registered RFID device and that without this you may not be able to access the space?
+* You agree that DoES Liverpool may use your email address or mobile phone in relation to providing this out of hours service?
