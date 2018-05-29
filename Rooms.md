@@ -12,6 +12,8 @@ Once updated, see [DoEScalendar](http://doesliverpool.com/calendar/) for informa
 
 Capacity and size needs assessing.
 
+Approximately 6.5m x 10m
+
 ## Main Room
 _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise is an enormous open space.  
 
@@ -32,8 +34,11 @@ for Find Out Digital (now used for storage)
 
 ### Fire escape
 ### Toilets
-### Co-working Room 29.2, serious co-working space
-An office for permanent desks in an area that can be locked by those who have such desks and don't want their things disturbed.
+### Co-working Room 29.2, quieter co-working space
+A quieter office space, the bulk of the permanent desks will likely be in here as this room is locked outside office hours.
+
+Approximately 6.5m x 10.5m
+
 ### Light well nook
 ### Kitchen area
 see [[Kitchen supplies]]
