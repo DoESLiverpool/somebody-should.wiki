@@ -29,6 +29,7 @@ This page outlines our policies and suggestions for working out of hours at DoES
 * The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When you are in the space **after 9pm** you should close the shutter. If other people within the building are still operating and would rather leave it open that's fine but you should check once an hour to see if it is still open and whether it needs to be.
+     * When entering the building be sure to make sure that the doors shut properly behind you, if both doors are opened it is possible that they will close in an insecure way.
 * You are responsible for anyone that you allow into the space. You should not allow people in through the intercom out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure then you are welcome to ignore the intercom. If you bring someone into the space then you are responsible for them while they are in the space.
 * You should save the emergency number in your mobile phone.
 * You are responsible for your own key fob or other relevant RFID devices. Out of business hours that will be your only way to gain access.
@@ -46,6 +47,7 @@ This page outlines our policies and suggestions for working out of hours at DoES
 * Are you aware what to do in case of risk to personal safety? (copy and paste text from above)
 * You understand that you must not sleep in the space?
 * Do you know when the external shutter should be closed and how to operate it?
+* Do you know how to securely close the building doors?
 * You are aware that you are responsible for anybody that you let into the space outside business hours or DoES Liverpool organised events?
 * You are aware of the DoES Liverpool emergency number and have saved it somewhere safe and accessible, ideally in your mobile phone?
 * You understand that the DoES Liverpool emergency number should only be used in case of actual emergencies?
