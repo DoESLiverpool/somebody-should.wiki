@@ -18,6 +18,9 @@ Aside from basics, like wire strippers and pliers, there's a whole bunch of usef
  * Tektronix TDS 210 60MHz on loan from Alex Lennon (@embedded_iot)
  * [Espotek Labrador Board](https://www.crowdsupply.com/espotek/labrador) a handy one board oscilloscope and signal generator with UI on your computer
 
+#### Logic Analyzer
+ * Salae 8-channel logic analyzer.  See [good primer on Logic Analyzers here](https://opentechlab.org.uk/videos:001:notes) for more details.  Install [Pulseview](https://sigrok.org/wiki/PulseView) and the [fx2lafw firmware](https://sigrok.org/wiki/Fx2lafw) (on Ubuntu `sudo apt install sigrok-firmware-fx2lafw`), then scan for "fx2lafw (generic driver)" devices on Pulseview. 
+
 #### Bench power supplies
  * Blue one 5V @ 3A, 5V @ 1A and +/-12V @ 1A (long-term loan from AdrianMcEwen)
  * Grey QW-MS3010D DC power supply <rated 30V, 10A> (long-term loan from @ajlennon)
