@@ -36,6 +36,25 @@ This page outlines our policies and suggestions for working out of hours at DoES
 * Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
 * Don’t take the mickey.
 
+## Intercom
+* Intercom operation: answer phone by printer in centre of co-working/workshop area, and `press intercom-key` ***Insert intercom key no.*** only if you are sure you are letting in someone who is expected, attending a meetup etc. Greet person(s) who has accessed building this way where possible. Don't just buzz anyone in.
+
+## General Locking Up Checklist
+* Windows closed in all spaces, especially check in wood shop room
+* External Fire escape door by toilets closed and electric shutter lowered using nearby rocker switch
+* Lights off by main co-working entrance
+* Lights off in Event Space (by entrance)
+* Lights off in all Toilets
+* Lights off on 1st Floor landing (***location?***)
+* Running 3D printers not failing spectacularly/obviously
+* Coffee machine/hotplates off
+* Nobody left behind
+* Nobody on fire
+* Both DoESLiverpool doors closed on maglock
+* Inner ground floor entrance door closed on mag lock
+* Outer shutter lowered completely
+* Be aware of others on street when locking up
+
 
 ## Draft Induction Questions
 
