@@ -1,4 +1,4 @@
-Attendees: JM, AM, JP, SG, ZZ
+Attendees: 
 
 ## Review of/actions from last meeting
 
