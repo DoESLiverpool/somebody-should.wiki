@@ -4,6 +4,7 @@
 * Read [[Workshop Safety]] before visiting workshop
 * Report problems in [`somebody-should` issue tracker](https://github.com/DoESLiverpool/somebody-should/issues)
 * If you want to discuss anything, head over to the [Google Group](https://doesliverpool.com/get-involved/) :)
+* If the device is connected, it might be filed under [[Digital Infrastructure]]
 
 ### Cutters
 
