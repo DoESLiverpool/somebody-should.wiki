@@ -36,6 +36,8 @@ What can we do to get the kitchen finished? Mainly: Dishwasher housing, storage 
 
 Vacuum cleaner
 
+Alex's trip to CAVE - Official Epic Trip?
+
 ## Confirm time & date of next meeting
 
 19th July 1pm
