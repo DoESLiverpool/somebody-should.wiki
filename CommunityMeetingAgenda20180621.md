@@ -38,6 +38,8 @@ Vacuum cleaner
 
 Alex's trip to CAVE - Official Epic Trip?
 
+Public calendar for interesting things
+
 ## Confirm time & date of next meeting
 
 19th July 1pm
