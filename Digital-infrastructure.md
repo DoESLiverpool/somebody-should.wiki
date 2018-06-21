@@ -25,8 +25,14 @@ The maintenance of the access list is not automated enough [issue 166](https://g
 ## Twitter
 I think Adrian manages https://twitter.com/doesliverpool account and tries to post up events
 
-## MQTT
-There is an attempt to monitor and control the space using [[MQTT services]] now.
+## Networking 
+The incoming fibre has lots of internet and comes into the room in the server rack 
+behind the meeting nook.  There's a RaspberryPI with some networking server application thing 
+set up by @skos-ninja that does something important and has a front end.  One thing it does 
+is set our IP addresses as 10.0.XX.XX instead of 192.168.XX.XX, which it is in most places. 
+
+The main MQTT broker is running from a RaspberryPI at the front room beside the TV.  
+See [[MQTT services]] for progress with it.
 
 ## Calendars and booking
 The front page website has some embedded calendars: https://doesliverpool.com/calendar/
