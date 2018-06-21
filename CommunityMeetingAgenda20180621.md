@@ -16,19 +16,25 @@ JP to ask Ste Whitfield to create crowdfunder keyrings
 
 ## Upcoming Events
 
-Liverpool Make Fest 30 June 2018
+Liverpool MakeFest – Saturday 30 June
+
+Post-MakeFest [Maker Brunch](https://doesliverpool.com/events/maker-brunch-on-sunday-1st-july/) – Sunday 31st June
 
 Birthday Party
 
 ## Building Move & Crowdfunding
 
-Reward creation and distribution - 
+Reward creation and distribution
+
+What can we do to get the kitchen finished? Mainly: Dishwasher housing, storage solutions.
 
 ## Finances
 
 ## Equality
 
 ## AOB
+
+Vacuum cleaner
 
 ## Confirm time & date of next meeting
 
