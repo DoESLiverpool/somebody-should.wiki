@@ -38,6 +38,6 @@ Vacuum cleaner
 
 ## Confirm time & date of next meeting
 
-June 21st, 7pm.
+19th July 1pm
 
 
