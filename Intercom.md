@@ -1,5 +1,3 @@
-## Intercom
-
 The intercom on the front door will call through to the phone in the events room and to the cordless phone in the main room. The phone in the events room will only call for the intercom and will not get general enquiries
 
 If you are in the space outside normal business hours you should ignore the intercom. **You are responsible for anyone that you let into the space.**
