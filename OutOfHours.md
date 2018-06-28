@@ -2,14 +2,13 @@
 
 # *DRAFT*
 
-This page outlines our policies and suggestions for working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
+This page outlines our policies and suggestions for individuals working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
 
 **You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here \<INSERT LINK\> (Draft questions at the bottom of this page)
 
 ## IN CASE OF EMERGENCIES - THIS IS A DRAFT
 * In case of fire
-    * Follow the fire evacuation procedure
-    * Dial 999 using the DoES Liverpool cordless phone, or a mobile phone, and request the fire service
+    * Follow the [[Fire Escape Procedure]]
     * When you are safe, call the DoES Liverpool emergency number 0151 660 6999 to inform the Directors.
 * In case of injury
     * Deal with your injury first, this is the most important thing. Proceed to The Royal Hospital on Prescot Street if possible or dial 999 from a DoES Liverpool phone, or a mobile phone, and request an ambulance.
@@ -30,14 +29,11 @@ This page outlines our policies and suggestions for working out of hours at DoES
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When you are in the space **after 9pm** you should close the shutter. If other people within the building are still operating and would rather leave it open that's fine but you should check once an hour to see if it is still open and whether it needs to be.
      * When entering the building be sure to make sure that the doors shut properly behind you, if both doors are opened it is possible that they will close in an insecure way.
-* You are responsible for anyone that you allow into the space. You should not allow people in through the intercom out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure then you are welcome to ignore the intercom. If you bring someone into the space then you are responsible for them while they are in the space.
+* You are responsible for anyone that you allow into the space. You should not allow people in through the [[Intercom]] out of hours. Anyone who is allowed to be in should be able to use their access fob to get in. If you are unsure then you are welcome to ignore the intercom. If you bring someone into the space then you are responsible for them while they are in the space.
 * You should save the emergency number in your mobile phone.
 * You are responsible for your own key fob or other relevant RFID devices. Out of business hours that will be your only way to gain access.
 * Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
 * Don’t take the mickey.
-
-## Intercom
-* Intercom operation: answer phone by printer in centre of co-working/workshop area, and `press intercom-key` ***Insert intercom key no.*** only if you are sure you are letting in someone who is expected, attending a meetup etc. Greet person(s) who has accessed building this way where possible. Don't just buzz anyone in.
 
 ## General Locking Up Checklist
 * Windows closed in all spaces, especially check in wood shop room
