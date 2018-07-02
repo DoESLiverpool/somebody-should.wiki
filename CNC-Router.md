@@ -24,10 +24,10 @@ To power on the CNC router use the switch on the control box that sits atop the 
 
 The latest instructions for using the KinetiC-NC software are printed out next to the PC.
 
-In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set action.
+In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set macro.
 
 # Links
 
-* [https://www.cnc-step.com/cnc-router/](The CNC Router)
-* [https://www.cnc-step.com/milling-motor-suhner/](The milling motor)
-* [https://www.cnc-step.com/collet-kit-kress/](The collet set)
+* [The CNC Router](https://www.cnc-step.com/cnc-router/)
+* [The milling motor](https://www.cnc-step.com/milling-motor-suhner/)
+* [The collet set](https://www.cnc-step.com/collet-kit-kress/)
