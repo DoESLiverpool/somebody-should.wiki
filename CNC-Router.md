@@ -31,3 +31,4 @@ In the back left of the unit is the depth set puck. Ensure that the button on to
 * [The CNC Router](https://www.cnc-step.com/cnc-router/)
 * [The milling motor](https://www.cnc-step.com/milling-motor-suhner/)
 * [The collet set](https://www.cnc-step.com/collet-kit-kress/)
+* [KinetiC-NC software](https://www.cnc-step.com/cnc-software/kinetic-nc-cnc-control-software/)
