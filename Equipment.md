@@ -22,6 +22,7 @@
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 * [[Sewing machines]] - We've got two interesting ones
+* [[CNC Router]] - KinetiC-NC CNC Router machine
 
 ### Printing
 
