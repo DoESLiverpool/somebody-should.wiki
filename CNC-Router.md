@@ -18,6 +18,14 @@ In Fusion 360 you will find that it is set to use the correct KinetiC-NC post pr
 
 In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits.
 
+# Usage notes
+
+To power on the CNC router use the switch on the control box that sits atop the unit. Note that it will start and stop the spindle, you do not need to touch that.
+
+The latest instructions for using the KinetiC-NC software are printed out next to the PC.
+
+In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set action.
+
 # Links
 
 * [https://www.cnc-step.com/cnc-router/](The CNC Router)
