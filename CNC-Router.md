@@ -1,0 +1,25 @@
+# Overview
+
+In the "metal work" room in DoES is a CNCStep CNC router with a 720x420mm bed.
+
+![CNCStep router in situ](https://cl.ly/3t1A062a320Q/IMG_0416.jpg)
+
+# Equipment
+
+In the metal room you will find:
+
+* The CNC Router
+* One PC connected to the CNC Router with the KinetiC-NC software to drive it
+* One PC running Fusion 360 to let you design and generate g-code files
+
+The PCs have their own keyboard/mouse, but share a single monitor via a KVM. To switch between them press, one after another, ctrl-ctrl-1 or ctrl-ctrl-2. On the desktop of the PC connected to the CNC Router you will find instructions on how to drive the CNC Router.
+
+In Fusion 360 you will find that it is set to use the correct KinetiC-NC post processor. The generated NC files should be saved to the Z: drive which is shared with the PC connected to the CNC Router.
+
+In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits.
+
+# Links
+
+* [https://www.cnc-step.com/cnc-router/](The CNC Router)
+* [https://www.cnc-step.com/milling-motor-suhner/](The milling motor)
+* [https://www.cnc-step.com/collet-kit-kress/](The collet set)
