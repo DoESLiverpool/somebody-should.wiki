@@ -24,7 +24,9 @@ To power on the CNC router use the switch on the control box that sits atop the 
 
 The latest instructions for using the KinetiC-NC software are printed out next to the PC.
 
-In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set macro.
+In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set macro. The puck on this machine looks like this:
+
+![The z0 puck for the CNC Router](https://cl.ly/2b2J380s063F/IMG_0417.jpg)
 
 # Links
 
