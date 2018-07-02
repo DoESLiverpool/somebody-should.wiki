@@ -20,9 +20,13 @@ In the desk draw you will find a series of bits and collets. Currently we have a
 
 # Usage notes
 
-To power on the CNC router use the switch on the control box that sits atop the unit. Note that it will start and stop the spindle, you do not need to touch that.
+To power on the CNC router use the switch on the control box that sits atop the unit. It looks like this:
 
-The latest instructions for using the KinetiC-NC software are printed out next to the PC.
+![The CNCStep control unit.](https://cl.ly/323r2n2A0z0y/IMG_0413.jpg)
+
+Note that the controller will start and stop the spindle, you do not need to touch that. However you will need to set the speed of the spindle appropriate for the task you're doing. There is a list of suggested spindle speeds maintained on the machine with the KinetiC-NC software installed.
+
+The latest instructions for using the KinetiC-NC software are printed out next to the PC, and on the desktop as a Word document.
 
 In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set macro. The puck on this machine looks like this:
 
