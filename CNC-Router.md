@@ -4,6 +4,8 @@ In the "metal work" room in DoES is a CNCStep CNC router with a 720x420mm bed.
 
 ![CNCStep router in situ](https://cl.ly/3t1A062a320Q/IMG_0416.jpg)
 
+This machine is dangerous, please don't use unless you have been trained.
+
 # Equipment
 
 In the metal room you will find:
@@ -14,9 +16,9 @@ In the metal room you will find:
 
 The PCs have their own keyboard/mouse, but share a single monitor via a KVM. To switch between them press, one after another, ctrl-ctrl-1 or ctrl-ctrl-2. On the desktop of the PC connected to the CNC Router you will find instructions on how to drive the CNC Router.
 
-In Fusion 360 you will find that it is set to use the correct KinetiC-NC post processor. The generated NC files should be saved to the Z: drive which is shared with the PC connected to the CNC Router. This KinetiC-NC post processor is not yet available outside of this machine, so you must use this machine to generate your g-code from Fusion 360.
+In Fusion 360 you will find that it is set to use the correct KinetiC-NC post processor. The generated NC files should be saved to the Z: drive which is shared with the PC connected to the CNC Router. This KinetiC-NC post processor is not yet available as part of Fusion 360, but you can find it on the DoES [CNCStep project](https://github.com/DoESLiverpool/CNCStep).
 
-The milling motor is a Suhner UAD 30-RF 1050W unit. In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits.
+The milling motor is a Suhner UAD 30-RF 1050W unit. In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits. The type of collet is a DIN6388 EOC8 or DIN6388 Type 401E.
 
 # Usage notes
 
@@ -34,6 +36,7 @@ In the back left of the unit is the depth set puck. Ensure that the button on to
 
 # Links
 
+* [DoES CNCStep project page](https://github.com/DoESLiverpool/CNCStep) - file issues here!
 * [The CNC Router](https://www.cnc-step.com/cnc-router/)
 * [The milling motor](https://www.cnc-step.com/milling-motor-suhner/)
 * [The collet set](https://www.cnc-step.com/collet-kit-kress/)
