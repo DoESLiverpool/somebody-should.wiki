@@ -16,7 +16,7 @@ The PCs have their own keyboard/mouse, but share a single monitor via a KVM. To 
 
 In Fusion 360 you will find that it is set to use the correct KinetiC-NC post processor. The generated NC files should be saved to the Z: drive which is shared with the PC connected to the CNC Router. This KinetiC-NC post processor is not yet available outside of this machine, so you must use this machine to generate your g-code from Fusion 360.
 
-In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits.
+The milling motor is a Suhner UAD 30-RF 1050W unit. In the desk draw you will find a series of bits and collets. Currently we have a 8mm, 6mm, and 1/8" collets in stock. Please note the 6mm collet WILL NOT accept 6.35mm (1/4") bits.
 
 # Usage notes
 
