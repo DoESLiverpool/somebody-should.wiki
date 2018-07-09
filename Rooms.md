@@ -20,12 +20,13 @@ _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise i
 Working clockwise from this door are the following spaces:
 
 ### Big laser cutter nook
+Currently fully occupied by our very large, still unassembled laser cutter, in addition to some other miscellaneous items and boxes.
 ### Metal working room
 Contains the [[Arcitype]] and a new router
 ### Laser and wood cutting room
 See [[LaserCutting]]
 ### Benches along the road wall
-
+Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress), [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
  (now used for storage)
 
