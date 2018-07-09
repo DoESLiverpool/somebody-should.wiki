@@ -10,7 +10,11 @@ Open events are generally free to book, but if you have a private event (eg a co
 
 Once updated, see [DoEScalendar](http://doesliverpool.com/calendar/) for information and use the [Dinky Room booking system](https://newdinky.youcanbook.me/) if you want to book the room.  
 
-Capacity and size needs assessing.
+Two layouts:
+* Conference style layout
+  Seating for up to ~30 people, can be stretched to 40
+* Social meeting layout
+  Groups of tables with seating for ~12 people. Desks can be used to extend number of people to 14-16
 
 Approximately 6.5m x 10m
 
@@ -23,6 +27,8 @@ Working clockwise from this door are the following spaces:
 Currently fully occupied by our very large, still unassembled laser cutter, in addition to some other miscellaneous items and boxes.
 ### Metal working room
 Contains the [[Arcitype]] and a new router
+### Benches between metal working room and laser cutter/wood working room
+Holds strip heater, and injection moulder, in addition to a large collection of small tools and equipment in drawers.
 ### Laser and wood cutting room
 See [[LaserCutting]]
 ### Benches along the road wall
