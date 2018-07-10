@@ -15,18 +15,24 @@ This first batch is on top of the cupboard opposite the accessible toilets as of
 
 ### Dremelfuge
 
-[Dremelfuge](https://www.thingiverse.com/thing:1483)
+1. We printed out a [Dremelfuge](https://www.thingiverse.com/thing:1483)
+1. Ordered test tubes that fit it.
 
-### Mycellium grown in Coffee Grounds
+### Mycelium grown in shredded Hemp
+
+* We've got samples from the biomaterial workshops by @littlepinkmaker
+* We might try cultivating spores from this sample
+
+### Mycelium grown in Coffee Grounds
 Coffee grounds dried out 
 
-We've got samples from the biomaterial workshops @littlepinkmaker
+We've got samples from the biomaterial workshops @littlepinkmaker we're going to try grow into a DoESLiverpool logo mould using coffee as that's very DoES
 
 ### Shopping
-* Thermometer
-* Test tubes (1.5ml/2ml Eppendorf/Microcentrifuge tubes) [Ebay]()
-* Micrpipette
-* Disposable micropipette
+* Thermometer (ordered)
+* Test tubes (1.5ml/2ml Eppendorf/Microcentrifuge tubes) [Ebay]()(ordered)
+* Micropipette
+* Disposable micropipette (ordered)
 
 
 ### Useful Sites
