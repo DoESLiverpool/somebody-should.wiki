@@ -1,6 +1,8 @@
 ## Bio Materials Wearables Technology Sub Group
 A page to document the Wearable Tech Groups experiments with biomaterials
 
+![First Experiments Scoby Doby DoES!](http://domesticscience.org.uk/wearables/ScobyDobyDoES.png)
+
 ### Kambucha 
 
 [Kambucha](http://materiom.org/recipe/42) recipe on Materiom
