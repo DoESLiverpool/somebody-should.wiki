@@ -8,6 +8,8 @@ For want of a better solution, we'll list them by location (and try to cluster s
 
 This is the brown metal cabinet with thin beige drawers.  Currently mostly hidden in the corner by the massive laser cutter.  This isn't a list of absolutely everything, so if there's a chip similar to one you're after, it's probably worth a closer look in the drawers, as there could be the odd other numbered chip lurking nearby.
 
+ * Ne555p (ubiquitous timer chip)
+ * Cd4017be decade counters - https://www.ti.com/lit/ds/symlink/cd4017b.pdf&ved=2ahUKEwi9sojDkZrcAhXMaxQKHSOTAtYQFjAAegQIBRAB&usg=AOvVaw0rk_4MqWu6yYBhg8wicawP
  * 10-, 20-, 26-, 34-, 40- and 50-way IDC connnectors
  * PCI? or maybe ISA? card edge connectors
  * Assorted op-amps
