@@ -6,6 +6,8 @@ The main phone is cordless, and lives in its recharge bay in the centre of the m
 
 There is also a phone in the events room. This phone will only ring for the intercom so can be answered or not depending on whether you are in the space out of business hours or not. If you are hosting an event and do not expect more guests to arrive feel free to reduce the volume using the volume down key on the phone. It would be appreciated if you turn this up again when you leave.
 
+There is also a phone in Room 29 next to the photocopier. This phone will also only ring for the intercom so can be answered or not depending on whether you are in the space out of business hours or not. If you are working during an event and its regular ringing is distracting you feel free to reduce the volume using the volume down key on the phone. It would be appreciated if you turn this up again when you leave.
+
 # Please do answer the phone, during business hours
 
 Someone may be trying to get in. If it's a general enquiry then even if you can't really help and ask them to please email instead, it still gives a better impression of us.
