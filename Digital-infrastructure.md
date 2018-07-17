@@ -26,11 +26,17 @@ The maintenance of the access list is not automated enough [issue 166](https://g
 I think Adrian manages https://twitter.com/doesliverpool account and tries to post up events
 
 ## Networking 
-The incoming fibre has lots of internet and comes into the room in the server rack 
-behind the meeting nook.  There's a RaspberryPI with some networking server application thing 
-set up by @skos-ninja that does something important and has a front end.  One thing it does 
-is set our IP addresses as 10.0.XX.XX instead of 192.168.XX.XX, which it is in most places. 
+The incoming fibre has lots of internet and comes into the room in the networking rack 
+behind the meeting nook.  
 
+The network comes into the Baltic Broadband router which gives us a 192.168.1.x IP currently (we are waiting on a static IP) and then our router is in front of that running in the 10.x.x.x range.
+
+You should be using DHCP with our network and you will be served an IP anywhere from 10.0.29.1 - 10.0.32.254.
+The gateway should be picked up as 10.0.0.1 and subnet as 255.0.0.0.
+
+Our router, switches and access points are configured via the UniFi controller which is installed on a raspberry pi in the network rack and accessible from https://10.0.0.2:8443/. One of the organisers or @skos-ninja has the login and can configure or reset things as needed.
+
+### Services
 The main MQTT broker is running from a RaspberryPI at the front room beside the TV.  
 See [[MQTT services]] for progress with it.
 
