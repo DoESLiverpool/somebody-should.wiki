@@ -1,7 +1,5 @@
 # _Work in progress_
 
-# Organisers
-
 > See [[People]] page
 
 The organisers team is a selection of people who have volunteered to keep DoES Liverpool running smoothly. More general information is available on the [[People]] page, this page lists some of the things these people are expected to do:
