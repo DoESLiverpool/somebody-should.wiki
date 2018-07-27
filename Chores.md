@@ -43,7 +43,7 @@ Ideally immediately following the event but should be confirmed the following mo
 
 ## End of the Day
 
-* Turn off coffee pot - noting that even though the light is off the button may be on, and it'll turn on too early when the timer comes on in the morning.
+* Turn off coffee pot.
 * Place any leftover cakes into tins and place in the fridge/kitchen.
 
 ## Mid-week
