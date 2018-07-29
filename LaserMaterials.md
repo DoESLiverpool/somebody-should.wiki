@@ -14,7 +14,7 @@ While we encourage using unusual materials in our cutters there are some materia
 We keep a small stock of 300mm square Acrylic and Birch Plywood (3mm) that you can buy to use, and you are welcome to anything in the offcuts drawer. Otherwise you will need to bring your own materials.
 
 We've found the following suppliers of Laser cut-able materials:
-
+ * https://www.materialworldliverpool.co.uk Good basic selection and will order in. Roscoe St - temporary opening hours Mon - Fri: 10am - 2pm
  * https://www.kitronik.co.uk/ (Nottingham) They have poplar (soft) and birch ply and a range of perspex
  * http://www.diyclick2buy.com/ (Liverpool based)
  * http://www.hindleys.com/ (JMU use them)
@@ -26,8 +26,10 @@ We've found the following suppliers of Laser cut-able materials:
  * http://www.sheetplastics.co.uk/ - Various colours plastic, available pre-cut to A4 or A5, or for a touch more can be cut to size. (Used by PF if you want to see samples)
  * http://www.trentplastics.co.uk/
  * http://www.thestencilstudio.com/cut-your-own-168-c.asp (for Mylar sheets for stencils, etc)
- * http://www.908ltd.co.uk/webshop - not used yet, but lots of laminate and engraving supplies
+ * http://www.908ltd.co.uk/webshop - not used yet, but lots of laminate and engraving supplies - cheap for anodised aluminium
 A useful [http://lasercuttingshapes.com/page/materials overview of materials that work well].
+ * https://www.sketchlasercutting.co.uk - some interesting acrylic sheet inc. marble effects, laserable leather etc.
+ * https://www.tilgear.info - recommendeded 
 
 Martin Raynsford has a good list of suppliers at http://msraynsford.blogspot.co.uk/p/materials.html
 
