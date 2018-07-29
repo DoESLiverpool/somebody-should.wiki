@@ -29,7 +29,7 @@ We've found the following suppliers of Laser cut-able materials:
  * http://www.908ltd.co.uk/webshop - not used yet, but lots of laminate and engraving supplies - cheap for anodised aluminium
 A useful [http://lasercuttingshapes.com/page/materials overview of materials that work well].
  * https://www.sketchlasercutting.co.uk - some interesting acrylic sheet inc. marble effects, laserable leather etc.
- * https://www.tilgear.info - Supply education sector, seem to be good vaue
+ * https://www.tilgear.info - Supply education sector, seem to be good value
 
 Martin Raynsford has a good list of suppliers at http://msraynsford.blogspot.co.uk/p/materials.html
 
