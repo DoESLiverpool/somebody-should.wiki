@@ -17,6 +17,10 @@ The weeknotes are generated semi-automatically on Mondays using the https://gith
 
 Weeknotes are also sent to the Google Group, Facebook and posted on Linked In (by Adrian)
 
+## Various Web Listings
+
+See [[Web Listings]]
+
 ## Doorbot
 Our system of controlling entry to the rooms and tracking who's coming in when (for billing purposes if you have chosen to pay on a day-rate).  It uses keyfobs or your RFID credit card.  The code is at: https://github.com/DoESLiverpool/logcards the entry list is maintained by the [[Organisers]] and you should contact them if you need access. Most people will be given a key fob that gives them access during business hours and 24 hour access can be given on payment of a deposit.
 
@@ -60,6 +64,5 @@ Some of our events show up in [defnetmedia liverpool digital events calendar](ht
 This is mostly managed by Seán Gleeson, the administrator, using an on-line accounting system called [FreeAgent](https://www.freeagent.com/).  As a member or occasional visitor who buys time on the laser cutter, you will receive by email PDF invoices (and reminders if you haven't paid) urging you to transfer money into our Co-op bank account.  Please include payment references to make it easier to reconcile the statements.  
 
 At the end of the year we need to file our accounts with the tax office and with companies house.  
-
 
 
