@@ -1,6 +1,17 @@
-= Proposed Audio Visual Setup for Dinky =
+# Current Audio Visual Setup in Events room
 
-== At a minimum ==
+There is currently a projector which needs to be placed on a table towards the centre of the room. This has a long VGA cable. There is also a HDMI dongle that should be attached to this cable or somewhere in the room.
+
+There is a PA system consisting of two large speakers and a mixing desk. A 3.5mm headphone jack on a long cable is in the corner of the room with the mixing desk in the small server cabinet. Instructions are on the cabinet but are currently:
+ * Plug in computer audio (using 3.5mm jack)
+ * Switch on upper mixer in the cabinet (note the lower mixer is not currently being used)
+ * Switch on both speakers (suing a black rocker switch on the back)
+
+The mixer knobs are labelled, use the computer input knob firstly. There is also a red microphone available for use.
+
+# Proposed Audio Visual Setup
+
+# At a minimum
  * Projector mount to attach on to the beam
  * Long VGA cable to "presentation point" at front of room.
  * Long power cable to projector
@@ -18,16 +29,16 @@ Given long cables can be prone to degrading signal, do we need to consider optio
 
 Again, can we test with the existing cable?  See if it'll reach, or how much further it would need to reach? - AdrianMcEwen
 
-== If we have the budget ==
+## If we have the budget
  * VGA converter for modern Macbook display outputs
  * If existing whiteboard is unsuitable, a flat screen/surface on the wall (We gain a foot of extra throw distance for projector, space for audience and easier to setup)
  * Speakers mounted on wall, with audio jack at "presentation point"
 
-== Dream setup ==
- * HD Projector
+## Dream setup
+ * UHD Projector
  * HD Webcam + mics for streaming/recording presentations
 
-== Echo Reduction ==
+## Echo Reduction
 A number of people have commented on the echo on the room - We should consider ways to reduce this, perhaps:
  * Projector Screen could help
  * Carpeted tiles on ceiling
