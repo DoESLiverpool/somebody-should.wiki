@@ -25,6 +25,12 @@ The maintenance of the access list is not automated enough [issue 166](https://g
 ## Social Media (Twitter, Facebook, Instagram)
 All of the [[Organisers]] have access to the Twitter, Facebook and Instagram accounts. The Twitter and Instagram accounts are reasonably active. The Facebook account is less active although it does receive the week notes and Instagram posts and we're looking at putting more things on there.
 
+## Slack and IRC
+IRC is not really used any longer although there is still a #doesliverpool channel on the Freenode network that a few people hang about in.
+
+There are more people on slack, although again it doesn't get a lot of activity. You can sign up for Slack here: http://slack.doesliverpool.com
+That is hosted on Heroku, at least John McKerrell and Patrick Fenner have access to the Heroku account for that site.
+
 ## Networking 
 The incoming fibre should provide 500MB/second and comes into the room in the networking rack 
 behind the meeting nook.  
@@ -54,7 +60,6 @@ Some of our events show up in [defnetmedia liverpool digital events calendar](ht
 This is mostly managed by Seán Gleeson, the administrator, using an on-line accounting system called [FreeAgent](https://www.freeagent.com/).  As a member or occasional visitor who buys time on the laser cutter, you will receive by email PDF invoices (and reminders if you haven't paid) urging you to transfer money into our Co-op bank account.  Please include payment references to make it easier to reconcile the statements.  
 
 At the end of the year we need to file our accounts with the tax office and with companies house.  
-
 
 
 
