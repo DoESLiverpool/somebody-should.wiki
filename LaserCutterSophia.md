@@ -81,6 +81,8 @@ Vector image files (in DXF, version R14/2004, in mm) can be created from most CA
 
 Many users create vector drawings in Inkscape, as it is free and available for Windows, Mac and Linux. For more information and specific guidance on using Inkscape for designing for laser cutting, please see [[Laser Cutter Inkscape|LaserCutterInkscape]].
 
+[TBD: Alex to sit in with Jackie next time she does an inducation to capture the walkthrough of how to use the software and then create some pictures for a workflow]
+
 ### Step 2: Obtain materials
 
 A list of materials suitable for laser cutting and suppliers can be found on the [[Laser Materials|LaserMaterials]] page.
