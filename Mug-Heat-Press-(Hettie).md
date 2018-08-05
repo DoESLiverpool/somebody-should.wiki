@@ -48,6 +48,22 @@ The mug and the press can get hot, so take care for yourself and others who are
 
 Use the sublimation printer to create a transfer on special paper. Instructions here: https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)
 
+[Alex] I made some DoES mugs and a couple of points came out of this which may be of use when designing transfers. 
+
+* It's really useful to get the size of the transfer to crop out correct so it wraps around the mug neatly. Make the height the same size as the mug, and the width just the right size to wrap around from one side of the handle to the other side of the handle.
+
+* You can do this by experimentation, wrapping a normal piece of paper around the mug then marking and removing to measure.
+
+* Crop marks on your transfer are also useful to enable you to cut. Any mark at all on the transfer will end up on the mug so make sure to crop just to one side of the mark so you remove it from the transfer you are going to use.
+
+* I've uploaded a design here which is what I successfully used to create the mugs, and you can use this as a starting point. Note how I've put crop lines right across the edges but not right across the centre between the two designs. This makes it much easier to crop out the two designs and cut them in two without leaving black marks.
+
+Design is [here](https://github.com/DoESLiverpool/somewhere-safe/blob/21c083ca3c1bb3858cd33e8a5520da6d3b2a5cd5/designs/mugs/alex%20-%202x%20mug%20220x90mm%20with%20crop%20marks.svg)
+
+* When cutting I found that a heavy metal ruler, a sharp stanley knife, and the green cutting board were perfect. Make sure everything is clean and blow on the paper to make sure any specs of dirt or dust are removed!
+
+![](https://ibb.co/ftacfe)
+
 ### Step 2: Apply the transfer
 
 * Make sure all surfaces are clean and free from grease
