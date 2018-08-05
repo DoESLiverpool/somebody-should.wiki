@@ -62,7 +62,7 @@ Design is [here](https://github.com/DoESLiverpool/somewhere-safe/blob/21c083ca3c
 
 * When cutting I found that a heavy metal ruler, a sharp stanley knife, and the green cutting board were perfect. Make sure everything is clean and blow on the paper to make sure any specs of dirt or dust are removed!
 
-![](https://ibb.co/ftacfe)
+![](https://image.ibb.co/iq3kYz/cutting_board.jpg)
 
 ### Step 2: Apply the transfer
 
