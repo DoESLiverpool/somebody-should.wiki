@@ -48,6 +48,8 @@ The mug and the press can get hot, so take care for yourself and others who are
 
 Use the sublimation printer to create a transfer on special paper. Instructions here: https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)
 
+MAKE SURE THE TRANSFER IS REVERSED BEFORE YOU PRINT IT !!!
+
 [Alex] I made some DoES mugs and a couple of points came out of this which may be of use when designing transfers. 
 
 * It's really useful to get the size of the transfer to crop out correct so it wraps around the mug neatly. Make the height the same size as the mug, and the width just the right size to wrap around from one side of the handle to the other side of the handle.
@@ -68,6 +70,7 @@ Design is [here](https://github.com/DoESLiverpool/somewhere-safe/blob/21c083ca3c
 
 * Make sure all surfaces are clean and free from grease
 * Attach the transfer to the mug in the position you want it and with the printed side against the mug. There is some special heat tape by the heat presses, but blue painters tape works well too, and doesn't seem to leave a sticky residue.
+* You can just about see through the paper to the design on the inside. At this point it's worth checking you have the design in the place you want it to be around the mug and that it's not upside down!
 * Put the mug in the heat press and clamp into position
 * Switch on the heat press and allow it to reach the correct temperature - currently set to 190C, but further experimentation may be needed
 * Press the red button on the side of the mug press. The display will now count down to zero - currently from 180s, but further experimentation may be needed
