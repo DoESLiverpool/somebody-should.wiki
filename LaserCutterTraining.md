@@ -19,8 +19,10 @@ In case of a small flame follow these instructions:
  1) press `pause` or `stop` to stop the laser from firing and continuing the fire,
  2) if flame continues, open the lid and blow on it (the laser *will not* fire when the top lid is open),
  3) check for flame, if still apparent, blow again
- 4) in case of a larger fire extinguishers are located next to the cutters (instructions for use are on the side).
-
+ 4) in case of a larger fire, extinguishers are located next to the cutters (instructions for use are on the side).
+ 5) if fire cannot be extinguished raise fire alarm by hitting the red fire alarm button on the right hand inside of the main entrance doorway.
+ 6) exit through fire doors which are either the main entrance or an alternate exit to an external metal staircase by the toilets opposite to the main entrance. [TBD: Picture or layout diagram here]
+ 
 ## Use of Laser Cutter
 
 Follow the checklist on the Laser Cutter page. 
