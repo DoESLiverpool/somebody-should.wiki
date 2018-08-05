@@ -100,8 +100,7 @@ A list of materials suitable for laser cutting and suppliers can be found on the
     * It makes a lot of noise so you'll know when it's on
     * If it beeps press `Escape` to reset
 * Place exhaust tube out of window pointing **up**
-    * If you point it down then the smoke goes straight into the office below!
-
+ 
 ### Step 4: Prepare and Cut
 
 > ℹ️  **You need to do this for each cut!**
