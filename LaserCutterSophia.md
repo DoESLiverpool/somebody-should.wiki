@@ -120,6 +120,10 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 * Click `Test` button to make sure your cut will fit on your material
 * Close the lid of the laser cutter
 * Press Start to start cutting.
+* DO NOT LEAVE THE ROOM WHILE THE LASER CUTTER IS OPERATIONAL
+* You can work on your designs in the room but MUST proactively and frequently monitor the progress of the cut.
+
+**LEAVING THE ROOM WHILE THE LASER CUTTER IS OPERATIONAL / NOT MONITORING THE CUT APPROPRIATELY MAY RESULT IN YOUR ACCESS TO THE WORKSHOP BEING REVOKED**
 
 ### Hints & Tips
 
