@@ -76,6 +76,7 @@ Design is [here](https://github.com/DoESLiverpool/somewhere-safe/blob/21c083ca3c
 * Press the red button on the side of the mug press. The display will now count down to zero - currently from 180s, but further experimentation may be needed
 * The mug press will beep after the countdown has completed. Release the clamp and remove the mug (using oven gloves as it will be very hot)
 * Put the mug in a bowl of cold water and wait until it has cooled
+* You'll find a gluey residue on the surface of the transferred image on the mug, you can simply wipe this off.
 
 
 ### Hints & Tips
