@@ -105,6 +105,7 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 
 > ℹ️  **You need to do this for each cut!**
 
+* **CLOSE THE DOOR**. The noise of the fan and cutter is distracting for those working in the main area
 * Make sure layers are in the correct order, i.e. etching before cutting
 * Make sure you have specified the correct settings for each layer:
     * Cut (follow the line) vs. Engrave (pass backwards and forwards and fire the laser inside an enclosed area)
