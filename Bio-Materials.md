@@ -11,7 +11,13 @@ We had 0.5l of cooled water and we need 27.5g of tea (tea bags approx 4g of tea 
 We added tea and then 27.5g of sugar and stirred.
 We let that mix infuse for 5mins after stirring
 
-This first batch is on top of the cupboard opposite the accessible toilets as of 9/7/18
+ * First batch is on top of the cupboard opposite the accessible toilets as of 9/7/18
+ * Transfered batch to large container 06/08/2018
+
+### Scoby wan-kenobi Kambucha Recipe
+#### Born date 06/08/2018 
+There's a calendar of care for Scoby wan-kenobi next to his home on the bio-material shelf 
+[Recipe Link](https://www.thekitchn.com/how-to-make-your-own-kombucha-scoby-cooking-lessons-from-the-kitchn-202596)
 
 ### Dremelfuge
 
