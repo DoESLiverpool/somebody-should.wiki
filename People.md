@@ -20,5 +20,8 @@ While we had been trying to find a better space for DoES Liverpool for most of t
 ## Laser Cutter Maintenance Team
 We've been trying for a while to set up this team. Some of the roles of this team will be to keep the laser cutters in tip-top condition and to document how they're doing it and to educate more people in the community.
 
+## Networking Team
+DoES Liverpool has a great networking setup now and a team of people keeping an eye on things. If you have any specific requests these should go in as an [issue](https://github.com/DoESLiverpool/somebody-should/issues). You can see who's in the networking team [here](https://github.com/orgs/DoESLiverpool/teams/networking)
+
 ## Event Organising Teams
 Whether it's an event within DoES Liverpool, or a trip away to Makefest in the library, or even to somewhere further afield, we usually try to arrange a small team of people to co-ordinate things.
