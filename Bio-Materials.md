@@ -34,11 +34,21 @@ Coffee grounds dried out
 
 We've got samples from the biomaterial workshops @littlepinkmaker we're going to try grow into a DoESLiverpool logo mould using coffee as that's very DoES
 
-### Shopping
-* Thermometer (ordered)
-* Test tubes (1.5ml/2ml Eppendorf/Microcentrifuge tubes) [Ebay]()(ordered)
-* Micropipette
-* Disposable micropipette (ordered)
+### Shopping & Inventory
+
+Item | Ordered | In Inventory
+------------ | ------------- |------------
+Digital Thermometer | <ul><li>[x] </li>| <ul><li>[x] </li>
+1.3ml disposable Micropipettes | <ul><li>[x] </li>| <ul><li>[x] </li>
+1.5ml Eppendorf tubes | <ul><li>[x] </li>| <ul><li>[x] </li>
+Magnetic Stirrer | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Mycelium sample with Coffee grounds | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Mycelium sample with Hemp | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Dropper/Sample grid | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Vegetable Glycerol | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Sodium Alganate | <ul><li>[ ] </li>| <ul><li>[x] </li>
+Ecovative GIY mycelium kit | <ul><li>[ ] </li>| <ul><li>[ ] </li>
+
 
 
 ### Useful Sites
