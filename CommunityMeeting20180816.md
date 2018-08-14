@@ -1,5 +1,3 @@
-# Community Meeting 2018-08-16
-
 Attendees: 
 
 ## Review of/actions from last meeting
