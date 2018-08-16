@@ -6,6 +6,9 @@ Attendees:
 
 ## Recent Events
 
+Liverpool Makefest/Brunch
+Birthday Party
+
 ## Upcoming Events
 
 ## Finances
@@ -21,6 +24,8 @@ Any update on this?
 Might rely on Fab Manager but might be nice to use GoCardless (and/or PayPal) to allow more self-service where possible. I.e. someone can just fill in a form and be billed and/or pay for mailbox, flexidesk, etc.
 
 ## AOB
+
+Crowdfunder Rewards
 
 ## Confirm time & date of next meeting
 
