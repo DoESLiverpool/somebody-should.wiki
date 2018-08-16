@@ -7,6 +7,7 @@ Attendees:
 ## Recent Events
 
 Liverpool Makefest/Brunch
+
 Birthday Party
 
 ## Upcoming Events
