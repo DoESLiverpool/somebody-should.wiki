@@ -6,7 +6,7 @@ ZZ, JP, JMc, SG, AMc
 
 ## Review of/actions from last meeting
 
-Make Fest Volunteers (JP to find out numbers) - JP found that out and organised the event well.
+Make Fest Volunteers (JP to find out numbers) - JP found that out and organised our presence at the event well.
 
 JP to ask Ste Whitfield to create crowdfunder keyrings - Done.  Ste created keyrings and they've been sent out.  Yay!
 
