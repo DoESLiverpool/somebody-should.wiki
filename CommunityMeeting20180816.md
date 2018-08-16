@@ -23,3 +23,5 @@ Might rely on Fab Manager but might be nice to use GoCardless (and/or PayPal) to
 ## AOB
 
 ## Confirm time & date of next meeting
+
+Thursday 20th September, 7pm
