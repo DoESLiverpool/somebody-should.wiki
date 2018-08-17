@@ -21,7 +21,7 @@ Birthday Party.  Was rather spread out - in future make it evening-only.  Cateri
 ## Upcoming Events
 
 * DoES Tastes Brownies on 23rd August.
-* Modular Meet Up
+* Modular Meet Up 8th September
 * Festival of Maintenance.  On 22nd September, in London, but hoping to stream it to DoES.  Depends on kit, so waiting to see what happens on that.
 * Get a Move On.  Workshop day on 29th September to make 
 * DoES Epic Trip to the Science Park on 30th September
@@ -33,7 +33,7 @@ After-eights progress now at 66% left.
 
 Finances are low (as we've just moved and are still ramping up).  We might now be just edging over to break-even, as we've had a few more people join of late (yay!), as we had been running at a bit of a loss.  Still lots of scope for more people to take desks, etc. to make us profitable!
 
-The main reason for the loss was issues over rates, which is being dealt with, but causing extra 
+The main reason for the loss was issues over rates, which is being dealt with, but is an unplanned expense.
 
 Might be able to get a loan to cover the costs for carpets and blinds, while we build up 
 
@@ -57,11 +57,13 @@ Maybe feed it into the requirements for FabManager (or the system we build that 
 
 ### Crowdfunder Rewards.  
 
-All the keyrings have gone out.  Mugs are made, chasing for addresses to send them out.  SG to remind people about t-shirts and addresses.  Maybe do another chasing email to tell people we won't be chasing them in the future.  Need to work out the
+All the keyrings have gone out.  Mugs are made, chasing for addresses to send them out.  SG to remind people about t-shirts and addresses.  Maybe do another chasing email to tell people we won't be chasing them in the future.  Need to work out the details.
 
 ### How do we communicate about these meetings in future?
 
 Comms is tricky.  How do people want to find out about things?  How do we do that in a way that scales?
+
+Suggestions to hit Twitter, Instagram, Facebook, have a Facebook event and to start promoting it following this meeting.
 
 ## Confirm time & date of next meeting
 
