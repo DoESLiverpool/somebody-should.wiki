@@ -67,6 +67,6 @@ Suggestions to hit Twitter, Instagram, Facebook, have a Facebook event and to st
 
 ## Confirm time & date of next meeting
 
-Thursday 20th September, 7pm
+[Thursday 20th September, 7pm](CommunityMeeting20180920)
 
 After eights progress now 49% remaining.
