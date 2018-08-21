@@ -19,6 +19,10 @@ We let that mix infuse for 5mins after stirring
 There's a calendar of care for Scoby wan-kenobi next to his home on the bio-material shelf 
 [Recipe Link](https://www.thekitchn.com/how-to-make-your-own-kombucha-scoby-cooking-lessons-from-the-kitchn-202596)
 
+### Kombucha cuts
+<img src="http://domesticscience.org.uk/ClubBioMed/ScobyDry1.png" width=400>
+*Date 17/8/18*
+
 ### Dremelfuge
 
 1. We printed out a [Dremelfuge](https://www.thingiverse.com/thing:1483)
