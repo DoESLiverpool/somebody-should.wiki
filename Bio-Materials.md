@@ -21,7 +21,9 @@ There's a calendar of care for Scoby wan-kenobi next to his home on the bio-mate
 
 ### Kombucha cuts
 <img src="http://domesticscience.org.uk/ClubBioMed/ScobyDry1.png" width=400>
-*Date 17/8/18*
+Image date 17/8/18
+
+* 2 x first run (born 9/7/18) Kombucha scobys flattened in the heat press, then laser cut with some Danish oil
 
 ### Dremelfuge
 
