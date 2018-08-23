@@ -166,7 +166,7 @@ For small offcuts that are unusable, please dispose of them in the workshop bin.
 
 # Troubleshooting
 
-If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know. Also check out the [existing open issues](https://github.com/DoESLiverpool/somebody-should/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3A%22Tool%3A+Vinyl+Cutter+%26+Plotter+%28Roland+Rat%29%22+) in case someone has already had the problem and documented it there.
 
 ### I need to reset the vinyl cutter
 
