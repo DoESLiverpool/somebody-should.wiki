@@ -86,6 +86,18 @@ See [[Materials: 3D Printer Filament]] - you'll need 2.85mm PLA, ABS, etc.
 * Cura: You can adjust various setting in Cura (such as the layer height) as well as load multiple STL files into the same build
 * Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
 
+### Changing from ABS to PLA filament
+Because ABS has a higher melting point than PLA, any that is left in the printer head won't extrude well at PLA temperatures and is likely to cause blockages.
+* Check whether you actually need to change the filament at all - could you use ABS, or is there another printer you could use which already has PLA
+* Follow the usual procedure to change filament, and reverse out the ABS
+* When asked what filament you're changing to, choose ABS, as otherwise the remaining ABS won't extrude (it might be worth experimenting with setting up another option with an even higher temperature)
+* Let the filament feed through as normal
+* If the filament doesn't extrude through the nozzle, or if the extruded filament is narrower than it should be, then turn up the temperature to around 250C and see if that helps
+* If not, then with the temperature at 250C, choose 'Move Material' and turn the dial to extrude more material
+* If that doesn't work then remove the tube from the collet at the hot end, use 'Move Material' to feed through about 6cm of filament, then try to push it through the nozzle manually. If this fails then you'll have to try the 'cold pull' procedure
+* Reassemble anything you've had to take apart
+* Feed through enough material to get rid of any remaining ABS, then reset the material type to PLA
+
 ### Minimising waste
 
 * Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament, so consider reducing the infill (side effect: reduces rigidity of object).
