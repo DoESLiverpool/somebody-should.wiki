@@ -25,4 +25,4 @@ Currently (17/07/17) this shows up on IP address 192.168.0.81. Installer require
 Currently (17/07/17) there are warnings about the belt needing to be replaced and the toner being low 
 
 #### Notes
-Paper is in the stationery cupboard in the Fridge room.
+Paper is in the stationery cupboard in the new Room 29 (the co-working office with the entrance between the two toilets).
