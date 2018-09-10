@@ -12,4 +12,12 @@ During the day there's expensive on-street parking available for up to two hours
 
 ![](https://image.ibb.co/cDCP6x/Gildart_Street_car_park.png)
 
-Don't park in the Lidl car park beyond the time limit, they have CCTV monitoring the entrance and exit which will detect longer stays!
+**Don't park in the Lidl car park beyond the time limit, they have CCTV monitoring the entrance and exit which will detect longer stays!**
+
+## Disabled Parking
+
+There are 4 disabled bays for Blue Badge Holders at the Top of the hill (East end of the street) of Kempston Street.
+Additionally blue badge holders can use the on street parking anywhere on Kempston Street for an unlimited time (not including loading bays). Usual Terms & Conditions of Blue Badge Holders apply
+
+![Blue Badge Parking on Kempston Street](https://gitlab.com/redock/critical-kits/uploads/05a3a3ee6bd7018f53e49526f057df68/bluebadgekempstonst.png)
+
