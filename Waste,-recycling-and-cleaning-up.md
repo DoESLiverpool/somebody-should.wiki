@@ -18,10 +18,11 @@ Empty them before they overflow.  There are big bins in the main room, a smaller
 The bin bags are stored in one of the drawers in the kitchen.  Use black ones for the general waste bins, and the green ones for the recycling bins.
 
 ## Vacuum cleaner
-There is a purple cyclone which is used to handle dust from the bandsaw, drill and machine tool.  It should be emptied more often, probably into a big mostly-full dustbin bag just before it gets tied up. There has also been a green cleaner.
+We now have a Henry vacuum cleaner (red). It was bought from CPC as were the bags which it uses. It is currently sited in the meeting nook but will likely move somewhere near the racking or in the cleaning cupboard both next to the toilets.
+
+There is also a purple cyclone which is used to handle dust from the bandsaw, drill and machine tool.  It should be emptied more often, probably into a big mostly-full dustbin bag just before it gets tied up. There has also been a green cleaner which is now mounted by the CNC router in the machine room.
 
 ## Washing up
 The best option is to put stuff in the [[dishwasher]]. Don't just "rinse things out". 
 
-There is a mop and bucket in the kitchen as well.  Sue the cleaner visits just once a week on Tuesday mornings.  
-
+There is are mops and buckets in the cleaning cupboard as well. There is one marked for use in the toilets, this one should not be used anywhere else and the unmarked set should not be used in the toilets..  Sue the cleaner visits just once a week on Thursday mornings.  
