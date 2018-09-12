@@ -25,4 +25,4 @@ There is also a purple cyclone which is used to handle dust from the bandsaw, dr
 ## Washing up
 The best option is to put stuff in the [[dishwasher]]. Don't just "rinse things out". 
 
-There is are mops and buckets in the cleaning cupboard as well. There is one marked for use in the toilets, this one should not be used anywhere else and the unmarked set should not be used in the toilets..  Sue the cleaner visits just once a week on Thursday mornings.  
+There are mops and buckets in the cleaning cupboard (by the toilets) as well. There is one set marked for use in the toilets, this should not be used anywhere else and the unmarked set should not be used in the toilets..  Sue the cleaner visits just once a week on Thursday mornings.  
