@@ -1,15 +1,15 @@
 | [[Rooms]] | [[Equipment]] | [[Membership and access]] | [Calendar](https://doesliverpool.com/calendar) | [[LaserCutting#booking]] | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
 |------|---|-----|-----|-----|----|
 
-**Making** - DoESLiverpool at its heart is all about making, and we like our kit, so naturally the DoES Workshop with all its ****[[Equipment]]**** is a most exciting place to be.  [[Maker-night]] (held every Thursday evening, as well as one   Saturday every month) is core to our maker community, and the best place to meet the community of makers and hackers and learn.  
+**Making** - DoESLiverpool at its heart is all about making, and we like our kit, so naturally the DoES Workshop with all its ****[[Equipment]]**** is a most exciting place to be.  [[Maker-night]] (held every Thursday evening, as well as one Saturday every month) is core to our maker community, and the best place to meet the community of makers and hackers and learn.  
 
 Maker-night is free and open to all.  For other times, see [[Membership and access]].
 
-**Working** - Behind the workshop is/will be a quiet and serious co-working space.  You can either [Book a desk](https://doesliverpool.com/book-a-desk/) or come on the day, or buy a monthly membership.  Monthly members get a permanent desk and drawers where they can lock up their things.  Don't just remote work at your job from home or a coffee shop, come to a living place where you can get some essential stimulation.
+**Working** - Behind the workshop is a quiet and serious co-working space.  You can either [Book a desk](https://doesliverpool.com/book-a-desk/) or come on the day, or buy a monthly membership.  Monthly members get a permanent desk and drawers where they can lock up their things.  Don't just remote work at your job from home or a coffee shop, come to a living place where you can get some essential stimulation.
 
 **Discussing** - Join the the [Google Group](https://doesliverpool.com/get-involved/) or [[Join our Github organisation|Joining DoES Liverpool on Github]] and pitch in on issues at the ["Somebody Should" list](https://github.com/DoESLiverpool/somebody-should/issues/)  For Twitter and other things like that, refer to [[Digital infrastructure]].
 
-**Finding us** - We can be accessed from Kempston Street, postcode L3 8HL, [see map](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409,-2.9705017,20.5z/data=!4m5!3m4!1s0x0:0xd8d540019856f7ce!8m2!3d53.410534!4d-2.9703836?hl=en-GB).  Ring the bell to be let in and come upstairs.  We are a 10 minute walk (4 minute bike ride) from Lime Street Station.  Carparking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends); the going day rate for private carparks is £3.50 a day.
+**Finding us** - We can be accessed from Kempston Street, postcode L3 8HL, [see map](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409,-2.9705017,20.5z/data=!4m5!3m4!1s0x0:0xd8d540019856f7ce!8m2!3d53.410534!4d-2.9703836?hl=en-GB).  Ring the intercom to be let in and come upstairs.  We are a 10 minute walk (4 minute bike ride) from Lime Street Station.  Car parking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends); the going day rate for private carparks is £3.50 a day. More information can be found on the [[Parking]] page.
 
 **Prices** - We currently offer two pricing bands, one for Members and one for Non-Members.
  * Membership costs £10 per calendar month.
