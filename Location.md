@@ -18,7 +18,9 @@ We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place b
 
 # Car parking
 
-Car parking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends). The going day rate for private carparks is £3.50 a day. [Read more on the Parking page.](Parking)
+Car parking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends). The going day rate for private carparks is £3.50 a day.
+
+[Read more on the Parking page.](Parking)
 
 # Nearest post box
 
