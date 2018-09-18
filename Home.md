@@ -1,4 +1,4 @@
-| [[Rooms]] | [[Equipment]] | [[Membership and access]] | [Calendar](https://doesliverpool.com/calendar) | [[LaserCutting#booking]] | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
+| [[Rooms]] | [[Location]] | [[Equipment]] | [[Membership and access]] | [Calendar](https://doesliverpool.com/calendar) | [Book a laser cutter](LaserCutting#booking) | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
 |------|---|-----|-----|-----|----|
 
 **Making** - DoESLiverpool at its heart is all about making, and we like our kit, so naturally the DoES Workshop with all its ****[[Equipment]]**** is a most exciting place to be.  [[Maker-night]] (held every Thursday evening, as well as one Saturday every month) is core to our maker community, and the best place to meet the community of makers and hackers and learn.  
