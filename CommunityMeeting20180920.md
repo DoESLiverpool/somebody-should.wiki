@@ -92,6 +92,7 @@ Attendees: JP (chair), ZZ (minutes), SG, CT, AS, MC, JT, LC, SH, CH, HS, MG, SW
    * Trial it for a day or two a week?
    * HS noted there would be PRS implications.
    * **ACTION** SG to investigate legal implications of playing music in the main room.
+* SW suggested making YouTube videos to demonstrate how to use some of the equipment at DoES.
 
 ## Confirm time & date of next meeting
 
