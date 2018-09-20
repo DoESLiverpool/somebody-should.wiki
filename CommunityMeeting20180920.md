@@ -19,6 +19,7 @@ Attendees:
 * Festival of Maintenance.  22nd September
 * Get a Move On.  Workshop day on 29th September to make 
 * DoES Epic Trip to the Science Park on 30th September
+* Hack the Space software hacking day on 1st October
 * Making It!? half-day conference about making and manufacturing, on Oct 12th
 * Social Saturday - 13th October
 * Bradford Media Museum will be filming in DoES on Thursday 27th September
