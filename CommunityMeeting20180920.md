@@ -21,6 +21,7 @@ Attendees:
 * DoES Epic Trip to the Science Park on 30th September
 * Making It!? half-day conference about making and manufacturing, on Oct 12th
 * Social Saturday - 13th October
+* Bradford Media Museum will be filming in DoES on Thursday 27th September
 
 ## Finances
 
