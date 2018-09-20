@@ -55,7 +55,7 @@ Attendees: JP (chair), ZZ (minutes), SG, CT, AS, MC, JT, LC, SH, CH, HS, MG, SW
 * Maker Day, 13th October
 * Kerbinator Hack Day, 13th October (afternoon)
 * Social Saturday, 13th October (evening)
-   * **ACTION** JP, GS, or ZZ to follow up with HC as to whether there’s anything we need to do in preparation.
+   * **ACTION** JP to follow up with HC as to whether there’s anything we need to do in preparation. (Maybe JP forward emails to ZZ, as he’ll see HC weekdays, as a coworking space user?)
 
 ## Finances
 
@@ -74,7 +74,7 @@ Attendees: JP (chair), ZZ (minutes), SG, CT, AS, MC, JT, LC, SH, CH, HS, MG, SW
 * Visibility of the building from outside.
    * SG notes that, if you walk up Kempston Street, you have to look _very hard_ to notice the tiny black DoES logo on the window frame.
    * Signage in our Kempston Street windows? Might not be in keeping with external visuals?
-* Tidiness
+* Tidiness.
    * It’s hard for people to find desk space to work at in the main room, because other people keep leaving their unfinished bits and pieces around.
    * SG suggests maybe putting the gigantic laser cutter back together, so there’ll be more spare room inside that nook.
    * There are disassembled / unused desks around the space. Should we give them to Bulky Bobs?
@@ -87,7 +87,7 @@ Attendees: JP (chair), ZZ (minutes), SG, CT, AS, MC, JT, LC, SH, CH, HS, MG, SW
    * We think the carpet fitters have gone bust, so they won’t be back to fix it.
    * ZZ is happy to help SG with fixing this, but we need more volunteers.
    * Should do it over a weekend – potentially 13th–14th October?
-* ZZ asked whether we’d consider playing light music in the main space
+* ZZ asked whether we’d consider playing light music in the main space.
    * Communal spotify playlist?
    * Trial it for a day or two a week?
    * HS noted there would be PRS implications.
