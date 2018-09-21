@@ -31,3 +31,5 @@ A 3 minute walk away, on Monument Place, outside Sayers Bakery, opposite TJ Hugh
 * **The Sewing Bee Café** – 0 minutes away, on the ground floor of the Tapestry! Cheap and cheerful. Opens 8am. There’s a menu on the pinboard in our kitchen. Access via their big glass doors on Constance Street, or through the internal double doors, to the right of the wheelchair lift on the ground floor.
 * **Bee Bee’s Café** – 2 minutes away, opposite Bulky Bobs. Our nearest greasy spoon, good for breakfast sarnies and barms. Opens 8am.
 * **Café Marmalade** – 5 minutes away, on Pembroke Place, opposite the Liverpool Pram Centre. Popular with students. Good range of food. Cosy atmosphere. Opens 8am.
+* **Greekosophy** – 5 minutes away, on Stafford Street, opposite Abakhans. Lovely greek food, with a deli. Opens 11:30am.
+* **Bite Club** – 5 minutes away, in the Accelerator Building on Daulby Street (the one with the big curved glass front).
