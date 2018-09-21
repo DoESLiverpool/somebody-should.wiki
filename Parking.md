@@ -10,7 +10,11 @@ During the day there's expensive on-street parking available for up to two hours
 * Royal Liverpool Hospital - 500 spaces - £3.60 for 2 hours to £9.80 for 24, open 24/7 - [map](https://www.google.com/maps/place/Q-Park+Royal+Liverpool+Hospital/@53.4112957,-2.9677998,18z/data=!4m13!1m7!3m6!1s0x487b2116e7923cef:0xad9cc99c3d404090!2sEpworth+St,+Liverpool+L6+1LY!3b1!8m2!3d53.4112949!4d-2.9668011!3m4!1s0x487b2116e81785c5:0xf96eed6e9fb64144!8m2!3d53.4112957!4d-2.9667713), [more info](https://www.q-park.co.uk/en-gb/cities/liverpool/royal-liverpool-hospital/), 6 minute walk
 * Gildart Street - £3.50/day, open 24 hours (gate closed over out of working hours)
 
-![](https://image.ibb.co/cDCP6x/Gildart_Street_car_park.png)
+| [![](https://image.ibb.co/gq5fPz/map_2.png&width=100)](https://osm.org/go/euf9HhSM_) | 
+| --- |
+| [Map © OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
+
+
 
 **Don't park in the Lidl car park beyond the time limit, they have CCTV monitoring the entrance and exit which will detect longer stays!**
 
