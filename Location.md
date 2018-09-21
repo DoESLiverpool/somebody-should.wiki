@@ -14,7 +14,7 @@ Once you find our entrance on Kempston Street, ring the intercom to be let in, a
 
 We are a 10 minute walk (4 minute bike ride) from Lime Street Station.
 
-We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place bus stops (opposite the Tesco and Costa Coffee on London Road) which lead to destinations including: Queens Square and Paradise Street interchanges, Dale Street, Mann Island, Norris Green, St Helens, and Huyton.
+We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place bus stops (opposite the Tesco and Costa Coffee on London Road) which lead to destinations including: Queen Square and Liverpool ONE interchanges, Dale Street, Norris Green, St Helens, and Huyton.
 
 # Car parking
 
