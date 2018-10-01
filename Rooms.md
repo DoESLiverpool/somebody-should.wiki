@@ -34,7 +34,7 @@ See [[LaserCutting]]
 ### Benches along the window wall
 Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress), [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
-Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/).
+Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the "Visitors" calendar).
 
 Approximately 5m x 5.5m
 
