@@ -13,10 +13,19 @@ We're committed to accessibility, and want to be as open as possible to disabled
 
 - The front doors for our building are quite heavy. If you think you will need help to get in during business hours or when attending an event then use the intercom and mention that you would like some help. (Issue [#645](https://github.com/DoESLiverpool/somebody-should/issues/645) )
 - The lift door has been known to not close properly on the 1st floor meaning the lift won't move. This hasn't been seen recently so we're keeping an eye on the situation (Issue [#848](https://github.com/DoESLiverpool/somebody-should/issues/848) )
-- The lock on the more accessible toilet on the first floor is tricky, you need to pull the door towards yourself quite hard to lock it. (Issue [#883](https://github.com/DoESLiverpool/somebody-should/issues/883) )
 
 We're aware that there are needs we haven't yet accommodated or can't accommodate. Accessibility is always a work in progress, but we're always willing to help or listen to suggestions. Please don't hesitate to ask for help when you need it, and to let us know if we've missed something obvious.
 
 ### Items we've identified to be implemented:
 
 - Hearing loop (Issue [#569](https://github.com/DoESLiverpool/somebody-should/issues/569) )
+
+## Access to the Building
+
+Access through the building is via an intercom or RFID if you have been provided with a fob. You then need to pass through a double width doorway although you have to manually open each door. The doorway leads straight onto the stairs with a sharp turn to the left taking you to a hallway to the lift. We know that this is accessible using a wheelchair but can't confirm if it's big enough for a mobility scooter at this time. See the pictures below for more guidance and a diagram with measurements will follow (will fix the rotation shortly).
+
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.05.57.jpg)
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.06.15.jpg)
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.17.24.jpg)
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.17.48.jpg)
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.18.17.jpg)
