@@ -22,6 +22,7 @@ Working drivers (including network installation) can be found [here](http://www.
 
 Currently (13/10/18) this shows up on IP address 10.0.30.157. Installer requires this to be provided as network scan did not work for me (AJL)
 
+![Toner Pic](https://preview.ibb.co/i7geYp/oki-toner-pic.jpg)
 
 #### Notes
 Paper is in the stationery cupboard in the new Room 29 (the co-working office with the entrance between the two toilets).
