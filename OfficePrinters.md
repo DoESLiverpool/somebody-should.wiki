@@ -33,5 +33,9 @@ Toner cartridge codes
 | C      | 44973511 |
 | B      | 44973512 |
 
+Manual is here
+
+https://www.oki.com/printing/download/45002102EE7_MC562_UG_EN_29888.pdf?id=45002102EE
+
 #### Notes
 Paper is in the stationery cupboard in the new Room 29 (the co-working office with the entrance between the two toilets).
