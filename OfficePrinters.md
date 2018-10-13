@@ -24,5 +24,14 @@ Currently (13/10/18) this shows up on IP address 10.0.30.157. Installer requires
 
 ![Toner Pic](https://preview.ibb.co/i7geYp/oki-toner-pic.jpg)
 
+Toner cartridge codes
+
+| Colour | Code     |
+|--------|----------|
+| Y      | 44973509 |
+| M      | 44973510 |
+| C      | 44973511 |
+| B      | 44973512 |
+
 #### Notes
 Paper is in the stationery cupboard in the new Room 29 (the co-working office with the entrance between the two toilets).
