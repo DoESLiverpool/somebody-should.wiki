@@ -15,7 +15,7 @@ Attendees: Sean, Zarino, Adrian, Mike, Jackie (via Hangout)
 
 ## Recent Events
 * Festival of Maintenance, 22nd September
-  * Was in London but live-streamed here.  Talks from it were also recorded and available [on the Festival of Maintenance YouTube channel](https://www.youtube.com/channel/UCpufp_ikE1old2nGP5XhpWQ?app=desktop).  Might 
+  * Was in London but live-streamed here.  Talks from it were also recorded and available [on the Festival of Maintenance YouTube channel](https://www.youtube.com/channel/UCpufp_ikE1old2nGP5XhpWQ?app=desktop). 
 * Bradford Media Museum will be filming in DoES on Thursday 27th September
   * Filming went well, will be shown as part of their next exhibition in November
 * "Get a Move On" / "What does health look like?" workshop, 29th September
@@ -53,7 +53,7 @@ Attendees: Sean, Zarino, Adrian, Mike, Jackie (via Hangout)
  * Some discussion about how to get people using the CNC router.  Raised at [#950](https://github.com/DoESLiverpool/somebody-should/issues/950)
 * Sean going to suggest Thursday lunch- (and one-in-a-while evening)-club for communal lunches to try out some of the places round the space
 * Wondering about how we can reach out to the less well-advantaged communities in the city.  Maybe we should look for communities (e.g. there's a pub in North Liverpool Jackie mentioned, or Homebaked Anfield, or Squash Nutrition) to see if we could do some one off events.
-* Christmas decorations.  We should hang the 
+* Christmas decorations.  We should hang the "Play the tree" lights on the brick wall in the events room.
 * Zarino is thinking of organising some "make your own Christmas decorations" workshops, but wants help.
 
 ## Confirm time & date of next meeting
