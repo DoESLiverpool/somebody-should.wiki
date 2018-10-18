@@ -59,7 +59,7 @@ The basic idea of the project is to build an exchange and collaboration between 
 This has evolved into the cardboard box production line built by the Das Labor group.
 
 # The DOES / DASLABOR EXCHANGE / MAKERDAY # 
-
+![Laurenz & Kai Arrive in Manchester to work on the DoES/DasLabor exchange June 2014](http://domesticscience.org.uk/wearables/LaurenzKaiYuri.jpeg)
 Kai Michaelis & Laurenz Halthoff from Daslabor took part in Maker Day at Doesliverpool back in May 2014 
 and apart from playing asteroids on an oscilloscope, worked out with Patrick Fenner 
 the design of the TLRN Crane and how the event might work in Bochum. You can see development plans on the PubEngEventDesign page. 
