@@ -37,5 +37,9 @@ Manual is here
 
 https://www.oki.com/printing/download/45002102EE7_MC562_UG_EN_29888.pdf?id=45002102EE
 
+### Dye Sublimation Printer - Bella
+
+This is used primarily for printing on fabrics and some hard materials using special paper and Dye Sublimation inks, along with the heat presses.
+
 #### Notes
 Paper is in the stationery cupboard in the new Room 29 (the co-working office with the entrance between the two toilets).
