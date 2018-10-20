@@ -46,7 +46,7 @@ Bochum
 
 ![DasLaborDoESExchangeLogo](https://lh4.googleusercontent.com/-Ksoax3ucG7I/U6IdXYUUDqI/AAAAAAAADG4/XoHFzehv7pM/w929-h522-no/IMG_20140618_200632338_HDR.jpg)
 
-After their visit to DoES Kai and Launrenz returned to Bochum and he took a good deal of ownership of the project and put uncounted hours into energising the Das Labor community to make sure the project happened even though it was just for an unknown artist in the uk he had only met for a few days. I only realised later, how much work he and Das Labor put in and for me Laurenz' generosity is what really makes hackerspace and makerspace cultures, in particular Das Labor special.
+After their visit to DoES Kai and Laurenz returned to Bochum and he took a good deal of ownership of the project and put uncounted hours into energising the Das Labor community to make sure the project happened, even though it was just for an unknown artist in the uk he had only met for a few days. I only realised later, how much work he and Das Labor put in and for me Laurenz' generosity is what really makes hackerspace and makerspace cultures, in particular Das Labor special.
 
 My project was simply to try reveal this to the art and cultural bodies in the city who seemed almost oblivious to their existence, when I found them immeadiately on the [HackerspaceWiki](https://wiki.hackerspaces.org/Bochum). I think places like Das Labor and DoESLiverpool and many others remain the key to resilience in not just technical culture but more broadly in wider society and culture. I still think the bigger cultural organisations and local government need to be more aware of this. 
 
