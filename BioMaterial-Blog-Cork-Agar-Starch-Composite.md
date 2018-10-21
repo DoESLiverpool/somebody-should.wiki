@@ -31,6 +31,9 @@ We left it to dry for a week and mold did grow on parts of the material.
 <img src="http://domesticscience.org.uk/wearables/corkmix1/3.jpg" width="400">
 <img src="http://domesticscience.org.uk/wearables/corkmix1/4.jpg" width="400">
 
+### Cork Source
+Wine shop owner mate is now collecting used corks for us from his shop for blending.a
+
 ## Next Steps
 We will experiment with denser mixes of cork, also we still need a warm dry space to ensure we can protect the drying material from mould, really this is our key stumbling block having a good drying area. Im going to see if colleagues at Lancaster Faculty of Health and Medicine can suggest something.  Clearly having to guess one material amount is useless so I hope to get a clearer measurement for cork blended in our Will-It-Blend blender and document here
 
