@@ -1,5 +1,5 @@
 ![Mug Heat Press](https://ibin.co/3mMm6sSfZToh.jpg)
-Quick links: [[Usage|Mug Heat Press#using the machine]] • [[Troubleshooting|Mug Heat Press#troubleshooting]] • [[Maintenance|Heatpress#maintenance]]
+Quick links: [[Usage|Mug Heat Press (Hettie)#using the machine]] • [[Troubleshooting|Mug Heat Press (Hettie)#troubleshooting]] • [[Maintenance|Mug Heat Press (Hettie)#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
