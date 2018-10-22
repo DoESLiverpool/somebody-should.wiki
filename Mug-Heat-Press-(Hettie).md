@@ -68,14 +68,15 @@ Design is [here](https://github.com/DoESLiverpool/somewhere-safe/blob/21c083ca3c
 
 ### Step 2: Apply the transfer
 
-* Make sure all surfaces are clean and free from grease
+* Make sure all surfaces are clean and free from grease.
 * Attach the transfer to the mug in the position you want it and with the printed side against the mug. There is some special heat tape by the heat presses, but blue painters tape works well too, and doesn't seem to leave a sticky residue.
 * You can just about see through the paper to the design on the inside. At this point it's worth checking you have the design in the place you want it to be around the mug and that it's not upside down!
-* Put the mug in the heat press and clamp into position
-* Switch on the heat press and allow it to reach the correct temperature - currently set to 190C, but further experimentation may be needed
-* Press the red button on the side of the mug press. The display will now count down to zero - currently from 180s, but further experimentation may be needed
-* The mug press will beep after the countdown has completed. Release the clamp and remove the mug (using oven gloves as it will be very hot)
-* Put the mug in a bowl of cold water and wait until it has cooled
+* Put the mug in the heat press and clamp into position.
+* Switch on the heat press and allow it to reach the correct temperature - currently set to 190C, but further experimentation may be needed.
+* Press the red button on the side of the mug press. The display will now count down to zero - currently from 180s, but further experimentation may be needed.
+* The mug press will beep after the countdown has completed. Release the clamp and remove the mug (using oven gloves as it will be very hot).
+* Carefully remove the transfer paper.
+* Put the mug in a bowl of cold water and wait until it has cooled.
 * You'll find a gluey residue on the surface of the transferred image on the mug, you can simply wipe this off.
 
 
