@@ -1,3 +1,5 @@
+## These are no more; see [[UpCycled]] for replaced electronics
+
 ![Rose](./img/tools/rose.png) ![Violet](./img/tools/violet.png)
 
 Quick links: [[Usage|Up3dPrinter#using the machine]] • [[Troubleshooting|Up3dPrinter#troubleshooting]] • [[Maintenance|Up3dPrinter#maintenance]]
