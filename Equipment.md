@@ -34,7 +34,7 @@
 
 3D printers:
 * [[Ultimaker]] - most widely supported printer
-* [[Up3dPrinter]] - easy to use for beginners
+* [[UpCycled]] - Formerly the [[Up3dPrinter]], but with new electronics.
 * [[MakerbotCupCake]] - more of a museum piece these days
 * [[RepRapPrusaMendel]] - quite old but good quality prints and Ming has recently added a Pi to control it. Might be good with flexible filaments
 * Consumables: [[Materials: 3D Printer Filament]]
