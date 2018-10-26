@@ -4,19 +4,9 @@
 
 Marcus one of the directors of [Das Labor](https://wiki.das-labor.org/w/LABOR_Wiki) sent me some really sad news that Laurenz who took part in my [Public Engineering](https://github.com/DoESLiverpool/wiki/wiki/PublicEngineering) project which was an exchange between DoES and DasLabor in 2014, now aged 23 was tragically murdered outside their hackspace in Bochum in September 2018. 
 
-I've included his email below. This is followed by Laurenz' obituary that Marcus wrote, followed by my reflections on the project he did with us. I felt to be part of our permanent wiki was some sort of fitting tribute, although Sean Gleeson and I have also decided to include him as a brick on our wall of heroes. 
+I've included Laurenz' obituary that Marcus wrote, followed by my reflections on the project he did with us. I felt to be part of our permanent wiki was some sort of fitting tribute, although Sean Gleeson and I have also decided to include him as a brick on our wall of heroes. 
 
 Laurenz is pictured in the image above 4th from the left and below on the right arriving in Manchester Airport and posing in front of a Yuri Gagarin plaque.
-
-## Email From Marcus Brinkmann
-
-Dear DoES Liverpool,
-
-With sadness I have to report the death of our dear friend Laurenz who visited you in 2014 for the PublicEngineering project in Bochum, Germany.
-
-Laurenz, 23, was murdered at 7:15pm on 12th of September, just outside of our hackerspace, while crossing the street to the supermarket.  The attacker, also 23, waylaid Laurenz, and struck him down from behind with two stabs using a kitchen knife.  The attacker was arrested at the scene.  Leading up to the murder, someone (probably the same person) broke three windows of our hackerspace and sent anonymous emails threatening arsony.  We might never get a full rational understanding of the circumstances of the incident.
-
-Laurenz died quickly the same evening, and in the company of a good friend.  He was the only child of his loving parents, and was buried on the 24th at the cemetery around Maria Magdalena Church in Bochum Wattenscheid-Höntrop.
 
 ## Obituary
 
