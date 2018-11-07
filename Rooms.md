@@ -53,3 +53,7 @@ A smaller area with sofa and chairs that can be used for small meetings, calls, 
 
 ### Kitchen area
 see [[Kitchen supplies]]
+
+### Ceilings
+
+The ceiling heights in the spaces is 3.6m.
