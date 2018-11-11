@@ -29,6 +29,7 @@ Some of the projects our group is currently working on are listed below, and we'
 * Make some exhibits for [Liverpool Make Fest](https://lpoolmakefest.org/) which is on 24th June 2017 at Liverpool Central Library
 * Drumming glove - using piezo electric pressure sensors
 * Skirt with LEDs
+* [`@jackie_pease`](https://twitter.com/jackie_pease) and [`@cheapjack`](https://twitter.com/cheapjack) have been experimenting with Bio Materials we can use. We've made a [BioMaterials sub-group](https://github.com/DoESLiverpool/wiki/wiki/Bio-Materials) for more info.
 
 ![Circuit Playground](./img/circuit-playground.png) ![Wearable magnetometer](./img/wearable-sensor.png)
 
