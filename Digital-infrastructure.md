@@ -52,7 +52,7 @@ We have three Unifi access points covering each of Room 29, the Events Room and 
 The main MQTT broker is running from a RaspberryPI at the front room beside the TV.  
 See [[MQTT services]] for progress with it.
 
-An SMB server is running on a FreeNAS installation at IP `10.0.39.222` or at freenas.local where users of the space can easily share files with all of the working machines on the network, though this should not be treated as permanent storage, as files can be viewed and deleted by other users. the Nextcloud service we have is more suitable for that sort of usage. 
+An SMB server is running on a FreeNAS installation at IP `10.0.39.222` or at `freenas.local` where users of the space can easily share files with all of the working machines on the network, though this should not be treated as permanent storage, as files can be viewed and deleted by other users. the Nextcloud service we have is more suitable for that sort of usage. 
 
 ## Calendars and booking
 The front page website has some embedded calendars: https://doesliverpool.com/calendar/
