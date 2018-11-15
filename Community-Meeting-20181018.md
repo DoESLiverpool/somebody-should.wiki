@@ -58,4 +58,4 @@ Attendees: Sean, Zarino, Adrian, Mike, Jackie (via Hangout)
 
 ## Confirm time & date of next meeting
 
-* Thursday 15th November, 1pm
+* Thursday 20th December, 7pm
