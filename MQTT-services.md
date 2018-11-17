@@ -33,6 +33,7 @@ like at: https://github.com/DoESLiverpool/somebody-should/issues/809
 
 #### Temperature and IR sensor
 https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb
+This could be combined with a CO2 and humidity sensor type thing, maybe on the pillar in the middle of the room, as it's possible to run a wire up from the power socket there.
 
 #### Galvo level
 Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/mqtt2galvo.ipynb
@@ -44,3 +45,5 @@ It's wired up to Sophia now, and could turn it on and off remotely, but is used 
 These don't yet have any MQTT responses, but should do, so we can plot them.  
 https://github.com/DoESLiverpool/somebody-should/issues/949
 
+#### Video analysing devices
+We have the tech to convert live stream to data (eg using a camera looking at the coffee pot).  This needs to be rebuilt.
