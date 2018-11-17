@@ -1,7 +1,7 @@
 There are descriptions of DoES Liverpool on various places around the web, they have a tendency to get out of sync so it would be good to have a list of them so we can keep track. These would be:
 
 * Our Website - http://doesliverpool.com
-* Our Wiki - https://github.com/DoESLiverpool/wiki/wiki
+* Our Wiki - https://github.com/DoESLiverpool/somebody-should/wiki
 * Yelp - https://www.yelp.co.uk/biz/does-liverpool-liverpool?osq=does+liverpool
 * Coworker.com - https://www.coworker.com/united-kingdom/liverpool/does-liverpool
 * Facebook - https://www.facebook.com/DoESLiverpool/
