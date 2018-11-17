@@ -20,11 +20,27 @@ To see all messages, type: `mosquitto_sub -v --host mqtt.local --topic '#'`
 To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/777 -m "Hooray"`
 
 
-
 ### Maintenance
 At some point this will break the SD card on the Rpi, so we need a way to rebuild the system from scratch.  Also, it would be good to get the node-red connecting to databases (or files) that are on a shared directory.
 There's this:
    https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/
 See also https://github.com/DoESLiverpool/somebody-should/issues/803
 
+### MQTT devices
+
+#### MQTT to voice device
+like at: https://github.com/DoESLiverpool/somebody-should/issues/809
+
+#### Temperature and IR sensor
+https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb
+
+#### Galvo level
+Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/mqtt2galvo.ipynb
+
+#### Espurna Sonoff Pow plug
+It's wired up to Sophia now, and could turn it on and off remotely, but is used for counting up the hours use and hopefully releasing the number for weeknotes.
+
+#### Doorbots
+These don't yet have any MQTT responses, but should do, so we can plot them.  
+https://github.com/DoESLiverpool/somebody-should/issues/949
 
