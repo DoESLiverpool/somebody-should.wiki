@@ -47,3 +47,6 @@ https://github.com/DoESLiverpool/somebody-should/issues/949
 
 #### Video analysing devices
 We have the tech to convert live stream to data (eg using a camera looking at the coffee pot).  This needs to be rebuilt.
+
+#### Freshness of water record
+See issue https://github.com/DoESLiverpool/somebody-should/issues/870
