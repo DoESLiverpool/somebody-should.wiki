@@ -2,16 +2,14 @@ In addition to the physical [[Rooms]] here is a summary of the information servi
 
 Software that is not to do with the whole hack-space, such as that which runs the laser cutters or vinyl cutters, is noted for each piece of [[equipment]].
 
-## Wiki at [github.com/DoESLiverpool/wiki](https://github.com/DoESLiverpool/wiki/wiki/)
+## Wiki at [github.com/DoESLiverpool/wiki](https://github.com/DoESLiverpool/somebody-should/wiki/)
 Place for this page and other things, such as our lists of equipment and instructions on how to use them.  This stuff needs to be kept up to date as things change and acquire more knowledge about the equipment that needs to be shared.  
-
-(The content used to be hosted wiki.doesliverpool.com, but few people got accounts on it, and even fewer kept it up to date, so it was migrated pursuant to [issue 97](https://github.com/DoESLiverpool/somebody-should/issues/97) )
 
 ## Issues list at [github.com/DoESLiverpool/somebody-should](https://github.com/DoESLiverpool/somebody-should/issues)
 This is the general-purpose hack-space debugger to report, for example, if the coffee maker has broken.  Stuff we're going to buy often gets discussed here.
 
 ## Website at https://doesliverpool.com/
-This is the official website for DoES Liverpool. It contains some general information that would be considered useful for new visitors and is our main promotion portal. The domains and this website are hosted by 34sp in an account that the [[Organisers]] all have access to.
+This is the official website for DoES Liverpool using Wordpress. It contains some general information that would be considered useful for new visitors and is our main promotion portal. The domains and this website are hosted by 34sp in an account that the [[Organisers]] all have access to.
 
 The weeknotes are generated semi-automatically on Mondays using the https://github.com/DoESLiverpool/weeknote-generator code on the basis of people who tweet a message (preferably with a picture) with the hashtag #weeknotes who's account is followed by the DoESLiverpool twitter account.  Generally the DoES Liverpool twitter account will follow anyone who follows it but ask one of the [[Organisers] if you have issues, then start weeknoting!  
 
@@ -48,11 +46,16 @@ Our router, switches and access points are configured via the UniFi controller w
 
 We have three Unifi access points covering each of Room 29, the Events Room and the main space.
 
-### Services
-The main MQTT broker is running from a RaspberryPI at the front room beside the TV.  
-See [[MQTT services]] for progress with it.
+https://organisers.doesliverpool.com/#!/machines
+
+## MQTT services and automation
+See [[MQTT services]] for details on the node-red and MQTT automation technology, as can be seen at the front beside the kitchen.
+
+## Shared storage
 
 An SMB server is running on a FreeNAS installation at IP `10.0.39.222` or at `freenas.local` where users of the space can easily share files with all of the working machines on the network. This should not be treated as permanent storage, as files can be viewed and deleted by other users. the Nextcloud service we have is more suitable for that sort of usage. 
+
+See also issue https://github.com/DoESLiverpool/somebody-should/issues/980
 
 ## Calendars and booking
 The front page website has some embedded calendars: https://doesliverpool.com/calendar/
@@ -67,4 +70,6 @@ This is mostly managed by Seán Gleeson, the administrator, using an on-line acc
 
 At the end of the year we need to file our accounts with the tax office and with companies house.  
 
+## Future development
 
+There is a **Hack The Space** evening the first Tuesday of every month, to review the infrastructure of this nature.  The priority is to find a new equipment booking system, owing to the expected demise of the youcanbookme service.  We have been looking at [A FabLab instance](https://organisers.doesliverpool.com/#!/machines) to see if that software can be made to fit our needs.  
