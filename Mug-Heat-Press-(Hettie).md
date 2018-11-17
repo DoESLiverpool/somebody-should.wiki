@@ -46,7 +46,7 @@ The mug and the press can get hot, so take care for yourself and others who are
 
 ### Step 1: Create a transfer
 
-Use the sublimation printer to create a transfer on special paper. Instructions here: https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)
+Use the sublimation printer to create a transfer on special paper. Instructions here: [[Ricoh-3110DN-Sublimation-Printer-(Bella)]]
 
 MAKE SURE THE TRANSFER IS REVERSED BEFORE YOU PRINT IT !!!
 
