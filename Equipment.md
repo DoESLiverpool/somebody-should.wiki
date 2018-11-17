@@ -30,7 +30,7 @@
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
-* [Sublimation Printer (Bella)](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)) - Produce sublimation printed transfers for t-shirts, mugs, etc.
+* [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
 
 3D printers:
 * [[Ultimaker]] - most widely supported printer
@@ -43,7 +43,7 @@
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
-* [Mug Heat Press (Hettie)](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)) -imprint sublimation transfers on to mugs
+* [[Mug Heat Press (Hettie)]] -imprint sublimation transfers on to mugs
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
@@ -63,9 +63,8 @@
 * For want of a better location for it, there are some details of [[MaterialsSuppliers]] here.
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
 * [DoES Screen](https://github.com/DoESLiverpool/doesscreens): The display of information next to the door.
-* [Coffeebot](https://github.com/DoESLiverpool/CoffeeBot/wiki): Check the coffee pot stock levels.
 * [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
-* [Toaster and Egg Steamer](https://github.com/DoESLiverpool/wiki/wiki/Toaster-&-Egg-steamer)  Quick instructions.
+
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
 
