@@ -1,23 +1,30 @@
 MQTT is a lightweight publish/subscribe messaging protocol applicable to many scenarios such as controlling and monitoring all the equipment in the space.
 
-After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/issues/616) we have a MQTT broker running on the RaspberryPi (also used for something else important that @skos-ninja knows about) in the switch cabinet under the domain **mqtt.local**.
+After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/issues/616) we have a MQTT broker running on the RaspberryPi.  
 
-### Getting started from your laptop
+The same RaspberryPi also has an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame) displaying node-red and is situated on the wall between the kitchen and the nook.
+
+### Doing MQTT stuff from node-red
+You can log on to the Node-red screen using http://mqtt.local:1880 or preview the dashboard at http://mqtt.local:1880/ui which shows on the touchscreen display.  
+
+Try to keep the screens the right dimensions to fit on the 7 inch display.  It can have multiple tabs that you swipe between.  
+
+
+### Doing MQTT stuff from a command line
 
 Install [mosquitto](https://mosquitto.org/download/) and then try the following commands:
 
 To see all messages, type: `mosquitto_sub -v --host mqtt.local --topic '#'`
+ (sometimes you need mqtt.localdomain)
 
 To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/777 -m "Hooray"`
 
-### Voice control
-There is a portable voice control RaspberryPi with headphone and microphone set based on the [Google AIY voicekit](https://aiyprojects.withgoogle.com/voice/) with [additional code](https://github.com/goatchurchprime/vocopi) which publishes the text of all spoken messages to the topic "vocopi/spoken" and will play the words of any messages published to the topic "vocopi/tohear" (prepend with a pair of numbers, eg "12,20" to get a two-tone identifying blip around the words). 
 
-This has been used to play the Eliza, understand local commands (eg "What did I say", "Max volume"), and run the coffee making checklist.  But the power will be that any device can subscribe to this topic and respond when it gets the right code-word.
 
-### A big nodered display on the big screen
-https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/
-
-See https://github.com/DoESLiverpool/somebody-should/issues/803
+### Maintenance
+At some point this will break the SD card on the Rpi, so we need a way to rebuild the system from scratch.  Also, it would be good to get the node-red connecting to databases (or files) that are on a shared directory.
+There's this:
+   https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/
+See also https://github.com/DoESLiverpool/somebody-should/issues/803
 
 
