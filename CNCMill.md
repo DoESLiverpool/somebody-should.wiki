@@ -29,7 +29,7 @@ The machine has since been upgraded to facilitate [CNC milling](https://en.wikip
 
 # How to use it
 
-https://github.com/DoESLiverpool/wiki/wiki/Proxxon-Upgrade-to-CNC ???
+https://github.com/DoESLiverpool/somebody-should/wiki/Proxxon-Upgrade-to-CNC ???
 
 Yeah, good luck with that :)
 
