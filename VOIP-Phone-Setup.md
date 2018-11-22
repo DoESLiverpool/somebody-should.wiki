@@ -5,11 +5,16 @@ We have three phone lines at DoES Liverpool set up using VOIP services from Andr
 
 This is our standard phone line for enquiries that is listed on our website, it doesn't get a lot of calls as we do prefer email but there's generally 4-5 per week and they should be answered politely, as mentioned on the [Answering the telephone](https://github.com/DoESLiverpool/somebody-should/wiki/Answering-the-telephone) page.
 
-The cordless phone in the main room is logged into the VOIP account using a OBi100 device that makes the VOIP connection and makes it available to standard phones. This phone also has voicemail which will go to hello@doesliverpool.com. As mentioned below this phone number also receives calls to the intercom number
+The cordless phone in the main room is logged into the VOIP account using a OBi100 device that makes the VOIP connection and makes it available to standard phones. This phone also has voicemail which will go to hello@doesliverpool.com. 
 
 ## Intercom - 0151 660 6281
 
 This number is set up specifically to take calls from the intercom and should not be used for any other use (it currently does not block other numbers but it might be an idea).
+
+The cordless phone in the main room is also logged into the VOIP account. As are a number of Yealink VOIP phones in the following locations:
+ * On the workshop desks by the North windows
+ * In the events room on the safe
+ * In Room 29 on the Johns desk next to the internal windows
 
 ...
 
@@ -21,7 +26,7 @@ Our emergency phone line, this goes directly to the Directors personal mobiles a
 
 ## OBi100
 
-Used for the main enquiries number.
+Used for the cordless phone.
 
 ## Yealink SIP-T20P
 
