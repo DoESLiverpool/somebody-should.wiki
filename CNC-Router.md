@@ -1,5 +1,7 @@
 # Overview
 
+For details about this machine's status, see [the issues list](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Kinetic%20NC).
+
 In the "metal work" room in DoES is a CNCStep CNC router with a 720x420mm bed.
 
 ![CNCStep router in situ](https://cl.ly/3t1A062a320Q/IMG_0416.jpg)
