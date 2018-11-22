@@ -26,3 +26,7 @@ Used for the main enquiries number.
 ## Yealink SIP-T20P
 
 Used for the intercom, we have various of these. To find out the IP address press the `OK` button.
+
+Firmware upgrades can be found here: http://support.yealink.com/documentFront/forwardToDocumentDetailPage?documentId=19
+
+Had issues upgrading from Safari but Chrome worked fine (although Safari has worked before).
