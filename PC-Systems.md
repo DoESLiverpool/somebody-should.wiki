@@ -41,11 +41,17 @@ Vivaldi - web browser
 - FlatCAM
 
 Cygwin: useful for Linux-like operations within Windows
+
 Linux Subsystem for Windows: Linux operations like cygwin, but more native
+
 Obs Studio/Obs Classic: Useful for livestreaming operation of the CNC
+
 VLC Media Player: Viewing live feeds of rtmp server, general media viewing
+
 MPV: More modern and optimized than VLC, useful for viewing things controlled by CLI and more
+
 Notepad++: Proper text editor for Windows that integrates into the context menus of the operating system
+
 VirtualBox: In case any software is not compatible with the Win10 install, we can virtualize older systems and get it working
 
 # Maker Support Software (All PCs)
