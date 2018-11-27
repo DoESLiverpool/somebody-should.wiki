@@ -6,20 +6,20 @@ We made our first [Cork recipe](http://materiom.org/recipe/40) toward a plant po
 
 I think the 0.5cups of cork is a really poor guide to measuring; no info about what kind of cup (US/EU/CAN) or what kind of density of mix or weight so I took a guess for the first run for what looked like close a US cup amount. Guessing isn't going to work so we will attempt another run with 43g of cork based on a [baking conversion table for rolled oats](http://dish.allrecipes.com/cup-to-gram-conversions/). We'll experiment around this.
 
-|Ingredient|Suggested Amount|Mix 1|Mix 2|Mix 3|
+|Ingredient|Suggested Amount|Mix 1 2018-10-8|Mix 2 2018-11-27|Mix 3|
 |----------|----------------|-----|-----|-----|
-|Agar      | 15ml | 7.5g |2.5g| |
+|Agar      | 15ml | 7.5g |7.5g| |
 |Glycerol  | 5ml  | 2.5g |2.5g| |
 |Water     | 250ml| 125ml |125ml | |
 |Cornstarch| 15ml | 7.5g |7.5g | |
 |Cork|0.5cups| guess of 0.25 cups |43g | |
-|**Result**|  |Good density but poor definition| | |
+|**Result**|  |Good density but poor definition & went mouldy|Waiting to Dry | |
 
-## Method (from Materiom, added to
+## Method (from Materiom)
 1. Mix agar and cornstarch with water.  Then add glycerin and cork. 
 1. Heat everything until it thickens and bubbles begin. 
 1. Pour into the mold. Drying time depends on the ventilation of the mould and the temperature and humidity of the place.
-1. Dried in moulds on Bio Material shelf. A dry but cool spot but think still fairly high moisture levels. We wondered how dry warm air from heat exchange of PCs might give good drying conditions
+1. Dry in mold a dry & warm spot
 
 We left it to dry for a week and mold did grow on parts of the material.
 
@@ -31,13 +31,16 @@ We left it to dry for a week and mold did grow on parts of the material.
 <img src="http://domesticscience.org.uk/wearables/corkmix1/3.jpg" width="400">
 <img src="http://domesticscience.org.uk/wearables/corkmix1/4.jpg" width="400">
 
+### Mix 2
+<img src="http://domesticscience.org.uk/wearables/corkmix2/mulled.jpg" width="800">
+
 ### Cork Source
-Wine shop owner mate is now collecting used corks for us from his shop for blending.a
+[R & H Fine Wines](https://randhfinewines.co.uk/) kindly been collecting used corks for us from his shop for blending.
 
 ## Next Steps
-We will experiment with denser mixes of cork, also we still need a warm dry space to ensure we can protect the drying material from mould, really this is our key stumbling block having a good drying area. Im going to see if colleagues at Lancaster Faculty of Health and Medicine can suggest something.  Clearly having to guess one material amount is useless so I hope to get a clearer measurement for cork blended in our Will-It-Blend blender and document here
+Make our own silicon moulds with Chris ZombieKing
 
-## Other alternatives to Materiom
+## Other alternatives to Materiom recipes
 
 Detail was fairly basic in this recipe on Materiom and this seems to be the case for quite a few recipes out there.
 
@@ -48,8 +51,4 @@ Discovered a few other online (issuu) publications about BioPlastic but again th
 [Secrets of BioPlastic](https://issuu.com/nat_arc/docs/the_secrets_of_bioplastic_) by Clara Davis during her internship at Fab Textiles Lab Barcelona
 [Recipes for Material Activism](https://issuu.com/miriamribul/docs/miriam_ribul_recipes_for_material_a) by Miriam Ribul
 
-
-### Other notes
-
-We're still hoping to get more SCOBYs from a local supplier [The Healthy Gut Company](https://www.instagram.com/thehealthygutcompany/) toward making a handbag prototype or lit up wearables but have not been able to meet them yet.
 
