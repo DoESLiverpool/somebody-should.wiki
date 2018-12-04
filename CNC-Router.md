@@ -4,7 +4,7 @@ In the Metal Work room is a [CNC-Step Router](https://www.cnc-step.com/cnc-route
 
 The computer beside the machine is integral to the system because it interfaces to the [KinetiC-NC](https://www.cnc-step.com/cnc-software/kinetic-nc-cnc-control-software/) controller which drives all the motors.  
 
-To make it work, turn it on at the switch on the box, log on to the computer, open the KinetiC-NC software and go to the "Jog" panel where there are controls to move it left-right-up-down at various speeds.  You can load in NC code and run it.  The controller turns the spindle on and off, but does not control its speed -- you need to set that on a dial on the side of the spindle.   
+To make the router work, turn the controller on with the red switch on the front of the box, log on to the computer, open the KinetiC-NC software and go to the "Jog" panel where there are controls to move it left-right-up-down at various speeds.  You can load in NC code and run it.  The controller turns the spindle on and off, but does not control its speed -- you need to set that on a dial on the side of the spindle.   
 
 ## Accessories
 
@@ -15,8 +15,9 @@ The type of collet is a DIN6388 EOC8 or DIN6388 Type 401E.  We are investigating
 
 ### Milling bits
 
-These are scattered over the place and not well organized.  
-https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb
+These are scattered over the place and not well organized, but they should always be taken off the machine and put back in their place (when there is one).  If you leave your milling bit in place, then someone else will need to take it off and they won't know where to put it.  
+
+It is important to get your feeds and speeds right.  According to [my calculations here](https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb) a 2-fluke 5mm Carbide tool should cut aluminium at 1577mm/minute with the spindle set at 15524rpm, and a 3mm 1-fluke Carbide tool should cut it at 1314mm.minute with spindle 25874. 
 
 ## Clamping
 The most common method is to drill holes in the part and screw it down to the sacrificial bed.  
@@ -32,28 +33,11 @@ There are different conventions of either setting the zero to the top of the sto
 
 Software to generate CNC toolpaths (aka G-Code) is not universal.  Fusion 360 and FreeCAD are both installed on the same computer as the controller for convenience.  The software that came with the machine [Construcam-3D](https://www.cnc-step.com/cnc-software/cad-cam/) was not popular.  For any CAM software you need a post-processor made for the machine to generate the G-code that it accepts.  
 
+The computer is connected to [the DoES freenas](https://github.com/DoESLiverpool/somebody-should/wiki/Digital-infrastructure#shared-storage) which you should use for sharing and transferring files from your own computer to save the hassle of memory sticks.
+
 ### Fusion 360
-We have an educational install, and it's able to make 
+We have an educational install, and it's able to make toolpaths.  
 
+### FreeCAD
+Toolpaths are made using the Path workbench.  There is a post-processor called "jgt" that should work for the machine.  
 
-# Usage notes
-
-![CNCStep router in situ](https://cl.ly/3t1A062a320Q/IMG_0416.jpg)
-
-
-To power on the CNC router use the switch on the control box that sits atop the unit. It looks like this:
-
-![The CNCStep control unit.](https://cl.ly/323r2n2A0z0y/IMG_0413.jpg)
-
-Note that the controller will start and stop the spindle, you do not need to touch that. However you will need to set the speed of the spindle appropriate for the task you're doing. There is a list of suggested spindle speeds maintained on the machine with the KinetiC-NC software installed.
-
-The latest instructions for using the KinetiC-NC software are printed out next to the PC, and on the desktop as a Word document.
-
-In the back left of the unit is the depth set puck. Ensure that the button on top of the puck is below the bit before you run the z0 set macro. The puck on this machine looks like this:
-
-![The z0 puck for the CNC Router](https://cl.ly/2b2J380s063F/IMG_0417.jpg)
-
-# Links
-
-* [DoES CNCStep project page](https://github.com/DoESLiverpool/CNCStep) - file issues here!
-* [The CNC Router](https://www.cnc-step.com/cnc-router/)
