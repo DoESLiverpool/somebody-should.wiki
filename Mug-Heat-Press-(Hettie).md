@@ -108,5 +108,5 @@ If the advice below doesn't solve the problem, please [create a new issue](https
 
 # Supplies
 
-* You can buy mugs from DoES at a price of £3, to include the mug itself and the sublimation transfer. Alternatively you can buy them yourself e.g. from MDP Supplies http://www.mdpsupplies.co.uk/dye_sublimation_mugs.asp - note: these mugs have a logo on the bottom. If that's important to you, then you may need to find another supplier.
+* You can buy mugs from DoES at a price of £3, to include the mug itself and the sublimation transfer. Alternatively you can buy them yourself e.g. from MDP Supplies http://www.mdpsupplies.co.uk/dye_sublimation_mugs.asp - note: these mugs have a logo on the bottom. If that's important to you, then you may need to find another supplier. They also only do all-white mugs. If you want eg a black mug you need to buy one with a white window that you will sublimate onto eg for boxes of 36 this https://signzworld.co.uk/shop/36-x-full-colour-11oz-sublimation-mugs-heat-press-transfer-print-custom-design/ or http://www.subli.co.uk/shop/dye-sublimation-blanks/mugs-other-ceramic-blanks/ceramic-mugs/black-durham-style-mug-with-white-patch-case-of-36.html or for single mugs https://subliblanks.com/products/black-white-patch-sublimation-mug
 
