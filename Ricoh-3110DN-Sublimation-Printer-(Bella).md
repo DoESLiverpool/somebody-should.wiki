@@ -13,7 +13,7 @@ Current pricing is:
 
 If you print multiple pages, e.g. for front and reverse then multiply costs accordingly.
 
-You will need to supply your own blank T-Shirts. These can be obtained at a good price from 
+You will need to supply your own blanks eg mugs (available from DoES) or T-Shirts (these can be obtained at a good price from 
 
 [http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
 
