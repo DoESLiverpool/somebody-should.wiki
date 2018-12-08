@@ -13,7 +13,7 @@ Current pricing is:
 
 If you print multiple pages, e.g. for front and reverse then multiply costs accordingly.
 
-MUGS - blank mugs are available from DoES for £3 (to include mug + sublimation paper); see 
+MUGS - blank mugs are available from DoES. Instructions about using the mug press and where to obtain mugs here [[Mug Heat Press (Hettie)]]
 
 T-SHIRTS - You will need to supply your own blank T-Shirts (these can be obtained at a good price from [http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
 
