@@ -7,11 +7,11 @@ Quick links: [[Usage|Mug Heat Press (Hettie)#using the machine]] • [[Troublesh
 
 # Overview
 
-This machine imprints a transfer on to a mug. The mug have to be of a specific size and have a special coating (it may be possible to buy attachments for other mug shapes and sizes). 
+This machine imprints a transfer on to a mug. The mug needs to have straight sides and to have a special sublimation coating (it may be possible to buy attachments for other mug shapes and sizes). 
 
 ### How it works
 
-You design a logo or graphic and use it to create a transfer using the sublimation printer. You then attach the transfer to the mug and put the mug into the mug press to apply heat.
+You design a logo or graphic and use it to create a transfer using the sublimation printer. You then attach the transfer to the mug and put the mug into the mug press to apply heat. The transfer area is typically around 200mm long x 90mm high
 
 ### Specifications
 
