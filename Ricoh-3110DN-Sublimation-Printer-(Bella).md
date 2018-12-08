@@ -13,9 +13,9 @@ Current pricing is:
 
 If you print multiple pages, e.g. for front and reverse then multiply costs accordingly.
 
-You will need to supply your own blanks eg mugs (available from DoES) or T-Shirts (these can be obtained at a good price from 
+MUGS - blank mugs are available from DoES for £3 (to include mug + sublimation paper); see 
 
-[http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
+T-SHIRTS - You will need to supply your own blank T-Shirts (these can be obtained at a good price from [http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
 
 **For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost about £6**
 
