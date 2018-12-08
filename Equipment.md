@@ -13,6 +13,7 @@
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Training|LaserCutterTraining]]
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
+* [[HarryPlotterVinylCutter]] - smaller, Silhouette Portrait vinyl cutter
 * [[Bandsaw]] - manual rigid material cutter
 * [[Startrite Bandsaw]] - ditto
 
