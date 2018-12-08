@@ -16,10 +16,7 @@ If you print multiple pages, e.g. for front and reverse then multiply costs acco
 MUGS - blank mugs are available from DoES. Instructions about using the mug press and where to obtain mugs here [[Mug Heat Press (Hettie)]]
 
 T-SHIRTS - You will need to supply your own blank T-Shirts (these can be obtained at a good price from [http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp](http://www.mdpsupplies.co.uk/categories/dye-sublimation.asp)
-
-**For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost about £6**
-
-T-shirts need to be a pale colour or the sublimation dye won't show up. White is generally best. If you use another colour tee shirt you may need to adjust the print colour (e.g. if you want green and are printing on a blue tee shirt you may need the print to be more yellow).
+ **For sublimation printing to work the t-shirts MUST be high polyester content, NOT cotton. Suitable T-shirts on the MDP site are marked with "Dye Sub" and cost about £6** T-shirts need to be a pale colour or the sublimation dye won't show up. White is generally best. If you use another colour tee shirt you may need to adjust the print colour (e.g. if you want green and are printing on a blue tee shirt you may need the print to be more yellow).
 
 # Printer Setup
 
