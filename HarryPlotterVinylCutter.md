@@ -61,14 +61,13 @@ A vector image is used to instruct the cutter where to cut:
 * [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
 
 ### Step 3: Download the software
-
 * Download and install Silhouette Studio from https://www.silhouetteamerica.com/software#silhouette-studio
-* (We should install this on the Vinyl Cutter PC sometime too!)
+**or use the Vinyl Cutter PC where it is already installed**.
 
 ### Step 4: 
 
-* Follow the instructions in the [Silhouette Getting Started guide](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Workshop/Manuals/SilhouettePortrait_GettingStarted.pdf).
-* For vinyl which already has a backing, that can be loaded into the machine on its own.  For card, you'll need to use the cutting mat as a backing.
+* Follow the instructions in the [Silhouette Getting Started guide](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Workshop/Manuals/SilhouettePortrait_GettingStarted.pdf).  (Quick start: It only loads DXF, which you can position on on the A4 shape, and look for the tab on top right to get it into the "send" mode.)
+* For vinyl which already has a backing, that can be loaded into the machine on its own.  For card, you'll need to use the cutting mat as a backing.  
 
 ### Step 6: Apply your vinyl to a surface
 
