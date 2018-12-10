@@ -1,5 +1,9 @@
 Some jobs aren't appropriate for a ["somebody should" issue](https://github.com/DoESLiverpool/somebody-should/issues) as they need to be done quite regularly. This page lists these together with any information about how they're currently handled.
 
+There is now a calendar to collect chores that need to be done on a schedule, it can be found here:
+
+https://calendar.google.com/calendar?cid=ZG9lc2xpdmVycG9vbC5jb21fa2VwYm1xa2ZwNm90cm9hOGFpdHVnMzBkdThAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+
 # General
 
 * Tidying Up
@@ -53,4 +57,3 @@ Ideally immediately following the event but should be confirmed the following mo
 ## End of the Week
 
 * Take home used tea towels and wash. Someone is currently doing this, probably @amcewen.
-
