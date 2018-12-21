@@ -10,10 +10,10 @@ Huge amounts of cut sheets (birch plywood and acrylic) are created and shoved in
 We can now recycle wood waste. This can be placed in the bin with the clear plastic liner inside the wood workshop. Unfortunately we cannot currently recycle other types of laser cut waste so the only solution is to break it down into small enough pieces and pack it in the dustbins provided. Please do not leave dustbins overflowing. If a bin is full, tie off the bag and place it in the wheelie bin in the outside yard, through the emergency exit, then replace the bin-bag finding one in the kitchen drawer.
 
 ### 3D printing waste
-Although there are several hoards of PLA and ABS printed scrap plastic, there is currently no recycling for them.  Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
+We have bought a box into which we can place any scrap PLA and ABS 3D printing plastic and ship it back when full. We bought the [small box from here](https://zerowasteboxes.terracycle.co.uk/products/3d-printing-materials-zero-waste-box?variant=22499563332) to see how long it lasts and whether it's something we can continue to do or if it will be too expensive. Potentially we could do it ourselves.  [issue 161](https://github.com/DoESLiverpool/somebody-should/issues/161)
 
 ## Dustbins
-Empty them before they overflow.  There are big bins in the main room, a smaller ones in the events room, and a robot one in the kitchen.  There is a [metal wheelie bin](https://flic.kr/p/25G6n65) in the yard to put the bags into when full and closed.  To get to the yard, leave via the fire escape by the toilets.
+Empty them before they overflow.  There are big bins in the main room, a smaller one in the events room, and a robot one in the kitchen.  There is a [metal wheelie bin](https://flic.kr/p/25G6n65) in the yard to put the bags into when full and closed.  To get to the yard, leave via the fire escape by the toilets.
 
 The bin bags are stored in one of the drawers in the kitchen.  Use black ones for the general waste bins, and the clear ones for the recycling bins.
 
@@ -25,4 +25,4 @@ There is also a purple cyclone which is used to handle dust from the bandsaw, dr
 ## Washing up
 The best option is to put stuff in the [[dishwasher]]. Don't just "rinse things out". 
 
-There are mops and buckets in the cleaning cupboard (by the toilets) as well. There is one set marked for use in the toilets, this should not be used anywhere else and the unmarked set should not be used in the toilets.  Irene the cleaner visits just once a week on Wednesday mornings.  
+There are mops and buckets in the cleaning cupboard (by the toilets) as well. There is one set marked for use in the toilets, this should not be used anywhere else and the unmarked set should not be used in the toilets.  Irene the cleaner visits just once a week on Wednesday evenings.  
