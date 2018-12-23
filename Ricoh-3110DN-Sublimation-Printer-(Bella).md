@@ -71,6 +71,7 @@ Then print using the PowerDriver printer driver.
 
 - It may be useful to change the driver preferences preset from Default to Polyester T-Shirt.
 - It may also be useful to change the orientation to landscape if you are using a landscape image.
+- You should set the print mode to **superfine** under the 'Paper' tab in the preferences dialogue and **Best Quality** in the 'Print quality' tab.
 
 What is **important** is that the image must be reversed in in the horizontal direction as the paper is flipped over for heat-pressing. The PowerDriver takes care of this automatically by default so you **do not need to reverse your design yourself**
 
