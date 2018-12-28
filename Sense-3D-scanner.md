@@ -4,9 +4,11 @@ It can be used to scan a person's head and face in enough detail for a recogniza
 
 The scanner is kept in a labelled grey drawer by the windows, and it has a 2m long USB cable.  The software is installed on the CNC computer and is heavily locked down.  You may need an activation code (see the link to the issue below).  Use the scanner off that computer, and if we ever change it again it should be connected to a laptop.   
 
-Start the software, and select type and size of object.  (If doing someone's head, try to get the hair under control.)  Hold the scanner between 50cm and 150cm from the object or head, and slowly paint in the detail, filling in the gaps as they appear on the screen.  If it loses tracking you can try to fixate it back on any area you have previously scanned -- not only the place where you lost it.  
+Start the software, and select type and size of object.  (If doing someone's head, try to get the hair under control.)  Hold the scanner between 50cm and 150cm from the object or head, and slowly paint in the detail, filling in the white gaps as they appear on the screen.  If it loses tracking you can try to fixate it back on any area you have previously scanned -- not only the place where you lost it.  
 
-Click "Next" when you're finished, then fill in the model, trim off any stray junk (erase or trim), then download as STL.  Load this STL directly into Cura (the 3D printing software) where it will be life size.  Scale it down to 0.1 scale and print.  
+Once you have scanned across someone's face, try to avoid going back over it again, because either the surface or the colours will tend to be misaligned.  Don't mistake bits of white chaff flying in front of the model for holes remaining in the model and try to fill them in.  
+
+Click "Next" when you're done, then fill in the model (solidify), trim off any stray junk (erase or trim), then download as STL.  Load this STL directly into Cura (the 3D printing software) where it will be life size.  Scale it down to 0.1 scale and print.  
 
 
 
