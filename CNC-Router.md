@@ -9,15 +9,11 @@ To make the router work, turn the controller on with the red switch on the front
 ## Accessories
 
 ### Collets
-We have three: 1/4inch, 8mm, 1/8inch.  It takes two spanners to bot the collet it (one on the nut and one on the spindle).  You must tighten the collet up enough so it doesn't fly out and get damaged.  You must use the correct collet size for the bit or it will jam.  
-
-The type of collet is a DIN6388 EOC8 or DIN6388 Type 401E.  We are investigating if replacements can bought from [CNC-Plus](https://cnc-plus.de/en/Collets---Clamping-Nuts/Collets-for-Kress-and-AW-FSE-Milling-Spindle-Motors-.html) at 15Euros each.  
+We have three: 8mm, 6mm (slightly damaged), 3mm, 1/4inch, 1/8inch=3.175mm.  It takes two spanners to bot the collet it (one on the nut and one on the spindle).  You must tighten the collet up enough so it doesn't fly out and get damaged.  You must use the correct collet size for the bit or it will jam.  
 
 ### Milling bits
 
-These are scattered over the place and not well organized, but they should always be taken off the machine and put back in their place (when there is one).  If you leave your milling bit in place, then someone else will need to take it off and they won't know where to put it.  
-
-It is important to get your feeds and speeds right.  According to [my calculations here](https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb) a 2-fluke 5mm Carbide tool should cut aluminium at 1577mm/minute with the spindle set at 15524rpm, and a 3mm 1-fluke Carbide tool should cut it at 1314mm.minute with spindle 25874. 
+See the [[tool crib]] for list and records.
 
 ## Clamping
 The most common method is to drill holes in the part and screw it down to the sacrificial bed.  
