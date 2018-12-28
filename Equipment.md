@@ -40,7 +40,7 @@
 * [[RepRapPrusaMendel]] - quite old but good quality prints and Ming has recently added a Pi to control it. Might be good with flexible filaments
 * Consumables: [[Materials: 3D Printer Filament]]
 
-### Heat Formers
+### Heat (transferring and sticking)
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
@@ -49,11 +49,13 @@
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
 
-### Electronics
+### Misc and Electricals
 
 * [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
+* [[Digital Infrastructure]] - all things virtual
 * [[PC Systems]] - computers in the workshop
-* [[Microscope]]
+* [[Microscope]] - somebody use me!
+* [[Sense 3D scanner]] - Scan your bust and print it.
 
 ### CAD/CAM Software
 
@@ -68,6 +70,7 @@
 
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
+
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
