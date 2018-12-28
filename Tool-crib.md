@@ -1,14 +1,21 @@
-Tools are expensive and easy to lose track of.  Please number then and record their history here.
+Tools are expensive and easy to lose track of.  Please number then and record their history as they get used here.  
 
-### T1
-Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E
+Record who bought them, for how much, where from, catalogue number and any feeds and speeds information provided by the supplier.  We want to make sure that when we find a tool we like, we can get it again.  
+
+* RPM[rev/min] = Vc[m/min] * 1000/60/(3.14 * tooldia) * 60
+* Feedrate = RPM * fz * numflutes
+
+### T1  4mm Flat
+Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E, 
+Cutwel: EL612040
+Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
 Bought by @goatchurchprime 11 December 2018 for £13
-Aluminium:  feedMMpM': 739.3533600000001,
- 'spindleRPM': 14554.2,
 
-### T7
-Diameter 5mm (flat), Collet 6mm, 2 flutes, Alu Power
+### T7  5mm Flat
+Diameter 5mm (flat), Collet 6mm, 2 flutes, Alu Power, 
+Cutwel: E5522050
 Bought by @goatchurchprime 11 December 2018 for £13.
+Aluminium:  RPM 10000rev/min, Feed 1000mm/min, Vc 155 m/min, fz=0.050 mm/tooth  (up to 2.5mm deep cutting)
 
 ### T2
 Diameter 3mm (flat), Collet 6mm, 3 flutes, Alu Power
