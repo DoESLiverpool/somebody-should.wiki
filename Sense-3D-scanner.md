@@ -23,3 +23,7 @@ Your Sense 3D scanner serial number is 1401030136
 
 To activate your Sense 3D scanner use activation key 5839
 ```
+
+The software (including driver) can be downloaded [here](https://www.3dsystems.com/shop/support/sense/downloads).
+
+I believe, but am not certain, that we are using the Rev 1 hardware.
