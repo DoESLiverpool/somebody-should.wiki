@@ -13,3 +13,13 @@ Click "Next" when you're finished, then fill in the model, trim off any stray ju
 
 
 Thanks to @Jackie for finding this device and @andy and @ajlennon for getting it working.  Notes are at [Issue 1011](https://github.com/DoESLiverpool/somebody-should/issues/1011)
+
+Most importantly a code is needed to unlock the 3D sensing software used. This is based on the serial number of the hardware and provided by the 3D Sensing website. It *may* be that it remains the same, and it worked for us on an installation on a second PC
+
+```
+Congratulations! You have successfully registered your Sense 3D scanner.
+
+Your Sense 3D scanner serial number is 1401030136
+
+To activate your Sense 3D scanner use activation key 5839
+```
