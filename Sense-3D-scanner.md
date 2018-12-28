@@ -1,0 +1,15 @@
+The [Sense 3D scanner](https://www.3dsystems.com/shop/sense) is hand-held device based on structured light (like the Microsoft Kinect) that can scan and reconstruct objects of about half a metre in size to a moderate accuracy.  
+
+It can be used to scan a person's head and face in enough detail for a recognizable shape to be printed at 1:10 scale in about an hour.
+
+The scanner is kept in a labelled grey drawer by the windows, and it has a 2m long USB cable.  The software is installed on the CNC computer and is heavily locked down.  You may need an activation code (see the link to the issue below).  Use the scanner off that computer, and if we ever change it again it should be connected to a laptop.   
+
+Start the software, and select type and size of object.  (If doing someone's head, try to get the hair under control.)  Hold the scanner between 50cm and 150cm from the object or head, and slowly paint in the detail, filling in the gaps as they appear on the screen.  If it loses tracking you can try to fixate it back on any area you have previously scanned -- not only the place where you lost it.  
+
+Click "Next" when you're finished, then fill in the model, trim off any stray junk (erase or trim), then download as STL.  Load this STL directly into Cura (the 3D printing software) where it will be life size.  Scale it down to 0.1 scale and print.  
+
+
+
+
+
+Thanks to @Jackie for finding this device and @andy and @ajlennon for getting it working.  Notes are at [Issue 1011](https://github.com/DoESLiverpool/somebody-should/issues/1011)
