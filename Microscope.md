@@ -1,4 +1,6 @@
-We have purchased a microscope after a successful pledge drive. It has not currently been commissioned but should be in a box in the Workshop. It is this model: http://www.philipharris.co.uk/product/advanced-digital-dmsk122-microscope-b8r02406
+We have purchased a microscope after a successful pledge drive. It has not currently been commissioned but should be in a box in the Workshop.  (It is on the shelf high up in the main room.)
+
+It is this model: http://www.philipharris.co.uk/product/advanced-digital-dmsk122-microscope-b8r02406
 
 ## Pledge results
 
