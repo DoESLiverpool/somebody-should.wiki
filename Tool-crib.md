@@ -12,6 +12,7 @@ Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E,
 Cutwel: EL612040
 Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
 Bought by @goatchurchprime 11 December 2018 for £13
+* 2018-12-28  1 hour cutting swan necks full width at 0.2mm stepdown.  Stock came loose on second part and vibrated, heating up everything and melting slivers of aluminium onto the tool, which were picked off.
 
 ### T7  5mm Flat
 Diameter 5mm (flat), Collet 6mm, 2 flutes, Alu Power, 
