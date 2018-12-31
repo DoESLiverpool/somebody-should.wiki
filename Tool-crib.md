@@ -13,12 +13,14 @@ Cutwel: EL612040
 Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
 Bought by @goatchurchprime 11 December 2018 for £13
 * 2018-12-28  1 hour cutting swan necks full width at 0.2mm stepdown.  Stock came loose on second part and vibrated, heating up everything and melting slivers of aluminium onto the tool, which were picked off.
+* 2018-12-31  Tried with 0.4mm stepdown.  Terrible noise after 5mm depth, tore everything apart, and finally snapped.
 
 ### T7  5mm Flat
 Diameter 5mm (flat), Collet 6mm, 2 flutes, Alu Power, 
 Cutwel: E5522050
 Bought by @goatchurchprime 11 December 2018 for £13.
 Aluminium:  RPM 10000rev/min, Feed 1000mm/min, Vc 155 m/min, fz=0.050 mm/tooth  (up to 2.5mm deep cutting)
+* 2018-12-31 4 hours cutting at 0.2mm stepdown on full width cuts.  Feed reduced to 560mm/min due to noise before it broke.  Is capable of G83 drill cycle pecking of 5mm dia hole.  There is some wear at the flat tip in the form of shallow notches on the two blades.
 
 ### T2
 Diameter 3mm (flat), Collet 6mm, 3 flutes, Alu Power
