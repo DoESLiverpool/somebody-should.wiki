@@ -34,5 +34,19 @@ Chinese writing
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 Bought by @mike in 2018
 
+### T10
+Holz Alu/Kunsstoff 1mm tools, original with Kinetic-NC machine
+
+### T11
+Brass coloured rasps 1/8" collet
+
+### T12
+Full set of 10: 0.8-3mm PCB engraving bits, 1/8" collet
+
+### T13
+HSS 6mm diameter, long, 4 fluke, 6mm collet
+4 remaining, one damaged on shaft.  
+
+
 ## Feeds and speeds
  [my calculations here](https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb) a 2-fluke 5mm Carbide tool should cut aluminium at 1577mm/minute with the spindle set at 15524rpm, and a 3mm 1-fluke Carbide tool should cut it at 1314mm.minute with spindle 25874. 
