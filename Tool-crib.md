@@ -2,10 +2,9 @@ Tools are expensive and easy to lose track of.  Please number then and record th
 
 Record who bought them, for how much, where from, catalogue number and any feeds and speeds information provided by the supplier.  We want to make sure that when we find a tool we like, we can get it again.  
 
-You must use the correct collet size and tighten it firmly.  Do not use the 3.125mm collet for 3mm tools or you will need to get it out with a hammer and chisel.
 
-* RPM[rev/min] = Vc[m/min] * 1000/60/(3.14 * tooldia) * 60
-* Feedrate = RPM * fz * numflutes
+Collets: We have five: 8mm, 6mm, 1/4inch (easily confused), 3mm, 1/8inch=3.175mm (easily confused).  You must use the correct collet size and tighten it firmly.  Do not use the 3.125mm collet for 3mm tools or you will need to get it out with a hammer and chisel.
+
 
 ### T1  4mm Flat
 Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E, 
@@ -47,6 +46,15 @@ Full set of 10: 0.8-3mm PCB engraving bits, 1/8" collet
 HSS 6mm diameter, long, 4 fluke, 6mm collet
 4 remaining, one damaged on shaft.  
 
+### t14
+2 blade, table flattening, 3/4" cut diameter, 1/4" collet
+stored in wood.
+
 
 ## Feeds and speeds
  [my calculations here](https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb) a 2-fluke 5mm Carbide tool should cut aluminium at 1577mm/minute with the spindle set at 15524rpm, and a 3mm 1-fluke Carbide tool should cut it at 1314mm.minute with spindle 25874. 
+
+* RPM[rev/min] = Vc[m/min] * 1000/60/(3.14 * tooldia) * 60
+* Feedrate = RPM * fz[mm/tooth] * numflutes
+* Vc is velocity of cutting blade as it hist the material (controlled by RPM and tool radius)
+* fz is the width of each chip (controlled the forward motion between one blade strike and the next).
