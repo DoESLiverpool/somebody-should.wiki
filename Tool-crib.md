@@ -6,13 +6,7 @@ Record who bought them, for how much, where from, catalogue number and any feeds
 Collets: We have five: 8mm, 6mm, 1/4inch (easily confused), 3mm, 1/8inch=3.175mm (easily confused).  You must use the correct collet size and tighten it firmly.  Do not use the 3.125mm collet for 3mm tools or you will need to get it out with a hammer and chisel.
 
 
-### T1  4mm Flat
-Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E, 
-Cutwel: EL612040
-Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
-Bought by @goatchurchprime 11 December 2018 for £13
-* 2018-12-28  1 hour cutting swan necks full width at 0.2mm stepdown.  Stock came loose on second part and vibrated, heating up everything and melting slivers of aluminium onto the tool, which were picked off.
-* 2018-12-31  Tried with 0.4mm stepdown.  Terrible noise after 5mm depth, tore everything apart, and finally snapped.
+
 
 ### T7  5mm Flat
 Diameter 5mm (flat), Collet 6mm, 2 flutes, Alu Power, 
@@ -32,6 +26,7 @@ Chinese writing
 ### T9
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 Bought by @mike in 2018
+Used to quietly drill 50 helixed holes on 2018-01-06 diameter 5, speed 800, spindle 16000 in 10mm thick aluminium.  
 
 ### T10
 Holz Alu/Kunsstoff 1mm tools, original with Kinetic-NC machine
@@ -46,10 +41,18 @@ Full set of 10: 0.8-3mm PCB engraving bits, 1/8" collet
 HSS 6mm diameter, long, 4 fluke, 6mm collet
 4 remaining, one damaged on shaft.  
 
-### t14
+### T14
 2 blade, table flattening, 3/4" cut diameter, 1/4" collet
 stored in wood.
 
+### T15
+Case of V-grooved cutters, 1/8" collet, 30 degrees (one unused) for copper or brass.
+
+### T16  
+Case of nearly flat drill bits, 1/8" collet, various diameters for drilling holes in circuit boards.
+
+### T17
+Case of ball-nose cutters, 1/8" collet and diameter, probably for brass.
 
 ## Feeds and speeds
  [my calculations here](https://github.com/goatchurchprime/transition-CAM/blob/master/feedsandspeeds.ipynb) a 2-fluke 5mm Carbide tool should cut aluminium at 1577mm/minute with the spindle set at 15524rpm, and a 3mm 1-fluke Carbide tool should cut it at 1314mm.minute with spindle 25874. 
@@ -58,3 +61,13 @@ stored in wood.
 * Feedrate = RPM * fz[mm/tooth] * numflutes
 * Vc is velocity of cutting blade as it hist the material (controlled by RPM and tool radius)
 * fz is the width of each chip (controlled the forward motion between one blade strike and the next).
+
+## Broken tools
+
+### T1  4mm Flat
+Diameter 4mm (flat), Collet 8mm, 1 flute, HSS-E, 
+Cutwel: EL612040
+Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
+Bought by @goatchurchprime 11 December 2018 for £13
+* 2018-12-28  1 hour cutting swan necks full width at 0.2mm stepdown.  Stock came loose on second part and vibrated, heating up everything and melting slivers of aluminium onto the tool, which were picked off.
+* 2018-12-31  Tried with 0.4mm stepdown.  Terrible noise after 5mm depth, tore everything apart, and finally snapped.
