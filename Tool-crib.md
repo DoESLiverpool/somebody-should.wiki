@@ -3,7 +3,7 @@ Tools are expensive and easy to lose track of.  Please number then and record th
 Record who bought them, for how much, where from, catalogue number and any feeds and speeds information provided by the supplier.  We want to make sure that when we find a tool we like, we can get it again.  
 
 
-Collets: We have five: 8mm, 6mm, 1/4inch (easily confused), 3mm, 1/8inch=3.175mm (easily confused).  You must use the correct collet size and tighten it firmly.  Do not use the 3.125mm collet for 3mm tools or you will need to get it out with a hammer and chisel.
+Collets: We have five: 8mm, 6mm, 1/4inch (easily confused), 3mm, 1/8inch=3.175mm (easily confused).  You must use the correct collet size and tighten it firmly.  DO NOT USE IMPERIAL COLLETS ON METRIC SHAFTS -- even though there is only 5% difference in size, it will jam.
 
 
 
