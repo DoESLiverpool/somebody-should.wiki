@@ -17,7 +17,7 @@ Aluminium:  RPM 10000rev/min, Feed 1000mm/min, Vc 155 m/min, fz=0.050 mm/tooth  
 
 ### T2
 Diameter 3mm (flat), Collet 6mm, 3 flutes, Alu Power
-Bought by @mike in 2018
+Bought by @magman2112 in 2018
 
 ### T8
 Diameter 6 (flat), Collet 6mm, 4 flutes, HSS
@@ -25,7 +25,7 @@ Chinese writing
 
 ### T9
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
-Bought by @mike in 2018
+Bought by @magman2112 in 2018
 Used to quietly drill 50 helixed holes on 2018-01-06 diameter 5, speed 800, spindle 16000 in 10mm thick aluminium.  
 
 ### T10
