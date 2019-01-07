@@ -13,7 +13,7 @@ We have three: 8mm, 6mm (slightly damaged), 3mm, 1/4inch, 1/8inch=3.175mm.  It t
 
 ### Milling bits
 
-See the [[tool crib]] for list and records.
+See the [[CNC tool crib]] for list and records.
 
 ## Clamping
 The most common method is to drill holes in the part and screw it down to the sacrificial bed.  
