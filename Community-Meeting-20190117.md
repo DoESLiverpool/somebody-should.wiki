@@ -32,7 +32,9 @@ Attendees: Original Sean, Nuclear Sean, Zarino, Will, Catherine, Mike, JR
 
 ## AOB
 
-*Award Ceremony
+* Award Ceremony
+
+* Offer of Laser Cutter
 
 ## Confirm time & date of next meeting
 
