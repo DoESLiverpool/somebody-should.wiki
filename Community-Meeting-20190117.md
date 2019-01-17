@@ -5,25 +5,25 @@ Attendees: SG, JM, JP, ZZ, AM
 * Zarino or Jackie to send out follow up email after Decorations Workshop
   * Done!
 * Ideas to be gathered about workshops that could be run in the first half of 2019
-**Mother's Day 31st March
+  * Mother's Day 31st March
 * Seán to put a sheet by honesty boxes asking for people to note time they pay for
-**Ongoing
+  * Ongoing
 * Zarino to keep an eye on air con temperatures
-**Temperatures seem to be ok when ZZ has checked them
+  * Temperatures seem to be ok when ZZ has checked them
 * Seán to find out if we are locked in to an energy supplier
-** Email sent 
+  * Email sent 
 * Sean and Mike to recap (via Github) plans for laser extraction
-** Some talk has been ongoing on Github
+  * Some talk has been ongoing on Github
 * Mike to rebuild large table
-** Ongoing
+  * Ongoing
 * Seán and Mike to organise alcove clearing/Morris moving day
-** Ongoing
+  * Ongoing
 * Seán to organise clearing of Dinky
-** Mostly done, will be completed today
+  * Mostly done, will be completed today
 * Mike to put up black cupboards in kitchen
-** Done
+  * Done
 * Mike to measure pipes in laser room and send to Seán to purchase
-** No email sent, don't know if measurements have been taken
+  * No email sent, don't know if measurements have been taken
 
 
 ## Recent Events
@@ -34,10 +34,10 @@ Attendees: SG, JM, JP, ZZ, AM
 ## Upcoming Events
 
 * Non-Destructive Robot Tournament
-** Forum is up at robotwars.doesliverpool.com, so go there for more info. There will be various coding challenges, and Nuclear Séan and Chris Huffee are in the development stages.
+  * Forum is up at robotwars.doesliverpool.com, so go there for more info. There will be various coding challenges, and Nuclear Séan and Chris Huffee are in the development stages.
 
 ## Finances
-** JM has started producing financial reports from the Freeagent software. It's an homage to Nottinghack's way of releasing the figures.
+* JM has started producing financial reports from the Freeagent software. It's an homage to Nottinghack's way of releasing the figures.
 
 The first three months reports will be released once the format has been signed off on, which should be today.
 
@@ -46,14 +46,14 @@ Currently, we have a little breathing space after a couple of months of unexpect
 ## AOB
 
 * Award Ceremony
-** Someone has nominated us for an Echo award - we don't know who.
+  * Someone has nominated us for an Echo award - we don't know who.
 
-The other awards news is that we will be presented with an award by Inclusive Economy Liverpool. The ceremony is on the 31st of January, we currently have three attendees (JP, JM, AM). As it's a Thursday, we need to plan what will happen with MakerNight. 
+  * The other awards news is that we will be presented with an award by Inclusive Economy Liverpool. The ceremony is on the 31st of January, we currently have three attendees (JP, JM, AM). As it's a Thursday, we need to plan what will happen with MakerNight. 
 
 We have three more tickets available, any additional are £20.
 
 * Offer of Laser Cutter
-** Someone has emailed us saying that they have a cutter that they're looking for somewhere to house, and would we be interested. It would offer an upgrade on our existing machines, so I've replied seeing if he'd be interested in coming in to have a chat about it.
+  * Someone has emailed us saying that they have a cutter that they're looking for somewhere to house, and would we be interested. It would offer an upgrade on our existing machines, so I've replied seeing if he'd be interested in coming in to have a chat about it.
 
 * Fabric District Arts Festival (working title - This Social Fabric) is in June, and they're looking for submissions as to the sort of thing we might create, as well as finances, etc.
 
