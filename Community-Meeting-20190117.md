@@ -37,7 +37,7 @@ Attendees: SG, JM, JP, ZZ, AM
   * Forum is up at robotwars.doesliverpool.com, so go there for more info. There will be various coding challenges, and Nuclear Séan and Chris Huffee are in the development stages.
 
 ## Finances
-* JM has started producing financial reports from the Freeagent software. It's an homage to Nottinghack's way of releasing the figures.
+JM has started producing financial reports from the Freeagent software. It's an homage to Nottinghack's way of releasing the figures.
 
 The first three months reports will be released once the format has been signed off on, which should be today.
 
