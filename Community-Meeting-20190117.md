@@ -3,7 +3,7 @@ Attendees: SG, JM, JP, ZZ, AM
 ## Review of/actions from last meeting
 
 * Zarino or Jackie to send out follow up email after Decorations Workshop
- * Done!
+  * Done!
 * Ideas to be gathered about workshops that could be run in the first half of 2019
 **Mother's Day 31st March
 * Seán to put a sheet by honesty boxes asking for people to note time they pay for
