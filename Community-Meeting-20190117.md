@@ -57,7 +57,7 @@ We have three more tickets available, any additional are £20.
 
 * Fabric District Arts Festival (working title - This Social Fabric) is in June, and they're looking for submissions as to the sort of thing we might create, as well as finances, etc.
 
-* Software Infrastructure Team has had a productive meeting this month and created plenty of use cases for the type of things that need doing through our administrative software.
+* Software Infrastructure Team has had a productive meeting this month and created [plenty of use cases](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Network/SoftwareInfrastructure.md#use-cases) for the type of things that need doing through our administrative software.
 
 * JP is trying to get some people in on Sunday to move the Events Space floor forward, so get it scrubbed and prepped for varnishing/oiling.
 
