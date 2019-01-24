@@ -16,3 +16,13 @@ Some of the categories listed are more obvious than others, some additional info
  * Office Costs - Service charge will show up here, this covers a long list of things that the landlord pays for and passes costs on to us for, e.g. cleaning windows, cleaning the communal areas, various fire and health & safety compliance testing, and various more. Electricity will show up here too (as it's paid along with the service charge). Other general things might show up here
  * Internet & Telephone - We get VOIP services from Andrews & Arnold and internet from Baltic Broadband. Besides this we occasionally use a 3G SIM when attending events.
  * Web Hosting - We use various online services to host DNS, websites and other online services (e.g. the laser booking system) payments for those should show up here (unless they get bunched into office costs).
+
+## Generation of the reports
+
+The reports are generated using a ruby script found here: https://github.com/DoESLiverpool/financial-report/blob/master/lib/tasks/generate.rake
+
+It's a Rake task as part of a larger Rails app that generates graphs used in the yearly money blog posts. The script takes a CSV file for the Profit & Loss data and a YAML file containing the summary information using a command line similar to the following:
+
+``
+rake generate:profit_and_loss_summary[~/Downloads/monthly_profit_and_loss_2018-08-01_2019-01-16.csv,~/Coding/doesliverpool/financial-report-summaries/2018/financial-summary-201812.yaml,4]
+``
