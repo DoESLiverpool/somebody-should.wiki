@@ -21,8 +21,13 @@ Some of the categories listed are more obvious than others, some additional info
 
 The reports are generated using a ruby script found here: https://github.com/DoESLiverpool/financial-report/blob/master/lib/tasks/generate.rake
 
-It's a Rake task as part of a larger Rails app that generates graphs used in the yearly money blog posts. The script takes a CSV file for the Profit & Loss data and a YAML file containing the summary information using a command line similar to the following:
+It's a Rake task as part of a larger Rails app that generates graphs used in the yearly money blog posts. The script takes a CSV file that has been exported from FreeAgent for the Profit & Loss data and a manually compiled YAML file containing the summary information and notes. To generate it you would use a command line similar to the following:
 
 ``
 rake generate:profit_and_loss_summary[~/Downloads/monthly_profit_and_loss_2018-08-01_2019-01-16.csv,~/Coding/doesliverpool/financial-report-summaries/2018/financial-summary-201812.yaml,4]
 ``
+
+Those arguments are:
+ * `~/Downloads/monthly_profit_and_loss_2018-08-01_2019-01-16.csv` - location of the CSV profit and loss file
+ * `~/Coding/doesliverpool/financial-report-summaries/2018/financial-summary-201812.yaml` - location of the YAML summary file
+ * `4` - which column of the CSV to use indexed from zero but skipping the first column
