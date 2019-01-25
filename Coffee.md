@@ -1,7 +1,7 @@
 
 ## Coffee
 ### Filter Coffee
-We get freshly ground coffee from http://www.boldstreetcoffee.co.uk/ regularly. (Granular coffee including decaf is also available.)
+We get freshly ground coffee from https://www.92degreescoffee.com and http://www.boldstreetcoffee.co.uk/ regularly. (Granular coffee including decaf is also available.)
 
  * dispose of old filter and grounds (in composting or kitchen bin)
  * coffee is kept in the fridge. (If there is more than one bag, use the bag on the higher shelf first.)
