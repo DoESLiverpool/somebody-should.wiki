@@ -8,6 +8,8 @@ It also comes with this statement:
 
 We aim to publish this report as close to the beginning of each month as possible. That then makes it available to the Directors Meeting and the Community Meeting each month.
 
+This was inspired by monthly reports put out by Nottinghack: https://wiki.nottinghack.org.uk/wiki/Category:Financials
+
 ## Categories
 
 Some of the categories listed are more obvious than others, some additional information follows:
