@@ -11,8 +11,8 @@ The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser]
 ##### General prep
   1. Turn laser on 5 minutes before cutting using the large red rotary lock switch (apols. on exact name of switch)
   1. Power up PC Shuttle Login with Bubblino password) and import your files. No wifi card on this machine
-  1. DO NOT REMOVE THE RED USB DONGLE AND ENSURE IT IS PLUGGED IN TO THE LASER BY USB: this should be by default now
-  1. Place exhaust tube out of window pointing _up_ (if you point it down then the smoke goes straight into the office below!)
+  1. DO NOT REMOVE THE RED USB DONGLE AND ENSURE THE COMPUTER IS PLUGGED IN TO THE LASER BY USB: this should be by default now
+  1. Place exhaust tube out of window
 
 ##### For each cut from the LaserWrite software alias on the Desktop:
   1. Click "Laser Output" from the drop down menus and arrange your layers in the order you want
