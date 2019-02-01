@@ -1,5 +1,3 @@
-TODO: Insert photos to show the process.  In the meantime, check out this Flickr album of the [photos showing the process](https://www.flickr.com/photos/amcewen/albums/72157673591984224) (which will be include inline at some point...)
-
 ## Prep Boards
  * Get your PCB made
  * Lasercut (etching with cut settings is better for precision) a solderpaste stencil out of mylar
@@ -28,18 +26,27 @@ TODO: Insert photos to show the process.  In the meantime, check out this Flickr
  * Place component(s) **the right way round**.
 
 ## Reflow
+
+![Class Orange Equipment](./img/risk/class-orange.png)
+
+ * [[Workshop Safety]]
+ * The machine ***must always be attended*** while in use 
+ * Ensure the area around and inside the machine is ***completely clear before turning on*** (marked area)
+ * Always leave the machine turned off
+
  1. Switch on the reflow oven with the switch on the back
- 1. Power the controller
+ 1. Press `F3` then choose the right reflow profile.  `wave3` should work for most lead-free soldering
+ 1. Pressing `F4` will select the profile and take you back to the main menu
+ 1. Open the drawer at the front
  1. Load board(s) to be reflowed onto the plate.  Place them carefully so none of the components move.
- 1. Close door, making sure the thermocouple wire is routed nicely out of it
- 1. Turn the oven timer to "Stay On" and the temperature to maximum
- 1. Scroll to the bottom of the menu on the controller, to the item labelled "RoHS-dp" (currently)
- 1. Click OK to start the reflow
- 1. If you scroll to the top of the menu to "Dashboard", and click OK then you can watch its progress
+ 1. Close the drawer
+ 1. Press `F1` to start the reflow.  The top temperature reading is the target temperature and the bottom one is the actual temperature.
+ 1. If you need to stop things at any time you can press and hold `S`
   :warning: **DO NOT LEAVE THE BOARD UNATTENDED.  RISK OF FIRE** :warning:
- 1. Wait for a while until the piezo sounds.  About 3 or 4 minutes.
- * Open the door to let it cool more quickly
- * Wait for it to cool to below 45 degrees before removing from the oven
+ 1. Wait for the profile to run through.  The buzzer will sound when it reaches the end.  About 6 or 7 minutes.
+ 1. Press `S` to stop the reflow (and turn off the buzzer)
+ 1. Open the drawer to let it cool more quickly
+ 1. Wait for it to cool to below 45 degrees before removing from the oven
 
 ## Quality Control
 
