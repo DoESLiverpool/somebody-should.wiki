@@ -12,10 +12,10 @@ This was inspired by monthly reports put out by Nottinghack: https://wiki.nottin
 
 ## Categories
 
-Some of the categories listed are more obvious than others, some additional information follows:
+FreeAgent actually has a great description of the categories [on their website](https://support.freeagent.com/hc/en-gb/articles/115001218110-A-guide-to-claiming-expenses). Some additional information follows:
  * Sales - This basically covers most of our income, including desk rental, material sales, almost everything except..
- * Grant Income - This basically covers anything that is not a sale, most of this will be "Friend of DoES" membership although if we were ever to take funding, most likely for specific events, it would probably show up here.
- * Office Costs - Service charge will show up here, this covers a long list of things that the landlord pays for and passes costs on to us for, e.g. cleaning windows, cleaning the communal areas, various fire and health & safety compliance testing, and various more. Electricity will show up here too (as it's paid along with the service charge). Other general things might show up here
+ * Grant Income - This basically covers anything that is not a sale, most of this will be "Friend of DoES" membership although if we were ever to take funding, most likely for specific events, it would show up here.
+ * Office Costs - Service charge will show up here – this covers a long list of things that the landlord pays for and passes costs on to us for, e.g. cleaning windows, cleaning the communal areas, various fire and health & safety compliance testing, and more. Electricity will show up here too (as it's paid along with the service charge). Other general things might show up here
  * Internet & Telephone - We get VOIP services from Andrews & Arnold and internet from Baltic Broadband. Besides this we occasionally use a 3G SIM when attending events.
  * Web Hosting - We use various online services to host DNS, websites and other online services (e.g. the laser booking system) payments for those should show up here (unless they get bunched into office costs).
 
