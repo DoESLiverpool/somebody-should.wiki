@@ -35,7 +35,7 @@ If you are being harassed, notice that someone else is being harassed, or have a
 
 You should also keep a written record detailing the incidents of harassment and any requests made to the harasser to stop.  This written record should be made as soon as possible after the events giving rise to concern and should include dates, times, places and the circumstances of what happened.
 
-Contact details for all the Directors and Grievance Officers can be found on the wiki: 
+Contact details for all the Directors and Grievance Officers can be found on the [[People]] page of the wiki: 
 
 https://github.com/DoESLiverpool/wiki/wiki/People
 
