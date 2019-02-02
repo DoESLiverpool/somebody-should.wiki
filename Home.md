@@ -22,3 +22,5 @@ L3 8HL_ [(see map)](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409
  * Hotdesking/Daily workshop use is £10 per day/£5 per half day (£12/£6)
  * Flexi Desking is £70 pcm (£80). This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
  * Registered Address and Mailbox is £79 (£99)
+
+**Safe Spaces Policy and Grievance Procedure** - DoES Liverpool provides a friendly, welcoming space that supports all members of the community. Please see our Safes Spaces Policy [[DoES-Liverpool-Safe-Spaces-Policy]] and Grievance Procedure [[Combined-Grievance-Procedure]] for further details.
