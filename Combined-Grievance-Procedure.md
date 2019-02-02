@@ -26,9 +26,7 @@ These matters should not be dealt with by informal action. Bearing in mind that 
 Community members have a duty to raise only genuine grievances.  Wilfully misleading or false allegations or grievances may lead to exclusion from DoES Liverpool. 
 
 # DoES Liverpool Grievance Procedure
-
 ## Intention
-
 The directors/organisers have the authority to ban anyone from entering the space, and to strip anyone of their membership, but must only do so in circumstances where this is best for the space as a whole.
 
 We will only ban repeat offenders who persistently fail to follow the rules set out in the Safe Spaces Policy. Throughout the process every effort will be made to keep clear and constructive communication between the Directors, the offending party, and any other affected parties.
@@ -41,7 +39,6 @@ Before the formal banning procedure is entered into, the directors/organisers mu
 However, in the case of direct physical violence, aggression, or abusive behavior deemed likely to cause harm towards any person in the space, a member has the authority to immediately ban the offender until the grievance team have reviewed the complaint.  The member must refer the case to the grievance team immediately.
 
 ### 2. Process
-
 Other than in exceptional circumstances, the offending party must be given at least two official written warnings before being banned. At every stage, it must be made clear to them where they are in this process. Each official warning would expire after a year.
 
 At every stage, the grievance team must make their reasoning available to the offending party. If a person is banned, then this will be announced on the Google Group to inform the community.
