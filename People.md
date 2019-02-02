@@ -30,6 +30,8 @@ The grievance team deal with difficulties between members of the DoES Liverpool 
 * Jackie Pease: jackie@doesliverpool.com
 * John McKerrell: john@doesliverpool.com
 
+In case of a grievance that has not been resolved through informal discussions, you can put the complaint in writing to one of the grievance team by emailing any of the above or grievances@doesliverpool.com (in which case the email will be received by all grievance team members).
+
 ## Laser Cutter Maintenance Team
 This team aims to keep the laser cutters in tip-top condition, to document how they're doing it and to educate more people in the community. You can see more details on GitHib, here: https://github.com/orgs/DoESLiverpool/teams/laser-maintenance/members
 
