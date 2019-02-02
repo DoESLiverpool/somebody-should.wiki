@@ -12,7 +12,7 @@ The person informed will seek to fully understand the complaint, if not clear, a
 Once a formal complaint has been made against an individual, neither party should make contact with the other to discuss the matter, outside of an agreed conversation, until the matter is agreed as resolved by both parties.
 ## 1.2 Formal Complaints
 ### Stage 1
-If a community member feels that the matter has not been resolved through informal discussions, they should put the complaint in writing to one of the grievance team by picking one of the people named in the grievance team on the “People” wiki page or by contacting grievances@doesliverpool.com 
+If a community member feels that the matter has not been resolved through informal discussions, they should put the complaint in writing to one of the grievance team by picking one of the people named in the grievance team on the [[People]] wiki page or by contacting grievances@doesliverpool.com 
 This may be followed with a meeting or written conversation to allow an opportunity for the community member to explain their complaint(s) and share how they would like them addressed. If an in person meeting, the community member may be accompanied if they wish.
 Following this meeting, the grievance team member supporting this process will give a written response, usually within five working days of the conversation or enquiry, outlining how the complaint(s) will be responded to. If the complaint requires further meetings or investigations, the working days limit may need to be extended. The response will follow this meeting and include a reference to the right of appeal.
 ### Stage 2
