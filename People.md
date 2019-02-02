@@ -12,17 +12,28 @@ This is the one you may hear about the most. A mythical group who answer emails 
 DoES Liverpool employs a single person, in fact just 0.3 of a person. Sean comes in 1.5 days a week and makes sure emails are responded to and that accounting is kept on top of. Alongside this Sean also helps with all the Organiser chores.
 
 ## Directors
-As a limited company DoES Liverpool is required to have one or more directors. For many years we didn't really think too much about the directors and everything went through the organisers team. This changed when we went through a period where the money was quite tight and we realised that as directors we would have a legal responsibility to be aware of the decisions being made and be sure that they were the best decisions for the community and for the company. Since then the directors have been meeting regularly to make sure we have a good idea of how things are going within the DoES Liverpool community. [You can find minutes from those meetings here](https://github.com/DoESLiverpool/wiki/wiki/Directors-Meeting-Minutes) and you can [see who’s currently a director on the Companies House site](https://beta.companieshouse.gov.uk/company/07664868/officers)
+As a limited company DoES Liverpool is required to have one or more directors. For many years we didn't really think too much about the directors and everything went through the organisers team. This changed when we went through a period where the money was quite tight and we realised that as directors we would have a legal responsibility to be aware of the decisions being made and be sure that they were the best decisions for the community and for the company. Since then the directors have been meeting regularly to make sure we have a good idea of how things are going within the DoES Liverpool community. [You can find minutes from those meetings here](https://github.com/DoESLiverpool/wiki/wiki/Directors-Meeting-Minutes).
+
+Currently we have 3 directors:
+* Adrian McEwen: adrian@doesliverpool.com
+* Jackie Pease: jackie@doesliverpool.com
+* John McKerrell: john@doesliverpool.com
+
 
 ## Grievance Team
+The grievance team deal with difficulties between members of the DoES Liverpool community that can't be resolved informally. Please see TBD for further details. There are currently 8 team members:
 
-TBD
-
-## Move Committee
-While we had been trying to find a better space for DoES Liverpool for most of the time since we moved into the Gostins Building we started really taking it seriously around January 2016. We formed a move committee originally of Jen Fenner, Seán Gleeson and John McKerrell and started looking for venues. The membership of this group varied over time but ultimately it's due to this team's work that we ended up in our fantastic new space in The Tapestry building.
+* Chris Thompson: chris-grievanceteam@doesliverpool.com	
+* Helen Campbell: helen-grievanceteam@doesliverpool.com# 
+* JR Petersen: jr-grievanceteam@doesliverpool.com
+* Snoof Hattersley: snoof-grievanceteam@doesliverpool.com
+* Zarino Zappia: zarino-grievanceteam@doesliverpool.com
+* Adrian McEwen: adrian@doesliverpool.com
+* Jackie Pease: jackie@doesliverpool.com
+* John McKerrell: john@doesliverpool.com
 
 ## Laser Cutter Maintenance Team
-We've been trying for a while to set up this team. Some of the roles of this team will be to keep the laser cutters in tip-top condition and to document how they're doing it and to educate more people in the community.
+This team aims to keep the laser cutters in tip-top condition, to document how they're doing it and to educate more people in the community. You can see more details on GitHib, here: https://github.com/orgs/DoESLiverpool/teams/laser-maintenance/members
 
 ## Networking Team
 DoES Liverpool has a great networking setup now and a team of people keeping an eye on things. If you have any specific requests these should go in as an [issue](https://github.com/DoESLiverpool/somebody-should/issues). You can see who's in the networking team [here](https://github.com/orgs/DoESLiverpool/teams/networking)
