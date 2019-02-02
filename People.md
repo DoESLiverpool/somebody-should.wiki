@@ -1,5 +1,3 @@
-# _Work In Progress_
-
 # People (or Teams, or Roles)
 
 There are lots of people in the DoES Liverpool community! Everyone gets involved in their own way. Some people just need to come in and use a desk for a few hours, others stay for years and end up scrubbing and varnishing the floor. Some teams have formed along the way; some permanent and some temporary, this page give a bit more detail on these.
