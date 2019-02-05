@@ -22,7 +22,7 @@ Currently we have 3 directors:
 The grievance team aim to deal with any difficulties within the DoES Liverpool community that can't be resolved informally. Please see [[Grievance-Procedure ]] for further details. There are currently 8 team members:
 
 * Chris Thompson: chris-grievanceteam@doesliverpool.com	
-* Helen Campbell: helen-grievanceteam@doesliverpool.com# 
+* Helen Campbell: helen-grievanceteam@doesliverpool.com
 * JR Petersen: jr-grievanceteam@doesliverpool.com
 * Snoof Hattersley: snoof-grievanceteam@doesliverpool.com
 * Zarino Zappia: zarino-grievanceteam@doesliverpool.com
@@ -30,7 +30,7 @@ The grievance team aim to deal with any difficulties within the DoES Liverpool c
 * Jackie Pease: jackie@doesliverpool.com
 * John McKerrell: john@doesliverpool.com
 
-In case of a grievance that has not been resolved through informal discussions, you can put the complaint in writing to one of the grievance team by emailing any of the above or grievances@doesliverpool.com (in which case the email will be received by all grievance team members).
+In case of a grievance that has not been resolved through informal discussions, you can put the complaint in writing to one of the grievance team by emailing any of the above or grievances@doesliverpool.com (in which case the email will be received by all grievance team members). Please note that your email will be received by some grievance team members on their personal email address (those with `-grievanceteam` in the address). For clarity we want to point out that DoES Liverpool has no control over those email accounts.
 
 ## Laser Cutter Maintenance Team
 This team aims to keep the laser cutters in tip-top condition, to document how they're doing it and to educate more people in the community. You can see more details on GitHib, here: https://github.com/orgs/DoESLiverpool/teams/laser-maintenance/members
