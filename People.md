@@ -19,7 +19,7 @@ Currently we have 3 directors:
 
 
 ## Grievance Team
-The grievance team aim to deal with any difficulties within the DoES Liverpool community that can't be resolved informally. Please see [[Combined-Grievance-Procedure ]] for further details. There are currently 8 team members:
+The grievance team aim to deal with any difficulties within the DoES Liverpool community that can't be resolved informally. Please see [[Grievance-Procedure ]] for further details. There are currently 8 team members:
 
 * Chris Thompson: chris-grievanceteam@doesliverpool.com	
 * Helen Campbell: helen-grievanceteam@doesliverpool.com# 
