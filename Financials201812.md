@@ -49,10 +49,6 @@ Merry Christmas!
 
 ### *Operating Profit*: £67.00
 
-This report is based on an export from a FreeAgent Profit & Loss report which shows figures based on invoices sent rather than funds received, as such it should only be used as an indication rather than an accurate report of DoES Liverpool's income and outgoings.
-
-> Monthly Operating Profit excludes Depreciation and Income/Corporation Taxes
-
 Generated from a FreeAgent report exported on 2019-02-09 10:18:31 +0000, also summary `financial-summary-201812.yaml`
 
 More information about this [[FinancialsReport]]
