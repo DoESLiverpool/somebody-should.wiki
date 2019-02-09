@@ -37,7 +37,7 @@ You should also keep a written record detailing the incidents of harassment and 
 
 Contact details for all the Directors and Grievance Officers can be found on the [[People]] page of the wiki: 
 
-https://github.com/DoESLiverpool/wiki/wiki/People
+https://github.com/DoESLiverpool/somebody-should/wiki/People
 
 If anyone engages in harassing behavior, DoES Liverpool may take any action deemed appropriate, including warning the offender or starting the Grievance Procedure.
 
