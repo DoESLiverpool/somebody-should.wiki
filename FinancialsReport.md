@@ -1,8 +1,8 @@
 # Financials Report
 
-We're now publishing a monthly financial report to keep people more in touch with DoES Liverpool's money situation. The report is based on an export from a FreeAgent Profit & Loss report which shows figures based on invoices sent rather than funds received, as such it should only be used as an indication rather than an accurate report of DoES Liverpool's income and outgoings.
+We're now publishing a monthly financial report to keep people more in touch with DoES Liverpool's money situation. The report is based on an export from a FreeAgent Profit & Loss report which shows figures based on invoice dates rather than when funds are received, as such it should only be used as an indication rather than an accurate report of DoES Liverpool's income and outgoings. If payments come in a later month after the report has been generated then they may never show on these wiki pages. As such if the reports get regenerated then this may cause the numbers to change (as overdue invoices have been paid).
 
-It also comes with this statement:
+The FreeAgent report also comes with this statement:
 
 > Monthly Operating Profit excludes Depreciation and Income/Corporation Taxes
 
@@ -18,6 +18,7 @@ FreeAgent actually has a great description of the categories [on their website](
  * Office Costs - Service charge will show up here – this covers a long list of things that the landlord pays for and passes costs on to us for, e.g. cleaning windows, cleaning the communal areas, various fire and health & safety compliance testing, and more. Electricity will show up here too (as it's paid along with the service charge). Other general things might show up here
  * Internet & Telephone - We get VOIP services from Andrews & Arnold and internet from Baltic Broadband. Besides this we occasionally use a 3G SIM when attending events.
  * Web Hosting - We use various online services to host DNS, websites and other online services (e.g. the laser booking system) payments for those should show up here (unless they get bunched into office costs).
+ * Fixtures & Fittings - These do not actually show up on these reports.
 
 ## Generation of the reports
 
