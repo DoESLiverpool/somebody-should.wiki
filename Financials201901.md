@@ -18,7 +18,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Negotiating new arrangement with Sale Sharks so missing their invoice this month. We also paid for carpets for Dinky although that bill doesn't show up any longer.
+Negotiating new arrangement with Sale Sharks so missing their invoice this month. Also paid for carpets for Dinky.
 
 ## Income/Outgoings
 
