@@ -31,8 +31,9 @@ Unusual outgoings included insurance and HR consultancy fees
 - Materials: £174.00
 
 ### less Admin Expenses: £4,099.00
-- Office Costs: £1,299.00
+- Office Costs: £1,284.00
 - Rent: £1,740.00
+- Web Hosting: £15.00
 - Computer Software: £30.00
 - Computer Hardware: £15.00
 - Internet & Telephone: £14.00
@@ -52,6 +53,6 @@ This report is based on an export from a FreeAgent Profit & Loss report which sh
 
 > Monthly Operating Profit excludes Depreciation and Income/Corporation Taxes
 
-Generated from a FreeAgent report exported on 2019-01-16 21:39:23 +0000, also summary `financial-summary-201810.yaml`
+Generated from a FreeAgent report exported on 2019-02-09 10:15:48 +0000, also summary `financial-summary-201810.yaml`
 
 More information about this [[FinancialsReport]]
