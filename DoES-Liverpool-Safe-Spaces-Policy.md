@@ -8,24 +8,23 @@ All members, guests and attendees of events should abide by the following policy
 
 All members should understand that they can be held liable for acts of bullying, harassment, victimisation and unlawful discrimination, and that such acts will be dealt with under DoES Liverpool’s grievance procedure, and appropriate action will be taken.
 
-Further, sexual harassment can amount to a criminal matter, such as in sexual assault allegations. In addition, harassment under the Protection from Harassment Act 1997 – which is not limited to circumstances where harassment relates to a protected characteristic – is a criminal offence.
+Further, sexual harassment can amount to a criminal matter, such as in sexual assault allegations. In addition, harassment under the [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40/contents) – which is not limited to circumstances where harassment relates to a protected characteristic – is a criminal offence.
 
 Harassment can be defined as any conduct which is unwanted and offensive and affects the dignity of an individual or group of individuals.
 
 Sexual harassment is defined as “unwanted conduct of a sexual nature, or other conduct based on sex, affecting the dignity of women and men at work”.  This can include unwelcome physical, verbal or non-verbal conduct.  
 
-
 Harassment includes (but isn’t limited to) offensive verbal comments related to gender or gender identity, sexual orientation, disability, age, physical appearance, body size, mental health, race, ethnic origin, skin colour, religious or political convictions; deliberate intimidation; stalking; following; exclusion (such as excluding from conversation); inappropriate physical contact; unwelcome sexual attention; and inappropriate or unrequested photography or recording; sustained disruption of events; or any action that makes another member uncomfortable.
 
 Forms may include:
 
-physical contact ranging from touching to serious assault
-verbal and written harassment through jokes, offensive language, gossip and slander, sectarian songs, letters and so on
-visual display of posters, graffiti, obscene gestures, flags and emblems
-isolation or non-cooperation, exclusion from social activities
-coercion ranging from pressure for sexual favours to pressure to participate in political/religious groups
-intrusion by pestering, spying, following someone
-bullying
+* physical contact ranging from touching to serious assault
+* verbal and written harassment through jokes, offensive language, gossip and slander, sectarian songs, letters and so on
+* visual display of posters, graffiti, obscene gestures, flags and emblems
+* isolation or non-cooperation, exclusion from social activities
+* coercion ranging from pressure for sexual favours to pressure to participate in political/religious groups
+* intrusion by pestering, spying, following someone
+* bullying
 
 ## What should I do if subject to harassment?
 Anyone asked to stop any harassing behaviour, by anyone, is expected to do so immediately.
