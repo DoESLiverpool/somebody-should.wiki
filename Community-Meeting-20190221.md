@@ -15,10 +15,7 @@ Attendees:
 ## Upcoming Events
 
 * Epic Trip to Hope University Fab Lab
-* Fabric District Arts Festival
-** Textiles
-** Tensegrities
-** History Project
+* Fabric District Arts Festival (Textiles, Tensegrities, History Project)
 * Liverpool Makefest
 * Child Friendly Session
 * Another Hacking the Space session? (Event Space floor)
