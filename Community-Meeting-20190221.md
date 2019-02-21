@@ -17,6 +17,8 @@ Attendees:
 * Epic Trip to Hope University Fab Lab
 * Fabric District Arts Festival
 * Liverpool Makefest
+* Child Friendly Session
+
 ## Finances
 https://github.com/DoESLiverpool/somebody-should/wiki/Financials201901
 
