@@ -3,7 +3,7 @@ Attendees: AL, SG, JP, ZZ, RJ
 ## Review of/actions from last meeting
 
 * Ideas to be gathered about workshops that could be run in the first half of 2019
-Mother's Day is March 31st, and would be the next big day. We'll decide by next Thursday what/if we're doing.
+ - Mother's Day is March 31st, and would be the next big day. We'll decide by next Thursday what/if we're doing.
 JP said she's be happy to do one around acrylic jewellery at a later date if help was around.
 * Seán to put a sheet by honesty boxes asking for people to note time they pay for - Done
 * Mike to rebuild large table - Ongoing
