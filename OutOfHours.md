@@ -42,6 +42,8 @@ This page outlines our policies and suggestions for individuals working out of h
 * Lights off in Event Space (by entrance)
 * Lights off in quiet coworking room (Room 29)
 * Lights off in all Toilets
+* Soldering irons all off
+* Heat presses all off
 * Running 3D printers not failing spectacularly/obviously
 * Coffee machine/hotplates off
 * Nobody left behind
