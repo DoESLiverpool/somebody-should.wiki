@@ -1,7 +1,5 @@
 # Out of Hours Working
 
-# *DRAFT*
-
 This page outlines our policies and suggestions for individuals working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
 
 **You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here \<INSERT LINK\> (Draft questions at the bottom of this page)
@@ -52,21 +50,3 @@ This page outlines our policies and suggestions for individuals working out of h
 * Inner ground floor entrance door closed on mag lock
 * Outer shutter lowered completely
 * Be aware of others on street when locking up
-
-
-## Draft Induction Questions
-
-* Name
-* Email address
-* Mobile phone number
-* Are you aware what to do in case of fire? (copy and paste text from above)
-* Are you aware what to do in case of injury? (copy and paste text from above)
-* Are you aware what to do in case of risk to personal safety? (copy and paste text from above)
-* You understand that you must not sleep in the space?
-* Do you know when the external shutter should be closed and how to operate it?
-* Do you know how to securely close the building doors?
-* You are aware that you are responsible for anybody that you let into the space outside business hours or DoES Liverpool organised events?
-* You are aware of the DoES Liverpool emergency number and have saved it somewhere safe and accessible, ideally in your mobile phone?
-* You understand that the DoES Liverpool emergency number should only be used in case of actual emergencies?
-* You understand that your access to the space out of hours will be dependent on you having a valid key fob or other registered RFID device and that without this you will not be able to access the space out of hours?
-* You agree that DoES Liverpool may use your email address or mobile phone in relation to providing this out of hours service?
