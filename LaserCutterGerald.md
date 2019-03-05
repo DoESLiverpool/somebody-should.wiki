@@ -1,3 +1,5 @@
+![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/LaserCutters/Laserscript%20LS1290.jpg)
+
 This page is for the larger laser cutter which incurs a £2 surcharge.  You should only use it when your project needs the greater size and power.  
 
 ### Booking
