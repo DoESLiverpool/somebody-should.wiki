@@ -8,7 +8,7 @@ Illustrator is not installed on any of the PCs at DoES Liverpool. But if you’v
 * Set the “AutoCAD Version” to **“R14/LT98/LT97”**.
 * Make sure the “Artwork scale” is set to **1 Millimeters = 1 Unit(s)**.
 * Make sure the “Outline Text” checkbox is **checked**.
-* If you only want to export the objects you currently have selected, you can tick the “Export Selected Art Only” checkbox. But otherwise, **leave it unticked**.
+* If you only want to export the objects you currently have selected, you can check the “Export Selected Art Only” checkbox. But otherwise, **leave it unchecked**.
 
 ## Things to bear in mind
 
