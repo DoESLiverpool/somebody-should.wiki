@@ -1,31 +1,21 @@
-# Adobe Illustrator 
-Illustrator is something lots of artists and designers occassionally use. We would still recommended Inkscape as it does everything Illustrator does except its free and cross platform. Inkscape makes alot of sense especially if you're an artist or educator wanting something everyone can use. If you insist on/need to use Illustrator that's ok! Follow the guide below. This guide was written in CS6 so other versions may differ.
+# Laser cut artwork from Adobe Illustrator
 
-## Lasercut artwork in Illustrator
+Illustrator is not installed on any of the PCs at DoES Liverpool. But if you’ve created artwork in _your own copy_ of Illustrator, and want to laser cut it, you can export the artwork from Illustrator into a DXF file, which you’ll be able to open directly in the LaserCut software running on the laser room PCs.
 
- * Use stroke only
- * Set stroke to simple rgb colours and put to minimum stroke width; it's the same path, just helps you remember you are designing paths for cutting not drawing!
- * NO FILL
- * Beware grouping! I've found that sometimes that some grouped objects in illustrator vanish on export so it's best to ungroup everything to be sure  
+## How to export your DXF from Illustrator
 
-The best way to get illustrator designs into our machines is to EXPORT to `.dxf`
+* Use **File > Export…** or **File > Export > Export As…** to export your artwork as an **“AutoCAD Interchange File (dxf)”**.
+* Set the “AutoCAD Version” to **“R14/LT98/LT97”**.
+* Make sure the “Artwork scale” is set to **1 Millimeters = 1 Unit(s)**.
+* Make sure the “Outline Text” checkbox is **checked**.
+* If you only want to export the objects you currently have selected, you can tick the “Export Selected Art Only” checkbox. But otherwise, **leave it unticked**.
 
-## Exporting
+## Things to bear in mind
 
-### Straight to .dxf 
-When saving a file for use with lasercutting, you can export your `.ai` file to `.dxf` by following this process
-* Select File/Export...
-* Choose AutoCAD Version R14/LT98/LT97
-* Set "Artwork Scale" to "Scale: 1" "Millimeters" "=" 1 "Unit(s)"
-* "Color & File Format"
-* "Number of Colors" 256
-* "Raster File Format" to PNG
+* Saving as a DXF will ignore everything apart from the Stroke applied to objects.
+* Saving as a DXF will ignore the _thickness_ of strokes, but the _colour_ of the strokes will be retained and recongised by the LaserCut software running on the laser room PCs.
+* There’s no concept of “Groups” or “Layers” in a DXF, so you should use Stroke colours group / differentiate your objects.
 
-Options
-* Check Maximum Editability and leave other options unchecked
+## Want to use Inkscape instead?
 
-And if these options come up:
-* Uncheck "...ROBO-Master..."
-* Check "...LWPOLYLINE..."
-
-You should also save a copy of the main file in Illustrators native format `.ai` but you can also save as `.svg` and then you can share with Inkscape users
+See [[LaserCutterInkscape]].
