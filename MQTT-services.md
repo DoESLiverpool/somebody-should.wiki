@@ -19,13 +19,6 @@ To see all messages, type: `mosquitto_sub -v --host mqtt.local --topic '#'`
 
 To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/777 -m "Hooray"`
 
-
-### Maintenance
-At some point this will break the SD card on the Rpi, so we need a way to rebuild the system from scratch.  Also, it would be good to get the node-red connecting to databases (or files) that are on a shared directory.
-There's this:
-   https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/
-See also https://github.com/DoESLiverpool/somebody-should/issues/803
-
 ### MQTT devices
 
 #### MQTT to voice device
@@ -50,3 +43,46 @@ We have the tech to convert live stream to data (eg using a camera looking at th
 
 #### Freshness of water record
 See issue https://github.com/DoESLiverpool/somebody-should/issues/870
+
+
+### Maintenance
+
+The SD-card on the Rpi can get fail, so here are some steps used to reprovision the latest one, which now has a wifi hotspot, so it can be used off-site without an ethernet connection:
+
+See also https://github.com/DoESLiverpool/somebody-should/issues/803
+```
+* Install raspbian and update, plugged into ethernet
+
+* sudo raspi-config (to enable ssh and change hostname)
+
+* ifconfig to get the ip number
+
+* from: https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/
+
+* sudo apt-get install mosquitto mosquitto-clients
+
+* sudo apt-get install nodejs
+
+* sudo apt-get install nodered
+
+* sudo node-red  (makes it run prior to reboot)
+
+* sudo systemctl enable nodered.service
+
+* sudo npm i -g npm@2.x
+
+* In localhost:1880 nodered menu manage pallette install, look for dashboard
+
+* sudo apt-get install avahi-daemon
+
+* sudo nano /etc/hosts; change 127.0.1.1 to host name "mqtt"
+
+Install hotspot installer: https://github.com/billz/raspap-webgui
+* wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap
+
+* Connect to wifiname=raspi-webgui password=ChangeMe, then http://10.3.141.1/ Username: admin, password: secret
+
+* Change so that wifiname=mqtt-wifi, password=bubblino; and Auth is admin, arduino
+
+* node-red at http://10.3.141.1:1880/
+```
