@@ -34,6 +34,8 @@ Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupy
 #### Espurna Sonoff Pow plug
 It's wired up to Sophia now, and could turn it on and off remotely, but is used for counting up the hours use and hopefully releasing the number for weeknotes.
 
+You can find its ipnumber "mosquitto_sub -h mqtt.local -t '+/ip' -v" or "sudo arp-scan 10.0.32.0/24 | grep 1d" and then you login with user admin, password bubbl1n0.  Use this to set its preferred wifi network and mqtt broker.  Then the commands are -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] 
+
 #### Doorbots
 These don't yet have any MQTT responses, but should do, so we can plot them.  
 https://github.com/DoESLiverpool/somebody-should/issues/949
