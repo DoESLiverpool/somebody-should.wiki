@@ -34,12 +34,16 @@ Discussion was had around Sale Sharks and the amount they are looking to pay. AL
 
 ## Promotion
 We have cork and backing to create coasters, both for within DoES and to give away as promotional items.
+
 AL asked if we could cheaply create things in wood using the CNC mill rather than 3d printing them? Is the cost lower than the cost of the plastic?
+
 RJ spoke about bringing the District together, and cross promoting. Talked about whether or not there was possibility of promoting things on the street outside to let people know we're here - DoES is the busiest thing in the District right now, but no-one would really know. An outside organisation will be helping with promotion and advertising for the District, so what can we do to help them with that? Any ideas for carbon lowering schemes are being looked for too in order to make a bid with Mersey Forest for improving the green space.
+
 AL spoke about trying to improve the performance and reach of the YouTube channel, and how we might do that. He's gotten in touch with Ethos to see if they would be interested in doing another visit to DoES and talking about the move and new space.
 
 ## AOB
 Sean to organise talking head style interviews
+
 Health and Safety - Adrian said we should be focusing more on H&S, making sure we have wiki pages for each piece of machinery, have a red, amber, green system in place, ensure there are key safety issues noted near to the equipment, etc.
 
 ## Confirm time & date of next meeting
