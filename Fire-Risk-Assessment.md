@@ -1,0 +1,1 @@
+We have completed a Fire Risk Assessment for our Tapestry premises, this can be found on [Google Docs](https://docs.google.com/document/d/1bhSPAe0F19Im-BsNN5fzn9AwSxUVC5yTgXNcrvS-STk/edit?usp=sharing)
