@@ -1,4 +1,4 @@
-Attendees: 
+Attendees: ES, TS, TJ, JP, SG, CF, JT, MG, LC, SJ
 
 ## Review of/actions from last meeting
 
