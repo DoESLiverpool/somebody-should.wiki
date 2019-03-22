@@ -1,8 +1,10 @@
 MQTT is a lightweight publish/subscribe messaging protocol applicable to many scenarios such as controlling and monitoring all the equipment in the space.
 
-After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/issues/616) we have a MQTT broker running on the RaspberryPi.  
+### MQTT Broker
 
-The same RaspberryPi also has an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame) displaying node-red and is situated on the wall between the kitchen and the nook.
+After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/issues/616) we have a MQTT broker running on the RaspberryPi on the wall by the kitchen with an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame).
+
+It is on the ethernet network under "mqtt.local", but can also be accessed through its own hotspot "DoESLiverpool-MQTT" and stable ip-number "10.3.141.1".  This is the preferred access point for remote devices in the room, and means that the broker can be transported to another place (with devices) for demonstrations, and it will all work elsewhere. 
 
 ### Doing MQTT stuff from node-red
 You can log on to the Node-red screen using http://mqtt.local:1880 or preview the dashboard at http://mqtt.local:1880/ui which shows on the touchscreen display.  
