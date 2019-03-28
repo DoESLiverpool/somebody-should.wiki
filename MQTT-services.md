@@ -6,6 +6,8 @@ After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/i
 
 It is on the ethernet network under "mqtt.local", but can also be accessed through its own hotspot "DoESLiverpool-MQTT" and stable ip-number "10.3.141.1".  This is the preferred access point for remote devices in the room, and means that the broker can be transported to another place (with devices) for demonstrations, and it will all work elsewhere. 
 
+Sometimes the hotspot doesn't start up when you reboot the Rpi, and you need to go to the WiFi dashboard at http://mqtt.local (or localhost if you have a keyboard directly on the Rpi) and select "Configure hotspot" then turn it off and turn it back on again.
+
 ### Doing MQTT stuff from node-red
 You can log on to the Node-red screen using http://mqtt.local:1880 or preview the dashboard at http://mqtt.local:1880/ui which shows on the touchscreen display.  
 
