@@ -23,23 +23,23 @@ _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise i
 
 Working clockwise from this door are the following spaces:
 
-### Big laser cutter nook
-Currently fully occupied by our very large, still unassembled laser cutter, in addition to some other miscellaneous items and boxes.
+### Alcove
+Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress)
 ### Metal working room
 Contains the [[Arcitype]] and a new CNC router
 ### Benches between metal working room and laser cutter/wood working room
 Holds strip heater, and injection moulder, in addition to a large collection of small tools and equipment in drawers.
 ### Laser and wood cutting room
 See [[LaserCutting]]
-### Benches along the window wall
-Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress), [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
+### Along the window wall
+There are desks set up for Sowing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
 Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the "Visitors" calendar).
 
 Approximately 5m x 5.5m
 
 ### Soundproof room
-Being fitted out as a user testing lab by Find Out Digital.
+Fitted out as a user testing lab by Find Out Digital.
 
 ### Fire escape
 ### Toilets
