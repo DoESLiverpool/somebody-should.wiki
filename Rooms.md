@@ -29,7 +29,7 @@ Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandViny
 Contains the [[Arcitype]] and a new CNC router. This room also has a collection of hand and power tools for metalworking and woodworking, including a small bandsaw, bench sander, Fret saw, router and Drill Press.
 ### Benches between metal working room and laser cutter/wood working room
 Holds strip heater, and injection moulder, in addition to a large collection of small tools and equipment in drawers.
-### Laser and wood cutting room
+### Laser workshop
 See [[LaserCutting]]
 ### Along the window wall
 There are desks set up for Sowing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
