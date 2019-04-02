@@ -24,9 +24,9 @@ _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise i
 Working clockwise from this door are the following spaces:
 
 ### Alcove
-Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress)
+Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress). This space also is now home for our Mailboxes.
 ### Metal working room
-Contains the [[Arcitype]] and a new CNC router
+Contains the [[Arcitype]] and a new CNC router. This room also has a collection of hand and power tools for metalworking and woodworking, including a small bandsaw, bench sander, Fret saw, router and Drill Press.
 ### Benches between metal working room and laser cutter/wood working room
 Holds strip heater, and injection moulder, in addition to a large collection of small tools and equipment in drawers.
 ### Laser and wood cutting room
