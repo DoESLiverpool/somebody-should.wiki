@@ -32,7 +32,7 @@ Holds strip heater, and injection moulder, in addition to a large collection of 
 ### Laser workshop
 See [[LaserCutting]]
 ### Along the window wall
-There are desks set up for Sowing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
+There are desks set up for Sewing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
 Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the "Visitors" calendar).
 
