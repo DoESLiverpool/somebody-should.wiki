@@ -1,4 +1,4 @@
-[![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Plans/does-tapestry-floor-plan.png)](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Plans/does-tapestry-floor-plan.pdf)
+[![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Plans/does-tapestry-floor-plan.svg)](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Plans/does-tapestry-floor-plan.pdf)
 
 # The Tapestry 1st Floor
 There are two [[Doorbot|Digital-infrastructure#doorbot]] controlled doors into the site with a kitchen hatch between them.
