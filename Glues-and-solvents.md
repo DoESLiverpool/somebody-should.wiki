@@ -1,5 +1,3 @@
-Pursuant to:
-    https://github.com/DoESLiverpool/somebody-should/issues/620#issuecomment-351986497
 
 ## Hot glue gun
 The least toxic, easiest to use and most temporary solution for your sticking together needs.  It's kept in the drawers with glue sticks (which can be purchased from Home and Bargains) and needs to be warmed up.
@@ -14,13 +12,16 @@ Black swan brand in a metal can with applicator brush in lid.  Good for gluing a
 
 ## Acrylic welding glue
 
-The big brown smoked glass jar contains an acrylic welding glue that is brushed in and taken up by acrylic via capillary action (who knew it was a porous substance? -ed.). 
-
-Cant recall actual name of chemical. It is scarily toxic, evaporates in air and must not be breathed in. When next in I can find out about it and amend a wikipage happily. Possibly at xmas party :)
+The big brown smoked glass jar contains an acrylic welding glue that is brushed in and taken up by acrylic via capillary action between the plates. 
 
 ## Neoprene glue
 
 Bostick 2402 2 part solvent.  Can be used without the second part.  The best glue for expanded neoprene on wetsuits etc.  Cements together the foamed material, but you have to surface sew the lining afterwards.  
 
+## [Gorilla glue](https://en.wikipedia.org/wiki/Gorilla_Glue)
 
+The same gooey stuff as builder's foam, but less expanding and apparently bonds to water.  Doesn't seem to do a lot of good anywhere, but it's marketed extremely well.  We have at least three pots of it, including a large one.  
 
+## Plastic weld solvent
+
+This is in a small carboard box that used to also contain a very effective syringe applicator, so that a little bit went a very long way.  Sticks together snapped 3D prints better than new and allows you to then print and glue on reinforcements.  [Now waiting on a resupply](https://github.com/DoESLiverpool/somebody-should/issues/504)
