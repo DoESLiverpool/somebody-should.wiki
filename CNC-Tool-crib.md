@@ -14,8 +14,10 @@ Cutwel: E5522050
 Bought by @goatchurchprime 11 December 2018 for £13.
 Aluminium:  RPM 10000rev/min, Feed 1000mm/min, Vc 155 m/min, fz=0.050 mm/tooth  (up to 2.5mm deep cutting)
 * 2018-12-31 4 hours cutting at 0.2mm stepdown on full width cuts.  Feed reduced to 560mm/min due to noise before it broke.  Is capable of G83 drill cycle pecking of 5mm dia hole.  There is some wear at the flat tip in the form of shallow notches on the two blades.
-*2019-04-03 4 hours cutting at 0.15mm stepdown on full width cuts on 10mm aluminium, unknown grade used for hang glider clips. Hexagon insert for recycled plastic injection mold cut today all the way through.
-*2019-04-04 Tool Dead after Arthur forgot to turn on compressor. Snapped in two after swarf build up in the tool, within a couple of seconds on changing the spindle speed directly on the router. 0.2mm stepdown was working well up to that point. I would say made it about 80% of the way through before failure.
+
+* 2019-04-03 4 hours cutting at 0.15mm stepdown on full width cuts on 10mm aluminium, unknown grade used for hang glider clips. Hexagon insert for recycled plastic injection mold cut today all the way through.
+
+* 2019-04-04 Tool Dead after Arthur forgot to turn on compressor. Snapped in two after swarf build up in the tool, within a couple of seconds on changing the spindle speed directly on the router. 0.2mm stepdown was working well up to that point. I would say made it about 80% of the way through before failure.
 
 ### T2
 Diameter 3mm (flat), Collet 6mm, 3 flutes, Alu Power
