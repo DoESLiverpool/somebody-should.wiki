@@ -1,20 +1,21 @@
 MQTT is a lightweight publish/subscribe messaging protocol applicable to many scenarios such as controlling and monitoring all the equipment in the space.
 
-### MQTT Broker
+## MQTT Broker
 
-After [extensive discussions](https://github.com/DoESLiverpool/somebody-should/issues/616) we have a MQTT broker running on the RaspberryPi on the wall by the kitchen with an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame).
+There is an MQTT broker running on the RaspberryPi wired into the network in the main room with the DNS name "mqtt.local" and set up from ballina.  
 
-It is on the ethernet network under "mqtt.local", but can also be accessed through its own hotspot "DoESLiverpool-MQTT" and stable ip-number "10.3.141.1".  This is the preferred access point for remote devices in the room, and means that the broker can be transported to another place (with devices) for demonstrations, and it will all work elsewhere. 
+It can also be accessed through its own hotspot "DoESLiverpool-MQTT" and stable ip-number "10.3.141.1".  If you connect your wifi-enabled MQTT devices to this network then they can be taken elsewhere (with a copy of the MQTT-broker) for demonstration purposes.  However, for local infrastructure, connections to the main "DoESLiverpool" wifi is preferred 
 
-Sometimes the hotspot doesn't start up when you reboot the Rpi, and you need to go to the WiFi dashboard at http://mqtt.local (or localhost if you have a keyboard directly on the Rpi) and select "Configure hotspot" then turn it off and turn it back on again.
+## Node-red
 
-### Doing MQTT stuff from node-red
+At present the node-red instance is also on the same Rpi with an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame) capable of showing a small dashboard with multiple tabs that you can swipe between.  
+
 You can log on to the Node-red screen using http://mqtt.local:1880 or preview the dashboard at http://mqtt.local:1880/ui which shows on the touchscreen display.  
 
-Try to keep the screens the right dimensions to fit on the 7 inch display.  It can have multiple tabs that you swipe between.  
+We expect to move the node-red flow system to a different Rpi with its own databases and backups of flows, for the sake of reliability.
 
 
-### Doing MQTT stuff from a command line
+## Doing MQTT from the command line
 
 Install [mosquitto](https://mosquitto.org/download/) and then try the following commands:
 
@@ -23,37 +24,37 @@ To see all messages, type: `mosquitto_sub -v --host mqtt.local --topic '#'`
 
 To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/777 -m "Hooray"`
 
-### MQTT devices
+## Sonoff/Espurna devices
 
-#### MQTT to voice device
-like at: https://github.com/DoESLiverpool/somebody-should/issues/809
+These are either bare switches or power measuring switches that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
 
-#### Temperature and IR sensor
+You can find its ipnumber "mosquitto_sub -h mqtt.local -t '+/ip' -v" or "sudo arp-scan 10.0.32.0/24 | grep 1d" and then you login with user admin, password bubbl1n0.  Use this to set its preferred wifi network and mqtt broker.  Then the commands are -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] 
+
+## ESP32 MQTT devices
+
+### Temperature and IR sensor
 https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb
 This could be combined with a CO2 and humidity sensor type thing, maybe on the pillar in the middle of the room, as it's possible to run a wire up from the power socket there.
 
-#### Galvo level
-Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/mqtt2galvo.ipynb
+## Other MQTT devices
 
-#### Espurna Sonoff Pow plug
-It's wired up to Sophia now, and could turn it on and off remotely, but is used for counting up the hours use and hopefully releasing the number for weeknotes.
+### MQTT to voice device
+like at: https://github.com/DoESLiverpool/somebody-should/issues/809
 
-You can find its ipnumber "mosquitto_sub -h mqtt.local -t '+/ip' -v" or "sudo arp-scan 10.0.32.0/24 | grep 1d" and then you login with user admin, password bubbl1n0.  Use this to set its preferred wifi network and mqtt broker.  Then the commands are -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] 
+
+### Galvo level
+Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/mqtt2galvo.ipynb  (Currently on loan.)
+
 
 #### Doorbots
 These don't yet have any MQTT responses, but should do, so we can plot them.  
 https://github.com/DoESLiverpool/somebody-should/issues/949
 
-#### Video analysing devices
+### Video analysing devices
 We have the tech to convert live stream to data (eg using a camera looking at the coffee pot).  This needs to be rebuilt.
 
-#### Freshness of water record
-See issue https://github.com/DoESLiverpool/somebody-should/issues/870
 
-
-### Maintenance
-
-The SD-card on the Rpi can get fail, so here are some steps used to reprovision the latest one, which now has a wifi hotspot, so it can be used off-site without an ethernet connection:
+## Old provisioning of the Rpi (before using ballina technology)
 
 See also https://github.com/DoESLiverpool/somebody-should/issues/803
 ```
