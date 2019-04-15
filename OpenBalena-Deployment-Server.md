@@ -1,3 +1,5 @@
+# OpenBalena Server Device
+
 I've been working on a mechanism to deploy images to devices (e.g. Raspberry Pi) using OpenBalena.
 
 Details on OpenBalena can be found [here](https://www.balena.io/open/). I followed a version of the setup instructions [here](https://www.balena.io/open/docs/getting-started/).
