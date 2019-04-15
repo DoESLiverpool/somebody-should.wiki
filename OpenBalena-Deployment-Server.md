@@ -12,6 +12,8 @@ I haven't found a great solution to this but for now am using an Internet DDNS s
 
 I have set up subdomains on GoIP.de to the current local IP address of the board which is 10.0.38.9
 
+Login is `ajlennon@dynamicdevices.co.uk`, password is `Bubbl1n0`
+
 ```
 doesbalena.goip.de
 api.doesbalena.goip.de
