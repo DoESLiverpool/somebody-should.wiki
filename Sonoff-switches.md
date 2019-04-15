@@ -9,7 +9,7 @@
 | ESPURNA-8E010B | ITEAD_SONOFF_POW_R2 | DoESLiverpool-MQTT | VR computer           | 10.3.141.199 | Y |
 | ESPURNA_4EAD1D | ITEAD_SONOFF_POW    |                    |                       |              |   |
 | ESPURNA-8E30FD | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Sophia laser          | 10.0.38.12   |   |
-| ESPURNA-8DFA32 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Garald laser          | 10.0.38.11   |   |
+| ESPURNA-8DFA32 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Gerald laser          | 10.0.38.11   |   |
 
  
 ## Operating through a webpage or MQTT
