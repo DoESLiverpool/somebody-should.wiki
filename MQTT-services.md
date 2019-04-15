@@ -26,9 +26,20 @@ To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/7
 
 ## Sonoff/Espurna devices
 
-These are either bare switches or power measuring switches that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
+[Espurna](https://github.com/xoseperez/espurna) is the firmware that's been flashed onto the Sonoff switches (both the basic model and the POW2 power measuring unites) that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
 
-You can find its ipnumber "mosquitto_sub -h mqtt.local -t '+/ip' -v" or "sudo arp-scan 10.0.32.0/24 | grep 1d" and then you login with user admin, password bubbl1n0.  Use this to set its preferred wifi network and mqtt broker.  Then the commands are -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] 
+The mDNS lookup on the espurna/sonoff plugs doesn't work, so we have to program in the ip number directly.  
+ 
+mqtt.local on DoESLiverpool wifi is 10.0.29.167 (this can change, which is a problem)
+mqtt.local on DoESLiverpool-MQTT is 10.3.141.1 (stable as it's the Rpi wifi, but weak signal from one device without an )
+
+The last 3 bytes of the mac address is written on the box.  If it successfully connects, you can get the ipnumber of it by doing:
+`  mosquitto_sub -v -h mqtt.local -t "+/ip"`
+Commands to set the plug start are:
+`  mosquitto_pub -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] `
+
+You can then get on to the espurna dashboard (a webpage served by the sonoff/esp8266 device) at that ipnumber with username admin, password bubbl1n0 where you can get a very comprehensive web interface to chane any settings, like wifi connections, power reading interval, pre-programmed on-off schedule, etc.  
+
 
 ## ESP32 MQTT devices
 
