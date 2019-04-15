@@ -32,5 +32,7 @@ To set one up, cut a cable and wire up the connections remembering that there is
 
 Then connect to its hotspot, password is fibonacci, then go to 192.168.4.1 where the user is admin, password is fibonacci.  The page forces you to change it immediately, so set it to bubbl1n0.
 
-Because we want lots of good data, go to Sensors and set the Read interval to 1 second, Report every 1, and then Save.  Go to MQTT and do Enable MQTT, set MQTT Broker to 10.0.29.167 or 10.3.141.1 depending on wifi network to be connected to and Save.  Go to Switches and set Boot mode to Always ON (esp if it's for power monitoring rather than control).  Go to WIFI and then add either the DoESLiverpool or DoESLiverpool-MQTT network.  It's useful to write the lower 6 hex characters of the mac address onto the box with an indelible marker that are used to create its default device name.  
+Because we want lots of good data, go to Sensors and set the Read interval to 1 second, Report every 1, and then Save.  Go to MQTT and do Enable MQTT (_easy to forget this one_), set MQTT Broker to 10.0.29.167 or 10.3.141.1 depending on wifi network to be connected to and Save.  Go to Switches and set Boot mode to Always ON (esp if it's for power monitoring rather than control).  Go to WIFI and then add either the DoESLiverpool or DoESLiverpool-MQTT network.  It's useful to write the lower 6 hex characters of the mac address onto the box with an indelible marker that are used to create its default device name.  
+
+Tip: It is useful to note down part of the mac address early so if it doesn't connect to the MQTT-broker you can still find your device using a command like "sudo arp-scan 10.0.38.0/24" and then set it properly.
 
