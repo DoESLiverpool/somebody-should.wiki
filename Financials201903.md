@@ -1,6 +1,8 @@
 # Financials March 2019
 A breakdown of our finances for the month.
 
+[< Previous 201902](Financials201902) | [Next 201904 >](Financials201904)
+
 ## Summary
 
 The following reflect the overall status of the finances at the end of the month.
@@ -54,3 +56,5 @@ Sale Sharks invoice is responsible for much of the profit but figures don't refl
 Generated from a FreeAgent report exported on 2019-04-15 19:38:55 +0100, also summary `financial-summary-201903.yaml`
 
 More information about this [[FinancialsReport]]
+
+[< Previous 201902](Financials201902) | [Next 201904 >](Financials201904)
