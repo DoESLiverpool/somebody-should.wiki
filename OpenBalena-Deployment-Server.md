@@ -12,11 +12,13 @@ I haven't found a great solution to this but for now am using an Internet DDNS s
 
 I have set up subdomains on GoIP.de to the current local IP address of the board which is 10.0.38.9
 
-`doesbalena.goip.de`
-`api.doesbalena.goip.de`
-`registry.doesbalena.goip.de`
-`vpn.doesbalena.goip.de`
-`s3.doesbalena.goip.de`
+```
+doesbalena.goip.de
+api.doesbalena.goip.de
+registry.doesbalena.goip.de
+vpn.doesbalena.goip.de
+s3.doesbalena.goip.de
+```
 
 The OrangePi has login `balena` and password `bubbl1n0`
 
