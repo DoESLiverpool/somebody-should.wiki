@@ -19,7 +19,7 @@ There is an issue running OpenBalena on local networks (as at DoES) which is tha
 
 I haven't found a great solution to this but for now am using an Internet DDNS service called GoIP.de
 
-I have set up subdomains on GoIP.de to the current local IP address of the board which is 10.0.38.9
+I have set up subdomains on GoIP.de to the current local IP address of the board which is currently `10.0.38.9` as of 15/04/19. (You should be able to check this on a local network segment with `ping balenapi`)
 
 Login is `ajlennon@dynamicdevices.co.uk`, password is `Bubbl1n0`
 
