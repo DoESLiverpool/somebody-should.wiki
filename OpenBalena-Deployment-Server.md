@@ -6,6 +6,15 @@ Details on OpenBalena can be found [here](https://www.balena.io/open/). I follow
 
 I wasn't able to get this up and running on a Raspberry Pi 3B+, possibly because there is only 1GB RAM on this board which may not be enough. Instead I used an installation of Armbian on the OrangePi Plus2E which has 2GB RAM and seems to run up OK.
 
+I created the instance using the command
+
+```
+cd ~/open-balena
+./scripts/quickstart -U hello@doesliverpool.com -P bubbl1n0 -d doesbalena.goip.de
+```
+
+i.e. the above gives the login and password credentials needed to connect to the OpenBalena server from `balena-cli` (see below).
+
 There is an issue running OpenBalena on local networks (as at DoES) which is that it requires a number of DNS CNAME values to be set to map to the IP address of the device running OpenBalena.
 
 I haven't found a great solution to this but for now am using an Internet DDNS service called GoIP.de
