@@ -1,8 +1,17 @@
-## Sonoff/Espurna devices
 
 [Espurna](https://github.com/xoseperez/espurna) is the firmware that's been flashed onto the Sonoff switches (both the basic model and the POW2 power measuring unites) that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
 
-### Operating
+## Table of known devices
+
+| host  |  device  |    ssid  |   thing | (ip number) |
+|-------|----------|----------|---------|-------------|
+| ESPURNA-A7A42B | ITEAD_SONOFF_BASIC  | DoESLiverpool      | electic hob           |              |
+| ESPURNA-8E010B | ITEAD_SONOFF_POW_R2 | DoESLiverpool-MQTT | VR computer           | 10.3.141.199 |
+| ESPURNA_4EAD1D | ITEAD_SONOFF_POW    |                    |                       |              |
+| ESPURNA-8E30FD | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Sophia laser          | 10.0.38.12   |
+
+ 
+## Operating through a webpage or MQTT
 
 The mDNS lookup on the espurna/sonoff plugs doesn't work, so we have to program in the ip number directly.  
  
@@ -16,7 +25,8 @@ Commands to set the plug start are:
 
 You can then get on to the espurna dashboard (a webpage served by the sonoff/esp8266 device) at that ipnumber with username admin, password bubbl1n0 where you can get a very comprehensive web interface to chane any settings, like wifi connections, power reading interval, pre-programmed on-off schedule, etc.  
 
-#### Wiring up
+
+## Wiring and setting up
 
 To set one up, cut a cable and wire up the connections remembering that there is a Live Brown bear under the Neutral Blue sky on the Green/Yellow Earth.
 
