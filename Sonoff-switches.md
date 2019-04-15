@@ -1,6 +1,10 @@
 
 [Espurna](https://github.com/xoseperez/espurna) is the firmware that's been flashed onto the Sonoff switches (both the basic model and the POW2 power measuring unites) that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
 
+NB. The release build of Espurna does not support client mDNS name resolation. This means you can't use a local DNS name of the form mqtt.local for the MQtt broker server. We wish to do this rather than track IP addresses so it is necessary to update a Sonoff device with a boiler-plate Espurna build with a custom build with mDNS turned on. I have archived build here. You can use the OTA build [here](https://github.com/DoESLiverpool/somewhere-safe/tree/master/Network/Sensors/Espurna/Sonoff-R2) for over-the-air update using the Espurna webUI but settings seem to be lost in the process. 
+
+To rebuild the Espurna firmware with Platform.IO follow the intructions [here](https://github.com/xoseperez/espurna/wiki/PlatformIO). The change you need to make to enable mDNS is [here](https://github.com/DynamicDevices/espurna/commit/bae5d2e9c3bcfdca637f8ebcd68653705d3f49e7).
+
 ## Table of known devices
 
 | host  |  device  |    ssid  |   thing | (ip number) | mDNS |
