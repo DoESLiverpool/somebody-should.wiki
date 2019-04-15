@@ -26,8 +26,10 @@ TBD: I need to add a script to the OrangePi boot sequence to update the GoIP.de 
 
 On boot OpenBalena needs to be started with
 
-`cd ~/open-balena`
-`./scripts/compose up -d`
+```
+cd ~/open-balena
+./scripts/compose up -d
+```
 
 TBD: I need to automate this
 
