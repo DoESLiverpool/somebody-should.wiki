@@ -44,3 +44,32 @@ cd ~/open-balena
 
 TBD: I need to automate this
 
+# OpenBalena Client
+
+As in the Getting Started guide above an OpenBalena client needs to be installed on a client PC.
+
+Then set `~/.resin.yml` to point to the OpenBalena server
+
+```
+resinUrl: "doesbalena.goip.de"
+```
+
+Then copy the ca.crt file from the OpenBalena board '~/open-balena/config/certs/root/ca.crt' to your local PC and add the following to `~/.bashrc' (you'll need to login to the shell again to pick this up)
+
+```
+export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.crt
+```
+
+At this point you should be able to log into the OpenBalena server with
+
+```
+balena login
+```
+
+Use the 'credentials' and enter `hello@doesliverpool.com` with password `bubbl1n0`
+
+Then e.g. show available apps with
+
+```
+balena apps
+```
