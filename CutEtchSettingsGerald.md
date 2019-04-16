@@ -5,6 +5,7 @@
 | Cut/Etch Settings |  Etch Speed | Etch power  |  Cut speed | Cut power(/corner) | Date last confirmed |
 |-------------------|-------------|-------------|------------|--------------------|---------------------|
 | 3mm Birch Plywood |             |             | 10 | 70 (60) | (19/3/2014) |
+| 6mm Poplar Plywood (from Material World) |     250  |      25     | 5 | 70 (60) | (16/04/2019) |
 | 3mm Acrylic       |             |             | 10 | 70 (70) |
 | 1.3mm Mountboard (bought downstairs) | |      | 70 | 60 (60) |
 | 1.5mm Laminated Perspex (AMc's Tested Settings - etches through to next colour) | 200 | 15 | 25 | 50(30) |
