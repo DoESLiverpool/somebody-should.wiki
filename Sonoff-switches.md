@@ -14,7 +14,7 @@ To rebuild the Espurna firmware with Platform.IO follow the instructions [here](
 | ESPURNA-8DFA32 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Gerald laser          | 10.0.38.11   |   |
 | ESPURNA_4EAD1D | ITEAD_SONOFF_POW    | DoESLiverpool-MQTT | Coffee machine        | 10.3.141.164 |   |
 | ESPURNA-A7A42B | ITEAD_SONOFF_BASIC  | DoESLiverpool      | electic hob           |              |   |
-
+| ESPURNA-5A7CD9 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Felicity    | 10.3.141.122 | Y |
  
 ## Operating through a webpage or MQTT
 
