@@ -15,7 +15,8 @@ To rebuild the Espurna firmware with Platform.IO follow the instructions [here](
 | ESPURNA_4EAD1D | ITEAD_SONOFF_POW    | DoESLiverpool-MQTT | Coffee machine        | 10.3.141.164 |   |
 | ESPURNA-A7A42B | ITEAD_SONOFF_BASIC  | DoESLiverpool      | electic hob           |              |   |
 | ESPURNA-5A7CD9 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Felicity    | 10.3.141.122 | Y |
- 
+| ESPURNA-8DFE16 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Adam        | 10.0.38.7    | Y |
+
 ## Operating through a webpage or MQTT
 
 The mDNS lookup on the espurna/sonoff plugs doesn't work, so we have to program in the ip number directly.  
