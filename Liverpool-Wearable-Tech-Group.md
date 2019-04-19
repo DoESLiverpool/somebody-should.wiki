@@ -26,10 +26,12 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 Some of the projects our group is currently working on are listed below, and we'd love to see any projects you're working on too!
 
-* Make some exhibits for [Liverpool Make Fest](https://lpoolmakefest.org/) which is on 24th June 2017 at Liverpool Central Library
-* Drumming glove - using piezo electric pressure sensors
-* Skirt with LEDs
-* [`@jackie_pease`](https://twitter.com/jackie_pease) and [`@cheapjack`](https://twitter.com/cheapjack) have been experimenting with Bio Materials we can use. We've made a [BioMaterials sub-group](https://github.com/DoESLiverpool/wiki/wiki/Bio-Materials) for more info.
+* Make some exhibits for [Fabric District Festival] which is from 7 - 9 June 2019 in the Fabric District
+* Make some exhibits for [Liverpool Make Fest](https://lpoolmakefest.org/) which is on 29th June 2019 at Liverpool Central Library
+* Wing back pack
+* Defence Dress
+
+https://twitter.com/jackie_pease) and [`@cheapjack`](https://twitter.com/cheapjack) have been experimenting with Bio Materials we can use. We've made a [BioMaterials sub-group](https://github.com/DoESLiverpool/wiki/wiki/Bio-Materials) for more info.
 
 ![Circuit Playground](./img/circuit-playground.png) ![Wearable magnetometer](./img/wearable-sensor.png)
 
