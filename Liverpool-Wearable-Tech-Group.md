@@ -12,7 +12,7 @@ If you've never stitched a circuit before then come along and someone will be ha
 
 ### When do we do it?
 
-The **Wearable Tech group** meets at **7pm** on the **second and fourth Monday** of each month, at [DoES Liverpool](https://doesliverpool.com/location/).
+The **Wearable Tech group** meets at **7pm** on the **second and fourth Tuesday** of each month, at [DoES Liverpool](https://doesliverpool.com/location/).
 
 Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
