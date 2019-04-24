@@ -10,7 +10,11 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
  * ... and if there are no filters there, speak to Adrian)
  * Rinse the coffee jug, and fill up to the "12 cups" level.
  * Use 1 and a 1/4 measuring cups of coffee in the filter
- * Press the bottom button on the machine to start the coffee. 
+ * Press the button on the [[Sonoff POW2|Sonoff switches]] (if the red LED light is off).  This measures the power and swtiches the coffee off after a suitable time (see [issue #1114](https://github.com/DoESLiverpool/somebody-should/issues/1114)).
+ * Press the bottom button on the machine to start the coffee (if it is off). 
+
+Sonoff-switches
+
 
 ### Aeropress
 There is an AeroPress in the Kitchen, top drawer with the cutlery. (It might be at the back of the draw, so have a good look if you don't see it)
