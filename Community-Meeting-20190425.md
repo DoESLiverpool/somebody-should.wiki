@@ -53,4 +53,4 @@ JP wants a register created for the IoT devices in DoES so that things aren't ac
 
 ## Confirm time & date of next meeting
 
-16/5, 1pm
+1pm Thursday 16th May
