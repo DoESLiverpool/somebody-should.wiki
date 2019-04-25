@@ -1,8 +1,9 @@
-Attendees: ES, TS, TJ, JP, SG, CF, JT, MG, LC, SJ
+Attendees: 
 
 ## Review of/actions from last meeting
 
-
+SG to contact Jason to find out where the electricity meter is and if we can access it
+SG to create posters for upcoming events
 
 
 ## Recent Events
