@@ -1,6 +1,8 @@
 # Financials October 2018
 A breakdown of our finances for the month.
 
+[Next 201811 >](Financials201811)
+
 ## Summary
 
 The following reflect the overall status of the finances at the end of the month.
