@@ -27,3 +27,5 @@ Should we set deadlines for equipment being used or fixed before we accept that 
 
 
 ## Confirm time & date of next meeting
+
+16/5, 1pm
