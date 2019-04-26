@@ -1,6 +1,6 @@
 # Current Audio Visual Setup in Events room
 
-There is currently a projector which needs to be placed on a table towards the centre of the room. This has a long VGA cable. There is also a HDMI dongle that should be attached to this cable or somewhere in the room.
+There is currently a [Hitachi CP-EX400 projector](http://www.hitachidigitalmedia.com/en-gb/discontinued-products/projectors/education/cp-ex400) (resolution 1024x768) which needs to be placed on a table towards the centre of the room. This has a long VGA cable. There is also a HDMI dongle that should be attached to this cable or somewhere in the room.
 
 There is a PA system consisting of two large speakers and a mixing desk. A 3.5mm headphone jack on a long cable is in the corner of the room with the mixing desk in the small server cabinet. Instructions are on the cabinet but are currently:
  * Plug in computer audio (using 3.5mm jack)
