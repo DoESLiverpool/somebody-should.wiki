@@ -18,7 +18,7 @@ We imagined what tiny creatures like [Vorticella](https://en.wikipedia.org/wiki/
 
 @cheapjack Adjusted his laser cuts for the EthicalMicroscope project with nicer see through acrylic for easier adjustment.
 
-The EthicalMicroscope is a lasercut & 3D printed RPi microscope platform using standard microscope optics and microfluidic environments for sustaining tiny living protists and other multicellular creatures, rather than letting them dry out and die on microscope slides. You can see some early footage [here](https://domesticscience.org.uk/criticalkits/euglena.html) and eventually we will post a link to the project files once we've got it close to working.
+The EthicalMicroscope is a lasercut & 3D printed RPi microscope platform using standard microscope optics, Alex's [recipe for makespace-live-ing to twitch](https://github.com/DynamicDevices/makespacelive) and microfluidic environments for sustaining tiny living protists and other multicellular creatures, rather than letting them dry out and die on microscope slides. You can see some early footage [here](https://domesticscience.org.uk/criticalkits/euglena.html) and eventually we will post a link to the project files once we've got it close to working.
 
 ### DoES Member Jeremy Acoustic-microfluidics show & tell
 
