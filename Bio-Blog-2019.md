@@ -11,9 +11,8 @@ We imagined how wearable materials could act like 'pumps' for moving around colo
 We imagined what tiny creatures like [Vorticella](https://en.wikipedia.org/wiki/Vorticella) could live in these tiny channels if you made them extensive and provided food, movement pumping nutrients around a living garment. 
 
 ## Tuesday 23rd April
-g
 
-#### Ethical Microscope re-cut
+### Ethical Microscope re-cut
 
 <img src="https://domesticscience.org.uk/criticalkits/images/EthicalMicroscope2.png" width="600">
 
