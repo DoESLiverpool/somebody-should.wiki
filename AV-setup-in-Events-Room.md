@@ -4,7 +4,7 @@
 
 * **[Hitachi CP-EX400 projector](http://www.hitachidigitalmedia.com/en-gb/discontinued-products/projectors/education/cp-ex400)** (resolution 1024x768) which needs to be placed on a table towards the centre of the room. This has a long VGA cable. There is also a HDMI dongle that should be attached to this cable or somewhere in the room.
 
-* **[Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals)** (resolution 1024x768) is small and very portable (in its own carrier case) takes various VGA options and has a couple of conversion dongles and a remote control that can operate your computer as if it were a keyboard.
+* **[Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals)** (resolution 1024x768) is small and very portable (in its own carrier case) takes various VGA options and has a couple of conversion dongles and a remote control that can operate your computer as if it were a keyboard.  This is normally stored in the stationery cupboard.
 
 ## Sound
 
