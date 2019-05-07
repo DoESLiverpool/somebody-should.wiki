@@ -1,36 +1,23 @@
-# Overview
+## Overview
 
-As of 24/11/2018 there are four PC systems setup in the DoES workshop, all with varying installs of Windows and relevant software for their use case and purpose. In the future, much of this may be ported to Linux and use open source software once it is competent enough to completely replace the existing workflows.
+There are four public PCs in the DoES workshop used for running the various items of equipment for which only Windows drivers exist.  All are on the network and sharing the [DoES-samba freenas](https://github.com/DoESLiverpool/somebody-should/wiki/Digital-infrastructure#shared-storage) directory to make it easy to move your files onto them.  Their password is "bubblino".  
 
-does-sophia-pc: providing Laser cutting services via Sophia and label printing services via the Dynmo Labelwriter 450
+* **does-sophia-pc** (32 bit Windows 7) operating [[LaserCutterSophia]]
 
-does-gerald-pc: providing Laser cutting services via Gerald
+* **does-gerald-pc** (32 bit Windows 7) operating [[LaserCutterGerald]]
 
-does-roland-pc: providing vinyl cutting services via the Roland [TBD]
+* **does-roland-pc** (32 bit Windows 7) operating [[RolandVinylCutter]], [[HarryPlotterVinylCutter]], [[Ricoh 3110DN Sublimation Printer (Bella)]] and the [[sticky label printer]]
 
-cncroom: providing cnc routing services and more via Kinetic-NC
+* **cncroom** (64 bit Windows 10) operating [[CNC Router]] and [[Sense 3D scanner]]
 
-The password for each system is "bubblino"
 
-# Operating System
+## Core Software
 
-Each PC system has varying builds of Windows 7 and Windows 10 (32 and 64 Bit) installed. 
+* Chrome - web browser
 
-This decision was made as chosen as both the laser cutting software required by Sophia/Gerald (LaserCut 5.0 and LaserCut 5.3) and Kinetic-NC on the CNC Router do not install under alternative operating systems. Open source solutions will be evaluated in the future.
+* Avast Antivirus (Free) - anti-virus protection
 
-The installation on the Laser systems is 32-bit *not* 64-bit as the LaserCut security dongle (SmartDog) drivers appear to be 32-bit only. Attempting to install on a 64-bit Windows 7 results in a failure.
-
-# Core Software (Laser Cutters)
-
-Chrome - web browser
-
-Avast Antivirus (Free) - anti-virus protection
-
-DropBox - linked to DoES laser cutting cloud storage
-
-# Core Software (CNC Router Kinetic-NC)
-
-Vivaldi - web browser
+* DropBox - linked to DoES laser cutting cloud storage
 
 ### Cad Software:
 - FreeCad
@@ -54,7 +41,7 @@ Notepad++: Proper text editor for Windows that integrates into the context menus
 
 VirtualBox: In case any software is not compatible with the Win10 install, we can virtualize older systems and get it working
 
-# Maker Support Software (All PCs)
+## Maker Support Software (All PCs)
 
 Inkscape: used for creation of EPS/DXF files for use with LaserCut
 
