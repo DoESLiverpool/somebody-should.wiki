@@ -65,6 +65,6 @@ DLS842Setup: device driver and Dynmo application for LabelWriter 450
 
 # Installation files location
 
-All installers can be found in the DoES Gitlab [here](https://gitlab.com/DoESLiverpool/PC-Installation-Files)
+All installers can be found in the DoES Gitlab [here](https://gitlab.com/DoESLiverpool/PC-Installation-Files) (only available to some people so the link may not work for you)
 
 NB. You will need to be granted access to the GitLab space. Contact a DoES director/organiser for details.
