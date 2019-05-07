@@ -70,10 +70,8 @@
 * [Doorbot](https://github.com/DoESLiverpool/doorbot-setup): How we get in and out of the place
 * [DoES Screen](https://github.com/DoESLiverpool/doesscreens): The display of information next to the door.
 * [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
-
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
-
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
