@@ -57,7 +57,7 @@ We run a Samba (SMB) network share for temporary storage on the DoES local netwo
 
 * Remember: This is only for _temporary_ file storage.
 * We _do not keep backups_ of data on this network share.
-* All files can be _viewed and deleted by anybody_ with access to the share.
+* All files can be _viewed, edited, and deleted by anybody_ with access to the share.
 
 ### Connect from a Mac
 
