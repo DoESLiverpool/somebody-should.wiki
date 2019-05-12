@@ -64,6 +64,7 @@ We run a Samba (SMB) network share for temporary storage on the DoES local netwo
 1. Open Finder.
 2. Press `⌘`–`K`, or select “Go -> Connect to Server” from the menu bar.
 3. Copy and paste this into the “Server address” text box: `smb://samba/does-samba`, then press “Connect”.
+4. If you’re given the option, tick the box to “Connect as a guest”.
 
 ### Connect from Ubuntu
 
