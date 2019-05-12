@@ -53,11 +53,32 @@ See [[MQTT services]] for details on the node-red and MQTT automation technology
 
 ## Shared storage
 
-An SMB server is running on a samba FreeNAS installation at IP `10.0.39.222` or at `freenas.local` where users of the space can easily share files with all of the working machines on the network. This should not be treated as permanent storage, as files can be viewed and deleted by other users. the Nextcloud service we have is more suitable for that sort of usage. 
+We run a Samba (SMB) network share for temporary storage on the DoES local network ([#980](https://github.com/DoESLiverpool/somebody-should/issues/980)). For example, it’s a handy way to send files from your computer to the Laser Room PCs.
 
-Access this from Linux is automatic, but from Windows10 you need to right-click on "This PC", select "Add a network location", then "Choose a custom network location" and enter "\\\\10.0.39.222\does-samba".  The new folder will appear under "This PC".
+* Remember: This is only for _temporary_ file storage.
+* We _do not keep backups_ of data on this network share.
+* All files can be _viewed and deleted by anybody_ with access to the share.
 
-See also issue https://github.com/DoESLiverpool/somebody-should/issues/980
+### Connect from a Mac
+
+1. Open Finder.
+2. Press `⌘`–`K`, or select “Go -> Connect to Server” from the menu bar.
+3. Copy and paste this into the “Server address” text box: `smb://samba/does-samba`, then press “Connect”.
+
+### Connect from Ubuntu
+
+1. Open the “Files” app.
+2. Select “Other Locations” from the sidebar.
+3. Copy and paste this into the “Connect to server” text box at the bottom of the window: `smb://samba/does-samba`, then press “Connect”.
+4. Tick the box to connect anonymously.
+
+### Connect from a Windows PC
+
+1. Right-click on “This PC” and select “Add a network location”.
+2. Select “Choose a custom network location”.
+3. Copy and paste this into the “Internet or network address” text box: `\\\\samba\does-samba`, then press “Next”.
+4. Tick the “Log on anonymously” checkbox, then press “Next”.
+5. The network drive will appear as a new folder under “This PC”.
 
 ## Calendars and booking
 The front page website has some embedded calendars: https://doesliverpool.com/calendar/
