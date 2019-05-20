@@ -5,15 +5,14 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
 
  * dispose of old filter and grounds (in composting or kitchen bin)
  * coffee is kept in the fridge. (If there is more than one bag, use the bag on the higher shelf first.)
- * filters and measuring cup are in the top black cupboard to the right of the fridge.
+ * filters and measuring cup are in the black cupboard underneath the drainer on the right sink
  * (if there are no filters left, check in the bottom black cupboard underneath.
  * ... and if there are no filters there, speak to Adrian)
  * Rinse the coffee jug, and fill up to the "12 cups" level.
  * Use 1 and a 1/4 measuring cups of coffee in the filter
- * Press the button on the [[Sonoff POW2|Sonoff switches]] (if the red LED light is off).  This measures the power and swtiches the coffee off after a suitable time (see [issue #1114](https://github.com/DoESLiverpool/somebody-should/issues/1114)).
+ * Press the button on the [[Sonoff POW2|Sonoff switches]] (if the red LED light is off).  This measures the power and switches the coffee off after a suitable time (see [issue #1114](https://github.com/DoESLiverpool/somebody-should/issues/1114)).
  * Press the bottom button on the machine to start the coffee (if it is off). 
 
-Sonoff-switches
 
 
 ### Aeropress
