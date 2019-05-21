@@ -13,7 +13,14 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
  * Press the button on the [[Sonoff POW2|Sonoff switches]] (if the red LED light is off).  This measures the power and switches the coffee off after a suitable time (see [issue #1114](https://github.com/DoESLiverpool/somebody-should/issues/1114)).
  * Press the bottom button on the machine to start the coffee (if it is off). 
 
+#### Restocking the coffee
+We currently (summer 2019) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec, but we tend to email `shaun AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
 
+> Hi,
+>
+> Can I order a kilo of coffee, roaster's choice, ground for paper filter; for pickup from Hardman Street in the morning
+> 
+>Thanks
 
 ### Aeropress
 There is an AeroPress in the Kitchen, top drawer with the cutlery. (It might be at the back of the draw, so have a good look if you don't see it)
