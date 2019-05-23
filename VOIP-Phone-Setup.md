@@ -24,7 +24,21 @@ Our emergency phone line, this goes directly to the Directors personal mobiles a
 
 ## OBi100
 
-Used for the cordless phone.
+Used for the cordless phone. On the network at http://10.0.15.3
+
+Main web page should show "SP1 Service Status" and "SP2 Service Status" of "Registered"
+
+To modify config go to Service Providers -> ITSP Profile A or B -> SIP. The following properties have been set:
+ * ProxyServer: `voiceless.aa.net.uk`
+ * RegistrarServer: `voiceless.aa.net.uk`
+
+To modify authentication properties go to Voice Services -> SP1/2 Service then set:
+ * AuthUserName: `+441517030081` or another number
+ * AuthPassword: *password* taken from the password list
+
+Pretty much all other properties on this device are at the default setting.
+
+On this device SP1 is `+441517030081` and SP2 is `+441516606281`
 
 ## Yealink SIP-T20P
 
