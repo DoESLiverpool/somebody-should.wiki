@@ -22,9 +22,13 @@ Our emergency phone line, this goes directly to the Directors personal mobiles a
 
 # Hardware
 
+All devices use DHCP to get their IP address. When we've had interruptions in internet access we may have needed to reboot devices although they probably reconnects on their own soon enough.
+
 ## OBi100
 
-Used for the cordless phone. On the network at http://10.0.15.3
+Used for the cordless phone. This is a device that takes power and an ethernet connection, and then provides a standard phone connection to an old fashioned cordless phone.
+
+The administration interface is available on the network at http://10.0.15.3
 
 Main web page should show "SP1 Service Status" and "SP2 Service Status" of "Registered"
 
@@ -42,8 +46,28 @@ On this device SP1 is `+441517030081` and SP2 is `+441516606281`
 
 ## Yealink SIP-T20P
 
-Used for the intercom, we have various of these. To find out the IP address press the `OK` button.
+We have various of these. To find out the IP address press the `OK` button.
 
 Firmware upgrades can be found here: http://support.yealink.com/documentFront/forwardToDocumentDetailPage?documentId=19
 
 Had issues upgrading from Safari but Chrome worked fine (although Safari has worked before).
+
+The administration interfaces can be found here:
+ * Main room: http://10.0.15.4
+ * Events room: http://10.0.15.1
+ * Room 29: http://10.0.15.2
+
+The main room and room 29 devices are setup for the intercom and the general phone lines, the events room device is just set up for the intercom phone line. Setting up the lines are done under the Account tab with the following properties:
+ * Account: Account 1/Account 2
+ * Line Active: Enabled (or Disabled if not active!)
+ * Label: Door/Enquiries
+ * Display Name: Door/Enquiries
+ * Register Name: +441517030081 or another number
+ * User Name: +441517030081 or another number
+ * Password: *password* taken from the password list
+ * SIP Server 1:
+        * Server Host: voiceless.aa.net.uk
+
+Changing the ringtone can be done by clicking the "Basic" menu option on the left under the Account tab.
+
+Most other settings will have been left on default.
