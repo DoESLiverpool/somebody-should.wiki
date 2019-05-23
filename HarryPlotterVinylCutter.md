@@ -45,7 +45,7 @@ The machine is generally safe to use, but there is a risk of injury if your fing
 A vector image is used to instruct the cutter where to cut:
 
 * We recommend designing this on your own computer before visiting DoES
-* The Silhouette software can accept DXF file format
+* The Silhouette software can accept the `.DXF` file format
 * We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
     * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
     * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
@@ -53,7 +53,8 @@ A vector image is used to instruct the cutter where to cut:
 * Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
 * Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
 * If cutting t-shirt vinyl you will need to mirror your design horizontally.
-* Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
+* Once your vector design is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
+
 
 ### Step 2: Obtain materials
 
@@ -69,6 +70,32 @@ A vector image is used to instruct the cutter where to cut:
 * Follow the instructions in the [Silhouette Getting Started guide](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Workshop/Manuals/SilhouettePortrait_GettingStarted.pdf).  (Quick start: It only loads DXF, which you can position on on the A4 shape, and look for the tab on top right to get it into the "send" mode.)
 * For vinyl which already has a backing, that can be loaded into the machine on its own.  For card, you'll need to use the cutting mat as a backing.  
 
+### Step 4b Exporting to Silhouette Software from Inkscape
+
+Open your Inkscape `.svg` file on the workshop PC in Inkscape and select `Save As` and choose `.dxf`. When prompted for options, select:
+
+ * [X] use ROBO-Master type of spline output
+ * [X] use LWPOLYLINE type of line output
+
+Choose Base unit in `mm`
+Character encoding `UTF8`
+
+Then open your `.dxf` in the Silhouette software
+
+Be aware that this quite *terrible* software scales artwork down, so generally either have a 10mm x 10mm reference object in your original `.svg` file to help check for that. Recent files seem to need scaling up by about 1.144. I've also found some circular objects are warped weirdly and inconsistently so check the artwork before cutting/plotting.
+
+Once you are happy with the design in Silhouette, select `SEND` and then select cut settings from the drop down material options which generally work well.
+
+Follow instructions carefully under Harry Plotter's drop down lid for changing height settings on the blade and cleaning/changing blade/pen.
+
+Here are some example settings for materials not in the defaults
+
+|Material| Height Setting on Blade | Speed | Force | Passes | Cut/Sketch|Notes|
+| -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
+|Vinyl, Matte|1|5|10|1|Cut|
+|Mylar|7|3|33|1|Cut|*Material slips*
+|Clear adhesive|1|5|20|1|Cut|
+
 ### Step 6: Apply your vinyl to a surface
 
 First, you need to prepare it:
@@ -79,11 +106,12 @@ First, you need to prepare it:
     * Do one a section at a time
     * Use the scalpel lightly; cut the vinyl but not the backing
     * Don’t lift up the part you want by mistake; it will stick to the negative parts and be irretrievable!
-* Take the low tack transparent roll of application tape and roll evenly onto the prepared vinyl and its backing: there is a knack to this; use a cardboard roll
+* Take the low tack transparent roll of application tape and roll evenly onto the prepared vinyl and its backing: there is a knack to this; use another empty cardboard roll to roll the application tape off its roll and onto your vinyl then cut off excess
+
 
 Now you can apply it to a surface:
 
-* When applying to your surface make sure it’s clean then CAREFULLY peel off the vinyl from its backing using the transparent low tack application tape & ensure you don’t lose any items. Use your finger or a plastic squeedgy (near the machine) to make sure it adheres to the application tape
+* When applying to your surface make sure it’s clean then CAREFULLY peel off the vinyl from its backing using the transparent low tack application tape & ensure you don’t lose any items. Use your finger or blunt scalpel or a plastic squeedgy (near the machine) to make sure it adheres to the application tape
 * Lightly place on surface; don't fully commit until you sure it’s in the right spot then press vinyl to surface through tape FIRMLY
 * You can press down smaller sections of vinyl using the back of a spoon, or appropriate object
 * Finally, gently remove the application tape
