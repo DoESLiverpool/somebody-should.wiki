@@ -23,7 +23,7 @@ The lasers run LaserCut 5 which can be tempermental when importing, especially c
 
 We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Coreldraw (on our computer) and export as .dxf. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]]
 
-If you really *have* to you can use Adobe Illustrator and a member has written a short guide for exporting files here [[LaserCutterIllustrator]]
+You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]]
 
 ### Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
