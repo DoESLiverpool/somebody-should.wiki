@@ -5,20 +5,36 @@ We have three phone lines at DoES Liverpool set up using VOIP services from Andr
 
 This is our standard phone line for enquiries that is listed on our website, it doesn't get a lot of calls as we do prefer email but there's generally 4-5 per week and they should be answered politely, as mentioned on the [Answering the telephone](https://github.com/DoESLiverpool/somebody-should/wiki/Answering-the-telephone) page.
 
-The cordless phone in the main room is logged into the VOIP account using a OBi100 device that makes the VOIP connection and makes it available to standard phones. The Yealink VOIP phones in the main room and in Room 29 are also connected to this phone line. This line also has voicemail which will go to hello@doesliverpool.com. 
+This line also has voicemail which will go to hello@doesliverpool.com.
+
+Calling locations:
+ * **Main Room** Yealink
+ * **Main Room** Cordless
+ * **Room 29** Yealink
 
 ## Intercom - 0151 660 6281
 
 This number is set up specifically to take calls from the intercom and should not be used for any other use (it currently does not block other numbers but it might be an idea).
 
-The cordless phone in the main room is also logged into the VOIP account. As are a number of Yealink VOIP phones in the following locations:
- * On the workshop desks by the North windows
- * In the events room on the safe
- * In Room 29 by John's desk next to the internal windows
+Calling locations:
+ * **Main Room** Yealink
+ * **Main Room** Cordless
+ * **Room 29** Yealink
+ * **Events Room** Yealink
 
 ## Emergency number - ‭0151 660 6999‬
 
 Our emergency phone line, this goes directly to the Directors personal mobiles and should only be used in emergencies, such as listed on the [Out of Hours](https://github.com/DoESLiverpool/somebody-should/wiki/OutOfHours) page.
+
+Calling locations:
+ * *Directors Personal Mobiles*
+
+## Sale Sharks - 0151 660 6282
+
+We have now added an extra phone number that will only ring in the events room. This shows on the intercom as Sale Sharks.
+
+Calling locations:
+ * **Events Room** Yealink
 
 # Hardware
 
@@ -70,7 +86,7 @@ The main room and room 29 devices are setup for the intercom and the general pho
  * SIP Server 1:
     * Server Host: voiceless.aa.net.uk
 
-Click the confirm button at the bottom of the form. It appears a reboot will not be needed (although I haven't fully tested this recently).
+Click the confirm button at the bottom of the form. A reboot will not be needed. It might take a few minutes to show up as "Registered" though.
 
 Changing the ringtone can be done by clicking the "Basic" menu option on the left under the Account tab.
 
@@ -95,3 +111,7 @@ Most changes are made by clicking on the phone number on the main screen. This g
         * IP Access List: 185.135.107.82
 
 Any changes must be saved (or applied) with the buttons on the top of the screen.
+
+# Intercom Hardware
+
+We don't have much to do with the hardware of the intercom on the front door. This is managed by Tam Doerfel Hill. John once tried to add a name on an unnamed button by unscrewing the screws but it turns out you don't need to do this.
