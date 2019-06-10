@@ -70,7 +70,7 @@ The main room and room 29 devices are setup for the intercom and the general pho
  * SIP Server 1:
     * Server Host: voiceless.aa.net.uk
 
-Click the confirm button at the bottom of the phone. It appears a reboot will not be needed (although I haven't fully tested this recently).
+Click the confirm button at the bottom of the form. It appears a reboot will not be needed (although I haven't fully tested this recently).
 
 Changing the ringtone can be done by clicking the "Basic" menu option on the left under the Account tab.
 
