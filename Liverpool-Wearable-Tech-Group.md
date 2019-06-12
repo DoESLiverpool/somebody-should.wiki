@@ -26,7 +26,6 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 Some of the projects our group is currently working on are listed below, and we'd love to see any projects you're working on too!
 
-* Make some exhibits for [Fabric District Festival] which is from 7 - 9 June 2019 in the Fabric District
 * Make some exhibits for [Liverpool Make Fest](https://lpoolmakefest.org/) which is on 29th June 2019 at Liverpool Central Library
 * Wing back pack
 * Defence Dress
@@ -62,4 +61,6 @@ Here's some helpful resources, feel free to add your own!
 * [Eyebeam computational fashion](http://archive.eyebeam.org/sites/default/files/Computational%20Fashion%20publication%206x9%20as%20of%2001-06-15.pdf) - takes a while to load, but has some good information on various aspects of wearable technology including fabrics, energy and sensors.
 
 * [How to program Digispark boards - (cheap Chinese version of a Lily Tiny)]
-(https://digistump.com/wiki/digispark/tutorials/connecting) - We have some of these in the Wearables box
+(https://digistump.com/wiki/digispark/tutorials/connecting) - We have some of these in the box
+
+* Magazines such as Hackspace Magazine often have how-to articles for wearable tech projects. You can subscribe for a printed copy or download pdfs free (https://hackspace.raspberrypi.org/issues). Issue 4 has a useful introduction on pages 34 - 46 and issue 19 has a simple necklace design by Sophy Wong on pages 100 - 105 (also see sophywong.com for inspiration).
