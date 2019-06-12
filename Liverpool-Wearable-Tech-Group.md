@@ -63,4 +63,4 @@ Here's some helpful resources, feel free to add your own!
 * [How to program Digispark boards - (cheap Chinese version of a Lily Tiny)]
 (https://digistump.com/wiki/digispark/tutorials/connecting) - We have some of these in the box
 
-* Magazines such as Hackspace Magazine often have how-to articles for wearable tech projects. You can subscribe for a printed copy or download pdfs free (https://hackspace.raspberrypi.org/issues). Issue 4 has a useful introduction on pages 34 - 46 and issue 19 has a simple necklace design by Sophy Wong on pages 100 - 105 (also see sophywong.com for inspiration).
+* Magazines such as Hackspace Magazine often have how-to articles for wearable tech projects. You can subscribe for a printed copy or download pdfs free (https://hackspace.raspberrypi.org/issues). Issue 4 has a useful introduction on pages 34 - 46 and issue 19 has a simple necklace design by Sophy Wong on pages 100 - 105 (also see https://sophywong.com for inspiration).
