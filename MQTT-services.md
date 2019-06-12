@@ -34,11 +34,23 @@ This could be combined with a CO2 and humidity sensor type thing, maybe on the p
 ## Mains controlled devices
 See [[Sonoff switches]].
 
+## All other sensors
+The all-in-one code that handles many I2C sensors wired onto an ESP32 is at:
+https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/Main.ipynb
+This can run an OLED screen (if it exists), connect to the MQTT server, and run WEBREPL (for debugging purposes).  The code is based on an adaptation of the asynchronous MQTT library with mDNS implemented.  
+
+To do Webrepl, run `mosquitto_sub -v -h mqtt.local -t "+/ip"` to get its ip-number (this is uploaded with retain=True so it will be there even when the device has crashed).  Then paste in the ip-number into http://micropython.org/webrepl/ click "Connect" and type in the password "wpass".  This gives you the micropython command line as though you have the serial wire connected.  You may need to click Ctrl-C a few times to get a response.  Reboot the device with a Ctrl-D.
+
+|Device name|sensor|location| 
+|----|----|----|
+|whitesp|Infrared thermometer|Room29|
+|esp32silver1|SI7021 humidity|Room1|
+|esp32co2|CO2 sensor|Room1|
+
 ## Other MQTT devices
 
 ### MQTT to voice device
 like at: https://github.com/DoESLiverpool/somebody-should/issues/809
-
 
 ### Galvo level
 Also looks like a coffee level pointer.  https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/mqtt2galvo.ipynb  (Currently on loan.)
