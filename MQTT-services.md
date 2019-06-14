@@ -44,7 +44,8 @@ To do Webrepl, run `mosquitto_sub -v -h mqtt.local -t "+/ip"` to get its ip-numb
 |Device name|sensor|location| 
 |----|----|----|
 |whitesp|Infrared thermometer|Room29|
-|esp32silver1|SI7021 humidity|Room1|
+|esp32silver2|SI7021 humidity|Room1|
+|esp32silver2|Dallas 8 string|Room1-29|
 |esp32co2|CO2 sensor|Room1|
 
 ## Other MQTT devices
