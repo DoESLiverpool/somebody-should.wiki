@@ -26,6 +26,7 @@ Birthday Party July 13th
 
 
 ## Finances
+[Financials](https://github.com/DoESLiverpool/somebody-should/wiki/Financials201905)
 
 
 ## Promotion
