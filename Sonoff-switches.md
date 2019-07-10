@@ -21,10 +21,10 @@ The ESPURNA-XXXXX is the last three bytes of the mac-address in hex and used to 
 ## Operating through a webpage or MQTT
 
 All devices are set to log on to the "DoESLiverpool" wifi network and connect to the "mqtt.local" broker.  You can verify these ip-numbers with the command:
-`  mosquitto_sub -v -h mqtt.local -t "+/ip"`
+`mosquitto_sub -v -h mqtt.local -t "+/ip"`
 
 Commands to set the LED and relay are of the form:
-`  mosquitto_pub -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] `
+`mosquitto_pub -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] `
 
 The standard [release builds for espurna](https://github.com/xoseperez/espurna/releases) do not enable mDNS (which is required to convert "mqtt.local" into the ipnumber of the broker on our network.  
 
@@ -53,9 +53,11 @@ You will be forced to change this password, so set it to "bubbl1n0".  Powercycle
 
 You now have access to the Espurna WebUI.  Test the switch/relay works to verify you are logged onto the device you think you are.  Note down the name of the device, which is of the form "ESPURNA-XXXXXX".  
 
-On the MQTT tab, set Enable: "Yes", Broker: "mqtt.local", then click "Save".  
+On the **MQTT tab**, set Enable: "Yes", Broker: "mqtt.local", then click "Save".  
 
-On the Sensors tab, set Read interval: "1 seconds", Report every: "1", then click "Save".
+On the **Sensors tab**, set Read interval: "1 seconds", Report every: "1", then click "Save".
+
+On the **Switches tab**, set Boot mode: "Always ON", then click "Save".
 
 On the Wifi tab, set Network SSID: "DoESLiverpool", Password: "decafbad00", then click "Save".  Say "Yes" to the dialog asking to reboot and reconnect.
 
