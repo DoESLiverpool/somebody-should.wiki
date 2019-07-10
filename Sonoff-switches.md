@@ -1,11 +1,9 @@
 
-[Espurna](https://github.com/xoseperez/espurna) is the firmware that's been flashed onto the Sonoff switches (both the basic model and the POW2 power measuring unites) that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
-
-NB. The release build of Espurna does not support client mDNS name resolution. This means you can't use a local DNS name of the form mqtt.local for the MQtt broker server. We wish to do this rather than track IP addresses so it is necessary to update a Sonoff device with a boiler-plate Espurna build with a custom build with mDNS turned on. I have archived build here. You can use the OTA build [here](https://github.com/DoESLiverpool/somewhere-safe/tree/master/Network/Sensors/Espurna/Sonoff-R2) for over-the-air update using the Espurna webUI but settings seem to be lost in the process. 
-
-To rebuild the Espurna firmware with Platform.IO follow the instructions [here](https://github.com/xoseperez/espurna/wiki/PlatformIO). The change you need to make to enable mDNS is [here](https://github.com/DynamicDevices/espurna/commit/bae5d2e9c3bcfdca637f8ebcd68653705d3f49e7).
+[Espurna](https://github.com/xoseperez/espurna) is the firmware that's been flashed onto the Sonoff switches (both the basic model and the POW2 power measuring units) that can be wired into the mains cable supply of any device (fan, computer, laser cutter, kettle, etc).
 
 ## Table of known devices
+
+The ESPURNA-XXXXX is the last three bytes of the mac-address in hex and used to generate the MQTT topic.
 
 | host  |  device  |    ssid  |   thing | (ip number) | mDNS |
 |-------|----------|----------|---------|-------------| ---- |
@@ -22,26 +20,52 @@ To rebuild the Espurna firmware with Platform.IO follow the instructions [here](
 
 ## Operating through a webpage or MQTT
 
-The mDNS lookup on the espurna/sonoff plugs doesn't work, so we have to program in the ip number directly.  
- 
-mqtt.local on DoESLiverpool wifi is 10.0.29.167 (this can change, which is a problem)
-mqtt.local on DoESLiverpool-MQTT is 10.3.141.1 (stable as it's the Rpi wifi, but weak signal from one device without an )
-
-The last 3 bytes of the mac address is written on the box.  If it successfully connects, you can get the ipnumber of it by doing:
+All devices are set to log on to the "DoESLiverpool" wifi network and connect to the "mqtt.local" broker.  You can verify these ip-numbers with the command:
 `  mosquitto_sub -v -h mqtt.local -t "+/ip"`
-Commands to set the plug start are:
+
+Commands to set the LED and relay are of the form:
 `  mosquitto_pub -t ESPURNA_A6F5FA/[relay|led]/+/set -m [1|0] `
 
-You can then get on to the espurna dashboard (a webpage served by the sonoff/esp8266 device) at that ipnumber with username admin, password bubbl1n0 where you can get a very comprehensive web interface to chane any settings, like wifi connections, power reading interval, pre-programmed on-off schedule, etc.  
-
+The standard [release builds for espurna](https://github.com/xoseperez/espurna/releases) do not enable mDNS (which is required to convert "mqtt.local" into the ipnumber of the broker on our network.  
 
 ## Wiring and setting up
+The Sonoff is based on an ESP8266 controller, which we erase and reflash with [Espurna](https://github.com/xoseperez/espurna/) firmware and configure to connect to our local mqtt broker.
 
-To set one up, cut a cable and wire up the connections remembering that there is a Live Brown bear under the Neutral Blue sky on the Green/Yellow Earth.
+Unscrew your new Sonoff and and wire up a USB-to-Serial converter by propping the header pins into the serial holes (make sure to use 3.3V).  Hold down the button on the Sonoff as you plug it in (to enable the boot mode), then execute:
 
-Then connect to its hotspot, password is fibonacci, then go to 192.168.4.1 where the user is admin, password is fibonacci.  The page forces you to change it immediately, so set it to bubbl1n0.
+`esptool.py --port /dev/ttyUSB4 erase_flash`
 
-Because we want lots of good data, go to Sensors and set the Read interval to 1 second, Report every 1, and then Save.  Go to MQTT and do Enable MQTT (_easy to forget this one_), set MQTT Broker to 10.0.29.167 or 10.3.141.1 depending on wifi network to be connected to and Save.  Go to Switches and set Boot mode to Always ON (esp if it's for power monitoring rather than control).  Go to WIFI and then add either the DoESLiverpool or DoESLiverpool-MQTT network.  It's useful to write the lower 6 hex characters of the mac address onto the box with an indelible marker that are used to create its default device name.  
+Repeat by pulling the USB connector out, holding the button and pushing in again, then execute:
+ 
+`esptool.py --port /dev/ttyUSB4 write_flash --flash_size 1MB --flash_mode dout 0x00000 itead-sonoff-pow-r2...firmware.bin `
 
-Tip: It is useful to note down part of the mac address early so if it doesn't connect to the MQTT-broker you can still find your device using a command like "sudo arp-scan 10.0.38.0/24" and then set it properly.
+Alex has built Espurna firmware with Platform.IO following the [xoseperez/espurna/wiki/PlatformIO instructions](https://github.com/xoseperez/espurna/wiki/PlatformIO), applying [this change](https://github.com/DynamicDevices/espurna/commit/bae5d2e9c3bcfdca637f8ebcd68653705d3f49e7) to the settings.  The backup binary images are in [DoESLiverpool/somewhere-safe/tree/master/Network/Sensors/Espurna/Sonoff-R2](https://github.com/DoESLiverpool/somewhere-safe/tree/master/Network/Sensors/Espurna/Sonoff-R2).  
+
+It is possible to do Over-The-Air updates through the Espurna webUI when Alex makes new binary images with the latest features.  
+
+One feature we are waiting for is a [https://github.com/xoseperez/espurna/issues/1697](button relay lock) that is waiting on a pull request.  This will disable the relay switch in cases where we want to purely measure the power draw, but never turn the device off (eg the fridge).  
+
+Pull out the USB and connect again.  The Sonoff is  now running the Espurna software.  There will be a blue flashing light (to signify wifi hotspot mode) and the button will toggle the relay state.  
+
+Connect to the wifi hotspot of the form "ESPURNA-XXXXXX".  The Wifi password will be "fibonacci".  Then go to the page "http://192.168.4.1"  and fill in the credentials user: "admin", password: "fibonacci".  
+
+You will be forced to change this password, so set it to "bubbl1n0".  Powercycle the Sonoff again by pulling out the USB and connecting again and login to the wifi and webpage with this new password.  
+
+You now have access to the Espurna WebUI.  Test the switch/relay works to verify you are logged onto the device you think you are.  Note down the name of the device, which is of the form "ESPURNA-XXXXXX".  
+
+On the MQTT tab, set Enable: "Yes", Broker: "mqtt.local", then click "Save".  
+
+On the Sensors tab, set Read interval: "1 seconds", Report every: "1", then click "Save".
+
+On the Wifi tab, set Network SSID: "DoESLiverpool", Password: "decafbad00", then click "Save".  Say "Yes" to the dialog asking to reboot and reconnect.
+
+Connect to the DoESLiverpool wifi and type:
+`mosquitto_sub -h mqtt.local -v -t "+/ip"`
+to see the new Sonoff/Espurna name and ip number.  You will need it go get to the WebUI in order to change settings, schedules or upload new Firmware.  
+
+If you've messed up the connection to the mqtt broker and it doesn't connect in order to give out its ipnumber, you can still find your device using a command like "sudo arp-scan 10.0.38.0/24" (or similar).
+
+Put the Sonoff back in its box, write the 6 hex digits on the box, or on the side of the device in indelible ink (or even better, use a vinyl lettering).  
+
+When you come to connect it to a mains cable, remember that there is a **Live Brown bear under the Neutral Blue sky on the Green/Yellow Earth**.
 
