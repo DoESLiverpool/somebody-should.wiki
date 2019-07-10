@@ -51,7 +51,7 @@
 
 ### Misc and Electricals
 
-* [[ElectronicsEquipment]] - soldering, meters, and other gadgetry
+* [[Electronics Equipment]] - soldering, meters, and other gadgetry
 * [[Digital Infrastructure]] - all things virtual
 * [[PC Systems]] - computers in the workshop
 * [[Microscope]] - somebody use me!
