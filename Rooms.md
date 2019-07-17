@@ -1,7 +1,7 @@
 [![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Plans/does-tapestry-floor-plan.svg)](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Plans/does-tapestry-floor-plan.pdf)
 
 # The Tapestry 1st Floor
-There are two [[Doorbot|Digital-infrastructure#doorbot]] controlled doors into the site with a kitchen hatch between them.
+We rent approximately 4350sqft of space. There are two [[Doorbot|Digital-infrastructure#doorbot]] controlled doors into the site with a kitchen hatch between them.
 
 ## Event Space
 _Straight ahead at the top of the stairs._  Far wall is all windows.
