@@ -104,7 +104,7 @@ If you need to change the blade force...
 
 If you find the cuts are still not quite right, the blades might need replacing; ask someone for help.
 
-### Step 5: Scale and print the vector
+### Step 5: Print the vector
 
 The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/wiki/wiki/PC-Systems) next to the cutter:
 
@@ -114,16 +114,14 @@ The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoES
 
 When printing, you'll need to set orientation and page size:
 
-_There was lots of conflicting guidance in this section so I cleaned it up as best I can but it might be incorrect - please edit and correct this wiki page if required_
-
-* From the menu: `File` > `Document Properties`, then click `+ Resize pad to content...` then  `Resize page to drawing or selection`
+* Rotate your file 90 degrees (or be happy it'll come out rotated when you cut it)
+    * This depends somewhat on your design, you want to use the least amount of the vinyl roll but you need your design to fit on the page. You want the widest edge to be the width on the material, but only if it'll fit.
+* From the menu: `File` > `Document Properties`, then click `+ Resize page to content...` then  `Resize page to drawing or selection`
     * The `height` must be less than or equal to the vinyl width from _Step 3: Place vinyl in cutter_.
     * The `width` is the width of your vector
-* `Save` the properties (probably auto-saved, just close the dialog)
 * From the menu: `File` > `Print`
     * Choose `Preferences`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_. The `Height` should be just enough to fit the width of your design but not a lot more as the cutter will roll to the other end of it.
-    * Tick the box next to `Rotate 90 degrees` (the vector is upright on the screen, but gets printed sideways on the vinyl cutter)
-        * This depends somewhat on your design, you want to use the least amount of the vinyl roll but you need your design to fit on the page. You want the widest edge to be the width on the material, but only if it'll fit.
+    * Tick the box next to `Rotate 90 degrees` (this is the key step if you don't want the cutter to spool out ~1.5m of material before it starts to cut things)
 
 
 When you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
