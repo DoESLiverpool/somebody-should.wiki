@@ -1,14 +1,15 @@
 What: A session for the entire DoES Liverpool community to get together and ponder how we could/should/might develop in the future.
 
-When: Likely one Friday late-afternoon into evening session in summer 2019 (hopefully that will allow day-time members to chip in before heading home, and let those with day-jobs call in after work)
+When: Friday 26th July 2019 6pm to allow day-time members to chip in before heading home, and let those with day-jobs call in after work
 
-How: Led by Adrian and Ross, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we're going to steal their idea (with their permission) and tweak it for our own purposes
+How: Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we're going to steal their idea (with their permission of course) and tweak it for our own purposes
 
 Setup:
- * [ ] Get some wooden building blocks
- * [ ] Get a load of Sharpies, in assorted colours
+ * [x] Get some wooden building blocks
+ * [x] Get a load of Sharpies, in assorted colours
  * [x] Get some [thin masking tape](https://www.ebay.co.uk/itm/2-6mm-Precision-Model-Thin-Masking-Tape-Airbrushing-Fine-Line-Nail-Art-25-METER/192736209210)
- * [ ] Print out a set (or two?) of the topic-area stickers that Hannah created
+ * [x] Crop a set of topic-area stickers that Hannah created
+ * [ ] Print out a set (or two?) of the topic-area stickers that Hannah created & stick to the blocks
  * [ ] Print an A3 copy of the DoES floorplan and stick that in the centre of the red tables in the events space
  * [ ] Draw a circle around that in masking tape, labelled "Fabric District"
  * [ ] Draw a circle around that in masking tape, labelled "Liverpool"
