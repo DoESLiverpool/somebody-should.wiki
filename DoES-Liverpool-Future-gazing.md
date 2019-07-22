@@ -1,6 +1,6 @@
 **What:** A session for the entire DoES Liverpool community to get together and ponder how we could/should/might develop in the future. So anyone who has ever taken part in a meetup or group or used a machine welcome to contribute.
 
-**When: **Friday 26th July 2019 6pm to allow day-time members to chip in before heading home, and let those with day-jobs call in after work
+**When:** ***Friday 26th July 2019 6pm*** to allow day-time members to chip in before heading home, and let those with day-jobs call in after work
 
 How: Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we're going to steal their idea (with their permission of course) and tweak it for our own purposes
 
