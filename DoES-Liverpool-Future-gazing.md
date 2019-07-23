@@ -2,7 +2,17 @@
 
 **When:** ***Friday 26th July 2019 6pm*** to allow day-time members to chip in before heading home, and let those with day-jobs call in after work
 
-How: Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we're going to steal their idea (with their permission of course) and tweak it for our own purposes
+**How:** Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we're going to steal their idea (with their permission of course) and tweak it for our own purposes.
+
+We will be using a set of building blocks that represent 'categories' or 'ideas' or 'things' that originated from research into UK makerspaces and indie manufacturing in about 2015. So they aren't necessarily representative of the current local landscape or necessarily going to tell us the future. They are useful though to use to think about what happens at DoES and what might happen in the future. They are good for thinking about how small things that happen at DoES relate to bigger things in technical culture, business, co-working & civil society.
+
+From each block we'll get people to write ideas or notes on post-its nearby as if we are making a map of ideas that also partly represents a layout of the fabric district and beyond.
+
+We actually don't want people to think in terms of these blocks; it is just an exercise to generate ideas instead of just asking to think of 'anything'. The idea is that by constraining things you think creatively either to fit the categories or to fight against them. Many of us may object to some categories wholesale, but that's fine as we want to generate discussion and/or block re-arrangement, hacking or even throwing.
+
+The final result is a physical map of where we might want to be which we can add to, refer back to or take apart. People can explain to each other how the map works, eg how they relate an idea say about DoES as a trade counter to `policy` or `material component` or `supplier` or beekeeping classes to `IoT` and `Research Centres.  
+
+
 
 ### Setup:
  * [x] Get some wooden building blocks
