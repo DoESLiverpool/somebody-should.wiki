@@ -4,6 +4,8 @@
 
 **How:** Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we've stolen their idea (with their permission of course) and hacked it for our own purposes.
 
+<img src="https://domesticscience.org.uk/criticalkits/images/futuregazing.jpg" width="600">
+
 ## Building Blocks
 
 We will be using a set of classic toy building blocks to make a map of ideas that also partly represents the space of DoES, the fabric district and the city. Because everyone likes building stuff at DoES it makes sense we have some kind of physical map of the future rather than just post it notes; but really it's a thing we can make together and have a conversation around.
