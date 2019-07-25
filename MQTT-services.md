@@ -2,35 +2,44 @@ MQTT is a lightweight publish/subscribe messaging protocol applicable to many sc
 * See [[Sonoff switches]] for MQTT controlled mains power monitors and switches.
 * See [[ESP devices]] for accounts of the ESP8266 and ESP32s in operation 
 
-## MQTT Broker
+# mqtt.local
 
-There is an MQTT broker running on the RaspberryPi wired into the network in the main room with the DNS name "mqtt.local" and set up from ballina.  
+There is a RaspberryPi wired into the network in the main room by the TV with the mDNS name "mqtt.local". It is set up from ballina and has no SSH access.  Its ipnumber was 10.0.30.194.  Sometimes the mDNS service fails, but can be fixed by power cycling it.  
 
-It can also be accessed through its own hotspot "DoESLiverpool-MQTT" and stable ip-number "10.3.141.1".  If you connect your wifi-enabled MQTT devices to this network then they can be taken elsewhere (with a copy of the MQTT-broker) for demonstration purposes.  However, for local infrastructure, connections to the main "DoESLiverpool" wifi is preferred 
+When it was programmed to have a wifi access point, its ssid was "DoESLiverpool-MQTT" and the ip-number was "10.3.141.1".  
 
-## Node-red
+### MQTT Broker
 
-At present the node-red instance is also on the same Rpi with an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame) capable of showing a small dashboard with multiple tabs that you can swipe between.  
-
-You can log on to the Node-red screen using http://mqtt.local:1880 or preview the dashboard at http://mqtt.local:1880/ui which shows on the touchscreen display.  
-
-We expect to move the node-red flow system to a different Rpi with its own databases and backups of flows, for the sake of reliability.
-
-
-## Doing MQTT from the command line
+There is an MQTT broker on the mqtt.local RaspberryPi.  The various sensors and sonoff switches can interact with it over the network.  You can also interact with it over the command line:
 
 Install [mosquitto](https://mosquitto.org/download/) and then try the following commands:
 
 To see all messages, type: `mosquitto_sub -v --host mqtt.local --topic '#'`
- (sometimes you need mqtt.localdomain)
+ (sometimes you need mqtt.localdomain)  To see all messages about ip-numbers, try the topic `'+/ip'`.
 
 To publish a message, type: `mosquitto_pub --host mqtt.local --topic this/that/777 -m "Hooray"`
+
+### Node-red
+
+The mqtt.local RaspberryPi also has an instance of **node-red** capable of handling the MQTT messages and putting them into the database.  Access it from `http://mqtt.local:1880/`.  The MQTT receiving nodes are 
+
+### InfluxDB
+
+The mqtt.local RaspberryPi also has a time series database on it called **InfluxDB** that node-red can post into on port 8086 username/password root, database name `balena-sense`.  This has been running for many weeks on the SDcard without any problems.
+
+### Grafana
+
+The mqtt.local RaspberryPi also has a UI for viewing time series data called **Grafana** that can access the InfluxDB instance on the same machine and present different graphs and dials.  This requires going to `http://mqtt.local/login` and getting the right login, which is admin, bubbl1n0.  Then select the dashboard `Does Power1`
+
+### Dashboards
+
+There is a RaspberryPi on the wall above the mqtt.local machine with an [official 7inch touchscreen](https://shop.pimoroni.com/products/raspberry-pi-7-touchscreen-display-with-frame) capable of showing a small dashboard view of the Grafana Does Power1 dashboard.  It used to show the http://mqtt.local:1880/ui which interacted with the node-red control system.  
 
 ## Mains controlled devices
 See [[Sonoff switches]].
 
 
-## Other MQTT devices
+# Other MQTT devices
 
 ### MQTT to voice device
 like at: https://github.com/DoESLiverpool/somebody-should/issues/809
