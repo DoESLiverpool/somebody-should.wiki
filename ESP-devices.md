@@ -2,11 +2,11 @@ There are a number of ESP8266 and ESP32 devices in operation connecting to the M
 
 |Device name   | mac-address       | ipnumber    | sensor      | location | code | date | 
 |--------------|-------------------|-------------|-------------|-------------------|------|------|
-| whitesp      |                   |             | IR temp     | Room 29           | [JMDN/P/IR](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb) | 2019-05-01 |
+| whitesp      |                   | 10.0.31.34  | IR temp     | Room 29           | [JMDN/P/IR](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb) | 2019-05-01 | 
 | esp8266LOLIN | 2C:3A:E8:0F:1D:C7 | 10.0.31.229 | LED ticker  | Room1 main window | [JMDN/P/LED](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/esp8266_mqtt_LED_panel.ipynb) | 2019-06-24 |
 | esp32co2     | B4:E6:2D:8C:1F:B1 | 10.0.37.127 | CO2 ppm     | Room1 TV wall     | [JMDN/SK/Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/Main.ipynb) | 2019-06-22 |
 | esp8266B     | EC:FA:BC:A7:A8:07 | 10.0.35.194 | Temp strng  | Room1-29 window   | [JMDN/SK/esp8266_Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/esp8266_MQTT_Main.py.ipynb) | 2019-06-28 |
-| esp32powflash |                  |             | Electric use | Meter room       | [JMDN/SK/esp8266_Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/esp8266_MQTT_Main.py.ipynb) | 2019-06-24 |
+| esp32powflash |                  | 10.0.37.64  | Electric use | Meter room       | [JMDN/SK/esp8266_Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/esp8266_MQTT_Main.py.ipynb) | 2019-06-24 |
 
 Most of these devices are commissioned and uploaded using the [Jupyter Micropython Kernel](https://github.com/goatchurchprime/jupyter_micropython_kernel) with code pulled in from the [Jupyter Micropython Developer Notebooks](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks).  
 
@@ -25,7 +25,10 @@ This can run an OLED screen (if it exists), connect to the MQTT server.  The cod
 
 The ESP8266 has a WebREPL command line system that uses a socket by pasting in the ipnumber in place of 192.168.4.1, clicking on "Connect" and using the password "wpass".  (The WebREPL system on the ESP32 only works when there is no program running, and so it is almost useless.)
 
-The minimal mDNS implementation does not work, so the ipnumber of the mqttbroker have to be hard-coded.
+### Issues
 
-The ipnumber of the mqttbroker is 10.0.30.194 (when on ethernet wire) or 10.0.30.130 when working from wifi.   
+The minimal mDNS implementation does not work on ESP8266, so the ipnumber of the mqttbroker have to be hard-coded.  This is 10.0.30.194 (when connected to the ethernet wire to the normal wifi) or 10.0.30.130 (when it has a hotspot).   
 
+The esp8266B temperature string that goes between the two rooms needs resetting every 36 hours (click the button the the side of the board) as there is a problem with the Dallas OneWire library which crashes the system.  This needs to be investigated or handled with a watchdog system.  
+
+The esp32powflash is inaccessible and in the meter room.  Ask John or Julian to power cycle it if there's a problem.   
