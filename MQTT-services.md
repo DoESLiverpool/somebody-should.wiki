@@ -63,7 +63,7 @@ The Liver Bird on the wall in the main room is subscribed to a few MQTT topics, 
 Colours can be definied in a number of ways:
   * Decimal (normal) numbers will be converted to hexadecimal and used as `#RRGGBB`
   * `#hex` numbers will be treated like CSS colours, two digits each of red, green, blue"));
-  * `%h|s|v` is treated as three numbers for a colour in the HSV colourspace.  H is the hue (0-360), S is the saturation (0-255), and L is the value (0-255)
+  * `%h|s|v` is treated as three numbers for a colour in the HSV colourspace.  H is the hue (0-255!), S is the saturation (0-255), and L is the value (0-255)
 
 ### MQTT to voice device
 like at: https://github.com/DoESLiverpool/somebody-should/issues/809
