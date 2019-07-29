@@ -1,3 +1,4 @@
+# Style Guide (signs, logo, etc.)
 
 There isn't a rigid style for DoES, but the ethos is generally: _Looks good, works with the surrounding area, and is made using the facilities we have here at DoES Liverpool._
 
