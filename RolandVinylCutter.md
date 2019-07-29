@@ -47,7 +47,9 @@ The machine is generally safe to use, but there is a risk of injury if your fing
 A vector image is used to instruct the cutter where to cut:
 
 * We recommend designing this on your own computer before visiting DoES
-* For best results, use [SVG file format](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+* For best results, use Enhanced Windows Metafile (`.emf`) file format from Inkscape.  
+    * If you can't save as that, [SVG file format](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) works well to transfer over to the Vinyl Cutter PC (where you can use Inkscape to save it as an `.emf` file)
+    * If you run through that step, closing Inkscape, then restarting it and opening the `.emf` file seems to work best for ensuring that Inkscape hasn't remembered any oddities from the previous file format that interfere with it cutting well
 * We use [Inkscape](https://inkscape.org/en/), a free vector drawing app for Windows, Mac and Linux.
     * There are [lots of tutorials](https://inkscape.org/en/learn/) on their website showing how to use it.
     * You can [import many file formats](http://wiki.inkscape.org/wiki/index.php/Frequently_asked_questions#What_formats_can_Inkscape_import.2Fexport.3F) and save them as SVG.
