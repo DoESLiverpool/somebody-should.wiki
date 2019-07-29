@@ -1,0 +1,1 @@
+Moved to [[Style-Guide-(signs,-logo,-etc.)]]
