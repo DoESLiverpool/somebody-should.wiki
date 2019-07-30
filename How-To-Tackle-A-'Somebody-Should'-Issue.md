@@ -1,4 +1,4 @@
-DoES is run by the community, for the community, meaning that everyone has just as much right - and responsibility - as everyone else to deal with the issues that arise. If you see something on our [Somebody Should List](https://github.com/DoESLiverpool/somebody-should/issues) that you feel you can tackle, then please do!
+DoES Liverpool is run by the community, for the community, meaning that everyone has just as much right - and responsibility - as everyone else to deal with the issues that arise. If you see something on our [Somebody Should List](https://github.com/DoESLiverpool/somebody-should/issues) that you feel you can tackle, then please do!
 
 It may well be that you feel uncomfortable doing so autonomously, and are unsure how to go about it. Doing so is very simple.
 
