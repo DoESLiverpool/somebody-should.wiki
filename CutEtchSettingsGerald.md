@@ -17,3 +17,4 @@
 | 5.50-5.75mm Carpet (The best result with carpet has been obtained with two cutting passes. One with speed set to 20 and a second one with speed set to 10) |  |  | 20 and 10 | 70 (60)  | 28/4/2014  |
 | 2mm   HIPS High Impact Polystyrene |   |      | 5    | 22(12) |  5/5/2014 |
 | 2mm   Acetal (Delrin) | 250 | 40              |   18 | 70 (70) |
+| 3.5mm corrugated cardboard |  |               |   75 | 70 (60) |
