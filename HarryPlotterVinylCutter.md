@@ -116,6 +116,35 @@ Now you can apply it to a surface:
 * You can press down smaller sections of vinyl using the back of a spoon, or appropriate object
 * Finally, gently remove the application tape
 
+# Pring and Cut Using Registration Marks
+
+The cutter can use registration marks to help align images and cut marks.
+First ensure the page is set up for the correct printer and the cutting board in Silhouette Studio. 
+
+![](http://c.pez.io/763850e5a510/Image%2525202019-08-01%252520at%25252010.06.59%252520pm.png)
+
+Then add some images to your document and use the pen tool to draw lines around the shape where you want to cut.
+
+![](http://c.pez.io/ff9662a2c611/Image%2525202019-08-01%252520at%25252010.20.55%252520pm.png)
+
+To add the registration marks, swap to that tab, select the below options:
+
+![](http://c.pez.io/39097354c6cc/download/Image%2525202019-08-01%252520at%25252010.07.54%252520pm.png)
+
+![](http://c.pez.io/6a5c618fff50/Image%2525202019-08-01%252520at%25252010.08.10%252520pm.png)
+
+Ensure none of your images are in the hashed area
+
+![](http://c.pez.io/bde4cc25838c/Image%2525202019-08-01%252520at%25252010.09.25%252520pm.png)
+
+Print to the traditional printer, to get a piece of paper with registration marks, then align it up as shown below, and click the top button on the printer to feed the paper in.
+
+![](http://c.pez.io/4a131f4bcdc1/IMG_0836.jpg)
+
+Swap to the send tab, and click the send button, if registration fails, ensure the marks are clear and the paper is in the right place. IF you look closely you can see the red laser firing, is it hitting your black registration mark? If not, try adjusting your paper!
+
+You _can_ use the manual mode and the arrow keys to place the cutter head on top of the black square if you're having trouble and this might help.
+
 # Troubleshooting
 
 If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know. Also check out the [existing open issues](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Harry%20Plotter%29) in case someone has already had the problem and documented it there.
