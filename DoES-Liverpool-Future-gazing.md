@@ -4,6 +4,8 @@
 
 **How:** Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we've stolen their idea (with their permission of course) and hacked it for our own purposes.
 
+**Next Steps:** People can respond to the [notes from the meeting here](https://github.com/DoESLiverpool/somebody-should/wiki/Future-Gazing-Notes)
+
 <img src="https://domesticscience.org.uk/criticalkits/images/futuregazing.jpg" width="600">
 
 ## Building Blocks
