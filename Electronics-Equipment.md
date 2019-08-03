@@ -8,12 +8,14 @@ Aside from basics, like wire strippers and pliers, there's a whole bunch of usef
  * Hakko 858D Hot air system (Monty)
 
 #### Multimeters
- * UNI-T UT803 Bechtop Digital Multimeter (source unknown) - Serial#:1110709659
-   http://www.uni-trend.com/index.php?m=content&c=index&a=show&catid=287&id=181
- * Orange and black handheld multimeter (long-term loan from JohnMcKerrell)
- * Thurlby 1503 bench multimeter.  Donated by NOC, needs a power supply.  
-   http://www.ko4bb.com/Manuals/09%29_Misc_Test_Equipment/Thurlby/Sinclair_Thurlby_1503-1504_Multimeter_Service_Manual.pdf 
-   suggests it'll take something between 6.3 and 15VDC.  Needs 6x C cell batteries, and some probes.
+ * [UNI-T UT803 Bechtop Digital Multimeter](http://www.uni-trend.com/index.php?m=content&c=index&a=show&catid=287&id=181) (source unknown) - Serial#:1110709659
+ * [Tenma 72-7770A Handheld Digital Multimeter](https://uk.farnell.com/tenma/72-7770a/dmm-handheld-manual-3-5digit/dp/2499508) (long-term loan from @johnmckerrell) - Serial#:H160409699
+ * [Mastech 8230B Handheld Digital Multimeter](http://mastechturkiye.com/wp-content/uploads/2016/07/MS8230B-Manual.pdf) (source unknown) - Serial#:20041044227
+ * [DT-830B Handheld Digitial Multimeter](http://all-sun.com/manual/dt830_en.pdf) (long-term loan from @DefProc) - Serial#:5564200
+ * ~~Thurlby 1503 bench multimeter.  Donated by NOC, needs a power supply.  
+   http://www.ko4bb.com/Manuals/09%29_Misc_Test_Equipment/Thurlby/Sinclair_Thurlby_1503- 
+   1504_Multimeter_Service_Manual.pdf suggests it'll take something between 6.3 and 15VDC.  Needs 6x C cell 
+   batteries, and some probes.~~
 
 #### Oscilloscopes
  * Tektronix 2232 DSO 100MHz (with manual) donated by NOC. 
