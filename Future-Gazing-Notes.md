@@ -12,7 +12,7 @@
 **Patrick** suggested using a term Roberto Unger who did recent NESTA research idea of the ***`adjacent possible`***
 Patrick thought DoES could be a space to bring together businesses to work up projects that require a £500K minimum investment. DoES 'already' pull together pre-commercial projects that fit into the 'advanced manufacturing' category of the industrial framework set by the LEP. This does not quite fit the no-funding and no-programming (ie DoES doesnt do anything) principles but certainly DoES could be a space for members of the community to be funded in this way. Again the issue with this kind of investment is the nature of the expected return, which although in this case does not have to necessarily be in commercial terms, can be unrealistic and unsustainable..
 
-DoES community developing Educational Robot kits with a focus on say code/programming or Design-Tech. This might be offered to local schools Sending kits out for £25 or less and include simple rewards to win robot competitions. DoES could be a space for some schools to visit for making or training...
+**Bob** shared details of the DoES community developing Educational Robot kits with a focus on say code/programming or Design-Tech. This might be offered to local schools Sending kits out for £25 or less and include simple rewards to win robot competitions. DoES could be a space for some schools to visit for making or training...
 
 ### Big machines and the DoES Methodology
 
@@ -22,7 +22,7 @@ Connecting to other makerspaces : Makefest brunch showed the potential socials w
 
 *Just looking for a link to [Hackspace Foundation](https://www.hackspace.org.uk/) I found a gov.uk page on Makerspaces under the heading of [Libraries and makerspaces](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces). Worth noting how DoES influenced that*
 
-**Chris** More user content on the website beyond week-notes which work ok, but alot of the stories of  community projects seem missing. For new people not sure what a makerspace is, getting the texture of the scale of the projects the community develop is important...People have to write it up... Can we push our blogs out to people like hackaday...
+**Chris T** More user content on the website beyond week-notes which work ok, but alot of the stories of  community projects seem missing. For new people not sure what a makerspace is, getting the texture of the scale of the projects the community develop is important...People have to write it up... Can we push our blogs out to people like hackaday...
 
 
 ### Community Case Studies & Theories of Change
@@ -39,7 +39,7 @@ We need to capture the co-workers story (we only do that for the makers really) 
 
 Alot of it is just 'tweaking' the environment... lack of diversity and inclusivity... the message is not really spreading... features of people in... first impressions count... it is really not diverse... **Julian** alot of young people get hoovered up by the universities... example of the more diverse aws meetup... we are a sensor city competitor...why choose DoES over other co-working places?
 
-Can we reach out to university's...outreach to kids and school ages...but that's a programming type thing who is going to run it and how does it ***really*** widen our community: is an event like Makefest aimed at kids who are too young? ... limiting factor is finding the time to be welcoming... how many spaces we have free... generosity to agency... Do we need to be mass market..?
+Can we reach out to universities...outreach to kids and school ages...but that's a programming type thing who is going to run it and how does it ***really*** widen our community: is an event like Makefest aimed at kids who are too young? ... limiting factor is finding the time to be welcoming... how many spaces we have free... generosity to agency... Do we need to be mass market..?
 
 Tension between size and mass...when jelly is here it's really nice... there *is* the demand but what is the story we want to tell... the agency of does and what it is which is de-blokey...
 
@@ -98,7 +98,7 @@ The organic stories that do emerge is the way we make the stories and they do re
 
 the diversity is a problem but it cant be addressed by more marketing... just better diverse stories...
 
-Brain charity in norton
+Brain charity in Norton Street
 
 What is the consumer?
 
