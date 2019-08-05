@@ -116,7 +116,7 @@ Now you can apply it to a surface:
 * You can press down smaller sections of vinyl using the back of a spoon, or appropriate object
 * Finally, gently remove the application tape
 
-# Pring and Cut Using Registration Marks
+# Print and Cut Using Registration Marks
 
 The cutter can use registration marks to help align images and cut marks.
 First ensure the page is set up for the correct printer and the cutting board in Silhouette Studio. 
