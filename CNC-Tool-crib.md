@@ -30,7 +30,8 @@ Chinese writing
 ### T9
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 Bought by @magman2112 in 2018
-Used to quietly drill 50 helixed holes on 2018-01-06 diameter 5, speed 800, spindle 16000 in 10mm thick aluminium.  
+- 2018-01-06: used to quietly drill 50 helixed holes  diameter 5, speed 800, spindle 16000 in 10mm thick aluminium.  
+- 2019-08-05: cut a bracket out on  speed 800, spindle ~17000, off a 4mm thick aluminium sheet. G-code generated from FreeCad and @goatchurchprime's Kinetic postprocessor.
 
 ### T10
 Holz Alu/Kunsstoff 1mm tools, original with Kinetic-NC machine
@@ -75,3 +76,6 @@ Aluminium:  RPM 18000rev/min, Feed 950mm/min, Vc 226 m/min, fz=0.053 mm/tooth
 Bought by @goatchurchprime 11 December 2018 for £13
 * 2018-12-28  1 hour cutting swan necks full width at 0.2mm stepdown.  Stock came loose on second part and vibrated, heating up everything and melting slivers of aluminium onto the tool, which were picked off.
 * 2018-12-31  Tried with 0.4mm stepdown.  Terrible noise after 5mm depth, tore everything apart, and finally snapped.
+
+### 6mm collet
+The 6mm collet is damaged. If used, it will lock up in the spindle and cause potential damage when extracted.
