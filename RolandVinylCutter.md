@@ -147,6 +147,10 @@ Now you can apply it to a surface:
 * You can press down smaller sections of vinyl using the back of a spoon, or appropriate object
 * Finally, gently remove the application tape
 
+### Costs
+
+Vinyl, and the transfer paper used to affix it, costs £3 per metre. You can pay for this either by putting cash into the honesty box next to the sublimation printer, paying directly to an organiser, or by asking to be invoiced.
+
 ### Minimising waste
 
 The cutter can be quite wasteful in terms of where it prints, so you can hack it, slightly, to get better use of the material.
