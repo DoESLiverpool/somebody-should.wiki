@@ -9,7 +9,7 @@ Some rules of thumb for signs around the space to notify people of things
  * Check the "DoES-Laser/DoES-related" folder in Dropbox for examples and inspiration
  * Save signs you make to the "DoES-Laser/DoES-related" folder for others to use, remix, etc.
  * For laser-cut stencil parts of signs, use the ag_stencil font (in "DoES-Laser/DoES-related/fonts")
- * For general text, we agree with the Government, and use their Transport font (well, the raoul_transport_britannique, also in "DoES-Laser/DoES-related/fonts")
+ * For general text, we agree with the Government, and use their Transport font (well, [Transport New](https://www.k-type.com/transport-new/) as that's not as expensive as Transport or New Transport.  The vinyl-cutter PC has it installed (and a license for it).  If you want a free alternative for your own computer, there's raoul_transport_britannique, also in "DoES-Laser/DoES-related/fonts")
  * Mountboard and spray-mount adhesive are great for improving the look of signs, with or without use of the laser-cutter
 
 ### Standard Bordered Sign
