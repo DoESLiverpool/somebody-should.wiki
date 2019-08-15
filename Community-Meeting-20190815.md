@@ -33,11 +33,8 @@ Festival of Maintenance is in September - tickets are available now.
 * Buy your tickets now
 * Publicity (Naomi and Jen are dealing with newspapers and radio) - help needed with contacting local groups and influencers
 * Sponsors (e.g. lunch sponsorship or otherwise)
-* Sunday event: 
-** repair café (worth asking for help from Manchester group?)
-** clothes repair
-** Plastic Playgroup
-* Recording and livestream Inc
+* Sunday event: repair café (worth asking for help from Manchester group?) / clothes repair cafë / Plastic Playgroup
+* Recording and livestreaming
 * Volunteers
 
 ## Finances
