@@ -51,6 +51,8 @@ Last month there was a discussion around adding copy to the mugs to say what we 
 
 * Potential stall at London Road market (mentioned by Richard Jennions at Futuregazing event)
 * Xmas Decorations Workshop
+* Epic Awards
+* Mailboxes
 
 ## Confirm time & date of next meeting
 
