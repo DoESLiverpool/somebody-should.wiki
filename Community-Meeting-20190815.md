@@ -1,0 +1,44 @@
+Attendees: SG, DR, AM, JP, ZZ, JM
+
+## Review of/actions from last meeting
+
+SG to make media mailouts a quarterly thing (Carried over - 1 month)
+
+SG to create a list of publications we could send things to - (Carried over - 1 month)
+
+CT to look into whether any of the books are worth anything - (Carried Over - 1 month)
+
+CT to create signage about clear tables in the workshop - (Carried over - 1 month)
+
+MG and SG to go through boxes on the storage shelves to get rid of any old ones and make sure everyone who has a membership has a box - (Carried over - 1 month)
+
+SG to work with laser team to create rules for the laser room regarding ongoing tidiness and very small scale maintenance that anyone can do - (Carried over - 1 month)
+
+SG to create Mailchimp list for 'peripheral' DoES community
+
+ZZ to look into whiteboard gaffer tape for 3d printers
+
+
+## Recent Events
+
+Futuregazing
+
+Plastic Playgroup
+
+## Upcoming Events
+
+Repair Day - Deian, George from Transition Towns and MG are discussing hosting a Repair Day in advance of the scheduled one the day after the Festival of Maintenance (which is on the 28th of September) 
+
+Festival of Maintenance is in September - tickets are available now.
+
+## Finances
+
+## Promotion
+
+Last month there was a discussion around adding copy to the mugs to say what we do, but this was not assigned to anyone.
+
+## AOB
+
+## Confirm time & date of next meeting
+
+19th September, 1pm.
