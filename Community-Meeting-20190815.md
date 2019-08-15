@@ -53,6 +53,8 @@ Last month there was a discussion around adding copy to the mugs to say what we 
 * Xmas Decorations Workshop
 * Epic Awards
 * Mailboxes
+* Placement of geometric lights / design of lampshade for hall
+
 
 ## Confirm time & date of next meeting
 
