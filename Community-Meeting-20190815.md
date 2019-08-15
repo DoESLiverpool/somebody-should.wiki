@@ -18,6 +18,8 @@ SG to create Mailchimp list for 'peripheral' DoES community
 
 ZZ to look into whiteboard gaffer tape for 3d printers
 
+* [£7.62 on Amazon](https://www.amazon.co.uk/dp/B00NBL3YR6) – shall we give it a go?
+
 
 ## Recent Events
 
