@@ -37,6 +37,8 @@ Festival of Maintenance is in September - tickets are available now.
 * Recording and livestreaming
 * Volunteers
 
+Theory of Change workshop with Helen and Zarino – potentially 6pm Friday 27th Sept? (That’s the evening before Festival of Maintenance, is that a problem?)
+
 ## Finances
 
 ## Promotion
