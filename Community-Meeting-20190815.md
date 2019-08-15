@@ -30,6 +30,15 @@ Plastic Playgroup
 Repair Day - Deian, George from Transition Towns and MG are discussing hosting a Repair Day in advance of the scheduled one the day after the Festival of Maintenance (which is on the 28th of September) 
 
 Festival of Maintenance is in September - tickets are available now.
+* Buy your tickets now
+* Publicity (Naomi and Jen are dealing with newspapers and radio) - help needed with contacting local groups and influencers
+* Sponsors (e.g. lunch sponsorship or otherwise)
+* Sunday event: 
+** repair café (worth asking for help from Manchester group?)
+** clothes repair
+** Plastic Playgroup
+* Recording and livestream Inc
+* Volunteers
 
 ## Finances
 
@@ -38,6 +47,9 @@ Festival of Maintenance is in September - tickets are available now.
 Last month there was a discussion around adding copy to the mugs to say what we do, but this was not assigned to anyone.
 
 ## AOB
+
+* Potential stall at London Road market (mentioned by Richard Jennions at Futuregazing event)
+* Xmas Decorations Workshop
 
 ## Confirm time & date of next meeting
 
