@@ -80,4 +80,4 @@ Bought by @goatchurchprime 11 December 2018 for £13
 * 2018-12-31  Tried with 0.4mm stepdown.  Terrible noise after 5mm depth, tore everything apart, and finally snapped.
 
 ### 6mm collet
-The 6mm collet is damaged. If used, it will lock up in the spindle and cause potential damage when extracted. Discovered jammed, twice, by @norru and @magman2112 in July 2019.
+The 6mm collet is damaged. If used, it will lock up in the spindle and cause potential damage when extracted. Discovered jammed, twice, by @norru and @magman2112 in July 2019. *Please do not use*
