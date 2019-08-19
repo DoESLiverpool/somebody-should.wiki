@@ -1,3 +1,14 @@
+# Specification
+
+|               |               | Default       |
+| ------------- | ------------- | ------------- |
+| Min. Layer Thickness | 0.1 mm (in some cases 0.05 mm)  | |
+| Printing Precision | ±0.1 mm  | |
+| Nozzle Diameters | 0.2 mm, 0.3 mm, 0.4 mm  | 0.4mm 
+| Printing Speed | ≤200 mm/s | |
+| Compatible filaments | PLA, TPU, Wood, Copper, Rubber  | |
+| Standard Print Size | 300 x 300 x 400 mm | |
+
 # Background
 
 AlexL bought this in on advice from JohnC as it's a keenly priced printer that can give good results. It's a "technician's" printer in the sense that it needs some tweaking and some tender loving care to get the best out of it. It's extremely moddable so fits well with the DoES ethos.
