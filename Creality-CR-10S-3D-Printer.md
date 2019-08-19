@@ -113,3 +113,25 @@ Advice from JC is to check your bed-levelling with a calibration print. An easy 
 - A 1cm cube is easy to design but there is a ready-made OnShape design you can export as STL [here](https://cad.onshape.com/documents/819ebc57e913d85ec291818e/w/a1fdee0b50623395b2e2772c/e/5ac177ad3ef7235776ddbad7)
 
 - I've placed this at 9 locations in a Creality CR-10S build volume using Cura, and sliced it for a standard quality print (0.2mm layer height, 215C nozzle temp, 60C base temp). The output gcode is in somewhere-safe [here](https://github.com/DoESLiverpool/somewhere-safe/tree/master/designs/3dprinter)
+
+You can load the .gcode onto a uSD card and insert this into the side of the power supply / control unit. Be careful doing this as you can *LOSE THE CARD* inside the box.
+
+When you start a print you'll see the first layers going down. These should stick to the glass bed. If not you may need to clean the bed more thoroughly or you may need to improve the bed levelling.
+
+Conversely you may have the head slightly too low in which case you won't get a good first layer laid down. This may not be a problem as subsequent layers will probably be OK but you may wish to back off the wheel underneath slightly to increase the distance to the head.
+
+For example this is a good first layer
+
+![](https://ibin.co/4s3O9jOWJju1.jpg)
+
+And this is how it looks when there isn't enough distance between the glass bed and the head
+
+![](https://ibin.co/4s3PDITPn0Sz.jpg)
+
+The print of the full 9 calibration cubes will take about 90 minutes and at the end of this you should see something like the following
+
+![](https://ibin.co/4s3Pf5ICgsJB.jpg)
+
+You can check the print accuracy by taking one of the cubes and measuring it with calipers
+
+![](https://ibin.co/4s3PvwbB0j6r.jpg)
