@@ -94,9 +94,9 @@ The process is quite simple. Download an update utility XLoader, the firmware bi
 
 When you've been through each of the nine points the CR-10S will beep and "Levelling Done" will be displayed.
 
-This should give you a first approximation to a level bed which may be good enough for your prints.
-
 ![](https://ibin.co/4s3DoR3DW70T.jpg)
+
+This should give you a first approximation to a level bed which may be good enough for your prints.
 
 ### Software Mesh Levelling
 
