@@ -135,3 +135,43 @@ The print of the full 9 calibration cubes will take about 90 minutes and at the 
 You can check the print accuracy by taking one of the cubes and measuring it with calipers
 
 ![](https://ibin.co/4s3PvwbB0j6r.jpg)
+
+## Printing with OctoPi (OctoPrint)
+
+There is a Raspberry Pi connected to the Creality CR-10S printer via a USB CDC (serial) cable.
+
+This allows us much greater control over the printer than would otherwise be the case.
+
+The Raspberry Pi is running OctoPi which is a Pi specific installation of  OctoPrint 3D printing software.
+ 
+This is an excellent OpenSource 3D printing project. For details see [here](https://octoprint.org/)
+
+OctoPrint has a plugin framework with a wide variety of 3rd party plugins available including a time lapse video camera, filament usage monitoring, event reporting via MQtt and more.
+
+Octoprint runs a web interface which allows you to upload and print files, and to otherwise control the 3D printer via the network.
+
+To access the web interface use [http://octopi.localdomain](http://octopi.localdomain)
+
+As it is currently configured OctoLapse (the timelapse camera plugin) will capture a video of your print which can be see in the History tab.
+
+[TBD - Add more details on driving OctoPi]
+
+## Slicing with Cura 4
+
+The latest version of Cura has a specific profile for the Creality CR-10S which you should use.
+
+Note that the default settings can probably be improved upon.
+
+For starters you should change the nozzle temperature to 215C and the bed temperature to 60C.
+
+There are other settings which we can probably improve including acceleration and jerk control.
+
+There is also a Cura plugin for OctoPrint which allows you to print directly to the printer over the network and to monitor the progress of the print. For details on downloading and installing see [here](https://github.com/fieldOfView/Cura-OctoPrintPlugin).
+
+NB. You will need to get an "API key" from OctoPrint to allow you to drive it remotely. If you have any trouble with this see one of the DoES organisers or contact @embedded_iot.
+
+[TBD - Add more details on driving Cura]
+
+## Slicing with Slic3r
+
+[TBD]
