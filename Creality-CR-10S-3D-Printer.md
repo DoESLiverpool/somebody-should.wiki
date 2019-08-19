@@ -77,8 +77,6 @@ The process is quite simple. Download an update utility XLoader, the firmware bi
 
 ![](https://ibin.co/4s3BhvblB3uL.jpg)
 
-[TBD - Insert pic]
-
 - The mesh bed levelling will move to each of nine positions on the bed, moving each time you click the knob. Initially we are physically levelling the bed using the wheels underneath so we only care about the four corners, each corner corresponding to a wheel.
 
 - Start at the front left, and rotate the wheel underneath the corner until you feel the "grab" on the post it note.
