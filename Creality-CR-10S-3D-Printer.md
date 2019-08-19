@@ -84,10 +84,12 @@ This should give you a first approximation to a level bed which may be good enou
 
 ### Software Mesh Levelling
 
+[TBD]
+
 ### Calbration Print
 
 Advice from JC is to check your bed-levelling with a calibration print. An easy way to do this is to grab a 1cm cube design and then slice this in the software tool of your choice (e.g. Cura). A quick option if you think the bed is level is to print one cube in the centre of the build area. A more comprehensive option to fully check the levelling is to print a grid of 3x3 1cm cubes. This gives a very good indication of how level the bed is.
 
 - A 1cm cube is easy to design but there is a ready-made OnShape design you can export as STL [here](https://cad.onshape.com/documents/819ebc57e913d85ec291818e/w/a1fdee0b50623395b2e2772c/e/5ac177ad3ef7235776ddbad7)
 
-- I've placed this at 9 locations in a Creality CR-10S build volume with Cura, and sliced it for a standard quality print (0.2mm layer height, 215C nozzle temp, 60C base temp). The output gcode is in somewhere-safe [here](https://github.com/DoESLiverpool/somewhere-safe/tree/master/designs/3dprinter)
+- I've placed this at 9 locations in a Creality CR-10S build volume using Cura, and sliced it for a standard quality print (0.2mm layer height, 215C nozzle temp, 60C base temp). The output gcode is in somewhere-safe [here](https://github.com/DoESLiverpool/somewhere-safe/tree/master/designs/3dprinter)
