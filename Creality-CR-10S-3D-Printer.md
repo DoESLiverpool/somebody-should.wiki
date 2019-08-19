@@ -38,4 +38,23 @@ The process is quite simple. Download an update utility XLoader, the firmware bi
 
 ![](https://ibin.co/4s2sD1IMtt9o.jpg)
 
-- 
+## Bed Levelling
+
+### Manual Levelling
+
+- Get a post-it note. We are going to put this underneath the print head at various positions around the glass base to check that we have the right distance between the head and the surface of the glass. If you can move the post it note around underneath the head freely you have too much distance. If you can't move the post it note at all you have too little distance. At the correct distance you should be ablet to move the paper around and feel some "grab" from the head.
+
+- The easiest way to start this process is to power on the Creality CR-10S and press the knob on the front to bring up the menu. Then rotate the knob to move to 
+
+[TBD - Insert pic]
+
+- The mesh bed levelling will move to each of nine positions on the bed, moving each time you click the knob. Initially we are physically levelling the bed using the wheels underneath so we only care about the four corners, each corner corresponding to a wheel.
+
+- Start at the front left, and rotate the wheel underneath the corner until you feel the "grab" on the post it note.
+
+- Then move to front right, back left, and back right repeating the operation.
+
+This should give you a first approximation to a level bed which may be good enough for your prints.
+
+### Software Mesh Levelling
+
