@@ -181,3 +181,13 @@ NB. You will need to get an "API key" from OctoPrint to allow you to drive it re
 ## Slicing with Slic3r
 
 [TBD]
+
+## Troubleshooting.
+
+- If the layers aren't adhering to the bed check if you are printing at a hot enough temperature (e.g. 215C for nozzle, 60C for bed). Then try cleaning the bed with glass cleaner and/or try levelling the bed.
+
+- If the filament doesn't seem to be extruding correctly check you haven't inadvertently rotated the knob at the front when the printer is showing the "Info" page. If you do this it will change the feed rate from 100% which is an easy way to cause yourself problems.
+
+See the left hand side of this image where it shows "FR" (feed rate) set to 100%
+
+![](https://ibin.co/4s3VtbturfGp.jpg)
