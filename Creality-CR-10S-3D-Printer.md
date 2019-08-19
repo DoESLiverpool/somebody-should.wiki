@@ -34,8 +34,8 @@ The process is quite simple. Download an update utility XLoader, the firmware bi
 
 - Clean with paper towel until you hear the "squeak" all over the glass.
 
-- Then replace on the heater base and put the crocodile clips back, taking care to keep them out of the way of travel of the print head.
+- Then replace on the heater base and put the crocodile clips back, taking care to keep them out of the way of travel of the print head. This is an example of reasonable placement for the crocodile clips.
 
-
+![](https://ibin.co/4s2sD1IMtt9o.jpg)
 
 - 
