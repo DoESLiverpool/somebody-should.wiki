@@ -150,6 +150,8 @@ OctoPrint has a plugin framework with a wide variety of 3rd party plugins availa
 
 Octoprint runs a web interface which allows you to upload and print files, and to otherwise control the 3D printer via the network.
 
+![](https://ibin.co/4s3UlzArSpRe.png)
+
 To access the web interface use [http://octopi.localdomain](http://octopi.localdomain)
 
 As it is currently configured OctoLapse (the timelapse camera plugin) will capture a video of your print which can be see in the History tab.
@@ -157,6 +159,8 @@ As it is currently configured OctoLapse (the timelapse camera plugin) will captu
 [TBD - Add more details on driving OctoPi]
 
 ## Slicing with Cura 4
+
+![](https://ibin.co/4s3UZoENg6Ws.png)
 
 The latest version of Cura has a specific profile for the Creality CR-10S which you should use.
 
@@ -167,6 +171,8 @@ For starters you should change the nozzle temperature to 215C and the bed temper
 There are other settings which we can probably improve including acceleration and jerk control.
 
 There is also a Cura plugin for OctoPrint which allows you to print directly to the printer over the network and to monitor the progress of the print. For details on downloading and installing see [here](https://github.com/fieldOfView/Cura-OctoPrintPlugin).
+
+![](https://ibin.co/4s3TwmXbtjgM.png)
 
 NB. You will need to get an "API key" from OctoPrint to allow you to drive it remotely. If you have any trouble with this see one of the DoES organisers or contact @embedded_iot.
 
