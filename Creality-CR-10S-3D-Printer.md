@@ -1,5 +1,7 @@
 # Specification
 
+![](https://ibin.co/4s3BD1DJG6lU.jpg)
+
 |               |               | Default       |
 | ------------- | ------------- | ------------- |
 | Min. Layer Thickness | 0.1 mm (in some cases 0.05 mm)  | |
