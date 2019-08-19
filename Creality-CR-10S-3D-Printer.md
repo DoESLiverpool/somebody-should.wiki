@@ -30,7 +30,7 @@ I bought the printer via Amazon at around £360. When investigating be a little 
 
 The printer currently in use at DoES is the 2nd Creality CR-10S we've had. The first failed after a few months with a heating error. JR investigated and it appeared the bed heating connector was under-specified for the current going through it. The solder on the connector was melting and eventually we believe the MOSFET gave out. This appears to be a problem others have had with the printer. ref: [here](https://www.thingiverse.com/groups/creality-cr-10/forums/general/topic:29148)
 
-We need to keep an eye on this problem and if it starts to re-occur we may need to chagne out the MOSFET or some such. Currently the connectors at the back are at a nominal room temperature but we should keep checking these.
+We need to keep an eye on this problem and if it starts to re-occur we may need to change out the MOSFET or some such. Currently the connectors at the back are at a nominal room temperature but we should keep checking these.
 
 # Hardware Build
 
@@ -68,7 +68,7 @@ The process is quite simple. Download an update utility XLoader, the firmware bi
 
 ## Bed Levelling
 
-### Manual Levelling
+### Physical Bed Levelling
 
 - Get a post-it note. We are going to put this underneath the print head at various positions around the glass base to check that we have the right distance between the head and the surface of the glass. If you can move the post it note around underneath the head freely you have too much distance. If you can't move the post it note at all you have too little distance. At the correct distance you should be ablet to move the paper around and feel some "grab" from the head.
 
@@ -100,6 +100,11 @@ This should give you a first approximation to a level bed which may be good enou
 
 ### Software Mesh Levelling
 
+Now that you have a first pass with the physical bed levelling you can, if you wish, configure the software mesh bed levelling. What you're doing here is telling the 3D printer firmware to modify print heights as it goes along based on where the head needs to be within the build volume.
+
+So restart the bed levelling process as above. But this time instead of turning the wheels underneath the bed use the knob to raise or lower the head a little until you get the "grab" on your post-it note at each of the nine locations on the bed.
+
+As it finishes it will beep to show you that the values have been stored.
 
 ### Calbration Print
 
