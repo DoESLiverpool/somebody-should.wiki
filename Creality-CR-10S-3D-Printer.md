@@ -9,6 +9,15 @@
 | Compatible filaments | PLA, TPU, Wood, Copper, Rubber  | |
 | Standard Print Size | 300 x 300 x 400 mm | |
 
+# Recommended Print Settings
+
+These may need to change dependent on filament in use but these figures are a good start
+
+| PLA           |               |
+| ------------- | ------------- |
+| Nozzle Temperature | 215  | |
+| Bed Temperature | 65  | |
+
 # Background
 
 AlexL bought this in on advice from JohnC as it's a keenly priced printer that can give good results. It's a "technician's" printer in the sense that it needs some tweaking and some tender loving care to get the best out of it. It's extremely moddable so fits well with the DoES ethos.
