@@ -6,7 +6,8 @@
 | ------------- | ------------- | ------------- |
 | Min. Layer Thickness | 0.1 mm (in some cases 0.05 mm)  | |
 | Printing Precision | ±0.1 mm  | |
-| Nozzle Diameters | 0.2 mm, 0.3 mm, 0.4 mm  | 0.4mm 
+| Nozzle Diameters | 0.2 mm, 0.3 mm, 0.4 mm  | 0.4mm |
+| Filament Size | 1.75mm | |
 | Printing Speed | ≤200 mm/s | |
 | Compatible filaments | PLA, TPU, Wood, Copper, Rubber  | |
 | Standard Print Size | 300 x 300 x 400 mm | |
