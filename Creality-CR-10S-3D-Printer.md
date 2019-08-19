@@ -20,9 +20,15 @@ These may need to change dependent on filament in use but these figures are a go
 
 # Background
 
-AlexL bought this in on advice from JohnC as it's a keenly priced printer that can give good results. It's a "technician's" printer in the sense that it needs some tweaking and some tender loving care to get the best out of it. It's extremely moddable so fits well with the DoES ethos.
+AlexL bought this in on advice from JohnC as it's a keenly priced printer that can give good results. 
+
+It's a "technician's" printer in the sense that it needs some tweaking and some tender loving care to get the best out of it. It's extremely moddable so fits well with the DoES ethos.
 
 I bought the printer via Amazon at around £360. When investigating be a little careful as there's an older version of the CR10-S which is cheaper and a newer version with dual Z-axis and a filament-out light sensor.
+
+The printer currently in use at DoES is the 2nd Creality CR-10S we've had. The first failed after a few months with a heating error. JR investigated and it appeared the bed heating connector was under-specified for the current going through it. The solder on the connector was melting and eventually we believe the MOSFET gave out. This appears to be a problem others have had with the printer. Ref: [here](https://www.thingiverse.com/groups/creality-cr-10/forums/general/topic:29148)
+
+We need to keep an eye on this problem and if it starts to re-occur we may need to chagne out the MOSFET or some such. Currently the connectors at the back are at a nominal room temperature but we should keep checking these.
 
 # Hardware Build
 
