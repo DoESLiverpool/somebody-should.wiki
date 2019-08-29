@@ -53,7 +53,7 @@ Corel Draw X5: unlicensed trial - DFKJS-DFJKS-DFJK49-DFK (yet to try)
 
 Corel Draw X4: license key is DR14R22-TJ4SD4U-E7ZQY39-5X8BUUU
 
-Sublimation Printer "Bella" drivers - follow procedure [here](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)) 
+Sublimation Printer "Bella" drivers - follow procedure [here](https://github.com/DoESLiverpool/somebody-should/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)) 
 
 # Device Support Software
 
