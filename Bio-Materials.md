@@ -1,6 +1,6 @@
 ## Bio Materials Wearables Technology Sub Group
 A page to document the Wearable Tech Groups experiments with biomaterials
-Find out more on the [Bio Blog](https://github.com/DoESLiverpool/wiki/wiki/Bio-Blog-Summer-2018)
+Find out more on the [Bio Blog](https://github.com/DoESLiverpool/somebody-should/wiki/Bio-Blog-Summer-2018)
 
 ![First Experiments Scoby Doby DoES!](http://domesticscience.org.uk/wearables/ScobyDobyDoES.png)
 
