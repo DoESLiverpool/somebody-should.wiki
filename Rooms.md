@@ -24,7 +24,7 @@ _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise i
 Working clockwise from this door are the following spaces:
 
 ### Alcove
-Home to our [Vinyl cutter](https://github.com/DoESLiverpool/wiki/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/wiki/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/wiki/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/wiki/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/wiki/wiki/Heatpress). This space also is now home for our Mailboxes.
+Home to our [Vinyl cutter](https://github.com/DoESLiverpool/somebody-should/wiki/RolandVinylCutter), [sublimation printer](https://github.com/DoESLiverpool/somebody-should/wiki/Ricoh-3110DN-Sublimation-Printer-(Bella)), [sticky label printer](https://github.com/DoESLiverpool/somebody-should/wiki/Sticky-Label-printer), [mug heat press](https://github.com/DoESLiverpool/somebody-should/wiki/Mug-Heat-Press-(Hettie)), [heat press](https://github.com/DoESLiverpool/somebody-should/wiki/Heatpress). This space also is now home for our Mailboxes.
 ### Metal working room
 Contains the [[Arcitype]] and a new CNC router. This room also has a collection of hand and power tools for metalworking and woodworking, including a small bandsaw, bench sander, Fret saw, router and Drill Press.
 ### Benches between metal working room and laser cutter/wood working room
@@ -32,7 +32,7 @@ Holds strip heater, and injection moulder, in addition to a large collection of 
 ### Laser workshop
 See [[LaserCutting]]
 ### Along the window wall
-There are desks set up for Sewing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/wiki/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/wiki/wiki/ElectronicsEquipment#oscilloscopes), and PCB construction area.
+There are desks set up for Sewing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Electronics-Equipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
 Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the "Visitors" calendar).
 
