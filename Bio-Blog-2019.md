@@ -1,16 +1,49 @@
-### Tuesday 26th February
+## Tuesday 27th August 2019
 
-## DIY Microfluidics
 
-<img src="https://domesticscience.org.uk/wearables/images/microfluidics.jpg" width="800">
 
-We spent a bit of time experimenting with DIY microfluidics from [this Science Practice blog](https://www.science-practice.com/blog/2015/01/29/low-tech-microfluidics/) before we start trying to make some of the cool stuff on [Metafluidics](https://metafluidics.org/) We hand cut slits in double sided tape and mylar OHP sheet with scalpels as described in that post to see if we could reliably move food coloring from a reservoir. We then experimented using [Harry Plotter](https://github.com/DoESLiverpool/somebody-should/wiki/HarryPlotterVinylCutter) the vinyl cutter to cut out simplified channels based on the [Indus River Basin](https://en.wikipedia.org/wiki/File:Indus_river.svg). Not quite got the settings right to cut channels properly
+### Algae Microfluidics @DoESLiverpool
 
-We imagined how wearable materials could act like 'pumps' for moving around coloured fluids through the capillary action of the microfluid channels so the fabric patterns would change over time. Maybe some fluids are clear but then mix together and make colours on reacting.
 
-We imagined what tiny creatures like [Vorticella](https://en.wikipedia.org/wiki/Vorticella) could live in these tiny channels if you made them extensive and provided food, movement pumping nutrients around a living garment. 
+<img src="https://domesticscience.org.uk/criticalkits/images/PLA_Micro_Star.png">
 
-## Tuesday 23rd April
+
+Picked up PDMS for the Wearables Evening at DoESLiverpool on [Algae Microfluidics](https://www.instagram.com/p/B1jQdornYz-/)
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/1.jpg" width="300">
+
+We prepared a slide with a microfluidic environment moulded from pouring mixed PDMS onto old vinyl records, then spinning in a centrifuge to get a thin layer. In a dust free fume cupboard we gently cut a section from the set & spun PDMS and laid 'grooves up' onto a slide and placed a protective cover on top. When the sample is ready we put 0.05 ml of the algae solution ontop and drop a coverslip until Netwon's rings form around the environment, trapping algae in the silicon 'grooves' to observe them. 
+
+<img src="https://raw.githubusercontent.com/cheapjack/BlackBoxGolf/master/images/pdms_vinyl_euglena.jpg" width="600">
+
+Above is an image from a pre-prepared [Foldscope](https://foldscope.com) also visible [here on @cheapjack's model organisms webpage](https://domesticscience.org.uk/criticalkits/euglena.html).
+
+This is a method for model organism observation developed by microbiologist, biotechnologist and engineer [Alexandre Benedetto](https://www.lancaster.ac.uk/health-and-medicine/about-us/people/alexandre-benedetto) inspired by an article in [The Worm Breeders Gazette](http://wbg.wormbook.org/2017/07/18/immobilizing-nematodes-for-live-imaging-using-an-agarose-pad-generated-with-a-vinyl-record/)
+
+Next we are looking at using a mix of micromilled aluminium moulds for recycled Polyproplene, which we make impressions from (made in-DoES on the CNC mill) and 'found' moulds made from taking impressions from the markings and logos of discarded integrated circuits.  We are expermenting to see what simple methods we could use to make microfluidic kits. Thanks to @arthrowls Offcut of Polypropylene `PP` &#9847; moulded to milled aluminium in the last Plastic Playday
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/2.jpg" width="300">
+
+We poured in our mix of PDMS
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/3.jpg" width="300">
+
+Experimented with painting a layer of mixed PDMS on an offcut of 3d printed PLA rafting
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/4.jpg" width="300">
+
+Experimented with making an impression of the chip on an old ESP24
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/5.jpg" width="300">
+
+Experimented with a chip on a dead PiZero
+
+<img src="https://domesticscience.org.uk/criticalkits/images/PP/6.jpg" width="300">
+
+Left to set. Did not come away from material well, bit flaky, yet to check under the microscope
+
+
+## Tuesday 23rd April 2019
 
 ### Ethical Microscope re-cut
 
@@ -49,3 +82,14 @@ We discussed the idea of a wearable bracelet with some kind of microfluidic pump
 
 Ultimately @cheapjack wants to make wearable devices that are environments for tiny living protists and make ways to make them visible. The protist wristbands are a starting point heading toward other ideas like a microfluidic bomber jacket where your movement acts like a pump, a **Peristaltic Jacket**
 
+### Tuesday 26th February
+
+## DIY Microfluidics
+
+<img src="https://domesticscience.org.uk/wearables/images/microfluidics.jpg" width="800">
+
+We spent a bit of time experimenting with DIY microfluidics from [this Science Practice blog](https://www.science-practice.com/blog/2015/01/29/low-tech-microfluidics/) before we start trying to make some of the cool stuff on [Metafluidics](https://metafluidics.org/) We hand cut slits in double sided tape and mylar OHP sheet with scalpels as described in that post to see if we could reliably move food coloring from a reservoir. We then experimented using [Harry Plotter](https://github.com/DoESLiverpool/somebody-should/wiki/HarryPlotterVinylCutter) the vinyl cutter to cut out simplified channels based on the [Indus River Basin](https://en.wikipedia.org/wiki/File:Indus_river.svg). Not quite got the settings right to cut channels properly
+
+We imagined how wearable materials could act like 'pumps' for moving around coloured fluids through the capillary action of the microfluid channels so the fabric patterns would change over time. Maybe some fluids are clear but then mix together and make colours on reacting.
+
+We imagined what tiny creatures like [Vorticella](https://en.wikipedia.org/wiki/Vorticella) could live in these tiny channels if you made them extensive and provided food, movement pumping nutrients around a living garment. 
