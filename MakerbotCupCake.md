@@ -8,7 +8,6 @@ Quick links: [[Usage|MakerbotCupCake#using the machine]] • [[Troubleshooting|M
 
 > Help wanted: The machine needs some work, as does the documentation on this page.
 >  
-> The [original version of this page](https://github.com/DoESLiverpool/wiki/wiki/MakerbotCupCake/37c6c3f5dd9024152dbae8f836d160be928b167d) contains additional information, including idea for fixing or improving the machine, but much of it is out of date.
 
 # Overview
 
