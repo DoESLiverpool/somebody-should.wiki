@@ -108,7 +108,7 @@ If you find the cuts are still not quite right, the blades might need replacing;
 
 ### Step 5: Print the vector
 
-The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/wiki/wiki/PC-Systems) next to the cutter:
+The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/somebody-should/wiki/PC-Systems) next to the cutter:
 
 * Turn it on, and login as user `does-roland-pc` and password `bubblino`.
 * Plug in your USB drive
