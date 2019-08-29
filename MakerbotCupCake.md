@@ -13,7 +13,7 @@ Quick links: [[Usage|MakerbotCupCake#using the machine]] • [[Troubleshooting|M
 
 This machine allows you to 3D print plastic objects.
 
-It's a very old machine that doesn't get used much these days - most people the modern [[Ultimaker|https://github.com/DoESLiverpool/wiki/wiki/Ultimaker]] or [[Up3d|Up3dPrinter]] printers.
+It's a very old machine that doesn't get used much these days - most people the modern [[Ultimaker|https://github.com/DoESLiverpool/somebody-should/wiki/Ultimaker]] or [[Up3d|Up3dPrinter]] printers.
 
 If you want to get the Cupcake up and running, you're best chatting to Julian Todd.
 
