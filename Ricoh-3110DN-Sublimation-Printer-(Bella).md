@@ -20,7 +20,7 @@ T-SHIRTS - We have a limited number of plain white t-shirts available at £6 eac
 
 # Printer Setup
 
-The printer commissioned at DoES is set up for sublimation printing (i.e. sublimation inks and sublimation printer are loaded into the paper). As such it is **not** suitable for non-sublimation printing, but there are plenty of other [office printers](https://github.com/DoESLiverpool/wiki/wiki/OfficePrinters) around for that!
+The printer commissioned at DoES is set up for sublimation printing (i.e. sublimation inks and sublimation printer are loaded into the paper). As such it is **not** suitable for non-sublimation printing, but there are plenty of other [office printers](https://github.com/DoESLiverpool/somebody-should/wiki/OfficePrinters) around for that!
 
 The printer driver is now set up on Gerald, so it's probably easiest to copy your design and print it from there. At present (03/08/2017) the printer is on the DoES internal network at IP address **192.168.0.15**.
 
