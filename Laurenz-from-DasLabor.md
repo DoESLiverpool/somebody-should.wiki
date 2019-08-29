@@ -2,7 +2,7 @@
 
 <img src="https://lh6.googleusercontent.com/-jMqGHdA3hJM/U6b-w6K4cGI/AAAAAAAADxU/ScW5bA3YchE/w929-h522-no/IMG_20140622_180437700.jpg" width="400">
 
-Marcus one of the directors of [Das Labor](https://wiki.das-labor.org/w/LABOR_Wiki) sent me some really sad news that Laurenz who took part in my [Public Engineering](https://github.com/DoESLiverpool/wiki/wiki/PublicEngineering) project which was an exchange between DoES and DasLabor in 2014, now aged 23 was tragically murdered outside their hackspace in Bochum in September 2018. 
+Marcus one of the directors of [Das Labor](https://wiki.das-labor.org/w/LABOR_Wiki) sent me some really sad news that Laurenz who took part in my [Public Engineering](https://github.com/DoESLiverpool/somebody-should/wiki/PublicEngineering) project which was an exchange between DoES and DasLabor in 2014, now aged 23 was tragically murdered outside their hackspace in Bochum in September 2018. 
 
 I've included Laurenz' obituary that Marcus wrote, followed by my reflections on the project he did with us. I felt to be part of our permanent wiki was some sort of fitting tribute, although Sean Gleeson and I have also decided to include him as a brick on our wall of heroes. 
 
