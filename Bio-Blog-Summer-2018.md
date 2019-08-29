@@ -40,7 +40,7 @@ We're hoping to get more SCOBYs from a local supplier (@healthygutcompany) towar
 
 Also the [Cork recipe](http://materiom.org/recipe/40) looks like a good next experiment. We are thinking or a plant pot prototype so house plants can be planted outside and just grow through the pot.
 
-You can see how we got on with the [cork composite here](https://github.com/DoESLiverpool/wiki/wiki/BioMaterial-Blog-Cork-Agar-Starch-Composite)
+You can see how we got on with the [cork composite here](https://github.com/DoESLiverpool/somebody-should/wiki/BioMaterial-Blog-Cork-Agar-Starch-Composite)
 
 <img src="http://materiom.org/storage/public/uploads/media/Rx8xGcrvNRPa2Y45hlggceyWQsJxKCoiU1u7NN0l.jpeg" width=600>
 
