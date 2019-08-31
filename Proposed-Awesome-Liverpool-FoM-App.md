@@ -31,3 +31,19 @@ Volunteers at DoESLiverpool will design and fabricate special Festival Of Mainte
 ### Tell us a little about yourself
 
 The Festival of Maintenance is a festival born in Liverpool in DoESLiverpool from the local and national makerspace community initiated notably by engineer Laura James and other DoES community members. DoES member & researcher Ross Dalziel and DoES co-director Jackie Pease have been helping support the Festival of Maintenance project which first took place in London 2018, now back 'home' to give a space to the resilient voices who maintain different parts of our world.
+
+### How does your project meet our four criteria? 1. Solve a problem. 2. Have a budget – and stick to it. (please detail budget)3. Bring joy. 4. Local.
+
+ 1. Solve a problem
+
+The big problem is how to make maintenance as exciting as the myths of the lone maker and disrupting innovator, which are increasingly in question. How we look after and tell stories about the material and social structure of our local worlds is arguably more important than what we do to make brand new; indeed without the unsung heroes of maintenance there would be no world to disrupt and no people to support new ideas. Nobody makes alone.
+
+ 1. Budget. 100 people £5 per head for the welcome pack. Leftovers re-cycled or re-used or shared.
+
+ 1. Bring Joy. Festival of Maintenance is non-profit and run on a tight budget. We'd like to be able to make it more welcoming and also consider the ethics of conference making, not do business as usual including how we feed and care for participants. We want to celebrate the joy of maintenance of relationships: the relationships between co-workers, community and the web of things that support us all.
+
+ 1. DoESLiverpool want real impact from supporting the project as do the Festival organisers: we want this welcome pack to support this locally by 
+
+ * Kick starting a local Repair Café or similar at DoESLiverpool
+ * Widen local networks to support each other, build and maintain local supply chains
+ * Once you think about maintenance you see it everywhere, We want to share and spread that story.
