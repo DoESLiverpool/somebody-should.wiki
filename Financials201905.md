@@ -32,6 +32,7 @@ Increase in grant income is pledge payments for the hardware to get the bigger l
 
 ### less Admin Expenses: £4,129.00
 - Office Costs: £1,614.00
+    * Electricity: £358.18
 - Rent: £1,740.00
 - Web Hosting: £24.00
 - Computer Software: £30.00
