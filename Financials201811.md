@@ -33,6 +33,7 @@ Unusual outgoings included carpets in Room 29 and a new laser tube for Gerald.
 
 ### less Admin Expenses: £3,825.00
 - Office Costs: £1,371.00
+    * Electricity: £558.58
 - Rent: £1,740.00
 - Web Hosting: £15.00
 - Computer Software: £30.00
