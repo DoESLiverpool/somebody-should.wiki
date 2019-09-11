@@ -1,3 +1,37 @@
+
+## Tuesday 10th September 2019
+
+### Not Lab-on-a-chip but **Lab-** ***from*** **-a-chip**
+
+<img src="https://domesticscience.org.uk/criticalkits/images/ESP_Euglena.jpg" width="600">
+
+[Critical Kit PDMS tweet](https://twitter.com/CriticalKits/status/1171435079953833985)
+
+Ross Looked at the PDMS imprints from the IC's of a discarded ESP32 and Pi Zero from previous week
+
+Ross worked on an idea for a series of PDMS 'stickers' that can be added to the foldscope with little environments on them for critters.
+
+![Foldscope Sticker packs](https://domesticscience.org.uk/criticalkits/images/FoldscopeStickers.jpg)
+
+### Repair Cafe
+
+Jackie & Mike worked on the repair cafe planning
+
+### Cleaning and Clearing
+
+We consolidated, cleaned, tidied and labelled the wearables/bio-material kit storage ready for sorting out the community storage near the fire exit and accessible toilet.
+
+### Wearables Planning
+
+Laura and Jackie sorted out a directory of images that could be used for tweeting and 'gramming about future Wearable meetups.
+
+We decided to plan out a series of workshops that we charge for, some of which build on each other with something to take away each workshop. Basically a workshop that would synthesise Jackie, Laura & Ross' interests and knowledge in a friendly fun way
+
+ * Microbit Wearable
+ * Stretch Sensors
+ * DIY bio-microfluidics
+
+
 ## Tuesday 27th August 2019
 
 
