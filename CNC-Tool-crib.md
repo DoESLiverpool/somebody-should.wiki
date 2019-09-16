@@ -34,6 +34,7 @@ Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 - 2019-08-05: cut a bracket out on  speed 800, spindle ~17000, off a 4mm thick aluminium sheet. G-code generated from FreeCad and @goatchurchprime's Kinetic postprocessor.
 - 2019-08-11: more instances of the same bracket, about 1/2 hour worth of continuous flawless cutting.
 - 2019-08-12: cut from a 1.5mm aluminium sheet, 0.1mm plunge depth, spindle ~7000 rpm, speed 350.  Cutting really nicely.  Aluminium fully taped down with screws.  Air pump on.
+**One of the T9 appears to be missing since 2019-09-14**
 
 ### T10
 Holz Alu/Kunsstoff 1mm tools, original with Kinetic-NC machine
