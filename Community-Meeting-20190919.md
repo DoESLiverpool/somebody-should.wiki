@@ -1,4 +1,4 @@
-Attendees: 
+Attendees: JP, AM, ZZ, MG, JT, Nuclear S, PH, AL, JR
 
 ## Review of/actions from last meeting
 
@@ -65,5 +65,10 @@ We’re organising a [Global GovJam](https://www.eventbrite.co.uk/e/liverpool-go
 
 We’re looking at hosting or running a jewellery workshop.
 
+Paul from the Fashion Hub bar has invited DoES to display something pretty during their monthly club night. First one is this coming Saturday. JP was thinking of taking the Fernanda Wing.
+
+ACTION: AL to do a run to the tip with spare stuff off the "stale, last chance" table.
+
 ## Confirm time & date of next meeting
 
+7pm Thursday 17th October
