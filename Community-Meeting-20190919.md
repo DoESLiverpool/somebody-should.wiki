@@ -45,16 +45,25 @@ Repair Café – Sunday 29th September:
 * MG has bought a starter kit from repaircafe.org which includes lots of useful resources and guidance.
 * Still looking for more volunteers, including someone who’s happy to run a "reception desk" to welcome people and get them filling in their form.
 * SG wants help doing an audit of materials that we’ve already got, that’ll be useful, and what we might need to get.
+* SG to decide on a date for the second one, so we can tell people when they turn up to the first one.
+
+Synthesiser Meet – Saturday 12th October (Maker Day)
+
+Liverpool Open Studios – Saturday 12th October (Maker Day) – DoES Liverpool will already been open for Maker Day, but this specific day, we’ll be taking part in LOSt, so we’ll be in their guide, and new people might turn up. JP suggests that people might want to use it as an opportunity to sell some crafty items?
 
 ## Finances
 
-
+Our finances were quite good, making roughly a profit of £1000 a month, until we got our business rates bill. Unexpectedly, we’re paying significantly more per square metre than we were in Gostins (and more than other buildings nearby), and since our new space is bigger than the old space too, we’re no longer getting Small Business relief. We also need to pay back-dated rates. JM, SG, and AM are working to reduce the financial impact of this, including discussing payment plans, meeting the local councillors, applying for discretionary relief, and contesting the valuation. We’re coordinating with the other tenants in the building, since they too have been shocked at the high valuations for their units.
 
 ## Promotion
 
+Repair cafe has generated a lot of interest – especially on Facebook and Instagram.
 
 ## AOB
 
+We’re organising a [Global GovJam](https://www.eventbrite.co.uk/e/liverpool-govjam-tickets-71890822385) at DoES on Wednesday 23rd and Thursday 24th October (during the day).
+
+We’re looking at hosting or running a jewellery workshop.
 
 ## Confirm time & date of next meeting
 
