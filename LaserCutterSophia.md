@@ -165,6 +165,7 @@ Solutions to common problems are listed further down this page - if they don't h
 
 * Check your filename and folder names in the path to that file to make sure they are using only basic alphanumeric (a-z, A-Z, 0-9) characters; non-ASCII characters cause the problem (it will look like it's imported, but no shapes appear)
 * Renaming the offending file/folder to use basic characters will fix the issue
+* Make sure you open your DXF using File > Import in the LaserCut software, if you try to open the file directly from Windows Explorer you'll just get a blank document.
 
 # Maintenance
 
