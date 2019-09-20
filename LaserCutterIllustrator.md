@@ -15,6 +15,7 @@ Illustrator is not installed on any of the PCs at DoES Liverpool. But if you’v
 * Saving as a DXF will ignore everything apart from the Stroke applied to objects.
 * Saving as a DXF will ignore the _thickness_ of strokes, but the _colour_ of the strokes will be retained and recongised by the LaserCut software running on the laser room PCs.
 * There’s no concept of “Groups” or “Layers” in a DXF, so you should use Stroke colours group / differentiate your objects.
+* Symbols will be ignored, so they need to be broken apart first. Right click and choose "Break link to symbol"
 
 ## Want to use Inkscape instead?
 
