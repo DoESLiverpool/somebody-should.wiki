@@ -2,7 +2,7 @@ There are a number of ESP8266 and ESP32 devices in operation connecting to the M
 
 |Device name   | mac-address       | ipnumber    | sensor      | location | code | date | 
 |--------------|-------------------|-------------|-------------|-------------------|------|------|
-| whitesp      |                   | 10.0.31.34  | IR temp     | Room 29           | [JMDN/P/IR](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb) | 2019-05-01 | 
+| whitesp      | B4:E6:2D:8C:1F:AD | 10.0.37.129  | IR temp    | Room 29           | [JMDN/P/IR](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/IRtemp_to_mqtt.ipynb) | 2019-09-21 | 
 | esp8266LOLIN | 2C:3A:E8:0F:1D:C7 | 10.0.31.229 | LED ticker  | Room1 main window | [JMDN/P/LED](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/projects/esp8266_mqtt_LED_panel.ipynb) | 2019-06-24 |
 | esp32co2     | B4:E6:2D:8C:1F:B1 | 10.0.32.28  | CO2 ppm     | Room1 TV wall     | [JMDN/SK/Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/Main.ipynb) | 2019-06-22 |
 | esp8266B     | EC:FA:BC:A7:A8:07 | 10.0.35.194 | Temp strng  | Room1-29 window   | [JMDN/SK/esp8266_Main](https://github.com/goatchurchprime/jupyter_micropython_developer_notebooks/blob/master/Sensor_Kennel/esp8266_MQTT_Main.py.ipynb) | 2019-06-28 |
