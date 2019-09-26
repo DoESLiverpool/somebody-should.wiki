@@ -1,3 +1,27 @@
+## Tuesday 24th September 2019
+
+
+@cheapjack and @jackie1050 Planned some workshops and supporting kits that bridge some of the interests across the  Wearables group, building on what we've done before our different interests. These workshops would be a small income stream for DoES but really attracting more peope to use our facilities and desks.
+
+A mix of [ProtestsForProtists](https://github.com/cheapjack/ProtestsForProtists) and [What DoES Health Look Like (WDHLL)](https://github.com/DoESLiverpool/what-does-health-look-like/) with some of the [Bio Materials Work](https://github.com/DoESLiverpool/somebody-should/wiki/Bio-Blog-2019)
+
+## Workshops
+
+Buy the kit and workshop place and then participate in the workshops over 4 weeks to build a wearable bio-illuminator sensor badge
+
+<img src="https://domesticscience.org.uk/criticalkits/images/WearableBioLEDKit1.jpg" width="600">
+
+1. Make and test Pressure Sensor using a Microbit
+Following the [WDHLL pressure sensor build](https://github.com/DoESLiverpool/what-does-health-look-like/tree/master/pressure-sensor)
+1. Connect Microbit and sensor to P5.js
+We will use [jackie1050's & zarinos test processing sketches](https://www.openprocessing.org/user/139031) and experiment with p5.js
+
+<img src="https://domesticscience.org.uk/criticalkits/images/WearableBioLEDKit2.jpg" width="600">
+
+3. Make a bio-illuminator for viewing microorganisms on the DoES Microscope and Foldscopes using 4 LEDs and a circuit of Timer chips and adjustable switches to programme a sequence of LED illumination to 'control' light sensitive algae on a platform compatible with a standard microscope slide.
+
+4. Make a wearable in the spirit of [PCB Badge culture](https://badge.emfcamp.org/wiki/Main_Page) to enclose the `555` circuit, act as a bio-illuminator and a name badge when no organisms are required.
+
 
 ## Tuesday 10th September 2019
 
