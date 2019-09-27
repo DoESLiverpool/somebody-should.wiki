@@ -6,22 +6,45 @@
 A mix of [ProtestsForProtists](https://github.com/cheapjack/ProtestsForProtists) and [What DoES Health Look Like (WDHLL)](https://github.com/DoESLiverpool/what-does-health-look-like/) with some of the [Bio Materials Work](https://github.com/DoESLiverpool/somebody-should/wiki/Bio-Blog-2019)
 
 ## Workshops
-
-Buy the kit and workshop place and then participate in the workshops over 4 weeks to build a wearable bio-illuminator sensor badge
+The idea is to buy a ticket to the workshops ran over 4-6 weeks to build a **Wearable Bio-illuminator Sensor Badge**. It's meant to be a way of covering alot of what Wearables has done so far, and is like a synthesis of the interests of the core group of @jackie1050 @cheapjack & Laura Pullig. This refers to the tradition of open source [PCB Name Badge Making](https://badge.emfcamp.org/wiki/Main_Page) at Tech conferences that @amcewen told us about. Aswell as it being something workshop participants take away, we can make more for any future conferences that take place at DoES or events the community take part in
 
 <img src="https://domesticscience.org.uk/criticalkits/images/WearableBioLEDKit1.jpg" width="600">
 
-1. Make and test Pressure Sensor using a Microbit
-Following the [WDHLL pressure sensor build](https://github.com/DoESLiverpool/what-does-health-look-like/tree/master/pressure-sensor)
-1. Connect Microbit and sensor to P5.js
-We will use [jackie1050's & zarinos test processing sketches](https://www.openprocessing.org/user/139031) and experiment with p5.js
+1. **Session 1** Make & test a DIY Wearable Pressure Sensor using a Microbit
+![Skill Covered](https://img.shields.io/badge/skill-making-red.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-electronics-green.svg?longCache=true&style=plastic)
+ * Follow the [WDHLL pressure sensor build](https://github.com/DoESLiverpool/what-does-health-look-like/tree/master/pressure-sensor)
+ * Decide on where and how to wear it
+
+1. **Session 2** Connect Microbit and sensor to P5.js and experiment with code
+![Skill Covered](https://img.shields.io/badge/skill-dataVisualisation-yellow.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-JavaScript-blue.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-making-red.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-electronics-green.svg?longCache=true&style=plastic)
+
+ * We will borrow the microbits from Laura's [What DoES Health Look Like (WDHLL)](https://github.com/DoESLiverpool/what-does-health-look-like/) to learn and experience coding for data visualisation.
+ * We'll start with an introduction to Mircobits as it's a good way in to code for newcomers.
+ * We'll introduce peope to P5.js, a javascript implementation of the popular Processing programming language.
+  * Use [jackie1050's & zarinos test openprocessing sketches](https://www.openprocessing.org/user/139031) and experiment with P5.js.
 
 <img src="https://domesticscience.org.uk/criticalkits/images/WearableBioLEDKit2.jpg" width="600">
 
-3. Make a bio-illuminator for viewing microorganisms on the DoES Microscope and Foldscopes using 4 LEDs and a circuit of Timer chips and adjustable switches to programme a sequence of LED illumination to 'control' light sensitive algae on a platform compatible with a standard microscope slide.
+3. **Session 3** Make a bio-illuminator for viewing microorganisms on the DoES Microscope and Foldscopes
 
-4. Make a wearable in the spirit of [PCB Badge culture](https://badge.emfcamp.org/wiki/Main_Page) to enclose the `555` circuit, act as a bio-illuminator and a name badge when no organisms are required.
 
+![Skill Covered](https://img.shields.io/badge/skill-making-red.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-electonics-green.svg?longCache=true&style=plastic)
+
+ * We'll use 4 LEDs and a circuit of `555` Timer chips and adjustable switches to programme a sequence of LED illumination to 'control' light sensitive algae, *Eugelena gracilis* on a platform compatible with a standard microscope slide.
+
+4. **Session 4** Make our bio-illuminator wearable and test with our algae friends
+
+![Skill Covered](https://img.shields.io/badge/skill-making-red.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-sewing-orange.svg?longCache=true&style=plastic)
+![Skill Covered](https://img.shields.io/badge/skill-microscopy-black.svg?longCache=true&style=plastic)
+ * Enclose the `555` circuit in fabric
+ * Test it as a bio-illuminator
+ * Make sure it also works as a name badge when no organisms are available. As our algae are only 100 nm long they can easily live between the writing that is done on the writable microscope slide
 
 ## Tuesday 10th September 2019
 
