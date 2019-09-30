@@ -17,6 +17,7 @@ The ESPURNA-XXXXX is the last three bytes of the mac-address in hex and used to 
 | ESPURNA-8DFE16 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Adam        | 10.0.38.7    | Y |
 | ESPURNA-5483B8 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | CNC Machine           | 10.0.38.6    | Y |
 | ESPURNA-6821B6 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Fridge                | 10.0.38.5    | Y |
+| ESPURNA-B1DB1E | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Creality CR10_S       | 10.0.38.109  | Y |
 
 ## Operating through a webpage or MQTT
 
