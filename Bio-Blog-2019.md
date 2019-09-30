@@ -5,7 +5,7 @@
 
 A mix of [ProtestsForProtists](https://github.com/cheapjack/ProtestsForProtists) and [What DoES Health Look Like (WDHLL)](https://github.com/DoESLiverpool/what-does-health-look-like/) with some of the [Bio Materials Work](https://github.com/DoESLiverpool/somebody-should/wiki/Bio-Blog-2019)
 
-## Workshops
+## Wearable Bio-Illuminator Sensor Badge Workshops
 The idea is to buy a ticket to the workshops ran over 4-6 weeks to build a **Wearable Bio-illuminator Sensor Badge**. It's meant to be a way of covering alot of what Wearables has done so far, and is like a synthesis of the interests of the core group of @jackie1050 @cheapjack & Laura Pullig. This refers to the tradition of open source [PCB Name Badge Making](https://badge.emfcamp.org/wiki/Main_Page) at Tech conferences that @amcewen told us about. Aswell as it being something workshop participants take away, we can make more for any future conferences that take place at DoES or events the community take part in
 
 <img src="https://domesticscience.org.uk/criticalkits/images/WearableBioLEDKit1.jpg" width="600">
