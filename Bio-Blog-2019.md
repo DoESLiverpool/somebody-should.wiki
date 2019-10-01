@@ -49,6 +49,7 @@ Here we use well known platforms with extended communities of practice ie. an ac
 Here the 3 of us were interested in exploring physical computing in counterpoint to the previous workshops software layers. We are often frustrated with having to use code to do simple routing or logic that could easily be done with electronic components. Programming with components means you really understand what components do and how they scale up into Integrated circuits and gives a more intimate understanding of the tech we use. 
 
  * We'll use 4 LEDs and a circuit of `555` Timer chips, diodes, logic gates and adjustable [DIP switches](https://uk.farnell.com/w/c/switches-relays/switches/dip-switches-sip-switches/prl/results?st=multi%20position%20switch) to programme a sequence of LED illumination to make attractive 'glyph' patterns for our ID badges, responding to the pressure sensor input and under the right conditions 'control' light sensitive algae, *Eugelena gracilis* on a small fabric or PCB clear fibreglass viewing 'platform' compatible with a standard microscope slide, the [DoES Workshop Microscope](https://github.com/DoESLiverpool/somebody-should/wiki/Microscope) and a [Foldscope](https://www.foldscope.com/) which comes included with the workshop kit (@cheapjack can source these at cost of £2.80 each)
+ * This [555 Timer Learning Site](http://www.555-timer-circuits.com/) is essential reading for us and a good resource to share.
 
 4. **Session 4** Make our bio-illuminator wearable and test with our algae friends
 
