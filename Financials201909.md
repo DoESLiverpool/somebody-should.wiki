@@ -19,7 +19,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Hosted Prince's Trust for a week. Lost two permanent desks and made first payment towards business rates.
+Hosted Prince's Trust for a week. Lost two permanent desks and made first payment towards business rates. Also large electricity bill.
 
 ## Income/Outgoings
 
