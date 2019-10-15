@@ -34,7 +34,7 @@ Few more mailboxes, new flexidesk and workshop member, fabulous fascinators even
 
 ### less Admin Expenses: £3,632.00
 - Office Costs: £1,632.00
-    * Electricity: £361.57
+    * Electricity (May usage): £358.18
 - Rent: £1,740.00
 - Web Hosting: £25.00
 - Computer Software: £98.00
