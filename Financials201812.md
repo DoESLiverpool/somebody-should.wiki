@@ -35,7 +35,7 @@ Merry Christmas!
 
 ### less Admin Expenses: £3,851.00
 - Office Costs: £1,266.00
-    * Electricity: £613.62
+    * Electricity (November usage): 558.58
 - Rent: £1,740.00
 - Web Hosting: £15.00
 - Computer Software: £31.00
