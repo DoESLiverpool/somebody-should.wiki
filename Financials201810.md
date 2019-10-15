@@ -34,7 +34,7 @@ Unusual outgoings included insurance and HR consultancy fees
 
 ### less Admin Expenses: £4,099.00
 - Office Costs: £1,284.00
-    * Electricity: £374.54
+    * Electricity (September usage) £284.75
 - Rent: £1,740.00
 - Web Hosting: £15.00
 - Computer Software: £30.00
