@@ -34,7 +34,7 @@ This included two new desks including a back-dated invoice for one. Also some ro
 
 ### less Admin Expenses: £3,258.00
 - Office Costs: £1,214.00
-    * Electricity: £367.79
+    * Electricity (June usage): £361.57
 - Rent: £1,740.00
 - Web Hosting: £24.00
 - Computer Software: £65.00
