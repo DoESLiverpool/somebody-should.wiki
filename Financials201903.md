@@ -35,7 +35,7 @@ Sale Sharks invoice is responsible for much of the profit but figures don't refl
 
 ### less Admin Expenses: £3,740.00
 - Office Costs: £1,613.00
-    * Electricity: £369.76
+    * Electricity (February usage): £630.14
 - Rent: £1,740.00
 - Web Hosting: £64.00
 - Computer Software: £164.00
