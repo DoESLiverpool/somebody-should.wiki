@@ -13,13 +13,13 @@ The following reflect the overall status of the finances at the end of the month
 - Paypal: £16.88
 - Deposit Account: £1,500.34
 
-### *Liabilities*: £3,650.00
-- Out of Hours Deposits (approximate): £3,650.00
+### *Liabilities*: £3,700.00
+- Out of Hours Deposits (approximate): £3,700.00
 
 
 ## Notes of interest
 
-A new flexidesk member, a large outlay on materials and purchasing parts for laser fume extraction. Also a large electricity bill!
+A new flexidesk member, a large outlay on materials and purchasing parts for laser fume extraction.
 
 ## Income/Outgoings
 
@@ -34,7 +34,7 @@ A new flexidesk member, a large outlay on materials and purchasing parts for las
 
 ### less Admin Expenses: £3,582.00
 - Office Costs: £971.00
-    * Electricity: £367.79
+    * Electricity (July usage): £367.79
 - Rent: £1,740.00
 - Web Hosting: £25.00
 - Computer Software: £429.00
@@ -51,7 +51,7 @@ A new flexidesk member, a large outlay on materials and purchasing parts for las
 
 ### *Operating Profit*: £1,322.00
 
-Generated from a FreeAgent report exported on 2019-09-07 22:04:24 +0100, also summary `financial-summary-201908.yaml`
+Generated from a FreeAgent report exported on 2019-10-15 18:42:55 +0100, also summary `financial-summary-201908.yaml`
 
 More information about this [[FinancialsReport]]
 
