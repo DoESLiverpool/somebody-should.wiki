@@ -50,28 +50,40 @@ Repair Cafe - Will run again on October 27th, we're hoping for it to be as good 
 
 Christmas Party - 14th of December, logistics to follow.
 
-Christmas Decorations Workshop - 8th of December, logistics to follow.
+Christmas Decorations Workshop - 8th of December (light pencil), logistics to follow.
 
 ## Finances
 [[Financials201909]]
 
+We discussed the rates issues. ES raised the point that we should be careful with any surveyor that the valuation could go up as well as down.
+
+The idea is once again raised of opening a Patreon account, and linking that to a newly reinvigorated YouTube channel. ES suggested his kids might be interested in helping with that, and Ant told us that his brother is a YouTuber, so he can speak to him and see if he'd be interested in giving us some advice.
+
 ## Promotion
 
-Running basic skills classes - Julian suggests 3-5 on a Thursday, 'Get to Know' sessions.
+Running basic skills classes - Julian suggests 3-5 on a Thursday, 'Get to Know' sessions. ACTION - SG to find out who would be interested in running classes and what type of things we could run them in. These could be live streamed on YouTube, with the videos also uploaded.
 
-Promotional Pricing
+Promotional Pricing - Couple of open github issues regarding this. SG suggested we could try a 'Get your third month free' promotion, and JP reraised the idea of referral bonus - AM pointed out that the existing member would be free to reject this bonus should they choose to.
 
-How do we better go about promoting what is on?
+How would this work? CH suggested free membership (or pay for membership and your first month is free), SG had proposed a third month free offer, low introductory payments (ala Gym membership)
+
+How do we better go about promoting what is on? At a very simple level, even just asking people to share our events could help a lot.
 
 ## AOB
 
-Helen Campbell to leave DoES
+Helen Campbell to leave DoES - It was agreed that losing Helen is a real blow to the space. From the points Helen raised in her email, we discussed cleanliness as something that can be remedied by us. ACTION - SG to organise Hack the Space day.
 
-Reintroduce Github issues to Community Meetings
+Other items raised were the difference between the workshop - which is expected to be a little chaotic - and the co-working space, where the lack of uniformity makes it look less professional. This is something we can work towards remedying.
 
-Ideas for sheet material storage
+Reintroduce Github issues to Community Meetings - SG has suggested adding a couple of specific Issues per meeting. These can be bumped if time gets tight.
+
+Ideas for sheet material storage - Ties in to the action MG and SG have to organise the storage space. Revisit after that.
 
 An idea was floated to work with school age children on larger projects. We'd have to be wary of safeguarding issues, although that should be handled by the incoming group. The other issue is that it would require someone to lead it.
+
+JP led the welcome to our new director, Laura Pullig, who we are looking forward to bringing a new perspective to everything within the organisation.
+
+MG brought up the mailboxes, and how we should look to have controlled access to the boxes. CH has spoken to a company in Cardiff who make a variety of mailboxes, and, although the price might be a little high, it could be something that would work as a whole Tapestry solution. These can also be leased.
 
 ## Confirm time & date of next meeting
 
