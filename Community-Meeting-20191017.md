@@ -53,6 +53,8 @@ Christmas Party
 
 Running basic skills classes
 
+How do we better go about promoting what is on?
+
 ## AOB
 
 Helen Campbell to leave DoES
