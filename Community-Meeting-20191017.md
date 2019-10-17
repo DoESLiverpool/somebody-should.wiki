@@ -55,6 +55,8 @@ Christmas Party
 
 Helen Campbell to leave DoES
 
+Reintroduce Github issues to Community Meetings
+
 ## Confirm time & date of next meeting
 
 1PM Thursday 21 November
