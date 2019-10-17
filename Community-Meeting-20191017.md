@@ -40,6 +40,8 @@ Liverpool Open Studios
 
 Ladies of Code Hackathon
 
+Global GovJam
+
 Plastic Playgroup
 
 Repair Cafe
