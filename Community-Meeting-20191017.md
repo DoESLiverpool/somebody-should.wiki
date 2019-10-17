@@ -51,6 +51,8 @@ Christmas Party
 
 ## Promotion
 
+Running basic skills classes
+
 ## AOB
 
 Helen Campbell to leave DoES
