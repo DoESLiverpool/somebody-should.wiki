@@ -47,6 +47,7 @@ Repair Cafe
 Christmas Party
 
 ## Finances
+[[Financials201909]]
 
 ## Promotion
 
