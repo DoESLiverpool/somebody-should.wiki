@@ -2,9 +2,9 @@ Attendees:
 
 ## Review of/actions from last meeting
 
-SG to make media mailouts a quarterly thing (Carried over - 2 months)
+SG to make media mailouts a quarterly thing (Carried over - 3 months)
 
-SG to create a list of publications we could send things to - (Carried over - 2 months)
+SG to create a list of publications we could send things to - The list hs been created, and includes radio, tv, magazines, newspapers and blogs. Next step is to find relevant email addresses for those outlets and make first contact.
 
 MG and SG to go through boxes on the storage shelves to get rid of any old ones and make sure everyone who has a membership has a box - (Carried over - 2 months)
 
