@@ -53,6 +53,8 @@ Christmas Party
 
 Running basic skills classes
 
+Promotional Pricing
+
 How do we better go about promoting what is on?
 
 ## AOB
