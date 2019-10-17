@@ -57,6 +57,8 @@ Helen Campbell to leave DoES
 
 Reintroduce Github issues to Community Meetings
 
+Ideas for sheet material storage
+
 ## Confirm time & date of next meeting
 
 1PM Thursday 21 November
