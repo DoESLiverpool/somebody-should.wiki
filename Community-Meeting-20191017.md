@@ -51,7 +51,7 @@ Christmas Party
 
 ## Promotion
 
-Running basic skills classes
+Running basic skills classes - Julian suggests 3-5 on a Thursday.
 
 Promotional Pricing
 
