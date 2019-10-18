@@ -26,7 +26,7 @@ AL to do a tip run with 'Fresh, Stale, Last Chance' items - (Carried forward - 1
 
 ## Recent Events
 
-Festival of Maintenance - The event went well, Adrian and Laura Pullig went on the radio to promote both the Festival and DoES. There is talk that the Festival may come back to Liverpool in the future. There was negative feedback regarding the availability of vegetarian food options.
+Festival of Maintenance - The event went well, Adrian and Laura James went on the radio to promote both the Festival and DoES. There is talk that the Festival may come back to Liverpool in the future. There was negative feedback regarding the availability of vegetarian food options.
 
 CH spoke about the diversity of views on offer, and the variety of different types of maintenance.
 
