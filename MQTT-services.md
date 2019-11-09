@@ -80,7 +80,7 @@ https://github.com/DoESLiverpool/somebody-should/issues/949
 We have the tech to convert live stream to data (eg using a camera looking at the coffee pot).  This needs to be rebuilt.
 
 
-## Old provisioning of the Rpi (before using ballina technology)
+## Old provisioning of the Rpi (before using Balena technology)
 
 See also https://github.com/DoESLiverpool/somebody-should/issues/803
 ```
