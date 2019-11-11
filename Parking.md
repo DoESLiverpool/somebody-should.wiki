@@ -1,6 +1,6 @@
 # Parking
 
-In our new venue in The Tapestry, Kempston Street it is possible to park in the evening for free (after 6pm). 
+On Kempston Street it is possible to park in the evening for free (after 6pm). 
 
 During the day there's expensive on-street parking available for up to two hours (£1.10 per hour), and also these car parks:
 
