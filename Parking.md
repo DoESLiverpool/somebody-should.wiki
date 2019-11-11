@@ -10,7 +10,7 @@ During the day there's expensive on-street parking available for up to two hours
 * Royal Liverpool Hospital - 500 spaces - £3.60 for 2 hours to £9.80 for 24, open 24/7 - [map](https://www.google.com/maps/place/Q-Park+Royal+Liverpool+Hospital/@53.4112957,-2.9677998,18z/data=!4m13!1m7!3m6!1s0x487b2116e7923cef:0xad9cc99c3d404090!2sEpworth+St,+Liverpool+L6+1LY!3b1!8m2!3d53.4112949!4d-2.9668011!3m4!1s0x487b2116e81785c5:0xf96eed6e9fb64144!8m2!3d53.4112957!4d-2.9667713), [more info](https://www.q-park.co.uk/en-gb/cities/liverpool/royal-liverpool-hospital/), 6 minute walk
 * ~~Gildart Street - £3.50/day, open 24 hours (gate closed over out of working hours)~~ Permanently closed!
 
-For the parking controlled by Liverpool Council (all but the Royal Liverpool Hospital), there is an app you can get for your mobile phone that makes parking a little easier (rather than hunting for change). You do play a 20p booking charge though, but you get a useful warning when your parking is due to expire. Details of the app are available on the parking signs for the relevant parking spaces.
+For the parking controlled by Liverpool Council (all but the Royal Liverpool Hospital), there is an app you can get for your mobile phone that makes parking a little easier (rather than hunting for change). You do pay a 20p booking charge though, but you get a useful warning when your parking is due to expire. Details of the app are available on the parking signs for the relevant parking spaces.
 
 | [![](https://image.ibb.co/gq5fPz/map_2.png&width=100)](https://osm.org/go/euf9HhSM_) | 
 | --- |
