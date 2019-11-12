@@ -57,7 +57,7 @@
 * [[Microscope]] - somebody use me!
 * [[Sense 3D scanner]] - Scan your bust and print it.
 * [Hitachi CP-EX400 projector](http://www.hitachidigitalmedia.com/en-gb/discontinued-products/projectors/education/cp-ex400) (resolution 1024x768) can be found in Events room with long VGA cable and HDMI converter.
-* [Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals) (resolution 1024x768) is small and very portable in its own carrier case.  Normally hides in the stationery cupboard.
+* [Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals) (resolution 1024x768) is small and very portable in its own carrier case.  Sitting at the bottom of the bookshelf next to the stationary cupboard in Room 29, possibly behind a large Amazon box.
 * [[PA System]] in the Events room needs instructions for use
 
 ### CAD/CAM Software
