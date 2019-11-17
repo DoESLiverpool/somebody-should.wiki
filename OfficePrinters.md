@@ -8,6 +8,12 @@ Purchased as part of [Issue#230](https://github.com/DoESLiverpool/somebody-shoul
 
 The specifications are at: [HP LaserJet Pro M402dn Printer](http://store.hp.com/UKStore/Merch/Product.aspx?id=C5F94A&opt=B19&sel=PRN)
 
+### Black A4 _Colour_ double-sided Laser Printer
+
+HP LaserJet Pro 200 Color. Works fine, but is currently very low on toner.
+
+Requires a _wired_ network connection, or USB connection. Is not wireless.
+
 ### Black A3 Colour Inkjet printer with built in scanner
 
 Works fine, although the first few pages can sometimes come out quite splotchy, if the printer’s not been used in a long time.
