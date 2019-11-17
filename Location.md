@@ -8,7 +8,7 @@
 
 [See a map of our location](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409,-2.9705017,20.5z/data=!4m5!3m4!1s0x0:0xd8d540019856f7ce!8m2!3d53.410534!4d-2.9703836)
 
-Once you find our entrance on Kempston Street, ring the intercom to be let in, and come upstairs.
+Once you find our entrance on Kempston Street, ring the intercom to be let in and come up to the 1st Floor, which can be reached by using either the stairs or the accessible [lift](https://github.com/DoESLiverpool/somebody-should/wiki/Lift-Access,-Usage-and-Maintenance#lift).
 
 # Public transport
 
