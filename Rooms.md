@@ -18,6 +18,8 @@ Two layouts:
 
 Approximately 6.5m x 10m
 
+There is around 55 chairs of varying style and quality.
+
 ## Main Room
 _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise is an enormous open space.  
 
