@@ -15,7 +15,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ### *Liabilities*: £3,800.00
 - Out of Hours Deposits (approximate): £3,800.00
-
+- Business Rates: £18,340.73
 
 ## Notes of interest
 
