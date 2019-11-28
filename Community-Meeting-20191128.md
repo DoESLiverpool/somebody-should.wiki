@@ -40,6 +40,10 @@ Christmas Market - 21st Dec
 
 ## Finances
 
+[[Financials201910]]
+
+Fairly uneventful month, although we paid annual insurance fine and income was good. Nothing in particular to mention regarding income but we had a few event room bookings and took for four mailboxes. We put off paying the rates though so that helped with the outgoings, we will likely have to make another payment soon if we don't hear something positive back from our appeal over the relief.
+
 ## Promotion
 
 ## AOB
