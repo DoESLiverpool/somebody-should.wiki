@@ -16,14 +16,13 @@ For the parking controlled by Liverpool Council (all but the Royal Liverpool Hos
 | --- |
 | [Map © OpenStreetMap contributors](https://www.openstreetmap.org/copyright) |
 
-
-
 **Don't park in the Lidl car park beyond the time limit, they have CCTV monitoring the entrance and exit which will detect longer stays!**
 
 ## Disabled Parking
 
-There are 4 disabled bays for Blue Badge Holders at the Top of the hill (East end of the street) of Kempston Street.
-Additionally blue badge holders can use the on street parking anywhere on Kempston Street for an unlimited time (not including loading bays). Usual Terms & Conditions of Blue Badge Holders apply
+There are 4 bays for blue badge holders at the top (east end) of Kempston Street.
+
+Additionally blue badge holders can use the Kempston Street pay-and-display parking bays for free, for an unlimited time (not including loading bays). Usual Terms & Conditions of Blue Badge Holders apply.
 
 ![Blue Badge Parking on Kempston Street](https://gitlab.com/redock/critical-kits/uploads/05a3a3ee6bd7018f53e49526f057df68/bluebadgekempstonst.png)
 
