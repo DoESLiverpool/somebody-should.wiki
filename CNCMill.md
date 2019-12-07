@@ -10,6 +10,11 @@ This machine is used for [milling](https://en.wikipedia.org/wiki/Milling_\(machi
 
 It has a special skill: You can use it to mill PCBs, see [[MillingPrintedCircuitBoardsOnTheProxxon]].
 
+The [ugraded](https://github.com/DoESLiverpool/somebody-should/issues/1338) firmware is Grbl V1.1, which has the capability of touch probing.  (We need to add a new wire for the probe from the base circuit board.)
+
+Try using https://github.com/vlachoudis/bCNC for managing the G-code uploading and bed levelling.
+
+
 ### How it works
 
 Whereas a 3D printer starts with nothing and iteratively adds stuff to get the desired object, a mill starts with a block of something and iteratively removes stuff to get the desired object. It uses the same 3D model file format as the Ultimaker 3D printers.
