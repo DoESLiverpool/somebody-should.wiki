@@ -32,7 +32,7 @@ https://www.geoboxers.com/worldbloxer
 
 ![](https://i.ibb.co/w41qMV4/Geo-Boxers-Initial-Map.png)
 
-NOTE: That I purchased the $5 map for individual use. This prohibits commercial use and uploading and sharing. However I made contact with the team at GeoBoxers and explained the intention to create a digital twin for collaboration and for exclusively non-commercial use. On this basis they were happy to allow me to upload the map to a cloud server. Under the agreed terms this mapping source data should not be shared with 3rd parties. Any future commercial use of mapping data would need to be discussed with GeoBoxers first.
+**NOTE: I purchased the  map for individual use. This prohibits commercial use and uploading and sharing. However I made contact with the team at GeoBoxers and explained my intention to create a digital twin for collaboration and for exclusively non-commercial use. On this basis they were happy to allow me to upload the map to a cloud server for collaboration. Under the agreed terms this mapping source data will not be shared with 3rd parties. Any future commercial use of this mapping data would need to be discussed with GeoBoxers first.**
 
 ## Mods
 
