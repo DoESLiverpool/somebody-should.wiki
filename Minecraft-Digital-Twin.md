@@ -97,3 +97,37 @@ I also wanted to install some permissions control so we could invite people to s
 
 TODO: There seem to be a myriad of these APIs knocking about, Sponge, Bukkit, Spigot, and many others. Would like to understand the differences.
 
+## Setting up the Client
+
+We are using the MultiMC launcher as I had trouble with the vanilla Minecraft launcher.
+
+You can download this here for Windows or Linux:
+
+https://multimc.org/
+
+You also need Java 1.8 installed. You can download this here
+
+https://www.java.com/en/download/
+
+NOTE: That you need the 64-bit version of Java installed on a 64-bit OS installation. If you are running the 32-bit Java for some reason you will not be able to allocate enough memory to run the Minecraft client with extensions.
+
+Having installed MultiMC you run it and will be asked for some basic setup around language and Java.
+
+Then go to Settings->Java and change Minimum Memory to at least 2048 MB and Maximum Memory to at least 4096 MB.
+
+Then you can create a Minecraft client "Instance". The easiest way to do this is to use my current export ZIP file which is archived here:
+
+https://github.com/DoESLiverpool/somewhere-safe/blob/master/digitaltwin/Fabric%20Digital%20Twin%20MineCraft%20Client.zip
+
+Download this file, then in MultiMC "Add Instance" and "Import from Zip". This should give you the right version of the Minecraft Client (1.10.2) and all the needed mods.
+
+Next "Launch" the instance and you'll be asked to add your Minecraft Java Edition account.
+
+Then launch again and Minecraft will start up. This may take a while as there are quite a lot of mods.
+
+You'll need to choose "Multiplayer" then "Add Server".
+
+Add a new server at internet domain `minecraft.dynamicdevices.co.uk`. You should then be able to connect to the server and start playing!
+
+By default you are now allowed to place or destroy blocks. Contact me for permissions to start building!
+
