@@ -107,7 +107,7 @@ You can download this here for Windows or Linux:
 
 https://multimc.org/
 
-![](https://i.ibb.co/nnkTQGs/Screenshot-from-2019-12-15-11-23-49.png)
+![](https://i.ibb.co/z6qL8gS/Screenshot-from-2019-12-15-11-32-31.png)
 
 You also need Java 1.8 installed. You can download this here
 
