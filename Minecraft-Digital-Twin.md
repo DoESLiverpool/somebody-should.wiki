@@ -1,5 +1,7 @@
 We've been working on putting together a "Digital Twin" of DoES Liverpool, the Fabric Building DoES is in on Kempston Street, and the wider Fabric District in Liverpool. We are using MineCraft Java Edition for this.
 
+![](https://i.ibb.co/8P6sZz3/Screenshot-from-2019-12-15-11-27-27.png)
+
 This has been a conversation that has recurred over some years for various reasons including,
 
 - raising awareness that the DoES #MakeSpace #HackSpace exists
@@ -105,6 +107,8 @@ You can download this here for Windows or Linux:
 
 https://multimc.org/
 
+![](https://i.ibb.co/nnkTQGs/Screenshot-from-2019-12-15-11-23-49.png)
+
 You also need Java 1.8 installed. You can download this here
 
 https://www.java.com/en/download/
@@ -115,11 +119,17 @@ Having installed MultiMC you run it and will be asked for some basic setup aroun
 
 Then go to Settings->Java and change Minimum Memory to at least 2048 MB and Maximum Memory to at least 4096 MB.
 
+![](https://i.ibb.co/d4t1SMv/Screenshot-from-2019-12-15-11-28-30.png)
+
+
+
 Then you can create a Minecraft client "Instance". The easiest way to do this is to use my current export ZIP file which is archived here:
 
 https://github.com/DoESLiverpool/somewhere-safe/blob/master/digitaltwin/Fabric%20Digital%20Twin%20MineCraft%20Client.zip
 
 Download this file, then in MultiMC "Add Instance" and "Import from Zip". This should give you the right version of the Minecraft Client (1.10.2) and all the needed mods.
+
+![](https://i.ibb.co/bsKz8m2/Screenshot-from-2019-12-15-11-29-35.png)
 
 Next "Launch" the instance and you'll be asked to add your Minecraft Java Edition account.
 
