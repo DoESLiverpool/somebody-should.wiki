@@ -20,6 +20,22 @@ The server is currently hosted on minecraft.dynamicdevices.co.uk. The standard M
 
 I am acting under expert advisement as I am a Minecraft #Noob and have been told we need a range of "mods" installed into MineCraft to facilitate development.
 
+## Initial Mapping Environment.
+
+I wanted to start with a map that was roughly to some scale so that if others are interested in engaging with this project we could model places around the Fabric District and indeed Liverpool, not just DoES.
+
+Also our intention is to deploy a range of IoT sensors around the area to connect into the digital twin so it makes sense to have a map that at least roughly aligns to RL.
+
+I found that GeoBoxers offer a paid service which converts areas in OpenStreetMaps to block maps. I purchased a Minecraft Java Edition map of the area around DoES Liverpool from them
+
+https://www.geoboxers.com/worldbloxer
+
+![](https://i.ibb.co/w41qMV4/Geo-Boxers-Initial-Map.png)
+
+NOTE: That I purchased the $5 map for individual use. This prohibits commercial use and uploading and sharing. However I made contact with the team at GeoBoxers and explained the intention to create a digital twin for collaboration and for exclusively non-commercial use. On this basis they were happy to allow me to upload the map to a cloud server. Under the agreed terms this mapping source data should not be shared with 3rd parties. Any future commercial use of mapping data would need to be discussed with GeoBoxers first.
+
+## Mods
+
 We started with Razz's "DecoMod" which is an array of mods:
 
 https://www.curseforge.com/minecraft/modpacks/razzs-decopack
