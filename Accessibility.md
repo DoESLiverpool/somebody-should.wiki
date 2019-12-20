@@ -29,10 +29,18 @@ Access through the building is via an intercom or RFID if you have been provided
 ![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.06.15.jpg)
 ![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/BuildingEntrance/2018-10-10%2017.05.57.jpg)
 
-## Dropped Kerbs & Terrain
+## Dropped Kerbs & Terrain
 
 Tarmac and paving terrain on Kempston street is mixed old and new, so a fair bit of re-surfacing work may need a bit of negotiating if you're in a manual chair, we'd advise care in the whole Fabric District area.
 
 There are not many dropped Kerbs in the area, but we've marked on the three closest
 ![DoES_kerbs](https://user-images.githubusercontent.com/128456/69882368-d89a3c80-12c7-11ea-9f69-565312b9aa45.png)
+
+## Disabled Parking
+
+There are 4 bays for blue badge holders at the top (east end) of Kempston Street.
+
+Additionally blue badge holders can use the Kempston Street pay-and-display parking bays for free, for an unlimited time (not including loading bays). Usual Terms & Conditions of Blue Badge Holders apply.
+
+![Blue Badge Parking on Kempston Street](https://gitlab.com/redock/critical-kits/uploads/05a3a3ee6bd7018f53e49526f057df68/bluebadgekempstonst.png)
 
