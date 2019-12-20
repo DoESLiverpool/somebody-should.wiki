@@ -44,3 +44,7 @@ Additionally blue badge holders can use the Kempston Street pay-and-display park
 
 ![Blue Badge Parking on Kempston Street](https://gitlab.com/redock/critical-kits/uploads/05a3a3ee6bd7018f53e49526f057df68/bluebadgekempstonst.png)
 
+## Accessible Taxi Cabs
+
+Generally most 'hackney' black cabs should have a ramp for wheelchair users, but [ComCab](http://www.comcab-liverpool.co.uk/) are based round the corner and specialise in larger accessible cabs. **0151 298 2222** 5-7 Falkland Street, Liverpool, L3 8HB
+
