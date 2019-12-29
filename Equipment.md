@@ -11,11 +11,14 @@
 * [[LaserCutting]] - read first before using them!
     * [[Sophia the Small|LaserCutterSophia]] • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
+    * [[Monty Burns the Massive|LaserCutterMonty]] *[Not yet operational](https://github.com/DoESLiverpool/somebody-should/issues/955)*
     * [[Training|LaserCutterTraining]]
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[HarryPlotterVinylCutter]] - smaller, Silhouette Portrait vinyl cutter
-* [[Bandsaw]] - manual rigid material cutter
+* [[Ferm Bandsaw|Bandsaw]] - manual rigid material cutter
 * [[Startrite Bandsaw]] - ditto
+* [[Scrollsaw]] - needs commissioning
+* [[Router table]] - needs commissioning
 
 ### Drilling, Milling and Poking
 
@@ -23,6 +26,7 @@
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 * [[Sewing machines]] - We've got two interesting ones
+* [[Knitting machines]] - needs commissioning
 * [[CNC Router]] - KinetiC-NC CNC Router machine
 
 ### Printing
@@ -31,12 +35,16 @@
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
+* [[Brother label printer]] - needs commissioning
 * [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
 
 3D printers:
 * [[Ultimaker]] - most widely supported printer
 * [[UpCycled]] - Formerly the [[Up3dPrinter]], but with new electronics.
 * [[MakerbotCupCake]] - more of a museum piece these days
+* [[Matt's Ender]] - needs commissioning
+* [[Alex's Ender]] - needs commissioning
+* [[Alex's Creality]] - needs commissioning
 * [[RepRapPrusaMendel]] - quite old but good quality prints and Ming has recently added a Pi to control it. Might be good with flexible filaments
 * Consumables: [[Materials: 3D Printer Filament]]
 
@@ -51,6 +59,8 @@
 
 ### Misc and Electricals
 
+* [[Belt and disc sander]] - needs commissioning
+* [[Grinding and polishing wheels]] - needs commissioning
 * [[Electronics Equipment]] - soldering, meters, and other gadgetry
 * [[Digital Infrastructure]] - all things virtual
 * [[PC Systems]] - computers in the workshop
@@ -59,6 +69,7 @@
 * [Hitachi CP-EX400 projector](http://www.hitachidigitalmedia.com/en-gb/discontinued-products/projectors/education/cp-ex400) (resolution 1024x768) can be found in Events room with long VGA cable and HDMI converter.
 * [Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals) (resolution 1024x768) is small and very portable in its own carrier case.  Sitting at the bottom of the bookshelf next to the stationary cupboard in Room 29, possibly behind a large Amazon box.
 * [[PA System]] in the Events room needs instructions for use
+* [[Rock tumbler]] - needs commissioning
 
 ### CAD/CAM Software
 
