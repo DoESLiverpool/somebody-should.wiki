@@ -4,7 +4,7 @@ Quick links: [[Usage|FermBandsaw#using the machine]] • [[Troubleshooting|FermB
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| | [FERM B.V.](http://www.ferm.com/en_/) | FLZ 275 | [[Workshop\|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Bandsaw-Ferm-FLZ-275.pdf) | [Tool: Bandsaw - Ferm FLZ-275](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Ferm%20FLZ-275) | TBC |
+| | [FERM B.V.](http://www.ferm.com/en_/) | FLZ 275 | [[CNC Workshop\|Rooms#metal-working-room]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Bandsaw-Ferm-FLZ-275.pdf) | [Tool: Bandsaw - Ferm FLZ-275](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Ferm%20FLZ-275) | TBC |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 ![Wear eye protection](./img/risk/wear-eye-protection.png)
