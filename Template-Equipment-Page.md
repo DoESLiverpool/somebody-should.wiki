@@ -14,6 +14,9 @@ Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine
 
 ![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+![Wear eye protection](./img/risk/wear-eye-protection.png)
+![Wear ear protection](./img/risk/wear-ear-protection.png)
+![No lone working](./img/risk/no-lone-working.png)
 
 See [full safety information below](#safety-precautions)
 
