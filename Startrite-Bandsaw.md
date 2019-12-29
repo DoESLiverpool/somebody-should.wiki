@@ -4,7 +4,7 @@ Quick links: [[Usage|Startrite Bandsaw#using the machine]] • [[Troubleshooting
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| ? | [Startrite](http://www.startrite.co.uk/) | 301 S | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Startrite/301S%20Handbook%20CLSA%20WM.pdf) | [Tool: Bandsaw - Startrite 301 S](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Startrite%20301%20S) | TBC |
+| ? | [Startrite](http://www.startrite.co.uk/) | 301 S | [[Workshop\|Rooms#laser-workshop]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Startrite/301S%20Handbook%20CLSA%20WM.pdf) | [Tool: Bandsaw - Startrite 301 S](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Startrite%20301%20S) | TBC |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 ![Wear eye protection](./img/risk/wear-eye-protection.png)
