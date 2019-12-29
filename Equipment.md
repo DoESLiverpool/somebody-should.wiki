@@ -15,7 +15,7 @@
     * [[Training|LaserCutterTraining]]
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[HarryPlotterVinylCutter]] - smaller, Silhouette Portrait vinyl cutter
-* [[Ferm Bandsaw|Bandsaw]] - manual rigid material cutter
+* [[FermBandsaw]] - manual rigid material cutter
 * [[Startrite Bandsaw]] - ditto
 * [[Scrollsaw]] - needs commissioning
 * [[Router table]] - needs commissioning
