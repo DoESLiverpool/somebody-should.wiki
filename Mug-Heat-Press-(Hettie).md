@@ -3,7 +3,12 @@ Quick links: [[Usage|Mug Heat Press (Hettie)#using the machine]] • [[Troublesh
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Hettie | ? | WER160 | Workshop |[Example manual](https://www.printerowners.co.uk/docs/df1manual.pdf) | [Tool: Mug Press (Hettie)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
+| Hettie | ? | WER160 | [[Alcove\|Rooms#alcove]] |[Example manual](https://www.printerowners.co.uk/docs/df1manual.pdf) | [Tool: Mug Press (Hettie)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Mug%20Press%20%28Hettie%29) | TBC |
+
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
 
 # Overview
 
