@@ -4,7 +4,12 @@ Quick links: [[Usage|VacuumFormer#using the machine]] • [[Troubleshooting|Vacu
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Victor" | [C R Clarke & Co.](http://crclarke.co.uk/products/vacuum-formers) | Model 917 | [[Workshop|Rooms]] | TBC | [Tool: Vac-Former (Victor)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vac-Former%20%28Victor%29) | TBC |
+| "Victor" | [C R Clarke & Co.](http://crclarke.co.uk/products/vacuum-formers) | Model 917 | [[Alcove|Rooms#alcove]] | TBC | [Tool: Vac-Former (Victor)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vac-Former%20%28Victor%29) | TBC |
+
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
 
 # Overview
 
