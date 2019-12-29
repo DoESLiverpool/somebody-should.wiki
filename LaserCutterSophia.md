@@ -4,7 +4,7 @@ Quick links: [[Booking|LaserCutterSophia#booking]] • [[Usage|LaserCutterSophia
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Sophia" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=128) | LS3040 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop)] | [[UserGuideSophia]] | [Tool: Laser Cutter - Small (Sophia)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Small%20%28Sophia%29) | TBC |
+| "Sophia" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=128) | LS3040 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [[UserGuideSophia]] | [Tool: Laser Cutter - Small (Sophia)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Small%20%28Sophia%29) | TBC |
 
 ![Class Red Equipment](./img/risk/class-red.png) 
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
