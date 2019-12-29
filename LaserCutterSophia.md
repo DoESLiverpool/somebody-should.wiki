@@ -8,6 +8,7 @@ Quick links: [[Booking|LaserCutterSophia#booking]] • [[Usage|LaserCutterSophia
 
 ![Class Red Equipment](./img/risk/class-red.png) 
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
 See [full safety information below](#safety-precautions)
 
 # Overview
