@@ -6,6 +6,12 @@ Quick links: [[Usage|Startrite Bandsaw#using the machine]] • [[Troubleshooting
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
 | ? | [Startrite](http://www.startrite.co.uk/) | 301 S | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Startrite/301S%20Handbook%20CLSA%20WM.pdf) | [Tool: Bandsaw - Startrite 301 S](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Bandsaw%20-%20Startrite%20301%20S) | TBC |
 
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Wear eye protection](./img/risk/wear-eye-protection.png)
+![No lone working](./img/risk/no-lone-working.png)
+
+See [full safety information below](#safety-precautions)
+
 # Overview
 
 This saw is used to cut thin wood and acrylic, usually in straight lines but it can do curves if you use a smaller blade.
