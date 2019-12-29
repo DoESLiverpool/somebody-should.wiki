@@ -4,7 +4,12 @@ Quick links: [[Usage|StripHeater#using the machine]] • [[Troubleshooting|Strip
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| ? | [C R Clarke & Co.](http://www.crclarke.co.uk) | Model CR500 Mk 3 | [[Workshop|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Clarke%20CR500%20Strip%20heater%20manual.pdf) | [ Tool: Strip Heater](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Strip%20Heater) | TBC |
+| ? | [C R Clarke & Co.](http://www.crclarke.co.uk) | Model CR500 Mk 3 | [[Workshop\|Rooms#alcove]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Clarke%20CR500%20Strip%20heater%20manual.pdf) | [ Tool: Strip Heater](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Strip%20Heater) | TBC |
+
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
 
 # Overview
 
