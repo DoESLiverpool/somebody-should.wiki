@@ -6,6 +6,10 @@ Quick links: [[Usage|HarryPlotterVinylCutter#using the machine]] • [[Troublesh
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | "Harry Plotter" | [Silhouette](https://www.silhouetteamerica.com/) | Portrait | [[Workshop\|Rooms]] | [Getting Started (PDF)](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Workshop/Manuals/SilhouettePortrait_GettingStarted.pdf) [Software (PDF)](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Workshop/Manuals/SilhouettePortrait_manual_en.pdf) | [Tool: Vinyl Cutter & Plotter (Harry Plotter)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Harry%20Plotter%29) | TBC |
 
+![Class Green Equipment](./img/risk/class-green.png)
+
+See [full safety information below](#safety-precautions)
+
 # About
 
 This machine is used to create vinyl transfers, which can then be applied to (usually flat) surfaces. It can also be used for plotting on paper (using a special pen).
