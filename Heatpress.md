@@ -6,6 +6,11 @@ Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpre
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
 | St Margaret | ? | ? | [[Workshop\|Rooms]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press) | TBC |
 
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
+
 # Overview
 
 This machine imprints a transfer usually on to a garment, such as a t-shirt. It works the same way as iron-on transfers, only it's a bit quicker and easier to use. 
@@ -40,8 +45,6 @@ The heat press gets very hot in use, including along the outside edges, and it
  so take care for yourself and others who are in the workshop.
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
-
-:warning: This safety information is under review by @red-violet and is not complete :warning: 
 
 * [[Workshop Safety]]
 * The hotplates on this machine are hotter than an iron, and could cause serious burns,
