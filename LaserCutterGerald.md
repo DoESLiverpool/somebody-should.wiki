@@ -2,6 +2,15 @@
 
 This page is for the larger laser cutter which incurs a £2 surcharge.  You should only use it when your project needs the greater size and power.  
 
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+| "Gerald" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2) | Older version of LS1290 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop)] | [[UserGuideSophia]] | [Tool: Laser Cutter - Large (Gerald)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Large%20%28Gerald%29) | TBC |
+
+![Class Red Equipment](./img/risk/class-red.png) 
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
+
 ### Booking
 See [[LaserCutting#Booking]] for details on how to book the laser.  Here are quicklinks to the 
 [Gerald Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) and the [booking page](https://doesliverpool.youcanbook.me/) where you can please book only one day at a time.  
@@ -14,7 +23,7 @@ The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser]
   1. Turn laser on 5 minutes before cutting using the large red rotary lock switch (apols. on exact name of switch)
   1. Power up PC Shuttle Login with Bubblino password) and import your files. No wifi card on this machine
   1. DO NOT REMOVE THE RED USB DONGLE AND ENSURE THE COMPUTER IS PLUGGED IN TO THE LASER BY USB: this should be by default now
-  1. Place exhaust tube out of window
+  1. Turn on the extraction system
 
 ##### For each cut from the LaserWrite software alias on the Desktop:
   1. Click "Laser Output" from the drop down menus and arrange your layers in the order you want
@@ -30,8 +39,19 @@ The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser]
   1. Close lid
   1. Press Start to start cutting.
 
+### Safety precautions
 
-## HEALTH AND SAFETY 
+The laser cutter, if not used and monitored properly, carries a continuous risk of igniting the work piece being cut. 
+
+![Class Red Equipment](./img/risk/class-red.png)
+
+* [[Workshop Safety]]
+* See also: [[LaserCutterTraining]]
+
+Hazard | Who might be harmed an how? | What is already being done?
+-----|---------------------|--------------------
+Fire | Laser cutter user, other people in the workshop | Must be attended while in use. Users trained before use, or only under direct supervision of another trained user.
+Burn, skin or eye damage | Laser cutter user, other people in the workshop | Only to be used after induction. Operated in a reflection enclosed box. Safety interlock on the main door (laser will not fire unless the door is closed).
 
   _**VERY IMPORTANT!!!**_ _Ensure you wait_ _**at LEAST 2 minutes**_ _preferably more to let volatile fumes to be extracted. 
   Gerald is less efficient at extraction due to the much larger cutting volume. 
