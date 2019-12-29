@@ -1,3 +1,22 @@
+![Arcitype CNC Mill](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/Equipment/CNCMillArcitype.jpg)
+
+Quick links: [[Usage|CNC-Router#using the machine]] • [[Troubleshooting|CNC-Router#troubleshooting]] • [[Maintenance|CNC-Router#maintenance]]
+
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+|  | [CNC-Step Router](https://www.cnc-step.com/cnc-router/) | Type S720 T | [[CNC Workshop\|Rooms#metal-working-room]] | TBC | [Tool: CNC Mill - Kinetic NC](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Kinetic%20NC) | TBC |
+
+![Class Red Equipment](./img/risk/class-red.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+![Wear eye protection](./img/risk/wear-eye-protection.png)
+![Wear ear protection](./img/risk/wear-ear-protection.png)
+![No loose clothing/hair](./img/risk/no-loose-clothing.png)
+![No lone working](./img/risk/no-lone-working.png)
+
+See [full safety information below](#safety-precautions)
+
+# Overview
+
 _**This machine is dangerous, please do not use unless you know what you are doing.**_
 
 In the Metal Work room is a [CNC-Step Router](https://www.cnc-step.com/cnc-router/) Type S720 T with a 720x420mm bed, 110m Z-axis travel.  The spindle is a [Suhner UAD 30-RF 1050W](https://www.cnc-step.com/milling-motor-suhner/) unit.  For latest news about its status, see [the issues list](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Kinetic%20NC).
@@ -37,3 +56,32 @@ We have an educational install, and it's able to make toolpaths.
 ### FreeCAD
 Toolpaths are made using the Path workbench.  There is a post-processor called "jgt" that should work for the machine.  
 
+# Using the machine
+
+_TO-DO_
+
+### Safety precautions
+
+**This needs to be documented**
+
+![Class Red Equipment](./img/risk/class-red.png)
+
+* [[Workshop Safety]]
+
+# Troubleshooting
+
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+
+_TO-DO_
+
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: CNC Mill - Kinetic NC`
+    * If broken, add `Broken` label
+    * If maintenance required, add `Maintenance` label
+    * If parts or consumables need purchasing, add `Shopping` label
+
+# See also
+
+* Add useful links here
