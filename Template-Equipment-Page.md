@@ -16,6 +16,7 @@ Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
 ![Wear eye protection](./img/risk/wear-eye-protection.png)
 ![Wear ear protection](./img/risk/wear-ear-protection.png)
+![No loose clothing/hair](./img/risk/no-loose-clothing.png)
 ![No lone working](./img/risk/no-lone-working.png)
 
 See [full safety information below](#safety-precautions)
