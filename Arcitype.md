@@ -1,4 +1,23 @@
-There is an experimental triangular machine tool in the large broom cupboard behind the door in Dinky that can cut steel, aluminium, resin, plastic, PCBs and moves very fast.  It is under-going continual technical development.  No one really knows how to use it, but see Julian (@goatchurch) for details.  
+![Arcitype CNC Mill](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/Equipment/CNCMillArcitype.jpg)
+
+Quick links: [[Usage|Arcitype#using the machine]] • [[Troubleshooting|Arcitype#troubleshooting]] • [[Maintenance|Arcitype#maintenance]]
+
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------ | ------ |
+|  |  | Arcitype | [[CNC Workshop\|Rooms#metal-working-room]] | TBC | [Tool: CNC Mill - Arcitype](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Arcitype) | TBC |
+
+![Class Red Equipment](./img/risk/class-red.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+![Wear eye protection](./img/risk/wear-eye-protection.png)
+![Wear ear protection](./img/risk/wear-ear-protection.png)
+![No loose clothing/hair](./img/risk/no-loose-clothing.png)
+![No lone working](./img/risk/no-lone-working.png)
+
+See [full safety information below](#safety-precautions)
+
+# Overview
+
+There is an experimental triangular machine tool in the CNC workshop that can cut steel, aluminium, resin, plastic, PCBs and moves very fast.  It is under-going continual technical development.  No one really knows how to use it, but see Julian (@goatchurch) for details.  
 
 ## undergoing rebuild now: https://github.com/DoESLiverpool/somebody-should/issues/795
 
@@ -51,6 +70,32 @@ All conversion parameters are set according to the dimensions of the machine, ex
  * Touch pad to align the vertical position of the cutter
  * Probing tool to find the position of clamped stock and to scan objects
 
+# Using the machine
 
+Talk to Julian (@goatchurchprime) if you want to use this machine.
 
+### Safety precautions
 
+**This needs to be documented once the machine is operational again**
+
+![Class Red Equipment](./img/risk/class-red.png)
+
+* [[Workshop Safety]]
+
+# Troubleshooting
+
+If the advice below doesn't solve the problem, please [create a new issue](https://github.com/DoESLiverpool/somebody-should/issues/new) to let us know.
+
+_TO-DO_
+
+# Maintenance
+
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
+    * Label the issue: `Tool: CNC Mill - Arcitype`
+    * If broken, add `Broken` label
+    * If maintenance required, add `Maintenance` label
+    * If parts or consumables need purchasing, add `Shopping` label
+
+# See also
+
+* Add useful links here
