@@ -7,6 +7,10 @@ Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimak
 | "Felicity" | [Ultimaker B.V.](https://ultimaker.com/en/products) | 2 | [Workshop](../Rooms) | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2) | [Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
 | "Prints Adam" | [Ultimaker B.V.](https://ultimaker.com/en/products) | 2 Extended | [Workshop](../Rooms) | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2-extended) | [Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
 
+![Class Green Equipment](./img/risk/class-green.png)
+
+See [full safety information below](#safety-precautions)
+
 # Overview
 
 These machines print physical 3D objects, making them ideal for prototyping product designs.
