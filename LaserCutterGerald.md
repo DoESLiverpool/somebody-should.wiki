@@ -4,7 +4,7 @@ This page is for the larger laser cutter which incurs a £2 surcharge.  You shou
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Gerald" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2) | Older version of LS1290 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop)] | [[UserGuideSophia]] | [Tool: Laser Cutter - Large (Gerald)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Large%20%28Gerald%29) | TBC |
+| "Gerald" | [HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2) | Older version of LS1290 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [[UserGuideSophia]] | [Tool: Laser Cutter - Large (Gerald)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Large%20%28Gerald%29) | TBC |
 
 ![Class Red Equipment](./img/risk/class-red.png) 
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
