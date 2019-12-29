@@ -31,9 +31,10 @@ Chinese writing
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 1x bought by @magman2112 in 2018, 1x bought by @norru in Aug 2019 **One of the T9 appears to be missing since 2019-09-14** (or @norru was not very good at searching in drawers)
 - 2018-01-06: used to quietly drill 50 helixed holes  diameter 5, speed 800, spindle 16000 in 10mm thick aluminium.  
-- 2019-08-05: cut a bracket out on  speed 800, spindle ~17000, off a 4mm thick aluminium sheet. G-code generated from FreeCad and @goatchurchprime's Kinetic postprocessor.
+- 2019-08-05: cut a bracket out on  speed 800, spindle ~17000, off a 5mm thick aluminium sheet. G-code generated from FreeCad and @goatchurchprime's Kinetic postprocessor.
 - 2019-08-11: more instances of the same bracket, about 1/2 hour worth of continuous flawless cutting.
 - 2019-08-12: cut from a 1.5mm aluminium sheet, 0.1mm plunge depth, spindle ~7000 rpm, speed 350.  Cutting really nicely.  Aluminium fully taped down with screws.  Air pump on.
+- 2019-12-23: I have found the only remaining T9 snapped in half, and no report of it anywhere (@norru)
 
 
 ### T10
