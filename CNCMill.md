@@ -4,6 +4,16 @@
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | | [Proxxon Gmbh](http://www.proxxon.com/en/micromot/lathe_and_milling_systems.php) | MICRO miller MF 70 | [[Workshop\|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Proxxon%20MICRO%20miller%20MF%2070.pdf) | [Tool: CNC Mill - Proxxon](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Proxxon) | TBC |
 | |CNC-Step | High-Z 720 | (All set up but operating instructions are a work in progress) |
+
+![Class Orange Equipment](./img/risk/class-orange.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+![Wear eye protection](./img/risk/wear-eye-protection.png)
+![Wear ear protection](./img/risk/wear-ear-protection.png)
+![No loose clothing/hair](./img/risk/no-loose-clothing.png)
+![No lone working](./img/risk/no-lone-working.png)
+
+See [full safety information below](#safety-precautions)
+
 # Overview
 
 This machine is used for [milling](https://en.wikipedia.org/wiki/Milling_\(machining\)), a process whereby a rotating drill bit is used to remove material from a solid object.
@@ -40,7 +50,7 @@ Yeah, good luck with that :)
 
 ### Safety precautions
 
-The CNC Mill is a dangerous tool and poses serious risk of injury if improperly used or damaged. Training is mandatory prior to using this machine.
+The CNC Mill is a dangerous tool and poses serious risk of injury if improperly used or damaged.
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 
