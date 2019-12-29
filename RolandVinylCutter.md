@@ -6,6 +6,10 @@ Quick links: [[Usage|RolandVinylCutter#using the machine]] • [[Troubleshooting
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | "Roland Rat" | [Roland DG Corporation](https://www.rolanddg.co.uk/products/vinyl-cutters) | CAMM-1 CX-24 | [[Workshop\|Rooms]] | [PDF](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/Roland%20cx-12-24_use_manual_r5.pdf) | [Tool: Vinyl Cutter & Plotter (Roland Rat)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Vinyl%20Cutter%20%26%20Plotter%20%28Roland%20Rat%29) | TBC |
 
+![Class Green Equipment](./img/risk/class-green.png)
+
+See [full safety information below](#safety-precautions)
+
 # About
 
 This machine is used to create vinyl transfers, which can then be applied to (usually flat) surfaces. It can also be used for plotting on paper (using a special pen).
