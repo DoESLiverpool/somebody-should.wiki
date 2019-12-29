@@ -12,6 +12,11 @@ Quick links: [[Booking|PageName#booking]] • [[Usage|PageName#using the machine
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
 | "Name" | [company name](https://website.com) | model number | room | link | link | link |
 
+![Class Red Equipment](./img/risk/class-red.png) ![Class Orange Equipment](./img/risk/class-orange.png) ![Class Green Equipment](./img/risk/class-green.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+See [full safety information below](#safety-precautions)
+
 # Overview
 
 Describe to a newbie, in one paragraph or less, what this machine does.
