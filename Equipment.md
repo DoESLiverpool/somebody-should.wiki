@@ -25,10 +25,10 @@
 * ~[[Pillar drill]] - make holes in stuff~
 * [[DrillPressSergeant]] - make holes in stuff
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
+* [[CNC Router]] - KinetiC-NC CNC Router machine
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 * [[Sewing machines]] - We've got two interesting ones
 * [[Knitting machines]] - needs commissioning
-* [[CNC Router]] - KinetiC-NC CNC Router machine
 
 ### Printing
 
