@@ -1,6 +1,6 @@
 ![Ferm FLZ 275](./img/tools/ferm-bandsaw.png)
 
-Quick links: [[Usage|Bandsaw#using the machine]] • [[Troubleshooting|Bandsaw#troubleshooting]] • [[Maintenance|Bandsaw#maintenance]]
+Quick links: [[Usage|FermBandsaw#using the machine]] • [[Troubleshooting|FermBandsaw#troubleshooting]] • [[Maintenance|FermBandsaw#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
