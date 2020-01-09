@@ -14,7 +14,7 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
  * Press the bottom button on the machine to start the coffee (if it is off). 
 
 #### Restocking the coffee
-We currently (summer 2019) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to email `hardmanstreet AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
+We currently (summer 2019) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to email `roastery AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
 
 > Hi,
 >
