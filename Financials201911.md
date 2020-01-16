@@ -13,8 +13,9 @@ The following reflect the overall status of the finances at the end of the month
 - Paypal: £254.14
 - Deposit Account: £1,503.81
 
-### *Liabilities*: £4,000.00
+### *Liabilities*: £18,672.00
 - Out of Hours Deposits (approximate): £4,000.00
+- Business Rates: £14,672.00
 
 
 ## Notes of interest
