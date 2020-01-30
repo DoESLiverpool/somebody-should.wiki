@@ -1,4 +1,4 @@
-![Arcitype CNC Mill](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/Equipment/CNCMillArcitype.jpg)
+![CNC-Step Router](https://user-images.githubusercontent.com/26458780/73422394-c4eb7080-4320-11ea-89c6-799d61044ed1.png)
 
 Quick links: [[Usage|CNC-Router#using the machine]] • [[Troubleshooting|CNC-Router#troubleshooting]] • [[Maintenance|CNC-Router#maintenance]]
 
