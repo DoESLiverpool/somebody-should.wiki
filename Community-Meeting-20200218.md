@@ -30,8 +30,9 @@ Wearable Tech Badge Workshop Series
 
 ## Upcoming Events
 
+Repair Cafe
 
-Next Repair Cafe - 26th January
+EMF Camp - Thursday July 23rd until Monday July 27th
 
 ## Finances
 
