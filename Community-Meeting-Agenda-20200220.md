@@ -44,7 +44,7 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 
 ## Promotion
 
-## Best time/frequency/format for community meetings
+## Best Time/Frequency/Format for community meetings
 
 ## Sheet material storage
 
