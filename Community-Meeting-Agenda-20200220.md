@@ -1,3 +1,5 @@
+Meeting due to take place at 7pm on Thursday 20 February 2020
+
 ## Review of/actions from last meeting
 
 SG to make media mailouts a quarterly thing - beginning in January
