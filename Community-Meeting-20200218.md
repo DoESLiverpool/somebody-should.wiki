@@ -32,9 +32,11 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 
 ## Upcoming Events
 
-Repair Cafe
-EMF Camp 23 -27 July
-Open Week at Daresbury Laboratory 29 June - 4th July
+* Repair Cafe
+* Open Week at Daresbury Laboratory 29 June - 4th July
+* EMF Camp 23 -27 July
+* Liverpool Makefest (date to be confirmed)
+* Festival of Maintenance (September - date to be confirmed)
 
 ## Finances
 
