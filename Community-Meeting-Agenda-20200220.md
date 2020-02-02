@@ -44,9 +44,10 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 
 ## Promotion
 
-## AOB
+## Best time/frequency/format for community meetings
 
-* Sheet material storage
-* Best time/frequency/format for community meetings
+## Sheet material storage
+
+## AOB
 
 ## Confirm time & date of next meeting
