@@ -35,6 +35,7 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 ## Upcoming Events
 
 * Repair Cafe
+* Fabric District Festival 11 - 13 June
 * Open Week at Daresbury Laboratory 29 June - 4th July
 * EMF Camp 23 -27 July
 * Liverpool Makefest (date to be confirmed)
