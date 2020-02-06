@@ -12,11 +12,12 @@ DoES Liverpool employs a single person, in fact just 0.3 of a person. Sean comes
 ## Directors
 As a limited company DoES Liverpool is required to have one or more directors. For many years we didn't really think too much about the directors and everything went through the organisers team. This changed when we went through a period where the money was quite tight and we realised that as directors we would have a legal responsibility to be aware of the decisions being made and be sure that they were the best decisions for the community and for the company. Since then the directors have been meeting regularly to make sure we have a good idea of how things are going within the DoES Liverpool community. [You can find minutes from those meetings here](https://github.com/DoESLiverpool/somebody-should/wiki/Directors-Meeting-Minutes).
 
-Currently we have 3 directors:
+Currently we have 5 directors:
 * Adrian McEwen: adrian@doesliverpool.com
 * Jackie Pease: jackie@doesliverpool.com
 * John McKerrell: john@doesliverpool.com
 * Laura Pullig: laura@doesliverpool.com
+* Caroline Alcock: caroline@doesliverpool.com
 
 
 ## Grievance Team
