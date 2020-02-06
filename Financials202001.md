@@ -1,7 +1,7 @@
-# Financials January 2019
+# Financials January 2020
 A breakdown of our finances for the month.
 
-[< Previous 201812](Financials201812) | [Next 201902 >](Financials201902)
+[< Previous 201912](Financials201912) | [Next 202002 >](Financials202002)
 
 ## Summary
 
@@ -20,7 +20,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Very good month for sales, no single cause - few room hires, sewing club's 3 monthly payment, few more mailboxes, wearable tech, new permanent desker.
+Very good month for sales, no single cause - few room hires, sewing club's 3 monthly payment, few more mailboxes, wearable tech workshop, new permanent desker.
 
 ## Income/Outgoings
 
@@ -48,8 +48,8 @@ Very good month for sales, no single cause - few room hires, sewing club's 3 mon
 
 ### *Operating Profit*: £3,135.00
 
-Generated from a FreeAgent report exported on 2020-02-06 14:37:24 +0000, also summary `financial-summary-202001.yaml`
+Generated from a FreeAgent report exported on 2020-02-06 14:58:33 +0000, also summary `financial-summary-202001.yaml`
 
 More information about this [[FinancialsReport]]
 
-[< Previous 201812](Financials201812) | [Next 201902 >](Financials201902)
+[< Previous 201912](Financials201912) | [Next 202002 >](Financials202002)
