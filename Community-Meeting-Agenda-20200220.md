@@ -18,7 +18,7 @@ AL to do a tip run with 'Fresh, Stale, Last Chance' items - (Carried forward - 1
 
 SG to find out who would be interested in running basic skills classes, and in what - Email sent, so will carry over.
 
-JP/SG to organisie Xmas Hack the Space day
+JP/SG to organise Xmas Hack the Space day
 
 SG to create GitHub issue to discuss which printers should be kept/disposed of
 
@@ -42,6 +42,8 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 * Festival of Maintenance (September - date to be confirmed)
 
 ## Finances
+ * https://github.com/DoESLiverpool/somebody-should/wiki/Financials202001
+ * If you ignored the rates then you would say that things are going really well. January had an operating profit of £3000 and there was no specific cause, just various things adding up. We took payments for the wearable tech workshop but even that will only account for something like £400 of the income.
 
 ## Promotion
 
