@@ -1,6 +1,6 @@
 Meeting due to take place at 7pm on Thursday 20 February 2020
 
-## Review of/actions from last meeting
+## Review of/actions from las meeting
 
 SG to make media mailouts a quarterly thing - beginning in January
 
@@ -35,10 +35,10 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 ## Upcoming Events
 
 * Repair Cafe
-* Fabric District Festival 11 - 13 June
+* Fabric District Festival 11 - 13 June Somebody Should issue 1387
+* Liverpool Makefest 27 June Somebody Should issue 1386
 * Open Week at Daresbury Laboratory 29 June - 4th July
 * EMF Camp 23 -27 July
-* Liverpool Makefest (date to be confirmed)
 * Festival of Maintenance (September - date to be confirmed)
 
 ## Finances
