@@ -53,6 +53,8 @@ The computer is connected to [the DoES freenas](https://github.com/DoESLiverpool
 ### Fusion 360
 We have an educational install, and it's able to make toolpaths.  
 
+Toolpaths are made using the manufacture workflow. [This post processor](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticNC.CPS) must be used when exporting.
+
 ### FreeCAD
 Toolpaths are made using the Path workbench.  There is a post-processor called "jgt" that should work for the machine.  
 
