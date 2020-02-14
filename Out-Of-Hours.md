@@ -33,21 +33,4 @@ This page outlines our policies and suggestions for individuals working out of h
 * Membership is a benefit that you are paying for yourself. We understand that you may want to bring someone in to help with your project at times but if they are taking up space then they may need to pay for their own access.
 * Don’t take the mickey.
 
-## General Locking Up Checklist
-* Windows closed in all spaces, especially check in wood shop room
-* External Fire escape door by toilets closed and electric shutter lowered using nearby rocker switch
-* Lights off by main coworking entrance
-* Lights off in Event Space (by entrance)
-* Lights off in quiet coworking room (Room 29)
-* Lights off in all Toilets
-* Air conditioning turned off in Room 29, Events room and the main room
-* Soldering irons all off
-* Heat presses all off
-* Running 3D printers not failing spectacularly/obviously
-* Coffee machine/hotplates off
-* Nobody left behind
-* Nobody on fire
-* Both DoESLiverpool doors closed on maglock (main room and events room)
-* Inner ground floor entrance door closed on mag lock
-* Outer shutter lowered completely
-* Be aware of others on street when locking up
+**If you are among the last to leave, make sure you have followed the [[locking up procedure]].**
