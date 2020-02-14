@@ -1,3 +1,5 @@
+![photo_2020-02-14_16-58-40](https://user-images.githubusercontent.com/677254/74551704-92aa5780-4f4b-11ea-9261-122dd88902eb.jpg)
+
 The Liver Bird on the wall in the main room is subscribed to a few MQTT topics, which set various parts of it to different colours.  (Inside it there's a Raspberry Pi and an Arduino - the Pi deals with the MQTT interface and sends commands over serial to the Arduino, which talks to the RGB LEDs)
 
 | Topic | Payload | Description |
