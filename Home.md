@@ -23,7 +23,8 @@ L3 8HL_ [(see map)](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409
  * Flexi Desking is £70 pcm (£80). This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
  * Registered Address and Mailbox is £79 (£99)
 
-**Payment**
- You can set up a Paypal account for a desk or workshop access using the [DoES website](https://doesliverpool.com/services/) or a standing order for one-off or recurrent payments using these [details](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Bank-Details).
+**Payment** - You can set up a Paypal account for a desk or workshop access using the [DoES website](https://doesliverpool.com/services/) or a standing order for one-off or recurrent payments using these [details](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Bank-Details).
+
+**Out of hours and locking up** - Sometimes people work late, in which case please consult the [[out of hours]] working procedure.  There is also a [[locking up procedure]] if you are among the last to leave the building.  There is no sleeping in the hackspace.  
 
 **Safe Spaces Policy and Grievance Procedure** - DoES Liverpool provides a friendly, welcoming space that supports all members of the community. Please see [[DoES Liverpool Safe Spaces Policy]] and [[Grievance Procedure]] for further details.
