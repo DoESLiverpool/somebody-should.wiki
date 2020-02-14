@@ -19,3 +19,39 @@ Colours can be definied in a number of ways:
   * Decimal (normal) numbers will be converted to hexadecimal and used as `#RRGGBB`
   * `#hex` numbers will be treated like CSS colours, two digits each of red, green, blue"));
   * `%h|s|v` is treated as three numbers for a colour in the HSV colourspace.  H is the hue (0-255!), S is the saturation (0-255), and L is the value (0-255)
+
+## Example Python code
+
+Coding of the Liverbird could be done from within the Node-RED framework.  But this example is a Python script for educational purposes.  You can build a forwarding flow from an external mqtt-broker to the mqtt.local broker so it can be controlled externally.  
+
+```Python
+# pip install paho-mqtt
+import paho.mqtt.client as mqtt
+client = mqtt.Client("", True, None, mqtt.MQTTv31)
+client.connect("mqtt.local", 1883)
+client.is_connected()
+
+import time
+def mpub(topic, payload, delay=0.02):
+    client.publish(topic, payload)
+    time.sleep(delay)
+    
+col = "#c02050"
+mpub("liverbird/beak", "#802020")
+mpub("liverbird/paper", "#FF0000")
+mpub("liverbird/head", "#000070")
+mpub("liverbird/row", "0,%s"%("#a0a0a0"), 0.4)
+for i in range(20):
+    if i < 19:
+        mpub("liverbird/row", "%d,%s"%(i+1, "#a0a0a0"))
+    col = "#002050" if (i%2) else "#10e010"
+    mpub("liverbird/row", "%d,%s"%(i, col))
+mpub("liverbird/paper", "#FFFFFF")
+col = "%50|250|250"
+mpub("liverbird/eye", "#0000FF")
+mpub("liverbird/head", "#FF0000")
+mpub("liverbird/beak", "%50|250|250")
+```
+
+## Competition
+There is a [proposal](https://github.com/DoESLiverpool/somebody-should/issues/1193) to hold a Liverbird dressing competition with two categories: static and 5 second animation.  
