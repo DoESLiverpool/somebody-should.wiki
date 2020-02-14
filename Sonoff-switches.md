@@ -5,19 +5,20 @@
 
 The ESPURNA-XXXXX is the last three bytes of the mac-address in hex and used to generate the MQTT topic.
 
-| host  |  device  |    ssid  |   thing | (ip number) | mDNS |
-|-------|----------|----------|---------|-------------| ---- |
-| ESPURNA-8E010B | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | VR computer           | 10.3.141.199 | Y |
-| ESPURNA-8E30FD | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Sophia laser          | 10.0.38.12   | Y |
-| ESPURNA-?????? | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Gerald laser          | ??????????   |   |
-| ESPURNA_4EAD1D | ITEAD_SONOFF_POW    | DoESLiverpool      | Coffee machine        | 10.3.141.164 |   |
-| ESPURNA_8DF40E | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Coffee machine (2)    | 10.0.38.3    | Y |
-| ESPURNA-A7A42B | ITEAD_SONOFF_BASIC  | DoESLiverpool      | Electric Hob          |              |   |
-| ESPURNA-547CD9 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Felicity    | 10.3.141.122 | Y |
-| ESPURNA-8DFE16 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Ultimaker Adam        | 10.0.38.7    | Y |
-| ESPURNA-5483B8 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | CNC Machine           | 10.0.38.6    | Y |
-| ESPURNA-6821B6 | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Fridge                | 10.0.38.5    | Y |
-| ESPURNA-B1DB1E | ITEAD_SONOFF_POW_R2 | DoESLiverpool      | Creality CR10_S       | 10.0.38.109  | Y |
+| host           | device |   broker        |   thing               |mDNS|
+|----------------|--------|-----------------|-----------------------|----|
+| ESPURNA_3B6F59 | POW    | sensorcity.io   | Dinky heater          | Y |
+| ESPURNA-8E010B | POW_R2 | mqtt.local      | VR computer           | Y |
+| ESPURNA-8E30FD | POW_R2 | mqtt.local      | Sophia laser          | Y |
+| ESPURNA-?????? | POW_R2 | mqtt.local      | Gerald laser          |   |
+| ESPURNA_4EAD1D | POW    | mqtt.local      | Coffee machine        |   |
+| ESPURNA_8DF40E | POW_R2 | mqtt.local      | Coffee machine (2)    | Y |
+| ESPURNA-A7A42B | BASIC  | mqtt.local      | Electric Hob          |   |
+| ESPURNA-547CD9 | POW_R2 | mqtt.local      | Ultimaker Felicity    | Y |
+| ESPURNA-8DFE16 | POW_R2 | mqtt.local      | Ultimaker Adam        | Y |
+| ESPURNA-5483B8 | POW_R2 | mqtt.local      | CNC Machine           | Y |
+| ESPURNA-6821B6 | POW_R2 | mqtt.local      | Fridge                | Y |
+| ESPURNA-B1DB1E | POW_R2 | mqtt.local      | Creality CR10_S       | Y |
 
 ## Operating through a webpage or MQTT
 
