@@ -1,4 +1,11 @@
-John McKerrell has been trying to get the Cisco 7960 phones working. Using his own computer as a TFTP server and configuring the unifi hardware to point at it for the DHCP settings results in being able to configure the phones. Currently the logo and ringtones can be changed but the phone won't successfully register with Andrews & Arnold. Feels like it's almost there but just not quite managing that last hurdle. Some useful links follow:
+John McKerrell has been trying to get the Cisco 7960 phones working. Using his own computer as a TFTP server and configuring the unifi hardware to point at it for the DHCP settings results in being able to configure the phones. Currently the logo and ringtones can be changed but the phone won't successfully register with Andrews & Arnold. Feels like it's almost there but just not quite managing that last hurdle. 
+
+Also later wondered if using Asterisk would help, as it might have built in support, some information on this page but as it suggests using SIP anyway perhaps Asterisk wouldn't help. The first of the following links mentions that, and the second has some instructions around SIP:
+
+* https://www.voip-info.org/asterisk-phone-cisco-79xx/
+* https://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/5455-handset-to-sip.html
+
+Some further links from the earlier research follow:
 
 * https://support.aa.net.uk/VoIP_Phones_-_Generic_Client
 * http://www.runpcrun.com/rebootciscophone
