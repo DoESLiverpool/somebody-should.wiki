@@ -39,7 +39,7 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 * Liverpool Makefest 27 June Somebody Should issue 1386
 * Open Week at Daresbury Laboratory 29 June - 4th July
 * EMF Camp 23 -27 July
-* Festival of Maintenance (September - date to be confirmed)
+* Festival of Maintenance (19 September - with additional DoES Liverpool community events?)
 
 ## Finances
  * https://github.com/DoESLiverpool/somebody-should/wiki/Financials202001
@@ -52,5 +52,6 @@ SG to create GitHub issue to discuss which printers should be kept/disposed of
 ## Sheet material storage
 
 ## AOB
+* Cathy to run Industrial Sewing Machine induction at 9:30 next maker day (14th March)
 
 ## Confirm time & date of next meeting
