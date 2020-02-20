@@ -18,10 +18,13 @@ For emptying the bins, see [[waste, recycling and cleaning up]]
 
 * Review the space, remove any litter or cake left out from the previous day.
 * Place "[Available Hot Desk](https://github.com/DoESLiverpool/somebody-should/issues/28)" signs correctly.
+* Open fire exit shutters.
 
 ## End of the Day
 
 * Place any leftover cakes into tins and place in the fridge/kitchen.
+* Close shutters.
+* Turn off lights if last out.
 
 # Events Space (Dinky)
 
@@ -38,6 +41,10 @@ Ideally immediately following the event but should be confirmed the following mo
 ## Each Morning
 
 * Review space, remove litter and clear available spaces.
+
+## Each Evening
+
+* Ensure workshop extraction system is switched off.
 
 # Kitchen
 
