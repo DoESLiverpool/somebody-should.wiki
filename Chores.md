@@ -57,6 +57,13 @@ Ideally immediately following the event but should be confirmed the following mo
 * Turn off coffee pot.
 * Place any leftover cakes into tins and place in the fridge/kitchen.
 
+# Toilets
+
+* Check toilet rolls are full
+* Make sure they are clean
+* Keep air fresheners in place
+* Make sure in bowl fresheners are still working
+
 ## Mid-week
 
 * Swap the used tea-towel for a fresh one.
