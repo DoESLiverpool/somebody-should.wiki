@@ -11,7 +11,7 @@ The Liver Bird on the wall in the main room is subscribed to a few MQTT topics, 
 | `liverbird/eye` | `colour` | set the eye to the colour given in `colour` |
 | `liverbird/row` | `n`,`colour` | set row `n` to the colour given in `colour`.  There are 20 rows |
 | `liverbird/column` | `n`,`colour` | set body column `n` to the colour given in `colour`.  There are 10 columns|
-| `liverbird/led` | `n`,`colour` | set individual LED `n` to the colour given in `colour` |
+| `liverbird/led` | `n`,`colour` | set individual LED `n` to the colour given in `colour`.  0 is bottom left and 149 is in newspaper |
 | `liverbird/party` | n/a | PARTY! (flash the lights lots).  To stop the party send a `liverbird/fadeout` message |
 | `liverbird/fadeout` | n/a | Fade body and leg LEDs to black | 
 | `liverbird/body` | `1st col colour`,`2nd col colour`,...,`10th col colour` | set the colour of all the body columns at once |
