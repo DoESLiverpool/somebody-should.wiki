@@ -19,6 +19,7 @@ The ESPURNA-XXXXX is the last three bytes of the mac-address in hex and used to 
 | ESPURNA-5483B8 | POW_R2 | mqtt.local      | CNC Machine           | Y |
 | ESPURNA-6821B6 | POW_R2 | mqtt.local      | Fridge                | Y |
 | ESPURNA-B1DB1E | POW_R2 | mqtt.local      | Creality CR10_S       | Y |
+| ESPURNA-32B7B9 | POW_R2 | mqtt.local      | DoES Dishwasher       | Y |
 
 ## Operating through a webpage or MQTT
 
