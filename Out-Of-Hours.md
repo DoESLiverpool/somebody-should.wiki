@@ -2,9 +2,7 @@
 
 This page outlines our policies and suggestions for individuals working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
 
-**You must fill in the following induction form** before you may work at DoES Liverpool out of hours. You can find that here \<INSERT LINK\> (Draft questions at the bottom of this page)
-
-## IN CASE OF EMERGENCIES - THIS IS A DRAFT
+## IN CASE OF EMERGENCIES 
 * In case of fire
     * Follow the [[Fire Escape Procedure]]
     * When you are safe, call the DoES Liverpool emergency number 0151 660 6999 to inform the Directors.
