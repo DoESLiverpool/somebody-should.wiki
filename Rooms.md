@@ -8,7 +8,7 @@ _Straight ahead at the top of the stairs._  Far wall is all windows.
 
 Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) prices are usually £100/day, £50 for a half day or £30 for an evening. Contact hello@doesliverpool.com to book.
 
-See [the DoES Liverpool events calendar](http://doesliverpool.com/calendar/) for availability, or Dinky 3.0 Meeting Room below for a smaller alternative
+See [the DoES Liverpool events calendar](http://doesliverpool.com/calendar/) for potential availability, or Dinky 3.0 Meeting Room below for a smaller alternative
 
 Two layouts:
 * Conference style layout
@@ -36,7 +36,7 @@ See [[LaserCutting]]
 ### Along the window wall
 There are desks set up for Sewing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Electronics-Equipment#oscilloscopes), and PCB construction area.
 ### Dinky 3.0 Meeting room
-Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the "Visitors" calendar).
+Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Now has an air conditioning unit which provides good efficient heating. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the `The Tapestry-1-Dinky (20) [Screen]` resource calendar).
 
 Approximately 5m x 5.5m
 
