@@ -61,7 +61,7 @@ A vector image is used to instruct the cutter where to cut:
 * Your vector must be **stroke only** (not fill, or it will cut each line twice and ruin your cut).
 * Avoid text with a height less than 30mm; it causes the plotter to jam or yields vinyl that's difficult to work with. Small Cyrillic or italic text is particularly troublesome.
 * If cutting t-shirt vinyl you will need to mirror your design horizontally.
-* Once your vector is ready, copy it to your USB drive so you can transfer it to the computer in the workshop.
+* Once your vector is ready, copy it to a USB drive or the [DoES Network Drive (Samba Share)](https://github.com/DoESLiverpool/somebody-should/wiki/Digital-infrastructure#shared-storage) so you can access it from the computer in the workshop.
 
 ### Step 2: Obtain materials
 
@@ -112,25 +112,40 @@ If you find the cuts are still not quite right, the blades might need replacing;
 
 ### Step 5: Print the vector
 
-The vinyl cutter is controlled by the [`does-roland-pc`](https://github.com/DoESLiverpool/somebody-should/wiki/PC-Systems) next to the cutter:
+The vinyl cutter is controlled by the [`does-vinylcutter`](https://github.com/DoESLiverpool/somebody-should/wiki/PC-Systems#overview) PC which is next to the cutter:
 
-* Turn it on, and login as user `does-roland-pc` and password `bubblino`.
-* Plug in your USB drive
-* Load Inkscape and then open your vector image
+* Wake the system up by pressing any key on the keyboard
+* Login with the password `bubblino`.
+* Plug in your USB drive *or* find your file via the `open-share` folder on the desktop:
 
-When printing, you'll need to set orientation and page size:
+#### USB
+* Plug in the USB Stick
 
-* Rotate your file 90 degrees (or be happy it'll come out rotated when you cut it)
-    * This depends somewhat on your design, you want to use the least amount of the vinyl roll but you need your design to fit on the page. You want the widest edge to be the width on the material, but only if it'll fit.
-* From the menu: `File` > `Document Properties`, then click `+ Resize page to content...` then  `Resize page to drawing or selection`
-    * The `height` must be less than or equal to the vinyl width from _Step 3: Place vinyl in cutter_.
-    * The `width` is the width of your vector
-* From the menu: `File` > `Print`
-    * Choose `Preferences`, then set the `Width` to be less than the vinyl width from _Step 3: Place vinyl in cutter_. The `Height` should be just enough to fit the width of your design but not a lot more as the cutter will roll to the other end of it.
-    * Tick the box next to `Rotate 90 degrees` (this is the key step if you don't want the cutter to spool out ~1.5m of material before it starts to cut things)
+![usb](https://user-images.githubusercontent.com/26458780/75807205-e35be600-5d7c-11ea-8c1f-553f90faa521.gif)
 
+* Click the notification
 
-When you hit print, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
+![usb-notification](https://user-images.githubusercontent.com/26458780/75807486-654c0f00-5d7d-11ea-851b-5ab000724ae6.png)
+
+* Or use the file manager to navigate to it
+
+![file-manager](https://user-images.githubusercontent.com/26458780/75807219-e8209a00-5d7c-11ea-8b71-6faf091bd02f.gif)
+
+#### Network Drive
+
+* Find your file on the network drive
+
+![network-drive](https://user-images.githubusercontent.com/26458780/75809707-1902ce00-5d81-11ea-802a-7b0645fc351c.gif)
+
+* Load Inkcut, inside open your file
+
+![inkcut](https://user-images.githubusercontent.com/26458780/75810294-3c7a4880-5d82-11ea-9f0a-1d5847463e7f.gif)
+
+* From the menu at the top of Inkcut, select `Device` > `Sent to device` or press `Ctrl + P` on the keyboard
+
+![sendtodevice](https://user-images.githubusercontent.com/26458780/75810588-c3c7bc00-5d82-11ea-81f0-604bcf642e1c.png)
+
+When you hit start, the machine will feed through the roll, back and forth, positioning itself to cut, and then begin to cut your shape.
 
 ### Step 6: Apply your vinyl to a surface
 
