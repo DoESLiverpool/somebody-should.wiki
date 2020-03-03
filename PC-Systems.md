@@ -6,7 +6,9 @@ There are four public PCs in the DoES workshop used for running the various item
 
 * **does-gerald-pc** (32 bit Windows 7) operating [[LaserCutterGerald]]
 
-* **does-roland-pc** (32 bit Windows 7) operating [[RolandVinylCutter]], [[HarryPlotterVinylCutter]], [[Ricoh 3110DN Sublimation Printer (Bella)]] and the [[sticky label printer]]
+* **does-roland-pc** (32 bit Windows 7) operating [[HarryPlotterVinylCutter]], [[Ricoh 3110DN Sublimation Printer (Bella)]] and the [[sticky label printer]]
+
+* **does-vinylcutter** (Ubuntu 19.10) operating [[RolandVinylCutter]]
 
 * **cncroom** (64 bit Windows 10) operating [[CNC Router]] and [[Sense 3D scanner]]
 
