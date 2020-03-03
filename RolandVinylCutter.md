@@ -119,6 +119,7 @@ The vinyl cutter is controlled by the [`does-vinylcutter`](https://github.com/Do
 * Plug in your USB drive *or* find your file via the `open-share` folder on the desktop:
 
 #### USB
+--------
 * Plug in the USB Stick
 
 ![usb](https://user-images.githubusercontent.com/26458780/75807205-e35be600-5d7c-11ea-8c1f-553f90faa521.gif)
@@ -132,10 +133,14 @@ The vinyl cutter is controlled by the [`does-vinylcutter`](https://github.com/Do
 ![file-manager](https://user-images.githubusercontent.com/26458780/75807219-e8209a00-5d7c-11ea-8b71-6faf091bd02f.gif)
 
 #### Network Drive
+--------
 
 * Find your file on the network drive
 
 ![network-drive](https://user-images.githubusercontent.com/26458780/75809707-1902ce00-5d81-11ea-802a-7b0645fc351c.gif)
+
+#### Begin cutting
+--------
 
 * Load Inkcut, inside open your file
 
