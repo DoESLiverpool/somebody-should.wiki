@@ -8,11 +8,11 @@ Make sure the two IR cameras (black cylinders on sticks) are pointed into the ro
 
 It's okay to sit on a chair when you are first feeling your way round the options in the program.  If you stand and walk you will see a guardrail flash up in your way before you go too far and trip over something.
 
-If you are new to VR, try the tutorials.  There is a home room.  Lots of expensive games to buy.  And there are some free stuff like Google Earth and AltVR to check out.  
+If you are new to VR, try the tutorials.  There is a home room.  Lots of expensive games to buy.  And there are some free stuff like [Google Earth](https://arvr.google.com/earth/) and [Altspace-VR](https://altvr.com/get-altspacevr/) (which you can also run on a computer screen) to check out.  
 
 Some productive objectives are: 
 
-* Find ways to import real world designs and architectural into VR to play with.  (This is possible in TiltBrush using the GLFS format, but is not satisfactory.)
+* Find ways to import real world designs and architectural into VR to play with.  (This is possible in [TiltBrush](https://www.tiltbrush.com/) using the GLFS format, but is not satisfactory.)
 
 * Work out how to meet people in VR, particularly if they are in other hack-spaces that also lucky enough to have VR kit.
 
