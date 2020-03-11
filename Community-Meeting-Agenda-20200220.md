@@ -5,7 +5,7 @@ Meeting due to take place at 7pm on Thursday 20 February 2020
 * ~SG to make media mailouts a quarterly thing - beginning in January~
     * Went out this week.
 
-* ~SG to create a list of publications we could send things to ~
+* ~SG to create a list of publications we could send things to~
     * Done (so he could send the mailout out!)
 
 * MG and SG to go through boxes on the storage shelves to get rid of any old ones and make sure everyone who has a membership has a box (Carried over - 4 months)
