@@ -151,7 +151,7 @@ Octoprint runs a web interface which allows you to upload and print files, and t
 
 ![](https://ibin.co/4s3UlzArSpRe.png)
 
-To access the web interface use [http://octopi.localdomain](http://octopi.localdomain)
+To access the web interface use [http://10.0.50.1](http://10.0.50.1)
 
 As it is currently configured OctoLapse (the timelapse camera plugin) will capture a video of your print which can be see in the History tab.
 
