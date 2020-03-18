@@ -1,6 +1,6 @@
-# Out of Hours Working
+# Out of Hours and Lone Working
 
-This page outlines our policies and suggestions for individuals working out of hours at DoES Liverpool. Our main hours are Monday - Friday, 9:30am - 5:30pm, not including official public holidays. Outside these hours, unless you are at a DoES Liverpool event, you should follow this page.
+This page outlines our policies and suggestions for individuals working out of hours at DoES Liverpool, at times when there are no DoES Liverpool volunteers around, or simply times when you may be the only person in the space. Our main hours are generally Monday - Friday, 9:30am - 5:30pm although during the COVID-19 pandemic we will not be manning the space during these hours. Outside these hours or when you find yourself at the space on your own or when there are no DoES Liverpool volunteers around, you should follow this page.
 
 ## IN CASE OF EMERGENCIES 
 * In case of fire
@@ -21,7 +21,7 @@ This page outlines our policies and suggestions for individuals working out of h
 ## General Rules
 
 * No sleeping in the space. Respect the space and the people within it, this is not your personal private space (even if you’re the only person there at the time!) Also respect our neighbours both within the building and in neighbouring buildings.
-     * Sleeping in the space is a particular risk in case of fire and is not covered under our insurance or the landlord's insurance.
+     * Sleeping in the space is a particular risk in case of fire and is also not covered under our insurance or the landlord's insurance.
 * The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When entering the building be sure to make sure that the doors shut properly behind you, if both doors are opened it is possible that they will close in an insecure way.
