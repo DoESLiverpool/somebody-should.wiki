@@ -22,6 +22,7 @@ This page outlines our policies and suggestions for individuals working out of h
 
 * No sleeping in the space. Respect the space and the people within it, this is not your personal private space (even if you’re the only person there at the time!) Also respect our neighbours both within the building and in neighbouring buildings.
      * Sleeping in the space is a particular risk in case of fire and is also not covered under our insurance or the landlord's insurance.
+* If you are on your own in the space then be careful using the more dangerous pieces of equipment, for example the CNC router should not be used if nobody else is in the space.
 * The front door of the building on Kempston Street comprises of an outer shutter and an inner magnetic locking door.
      * You must be comfortable working both the door and the shutter and know how to open and close the shutter from the outside and inside of the building.
      * When entering the building be sure to make sure that the doors shut properly behind you, if both doors are opened it is possible that they will close in an insecure way.
