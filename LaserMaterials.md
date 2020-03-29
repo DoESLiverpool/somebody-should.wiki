@@ -14,13 +14,12 @@ While we encourage using unusual materials in our cutters there are some materia
 We keep a small stock of 300mm square Acrylic and Birch Plywood (3mm) that you can buy to use, and you are welcome to anything in the offcuts drawer. Otherwise you will need to bring your own materials.
 
 We've found the following suppliers of Laser cut-able materials:
- * https://www.materialworldliverpool.co.uk Local supplier. Good basic selection and will order in. Roscoe St - temporary opening hours Mon - Fri: 10am - 2pm
+ * http://www.hobarts.com/ (Mentioned on London Hackspace wiki)
+  * These are our regular suppliers for the wood and acrylic we keep in stock.
  * https://www.kitronik.co.uk/ (Nottingham) They have poplar (soft) and birch ply and a range of perspex
  * http://www.diyclick2buy.com/ (Liverpool based)
  * http://www.hindleys.com/ (JMU use them)
  * http://hpclaser.co.uk/index.php?main_page=product_info&products_id=21 (Where we got the laser cutter from)
- * http://www.hobarts.com/ (Mentioned on London Hackspace wiki)
-  * The current stock of 3mm ply came from Hobarts and is good quality.
  * http://www.laserscript.co.uk/phpBB3/viewtopic.php?f=9&t=294 (Huge selection from HPC's forum)
  * http://www.modelshop.co.uk/category/Raw_Materials/Wood_Sheet/Ply,l.html?sortBy=FeaturedDesc (Recommended by Point Five)
  * http://www.sheetplastics.co.uk/ - Various colours plastic, available pre-cut to A4 or A5, or for a touch more can be cut to size. (Used by PF if you want to see samples)
