@@ -36,7 +36,7 @@ Another good month for sales, various things, event room hire, back-dated billin
 
 ### less Admin Expenses: £3,076.00
 - Office Costs: £1,063.00
-    * Electricity (January usage): £450.86
+    * Electricity (January usage): £489.23
 - Rent: £1,740.00
 - Computer Software: £70.00
 - Internet & Telephone: £195.00
