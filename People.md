@@ -19,6 +19,7 @@ Currently we have 5 directors:
 * Laura Pullig: laura@doesliverpool.com
 * Caroline Alcock: caroline@doesliverpool.com
 
+See here for a summary of the [[roles performed by the directors|Director Roles]]
 
 ## Grievance Team
 The grievance team aim to deal with any difficulties within the DoES Liverpool community that can't be resolved informally. Please see [[Grievance-Procedure]] for further details. This is the current list of members:
