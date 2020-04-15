@@ -19,7 +19,7 @@ A DoES Liverpool director SHOULD:
 A DoES Liverpool director MAY:
 * Be a legally bound director of the DoES Liverpool Community Interest Company
     * Although if not registered as a director then the person should be referred to as an advisor.
-* Take on some or all (or none) of the [[Organiser]] roles
+* Take on some or all (or none) of the [[Organiser roles|Organisers]]
 * Be on the Directors WhatsApp group
 * Be on the emergency phone number
 * Be on the [Grievance Team](https://github.com/DoESLiverpool/somebody-should/wiki/People#grievance-team)
