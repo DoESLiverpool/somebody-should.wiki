@@ -56,11 +56,15 @@ To modify authentication properties go to Voice Services -> SP1/2 Service then s
  * AuthUserName: `+441517030081` or another number
  * AuthPassword: *password* taken from the password list
 
+You can also *disable* a phone number on the Voice Services -> SP1/2 Service screen.
+
 Click the Submit button at the bottom of forms to save. You will likely need to reboot the device, this can be done using the Reboot button at the top right of the page.
 
 Pretty much all other properties on this device are at the default setting.
 
 On this device SP1 is `+441517030081` and SP2 is `+441516606281`
+
+To find out the IP address from the phone itself dial `***1`. More instructions can be found here: https://www.callcentric.com/support/device/obihai/obi100
 
 ## Yealink SIP-T20P
 
