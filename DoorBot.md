@@ -1,6 +1,6 @@
 DoorBot is the name for our system of managing access to the space through the external door to the Tapestry and also the internal doors to DoES Liverpool.
 
-Currently it involves four Raspberry Pi boards as follows:
+Currently it involves four Raspberry Pi boards, running the [logcards](https://github.com/DoESLiverpool/logcards) software, as follows:
 
 * doorbot1 - Controls the events room door
 * doorbot2 - Controls the main room door
