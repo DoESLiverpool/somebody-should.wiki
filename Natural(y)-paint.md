@@ -11,9 +11,11 @@ Grandparent Seringueira - Respect!
 ![seringueira](https://palmeiraseheliconias.com/wp-content/uploads/2019/08/a-seringueira-770x514.png)
 
 My experiments with natural dying
-![tuemeric and tea painting](https://solid.noblogs.org/files/2020/04/turmeric_tea.jpeg)
+![turmeric and tea painting](https://solid.noblogs.org/files/2020/04/turmeric_tea.jpeg)
 ![turmeric and tea painting](https://solid.noblogs.org/files/2020/04/turmeric_tea3.jpeg)
+![turmeric and tea painting](https://solid.noblogs.org/files/2020/04/final3-e1587469133166.jpeg)
 
+Some findings: Paint from plants are susceptible on the sun light, they lose colour. Not earth colours tough, that are sun-resistant. When using plants with boiled water they have to be used immediately. To preserve them "cook" them with alcohol. Leaves and flowers produce lighter colours, plant stalks are a bit stronger but not so much as the roots, they produce the most vivid colours. 
 
 
 [Back to Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/Liverpool-Wearable-Tech-Group) 
