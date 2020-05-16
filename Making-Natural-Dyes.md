@@ -30,6 +30,19 @@ Here's some useful links, hints and tips, followed by a list of our own experime
 
 ### Experiments by Members of the Wearable Tech Group
 
+#### Jackie - Onion skins on a fine woven cotton top (15/04/20)
+
+I collected onion skins and simmered them in water for a few hours, then sieved and used the resulting liquid to dye an old white top.
+
+Onion skins collected over several weeks:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onion_skins.jpg)
+
+Onion skin liquor after being simmered for several hours and then sieved:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onion_skins_liquor.jpg)
+
+Top after being simmered with the onion skin liquor, then washed on a gentle program with a cup of salt and non-bio detergent
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onions_skins_top.jpg)
+
 #### Louisa - Avo dye on woven cotton calico (take 1, 10/05/20)
 
 Note: Avo skins and pits are high in tannins and therefore a mordant isn't required when dying animal proteins (wool/silk) however when dying cotton it may be difficult to achieve deeper shades without the use of an additional mordant (such as a soya milk pre-treatment).
