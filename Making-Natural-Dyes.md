@@ -2,13 +2,17 @@
 
 The [Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/Liverpool-Wearable-Tech-Group/) are going to start looking at making our own plant/ natural dyes.
 
+Here's some useful links, hints and tips, followed by a list of our own experiments, latest first!
+
 ### Useful links
 
 * [Gardening Knowhow](https://www.gardeningknowhow.com/special/children/natural-plant-dyes.htm)
 * [Long list of plants to make dyes](https://pioneerthinking.com/natural-dyes) 
 * [All natural dyeing](http://www.allnaturaldyeing.com/) Comprehensive resources for natural dyeing 
 
-### List of Mordants & Fixatives
+### Hints and Tips
+
+#### List of Mordants & Fixatives
 
 *"Basically, natural dyes will not adhere to natural fibres without the use of a mordant or fixative. Whilst you may initially get a beautiful result from the dyeing, it will soon wash out or fade away!*
 
@@ -16,7 +20,7 @@ The [Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/
 
 *Cottons and linens or other plant based textiles need a fixative to help set the dye, so that your wonderful creation does not lose color quickly."* *From* [all natural dyeing](http://www.allnaturaldyeing.com/mordants-fixatives/)
 
-### Fixatives
+#### Fixatives
 
 * Salt – Use salt as a fixative for cotton fabrics, thread or yarns. As a general rule you should use 1 part salt to 16 parts water.  Place your dyeing medium into the salted water and simmer for about an hour to allow maximum absorption.  Gently squeeze the salted water from your dyeing medium and then – whilst still wet – immerse the item into the dye bath.
 * Tannins – Tannins occur naturally in some plants, which eliminates the need for other fixatives. These plants are indicated by an “**” mark in the colors page.
@@ -25,3 +29,23 @@ The [Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/
 * Tara Powder – ?
 * Cream of Tartar – Cream of Tartar is often used with an alum mordant to produce a clearer color in the final dyed product
 * Washing Soda – ?
+
+### Experiments by Members of the Wearable Tech Group
+
+#### Louisa - Avo dye on woven cotton calico (take 1, 10/05/20)
+
+Note: Avo skins and pits are high in tannins and therefore a mordant isn't required when dying animal proteins (wool/silk) however when dying cotton it may be difficult to achieve deeper shades without the use of an additional mordant (such as a soya milk pre-treatment).
+
+Dye liquor: 5 whole pits and crushed skins (4 of which had been dried then frozen, 1 fresh and organic) brought to the boil and left just below a simmer w. 3 litres of water for ~2hrs
+
+Substrate (~1m^2): Cotton calico had previously been washed on a full cycle with non-bio (30degC) and was then covered in boiling water while liquor was brewing. It was lukewarm by the time the dye was ready.
+
+The cotton was drained and left damp immediately before the hot dye liquor was strained and poured over the fabric. Fabric agitated for ~10mins and left to steep for 7-8 hrs with agitation every hr or so. Once pulled it was immediately rinsed by hand using cool water and mild detergent until water ran clear.
+
+Colour of dye liquor after 2hrs - 'Avo Dye_Snap1'
+
+Straight after being pulled from the bath - 'Avo Dye_Snap2'
+
+After cool rinse using mild detergent - 'Avo Dye_Snap 3'
+
+Once dried next to undyed cotton - 'Avo Dye_Snap 4'
