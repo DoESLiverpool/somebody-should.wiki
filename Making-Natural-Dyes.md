@@ -42,7 +42,7 @@ Substrate (~1m^2): Cotton calico had previously been washed on a full cycle with
 
 The cotton was drained and left damp immediately before the hot dye liquor was strained and poured over the fabric. Fabric agitated for ~10mins and left to steep for 7-8 hrs with agitation every hr or so. Once pulled it was immediately rinsed by hand using cool water and mild detergent until water ran clear.
 
-![](https://github.com/DoESLiverpool/somebody-should/images/Wearable-Technology-Group/Natural-Dyes/Avo Dye_Snap 1.JPG)
+![](https://github.com/DoESLiverpool/somebody-should/images/Wearable-Technology-Group/Natural-Dyes/[Avo Dye_Snap 1.JPG])
 Colour of dye liquor after 2hrs - 'Avo Dye_Snap1'
 
 Straight after being pulled from the bath - 'Avo Dye_Snap2'
