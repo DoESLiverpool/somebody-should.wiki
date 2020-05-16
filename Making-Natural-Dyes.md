@@ -1,4 +1,4 @@
-The [Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/Liverpool-Wearable-Tech-Group/) are going to start looking at making our own plant/ natural dyes.
+The [Wearable Tech Group](https://github.com/DoESLiverpool/somebody-should/wiki/Liverpool-Wearable-Tech-Group/) are going to start looking at making our own plant / natural dyes.
 
 Here's some useful links, hints and tips, followed by a list of our own experiments, latest first!
 
