@@ -65,4 +65,5 @@ After cool rinse using mild detergent:
 Once dried next to undyed cotton:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_4.JPG)
 
+#### Jackie - Avo dye on woven cotton calico (12/05/20)
 
