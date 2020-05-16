@@ -85,3 +85,7 @@ Different tie-dye patterns achieved:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_2.jpg)
 
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_3.jpg)
+
+I left a plain piece of fabric in the dye liquor for a longer period of time and got the following effect:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/darker_turmeric_dye.jpg)
+
