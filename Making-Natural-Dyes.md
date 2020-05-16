@@ -40,7 +40,7 @@ Onion skins collected over several weeks:
 Onion skin liquor after being simmered for several hours and then sieved:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onion_skins_liquor.jpg)
 
-Top after being simmered with the onion skin liquor, then washed on a gentle program with a cup of salt and non-bio detergent
+Top after being simmered with the onion skin liquor, then washed on a gentle program with a cup of salt and non-bio detergent:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onions_skins_top.jpg)
 
 #### Louisa - Avo dye on woven cotton calico (take 1, 10/05/20)
@@ -65,5 +65,23 @@ After cool rinse using mild detergent:
 Once dried next to undyed cotton:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_4.JPG)
 
-#### Jackie - Avo dye on woven cotton calico (12/05/20)
+#### Jackie - Turmeric on woven cotton calico (12/05/20)
 
+I pre-treated bleached cotton calico fabric by soaking it overnight in a dilute solution of soya milk and drying it in the sun. 
+
+I simmered around 2 cups of turmeric powder in water for around 4 hours.
+
+I then ironed the cotton calico fabric in various patterns and secured it with wide elastic bands before simmering it in the dye liquor for around an hour. After rinsing the fabric parcels under a tap, I removed the elastic bands, then washed the fabric on a gentle program with non-bio detergent and salt.
+
+Simmering turmeric:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_cooking.jpg)
+
+Simmering cloth parcels:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/cloth_parcels_turmeric_cooking.jpg)
+
+Different tie-dye patterns achieved:
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_1.jpg)
+
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_2.jpg)
+
+![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_3.jpg)
