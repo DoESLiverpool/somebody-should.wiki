@@ -49,3 +49,5 @@ Straight after being pulled from the bath - 'Avo Dye_Snap2'
 After cool rinse using mild detergent - 'Avo Dye_Snap 3'
 
 Once dried next to undyed cotton - 'Avo Dye_Snap 4'
+![](https://github.com/DoESLiverpool/somebody-should/images/Wearable-Technology-Group/Natural-Dyes/'Avo Dye_Snap 1.JPG')
+
