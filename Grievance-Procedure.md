@@ -22,7 +22,7 @@ The directors will give a written response within five working days of the meeti
 If the community member wishes to appeal against any grievance decision, they should do so in writing within five working days of the decision. The Directors may choose to set up an Appeals Sub-committee to hear the community member’s appeal. The community member should be given the right to be accompanied to any appeal meeting. The appeal decision will be final.
 ## 1.4 Sensitive allegations, bullying, discrimination and harassment
 These matters should not be dealt with by informal action. Bearing in mind that these allegations may be made informally, indirectly, or from non-standard sources they shall be handled supportively, sensitively, and as far as possible in confidence.
-1.5 Genuine grievances
+## 1.5 Genuine grievances
 Community members have a duty to raise only genuine grievances.  Wilfully misleading or false allegations or grievances may lead to exclusion from DoES Liverpool. 
 
 # DoES Liverpool Grievance Procedure
