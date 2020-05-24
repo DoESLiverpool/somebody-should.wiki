@@ -23,7 +23,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-COVID-19 lockdown has definitely kicked in now. Overall we've billed a lot less than for March and we see quite a few outstanding invoices. Bank account looks healthy due to money from visor project but most of this will go back out again.
+COVID-19 lockdown has definitely kicked in now. Overall we've billed a lot less than for March and we see quite a few outstanding invoices. Bank account looks healthy due to money from visor project but most of this will go back out again. Attempting to remove the visor project income and costs brings the overal profit down to £375.79, Good that we still made a profit but from next month our business rates will start going out at £1467.50/month so that's going to start eating into any money we do bring in (although we still hope to get that down ultimately).
 
 ## Income/Outgoings
 
