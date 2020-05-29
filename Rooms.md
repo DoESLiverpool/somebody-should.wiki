@@ -69,6 +69,6 @@ Our second meeting room, smaller than the events room but still a decent size. A
 Approximately 5m x 5.5m
 
 # Co-working Room 29.2, quieter co-working space
-A quieter office space, the bulk of the permanent desks will likely be in here as this room will be locked outside office hours.
+A quieter office space, good for office work without the traffic of the main room.
 
 Approximately 6.5m x 10.5m
