@@ -1,3 +1,5 @@
+# WE HAVE MIGRATED ALL BIOMATERIAL WIKIPAGES TO THE NEW [WEARABLES WIKI](https://github.com/DoESLiverpool/Wearables/wiki/Bio-Materials)
+
 ## Bio Materials Wearable Technology Sub Group
 
 A page to document the Wearable Tech Groups experiments with biomaterials
