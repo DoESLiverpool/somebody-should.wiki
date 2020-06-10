@@ -1,3 +1,7 @@
+# Welcome!
+
+We now have a new friendly [Wearable Technology Group Homepage](https://doesliverpool.github.io/Wearables/) so please document your wearable and biomaterial entries at the [Wearable Wiki](https://github.com/DoESLiverpool/wearables/wiki) and point people in that direction! Happy making and wearing!
+
 ### What do we do?
 
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitors incorporating biometric sensors.
