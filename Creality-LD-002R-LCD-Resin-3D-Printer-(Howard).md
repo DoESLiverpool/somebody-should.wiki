@@ -15,6 +15,8 @@ Specs for the Creality printer.
 - Bed-Leveling: Manual.
 - Display: 3.5 in touchscreen.
 
+![Resin printer](https://i.ibb.co/7j5xGJX/image.png)
+
 ## Important points 
 
 1. The vat holding the resin can be unscrewed from the main body of the printer. If you do this you will see the bottom of the vat is clear plastic. This can easily be damaged or holed with a sharp tool in which case the resin will run through and may destroy the printer. Be *very careful* not to damage the plastic sheet. 
@@ -47,8 +49,6 @@ When printed there are two more stages which can be a little messy
 - The resin object then needs to be washed in isopropyl alcohol (IPA) to remove the uncured resin. You can leave it soaking for 5 minutes and gently wash off the resin. A toothbrush may help.
 - The object is still quite flexible. It then needs to be "cured" further under a UV light such as a nail hardening lightbox or in the sun.
 - You're good to go!
-
-![Resin printer](https://i.ibb.co/7j5xGJX/image.png)
 
 ## Slicing with ChituBox
 
