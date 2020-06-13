@@ -2,6 +2,29 @@
 
 The eagle-eyed amongst the DoES community will have noticed a new resin printer in the workshop area.
 
+My own experience (@ajlennon) is that resin printing gives far higher quality prints than filament printing and is easier to do, although the cleaning stage isn't great fun. Also resin can be an irritant so be careful when working with it. Make sure to use gloves and clean up after yourself.
+
+Specs for the Creality printer.
+
+- Build Volume: 120 x 65 x 165 mm.
+- Layer Height: 20 – 50 microns.
+- Resolution: 2560 x 1600 pixels.
+- XY-axis positioning accuracy: 0.075 mm.
+- Z-axis positioning accuracy: n/a.
+- Printing Speed: 50 – 70 mm height/h.
+- Bed-Leveling: Manual.
+- Display: 3.5 in touchscreen.
+
+## Important points 
+
+1. The vat holding the resin can be unscrewed from the main body of the printer. If you do this you will see the bottom of the vat is clear plastic. This can easily be damaged or holed with a sharp tool in which case the resin will run through and may destroy the printer. Be *very careful* not to damage the plastic sheet. 
+
+2. The hard plastic base above the display in the body of the main machine needs to be completely clean for the printing to be optimal. You shouldn't need to unscrew the vat for cleaning but if you do make sure to use a cloth and materials that do not scratch or otherwise damage the transparent area.
+
+3. The flexible plastic at the base of the vat needs replacing periodically. We should have spares somewhere. I suggest you don't try this yourself but contact me or an organiser if this an issue (Alex, @ajlennon). 
+
+4. Failed prints can result in cured fragments of resin in the vat or on the surface of the plastic at the base of the vat. From time to time it can be worth straining out the resin from the vat to remove any fragments that would damage the print. Also if a failed print results in resin sticking to the plastic at the base it is probably best to go through the maching *cleaning process* in the first instance. This basically exposes a rectangle to cure it which can then be easily removed from the plastic. *Be gentle* and do *not* use sharp tools to try to remove resin from the flexible plastic as you will damage it.
+
 Resin printers work differently from filament printers. They work on a UV curing process. The process is this
 
 ## The print itself
