@@ -56,4 +56,32 @@ There are probably other alteratives but Creality recommend using ChituBox to do
 
 You can download ChituBox [here](https://www.chitubox.com/download.html)
 
- 
+If you've used Cura you've probably got the basic ideas down. If not you might want to go get an organiser to give you a run through.
+
+First off load up ChitBox and then load in your STL file of choice (this is is a standard 3D modelling object format)
+
+*Important* 
+
+1. Remember that the resin printer exposes a complete 2D plane all in one go. So orienting an object to be as small as possible in the vertical plane will lead to faster prints.
+
+2. Also remember the object will be lifted out of the vat so gravity will pull on the parts. You may need to add structural supports to help with this so your object does not deform or get pulled off the metal plate. ChitBox has tools for this.
+
+Here's an example of an "O2 Port" STL file that I loaded in. You can see the representation. You can then orient, scale and move this around using the icons on the left hand side.
+
+![](https://i.ibb.co/Zmfm0vK/Chitu-Box1.png)
+
+Then if you right click the "support" icon over on the top right hand side you can add supports if you feel they might be needed. There is an automatic option or you can draw them in yourself. Alternatively you might use the automatic option then remove any support you feel isn't needed
+
+![](https://i.ibb.co/9bygNt9/Chitu-Box2.png)
+
+There are a number of print settings. I find these work and in the first instance I wouldn't change them but you can play with optimising print speed and quality
+
+![](https://i.ibb.co/FDFB2W7/Chitu-Box3.png)
+
+Then do the slicing and save the resulting file in the .CTB format (not .CTBDLP or other)
+
+![](https://i.ibb.co/sg5jn74/Chitu-Box4.png)
+
+Copy the resulting file to a USB stick which should then be inserted into the resin printer (left hand side near the base).
+
+Power on the printer and you should be able to use the "print" option and see renderings of the files on the USB stick...
