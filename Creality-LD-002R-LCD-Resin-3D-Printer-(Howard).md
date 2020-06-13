@@ -1,5 +1,19 @@
 # Resin Printing with Howard
 
+## A quick note on consumables
+
+Resin for the printer is relatively expensive at circa £40 for a [1l bottle](https://www.amazon.co.uk/NOVA3D-405nm-printer-Photopolymer-1000ml/dp/B086PRHHXD/ref=sr_1_13?dchild=1&keywords=resin+3d+printer&qid=1592059991&sr=8-13)
+
+It's also not an easy job for people to remove resin from the vat and replace it with different resin, e.g. their own. There is inevitably some waste and feels a bit pointless unless you really need a particular colour or type of resin.
+
+Currently all the resin we have was bought by me (@ajlennon) and whilst I'm very keen for people to use the printer I can't underwrite the cost of the resin in the future
+
+My hope is that as a community we can agree a plan to pay for the resin similar to what is done for PLA filament.
+
+![](https://i.ibb.co/RNrWqnr/image.png)
+
+# Howard, the new Creality Resin Printer!
+ 
 The eagle-eyed amongst the DoES community will have noticed a new resin printer in the workshop area.
 
 My own experience (@ajlennon) is that resin printing gives far higher quality prints than filament printing and is easier to do, although the cleaning stage isn't great fun. Also resin can be an irritant so be careful when working with it. Make sure to use gloves and clean up after yourself.
