@@ -37,7 +37,7 @@ My hope is that as a community we can agree a plan to pay for the resin similar 
 
 3. The flexible plastic at the base of the vat needs replacing periodically. We should have spares somewhere. I suggest you don't try this yourself but contact me or an organiser if this an issue (Alex, @ajlennon). 
 
-4. Failed prints can result in cured fragments of resin in the vat or on the surface of the plastic at the base of the vat. From time to time it can be worth straining out the resin from the vat to remove any fragments that would damage the print. Also if a failed print results in resin sticking to the plastic at the base it is probably best to go through the maching *cleaning process* in the first instance. This basically exposes a rectangle to cure it which can then be easily removed from the plastic. *Be gentle* and do *not* use sharp tools to try to remove resin from the flexible plastic as you will damage it.
+4. Failed prints can result in cured fragments of resin in the vat or on the surface of the plastic at the base of the vat. From time to time it can be worth straining out the resin from the vat to remove any fragments that would damage the print. Also if a failed print results in resin sticking to the plastic at the base it is probably best to go through the machine *cleaning process* in the first instance. This basically exposes a rectangle to cure it which can then be easily removed from the plastic. *Be gentle* and do *not* use sharp tools to try to remove resin from the flexible plastic as you will damage it.
 
 Resin printers work differently from filament printers. They work on a UV curing process. The process is this
 
