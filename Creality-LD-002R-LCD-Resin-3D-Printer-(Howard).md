@@ -97,3 +97,5 @@ Then do the slicing and save the resulting file in the .CTB format (not .CTBDLP 
 Copy the resulting file to a USB stick which should then be inserted into the resin printer (left hand side near the base).
 
 Power on the printer and you should be able to use the "print" option and see renderings of the files on the USB stick...
+
+Have fun !!!
