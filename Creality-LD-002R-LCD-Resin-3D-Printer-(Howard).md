@@ -78,6 +78,10 @@ First off load up ChitBox and then load in your STL file of choice (this is is a
 
 2. Also remember the object will be lifted out of the vat so gravity will pull on the parts. You may need to add structural supports to help with this so your object does not deform or get pulled off the metal plate. ChitBox has tools for this.
 
+*Printing Notes*
+
+1. Because the resin printer exposes an entire 2D image in one go if you want to print multiple small items, can fit them all on the metal XY base and the Z height doesn't change then the time taken for the print will be the same as just for the one item.
+
 Here's an example of an "O2 Port" STL file that I loaded in. You can see the representation. You can then orient, scale and move this around using the icons on the left hand side.
 
 ![](https://i.ibb.co/Zmfm0vK/Chitu-Box1.png)
