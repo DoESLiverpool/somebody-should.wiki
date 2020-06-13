@@ -80,7 +80,7 @@ There are a number of print settings. I find these work and in the first instanc
 
 Then do the slicing and save the resulting file in the .CTB format (not .CTBDLP or other)
 
-![](https://i.ibb.co/sg5jn74/Chitu-Box4.png)
+![](https://i.ibb.co/nw3r9py/Chitu-Box4.png)
 
 Copy the resulting file to a USB stick which should then be inserted into the resin printer (left hand side near the base).
 
