@@ -64,7 +64,7 @@ When printed there are two more stages which can be a little messy
 
 ## Slicing with ChituBox
 
-There are probably other alteratives but Creality recommend using ChituBox to do your object slicing. This is the resin printer equivalent of something like Cura for filament printing.
+There are probably other alternatives but Creality recommend using ChituBox to do your object slicing. This is the resin printer equivalent of something like Cura for filament printing.
 
 You can download ChituBox [here](https://www.chitubox.com/download.html)
 
