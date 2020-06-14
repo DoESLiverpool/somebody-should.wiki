@@ -2,7 +2,7 @@
  
 The eagle-eyed amongst the DoES community will have noticed a new resin printer in the workshop area.
 
-My own experience (@ajlennon) is that resin printing gives far higher quality prints than filament printing and is easier to do, although the cleaning stage isn't great fun. Also resin can be an irritant so be careful when working with it. Make sure to use gloves and clean up after yourself.
+My own experience (@ajlennon) is that resin printing gives far higher quality prints than filament printing and is easier to do, although the cleaning stage isn't great fun. Also resin can be an irritant so be careful when working with it. Make sure to use gloves, preferably a mask too, and clean up after yourself.
 
 Specs for the Creality printer.
 
@@ -58,8 +58,15 @@ When printed there are two more stages which can be a little messy
 - All of this is best done with latex gloves on!
 - The metal plate is unscrewed from the machine with the knob at the top (make sure the plate doesn't drop off)
 - The resin object is stuck to the plate and needs to be removed without causing damage to the metal plate. A sharp knife or stylus gently applied is sufficient
-- The resin object then needs to be washed in isopropyl alcohol (IPA) to remove the uncured resin. You can leave it soaking for 5 minutes and gently wash off the resin. A toothbrush may help.
-- The object is still quite flexible. It then needs to be "cured" further under a UV light such as a nail hardening lightbox or in the sun.
+- The resin object then needs to be washed in isopropyl alcohol (IPA) to remove the uncured resin. You can leave it soaking for 5 minutes and gently wash off the resin. A toothbrush may help. An ultrasonic cleaner will greatly improve the cleanness of your final model and is a less messy option for general cleaning.
+
+Alternative from Andy Goodwin: "There are some environmentally friendly/low odour/reusable options for cleaning your model.  I use Simply Green cleaner which actually results in a cleaner model." 
+
+- Snip off any support material that you added to the print.
+- The object is still quite flexible. It then needs to be "cured" further under a UV light such as a nail hardening lightbox or in the sun. Also for curing (Andy Goodwin) uses a bin with a UV led strip on a timer in it.  It’s cheap and effective. I (@ajlennon) am building a similar thing but the UV LEDs I am using at present in a plastic box don't seem to work very well. They may be emitting at the wrong frequency.
+
+
+
 - You're good to go!
 
 ## Slicing with ChituBox
@@ -81,6 +88,10 @@ First off load up ChitBox and then load in your STL file of choice (this is is a
 *Printing Notes*
 
 1. Because the resin printer exposes an entire 2D image in one go if you want to print multiple small items, can fit them all on the metal XY base and the Z height doesn't change then the time taken for the print will be the same as just for the one item.
+
+2. If possible placing two holes in your print (near the top and bottom) will allow the resin inside to drain. This saves resin and will result in a quicker cure time.  This will obviously depend on the model but it is highly recommended for larger prints. 
+
+3. If you have a very detailed model then printing at a 45 degree angle with supports can result in better prints.  This is offset by the need to remove all the supports which can be tricky if you have equally detailed sides of your model.  See [https://all3dp.com/2/sla-printing-5-tips-and-tricks-for-great-resin-prints/](https://all3dp.com/2/sla-printing-5-tips-and-tricks-for-great-resin-prints/) for examples.  
 
 Here's an example of an "O2 Port" STL file that I loaded in. You can see the representation. You can then orient, scale and move this around using the icons on the left hand side.
 
