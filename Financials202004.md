@@ -39,7 +39,7 @@ COVID-19 lockdown has definitely kicked in now. Overall we've billed a lot less 
 
 ### less Admin Expenses: £3,742.00
 - Office Costs: £383.00
-    * Electricity (March usage): £258.06
+    * Electricity (March usage): £362.75
 - Rent: £1,740.00
 - Web Hosting: £88.00
 - Computer Software: £43.00
