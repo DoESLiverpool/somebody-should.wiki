@@ -11,6 +11,7 @@ Calling locations:
  * **Main Room** Yealink
  * **Main Room** Cordless
  * **Room 29** Yealink
+ * **Events Room** Yealink (Added during COVID-19 lockdown)
 
 ## Intercom - 0151 660 6281
 
@@ -29,12 +30,12 @@ Our emergency phone line, this goes directly to the Directors personal mobiles a
 Calling locations:
  * *Directors Personal Mobiles*
 
-## Sale Sharks - 0151 660 6282
+## Other phone number - 0151 660 6282
 
-We have now added an extra phone number that will only ring in the events room. This shows on the intercom as Sale Sharks.
+We have now added an extra phone number that has previously been used to just ring the events room phone. This may currently be set up to pass through to Find Out so should not be used. This may have been a temporary measure that could now be disabled and the number cancelled.
 
 Calling locations:
- * **Events Room** Yealink
+ * Find Out personal mobile.
 
 # Hardware
 
