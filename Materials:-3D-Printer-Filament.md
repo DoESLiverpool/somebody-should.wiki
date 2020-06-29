@@ -50,10 +50,20 @@ Articles explaining different filament types:
 
 The type of filament you can use depends on the printer, here's a summary:
 
+### In Use
+
+| Nickname | Make    | Model        | Filament Diameter | Supported Filaments | Print Technology |
+| -------- | ------- | ------------ | ----------------- | ------------------- | ---------------- |
+| ? | Ultimaker | Ultimaker 2 | 2.85 mm | PLA, ABS, PETG? | Fused Filament Fabrication |
+| ? | Ultimaker | Ultimaker 2 Extended | 2.85 mm | PLA, ABS, PETG? | Fused Filament Fabrication |
+| ? | Creality | CR-10S | 1.75mm | PLA, PETG | Fused Filament Fabrication |
+| ? | Creality | Ender 3 | 1.75mm | PLA, PETG | Fused Filament Fabrication |
+| ? | Creality | LD-002R | N/A | UV Curable Resin |  Masked Stereolithography |
+
+### Out of Use
+
 | Nickname | Printer | Filament Diameter | Supported Filaments | Print Technology |
 | -------- | ------- | ----------------- | ------------------- | ---------------- |
-| ? | [[Ultimaker 2|Ultimaker]] | 2.85 mm | ? | Fused Filament Fabrication |
-| ? | [[Ultimaker 2 Extended|Ultimaker]] | 2.85 mm | ? | Fused Filament Fabrication |
 | "Rose" | [[Up3D Up 2|Up3dPrinter]] | 1.75 mm | ABS, ABS+, PLA | Melted Extrusion Manufacturing |
 | "Violet" | [[Up3D Up 2|Up3dPrinter]] | 1.75 mm | ABS, ABS+, PLA | Melted Extrusion Manufacturing |
 | ? | RepRap | ? | ? | ? |
