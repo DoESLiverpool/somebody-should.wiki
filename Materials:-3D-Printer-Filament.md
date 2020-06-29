@@ -75,8 +75,8 @@ The type of filament you can use depends on the printer, here's a summary:
 
 | Printer Model | Filament Provider | F. Brand | F. Material | F. Diameter | Build Plate Type | BP. Adhesion | BP. Temp | Nozzle Diameter | Hot End Temp | Notes | 
 | ------------- | ----------------- | -------- | ----------- | ----------- | ---------------- | ------------ | -------- | --------------- | ------------ | ----- | 
-|  |  |  |  |  |  |  |  |  |  |  | 
-|  |  |  |  |  |  |  |  |  |  |  | 
+| Creality CR10-S | PolyMaker | Polylite (Grey) | PETG | 1.75mm | Glass/Magnetic | None/Blue tape/Glue/Hairspray | 70-100C  | 0.4mm | 235C | *** I couldn't get this filament to stick whatever I did | 
+| Creality CR10-S | Reflow | Reflow (Mint) | PETG | 1.75mm | Magnetic | None | 70C | 0.4mm | 235C | Stuck well. A little "fuzz" at 70C. Might be better to reduce BP temp to 60+C | 
 |  |  |  |  |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  |  |  |  |  | 
