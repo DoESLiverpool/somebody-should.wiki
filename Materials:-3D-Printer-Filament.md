@@ -70,3 +70,20 @@ The type of filament you can use depends on the printer, here's a summary:
 | ? | Makerbot Cupcake | 3mm | ABS, PLA | Fused Filament Fabrication |
 
 > Note: The RepRap and Makerbot are old printers and don't get used much any more.
+
+## Recommended Print Settings
+
+| Printer Model | Filament Provider | F. Brand | F. Material | F. Diameter | Build Plate Type | BP. Adhesion | BP. Temp | Nozzle Diameter | Hot End Temp | Notes | 
+| ------------- | ----------------- | -------- | ----------- | ----------- | ---------------- | ------------ | -------- | --------------- | ------------ | ----- | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  |  |  |  | 
+
+
