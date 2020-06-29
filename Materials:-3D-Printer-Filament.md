@@ -52,8 +52,6 @@ The type of filament you can use depends on the printer, here's a summary:
 
 ### In Use
 
-### In Use
-
 | Nickname | Make    | Model        | Filament Diameter | Supported Filaments | Print Technology |
 | -------- | ------- | ------------ | ----------------- | ------------------- | ---------------- |
 | ? | Ultimaker | Ultimaker 2 | 2.85 mm | PLA, ABS, PETG? | Fused Filament Fabrication |
