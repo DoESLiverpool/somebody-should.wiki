@@ -18,7 +18,7 @@ The following reflect the overall status of the finances at the end of the month
 - Business Rates: £14,672.00
 
 ### *Money Owed*: £1,025.00
-- Outstanding Invoices 10th May: £1,025.00
+- Outstanding Invoices 10th June: £1,025.00
 
 
 ## Notes of interest
