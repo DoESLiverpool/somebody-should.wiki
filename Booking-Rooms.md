@@ -2,6 +2,7 @@ We now have rooms set up as resources in our GSuite account, the following rooms
 * Main Room - For the main room, workshop, etc. Mainly used for Maker Night, Plastic Playgroup...
 * Events Room - For the big events room
 * Dinky - For the smaller meeting room off the main room.
+* *Sound* - This is actually a special calendar used to book "sound levels". If you expect your event to be particularly noisy, or to be affected by other people's noise, you can use this calendar to ensure happiness between neighbours. This calendar is shared with other tenants in the building.
 
 For people who have an account on the `DoESLiverpool.com` domain you will need to [follow these instructions](https://support.google.com/a/answer/60766) to get the calendars to show up in your "My Calendars" list. For other people we can give you individual access to the calendars and you can create entries within them.
 
