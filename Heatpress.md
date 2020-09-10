@@ -119,6 +119,14 @@ If the advice below doesn't solve the problem, please [create a new issue](https
 
 _TO-DO_
 
+# Using the Heatpress as a Laminator
+
+It is possible to use the heatpress to laminate in the absence of a specific laminator.
+
+As usual, use greaseproof paper to protect the press.
+
+Laminating pouches are found in the stationery cupboard in Room 29. Place the sheet to be laminated in a pouch, and place horizontally on the press. Set the temperature to 100 degrees, and press for 60 seconds. Turn the sheet over, and press for a further 30 seconds on the reverse
+
 # Maintenance
 
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
