@@ -125,6 +125,6 @@ See _Maintenance_ section below for details.
 # See also
 
 * [Wikipedia: Bandsaw](https://en.wikipedia.org/wiki/Bandsaw)
-* Tool: Bandsaw - Startrite 301 S
-* Tool: Laser Cutter - Large (Gerald)
-* Tool: Laser Cutter - Small (Sophia)
+* [[Tool: Bandsaw - Startrite 301 S|Startrite-Bandsaw]]
+* [[Tool: Laser Cutter - Large (Gerald)|LaserCutterGerald]]
+* [[Tool: Laser Cutter - Small (Sophia)|LaserCutterSophia]]
