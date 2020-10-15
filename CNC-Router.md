@@ -7,9 +7,9 @@ Quick links: [[Usage|CNC-Router#using the machine]] • [[Troubleshooting|CNC-Ro
 |  | [CNC-Step Router](https://www.cnc-step.com/cnc-router/) | Type S720 T | [[CNC Workshop\|Rooms#metal-working-room]] | TBC | [Tool: CNC Mill - Kinetic NC](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Kinetic%20NC) | TBC |
 
 ![Class Red Equipment](./img/risk/class-red.png)
-![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
 ![Wear ear protection](./img/risk/wear-ear-protection.png)
 ![No loose clothing/hair](./img/risk/no-loose-clothing.png)
+![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
 ![No lone working](./img/risk/no-lone-working.png)
 
 See [full safety information below](#safety-precautions)
