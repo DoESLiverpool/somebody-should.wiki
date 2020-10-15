@@ -16,7 +16,7 @@ See [full safety information below](#safety-precautions)
 
 # Overview
 
-_**This machine is dangerous, please do not use unless you know what you are doing.**_
+_** ⚠️  This machine is dangerous, DO NOT USE unless you have been trained in its use.**_
 
 In the Metal Work room is a [CNC-Step Router](https://www.cnc-step.com/cnc-router/) Type S720 T with a 720x420mm bed, 110m Z-axis travel.  The spindle is a [Suhner UAD 30-RF 1050W](https://www.cnc-step.com/milling-motor-suhner/) unit.  For latest news about its status, see [the issues list](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20CNC%20Mill%20-%20Kinetic%20NC).
 
