@@ -66,7 +66,7 @@ Usually a sheet of wood or acrylic to cut:
 
 * :warning: Ensure that bed of the machine, around the blade, is clear of any offcuts, splinters or other particles.
 * Make sure that the machine is turned on at the wall.
-* Press the 🟢 green button on the side of the machine.
+* Press the 🟩 green button on the side of the machine.
 
 ### Step 3: Cut material
 
@@ -81,7 +81,7 @@ Usually a sheet of wood or acrylic to cut:
 
 > :warning: The blade takes a long time to come to rest after turning off the machine.
 
-* Once you have finished cutting, turn off the machine immediately – even if you plan to do more cutting later – using the 🔴 red button on the side.
+* Once you have finished cutting, turn off the machine immediately – even if you plan to do more cutting later – using the 🟥 red button on the side.
 * Never leave the blade running when the machine is unattended or not in use
 
 ### Hints & Tips
