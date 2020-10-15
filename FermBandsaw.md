@@ -10,6 +10,7 @@ Quick links: [[Usage|FermBandsaw#using the machine]] • [[Troubleshooting|FermB
 ![Wear eye protection](./img/risk/wear-eye-protection.png)
 ![No lone working](./img/risk/no-lone-working.png)
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
 See [full safety information below](#safety-precautions)
 
 # Overview
