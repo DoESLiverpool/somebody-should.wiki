@@ -38,8 +38,6 @@ Startrite went bankrupt shortly after being bought out by the 600 group. The bra
 
 # Using the machine
 
-> Training required: Explain how/where/when to get it. (delete this block if not applicable)
-
 To use this machine, you'll need to:
 
 * Follow safety precautions
@@ -125,6 +123,6 @@ See _Maintenance_ section below for details.
 # See also
 
 * [Wikipedia: Bandsaw](https://en.wikipedia.org/wiki/Bandsaw)
-* Tool: Bandsaw - Ferm FLZ-275
-* Tool: Laser Cutter - Large (Gerald)
-* Tool: Laser Cutter - Small (Sophia)
+* [[Tool: Bandsaw - Ferm FLZ-275|FermBandsaw]]
+* [[Tool: Laser Cutter - Large (Gerald)|LaserCutterGerald]]
+* [[Tool: Laser Cutter - Small (Sophia)|LaserCutterSophia]]
