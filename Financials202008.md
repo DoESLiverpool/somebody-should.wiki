@@ -39,7 +39,7 @@ Continue to do ok, the report shows a profit but we managed to almost exactly br
 
 ### less Admin Expenses: £3,727.00
 - Office Costs: £1,133.00
-    * Electricity (June usage): £217.97
+    * Electricity (July usage): £217.97
 - Rent: £1,740.00
 - Web Hosting: £68.00
 - Computer Software: £406.00
