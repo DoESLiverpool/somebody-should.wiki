@@ -23,7 +23,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-None specified.
+Costs reasonably high, bought a lot of laser materials and parts, general office stuff, catching up on bills, furlough payments reduced as we brought Seán back. Income good though as we've had some new (and returning!) people coming in and more mailboxes. Income lower than last month though so showing a reduced profit and lower assets. Not time to panic but obviously need to keep an eye on things going forward.
 
 ## Income/Outgoings
 
