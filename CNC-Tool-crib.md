@@ -26,6 +26,7 @@ Bought by @magman2112 in 2018
 ### T8
 Diameter 6 (flat), Collet 6mm, 4 flutes, HSS
 Chinese writing
+- 2020-11-22: (@plastictactics) Initially pushed the tool too far with 1mm stepdowns, though with those settings achieved two small pockets and facing operations as a test. On longer cuts the tool overheats and gets clogged with aluminium. Experienced a lot of smearing action even after optimising the feed/speed with tiny or few chips -under the impression that 4 flutes is not suitable for aluminium. I assume it has been blunted a bit after various clogs and many hours cutting so although it is still in the tool crib I will also buy a cutwel E5H22060 (6mm 3 flute) for larger aluminium cutting.
 
 ### T9 (2x)
 Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
@@ -35,6 +36,7 @@ Diameter 3 (flat), Collet 3mm, 1 flute, Alu Power
 - 2019-08-11: more instances of the same bracket, about 1/2 hour worth of continuous flawless cutting.
 - 2019-08-12: cut from a 1.5mm aluminium sheet, 0.1mm plunge depth, spindle ~7000 rpm, speed 350.  Cutting really nicely.  Aluminium fully taped down with screws.  Air pump on.
 - 2019-12-23: I have found the only remaining T9 snapped in half, and no report of it anywhere (@norru)
+- 2020-11-22: (@plastictactics) There was a cutwel E5E47030 bit which I assumed is this tool. It cut a 4mm deep adaptive pocket beautifully in Grade 6082T6 aluminium (https://www.1stchoicemetals.co.uk/product/6mm-3/) until it snapped on a retract operation - will need to spend more time looking at the toolpath to see why it collided. Adaptive clearing 'stepover' was 0.5mm, speed about 17000. Have two more on order to replace this and have one spare.
 
 
 ### T10
@@ -47,7 +49,7 @@ Brass coloured rasps 1/8" collet
 Full set of 10: 0.8-3mm PCB engraving bits, 1/8" collet
 
 ### T13
-HSS 6mm diameter, long, 4 fluke, 6mm collet
+HSS 6mm diameter, long, 4 flute, 6mm collet
 4 remaining, one damaged on shaft.  
 
 ### T14
