@@ -18,7 +18,7 @@ The following reflect the overall status of the finances at the end of the month
 - Business Rates: £20,867.50
 
 ### *Money Owed*: £748.00
-- Outstanding Invoices 10th August: £748.00
+- Outstanding Invoices 10th September: £748.00
 
 
 ## Notes of interest
