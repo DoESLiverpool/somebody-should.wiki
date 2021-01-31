@@ -2,8 +2,15 @@ DoES Liverpool has a [board of directors](https://github.com/DoESLiverpool/someb
 
 _**We've previously just posted links to the Google Group mailing list. We will be adding them to this wiki page in the future and back-filling as we get time.**_
 
+## 2021
+ * [January] (https://docs.google.com/document/d/1G3f13Ga_qmoPpYzNk4m9vSf92mugA6j15omoikUeMxA/edit?usp=sharing)
+
 ## 2020
- * [July](https://docs.google.com/document/d/1SYLFFjdAHEoPcTm9n_vrSNNyjElIGmtcs8KtDIRM1PM/edit?usp=sharing)
+ * [December] (https://docs.google.com/document/d/1iG7-Qs2e6kGVXpv2X0xN1qHeRl6z3UgSqZhlU6sPHnw/edit?usp=sharing)
+ * [November] (https://docs.google.com/document/d/1ic41bw-4gvY6w4n4BAPX56aqBDrv3dzWGsYCTe0R-i0/edit?usp=sharing)
+ * [October](https://docs.google.com/document/d/15VUKKtzJDQqQ4Bsf4MdDz_cMMWJMabFZsSsl6qdOxUc/edit?usp=sharing)
+ * [September](https://docs.google.com/document/d/1PcDoxecP5p2I94-WArkjgoCAomg2_laNb5CvhTx29Wo/edit?usp=sharing)
+ * [August](https://docs.google.com/document/d/1SYLFFjdAHEoPcTm9n_vrSNNyjElIGmtcs8KtDIRM1PM/edit?usp=sharing)
  * [July](https://docs.google.com/document/d/1vpM2omdidTopdXqDDf39buyBAK_6PlBkqZ3HVS-kHF4/edit?usp=sharing)
  * [June](https://docs.google.com/document/d/1iYN5uYnUap0QrqHsVxGlryJ-1dDc1G8GbNbnbfe0NIc/edit?usp=sharing)
  * [May](https://docs.google.com/document/d/1cr04WsVSBcZc6DolVC_UcJr5D77xdwpc_OObk5FHHCk/edit?usp=sharing)
