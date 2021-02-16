@@ -13,9 +13,10 @@ The following reflect the overall status of the finances at the end of the month
 - Paypal: £240.12
 - Deposit Account: £14,087.56
 
-### *Liabilities*: £17,934.32
+### *Liabilities*: £22,428.38
 - Out of Hours Deposits (approximate): £5,350.00
 - Business Rates: £12,584.32
+- Visor Project Surplus: £4,494.06
 
 ### *Money Owed*: £1,234.00
 - Outstanding Invoices 10th February: £1,234.00
