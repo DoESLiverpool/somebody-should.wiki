@@ -1,0 +1,13 @@
+We have several knitting machines 
+
+
+* Brother KH-900 with AYAB
+This is standard gauge programmable knitting machine. Ours has the [AYAB](https://ayab-knitting.com/) board connected so it can be programmed from a computer using PNG images.    
+
+
+_Need setting up/commissioning_
+
+* Circular Knitic
+The knitting machine we downloaded from the internet. Great for hats, scarves and very long tubes of knitting..
+
+* Two others of unknown model??
