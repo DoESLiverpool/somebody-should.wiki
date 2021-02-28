@@ -1,7 +1,7 @@
 We have several knitting machines 
 
 
-* Brother KH-900 with AYAB
+* [Ariadne (Brother KH-900 with AYAB)](KnittingMachineAriadne) 
 This is standard gauge programmable knitting machine. Ours has the [AYAB](https://ayab-knitting.com/) board connected so it can be programmed from a computer using PNG images.    
 
 
