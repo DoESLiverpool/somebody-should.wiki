@@ -1,12 +1,12 @@
-![Brother KH900 Knitting Machine](./img/tools/ariadne.png)
+![Brother KH900 Knitting Machine](./img/tools/ariadne.jpg)
 
-![Ayab board](./img/tools/ayab_board.png)
+![Ayab board](./img/tools/ayab_board.jpg)
 
 Quick links: []
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Ariadne" | Brother | KH-900 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#workshop) | [[KH-900 Manual](https://nurdspace.nl/File:Brother_KH900_Knitting_Machine_User_Manual.pdf) | [Tool: Knitting Machine (Ariadne)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Knitting%20Machine%20-%20Ariadne) | TBC |
+| "Ariadne" | Brother | KH-900 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#workshop) | [KH-900 Manual](https://nurdspace.nl/File:Brother_KH900_Knitting_Machine_User_Manual.pdf) | [Tool: Knitting Machine (Ariadne)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Knitting%20Machine%20-%20Ariadne) | TBC |
 
 ![Class Green Equipment](./img/risk/class-green.png) 
 
@@ -49,7 +49,7 @@ See manual and YouTube videos (Karen likes [Knitting on the Hook](https://www.yo
 
 ### Step 4: Open the AYAB software 
 
-* **You need to have installed the AYAB software on your computer (follow the instructions in the online [AYAB manual](https://manual.ayab-knitting.com/latest/) for your operating system. Make sure that the AYAB board is connected to your computer and that the separate power cable is also connected!**
+**You need to have installed the AYAB software on your computer (follow the instructions in the online [AYAB manual](https://manual.ayab-knitting.com/latest/) for your operating system. Make sure that the AYAB board is connected to your computer and that the separate power cable is also connected!**
 
 Import your png file, choose the appropriate port, click on Configure, then Knit. You should hear a click from the knitting machine - if you don't then it's likely the power cable isn't attached). Continue to knit - the needles should be in the D position and some will move forwards depending on the pattern. The AYAB board should beep at the end of each row.
 ### Hints & Tips
