@@ -12,7 +12,7 @@ See [full safety information below](#safety-precautions)
 
 # Overview
 
-The 3D printer is driven using Octoprint, when the Pi for it is connected ([it isn't at present](https://github.com/DoESLiverpool/somebody-should/issues/1552#issuecomment-777605933)).  When running it shows up at [10.0.50.3](http://10.0.50.3), rather then the IP address listed on the sticker on it.
+The 3D printer is driven using Octoprint.  Connect to that by going to [http://alex-ender3.local](http://alex-ender3.local) or [http://10.0.50.3](http://10.0.50.3), rather then the IP address listed on the sticker on it.
 
 The config for the Marlin firmware on it is stored in https://github.com/DoESLiverpool/marlinconfigs/
 
@@ -55,6 +55,11 @@ This is a consumer-oriented machine, so it's very safe to use. Just be careful o
 _TO-DO_
 
 ### Hints & tips
+
+At present the bed level is a touch too close to the nozzle.  @amcewen has found that setting the first layer thickness to 0.3mm in Cura is a good workaround.
+
+Printing...
+ * **PETG** Start with the default PETG settings in Cura, but adjust the extruder temperature to 246&deg;C and set the speed to 30mm/s.  Use blue painter's tape on the bed so that it doesn't come adrift while printing.
 
 _TO-DO_
 
