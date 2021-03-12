@@ -12,7 +12,7 @@ The most commonly used stabiliser is simple tearaway (looks like a roll of kitch
 ### Thread
 We have a vast selection of thread specifically for machine embroidery, in a clear plastic box. The thread you use with Fred **must** be suitable for **machine** embroidery, and be 100% polyester. Cotton or other natural fibres will release fluff, which will ruin your embroidery and will leave deposits of floof inside of Fred.
 
-**Bobbins with a blue spool are bobbin thread**, which is of a different thickness. Using upper thread on the bobbin will not work properly.
+**Threads with a blue spool are bobbin thread**, which is of a different thickness. Using upper thread on the bobbin will not work properly.
 
 We have some thread nets, which are little lengths of plastic netting that expand massively to pull over spools and keep the thread tidy. They're in the plastic box, and look like this:
 
@@ -51,7 +51,7 @@ Take the bobbin out, and place it on the bobbin winding post at the top right of
 
 ![](https://i.postimg.cc/Lst1wjg9/thread-guides.jpg)
 
-Once you've threaded the new bobbin thread across to the bobbin, wind it around the bobbin a couple of times and pull it down past the integrated thread cutter. Next, press the bobbin gently towards the right until it clicks over. At this time, the start/pause button should be lit up in orange; if you press it, it will begin winding the bobbin. Keep an eye out; the bobbin will stop winding when it is full. Cut the thread, press the bobbin back to the left, and remove it from the post.
+Once you've threaded the new bobbin thread across to the bobbin, wind it around the bobbin a couple of times and pull it down past the integrated thread cutter. Next, press the bobbin gently towards the right until it clicks over. At this time, the start/pause button should be lit up in orange; if you press it, it will begin winding the bobbin. Keep an eye out; the bobbin will stop winding when it is full, but the machine will keep humming. Press start/pause to stop it, cut the thread, press the bobbin back to the left, and remove it from the post.
 
 To return the bobbin to its place in the machine, pay attention to the threading guide around the bobbin case.
 
