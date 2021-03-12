@@ -85,6 +85,9 @@
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
 
+### Fibre Stuff
+* [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
+
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
  * _[[Pick and place machine]]_: Very expensive but would be cool for pizzas and electronic boards
