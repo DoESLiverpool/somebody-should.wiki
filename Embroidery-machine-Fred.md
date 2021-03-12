@@ -15,7 +15,7 @@ We have a vast selection of thread specifically for machine embroidery, in a cle
 **Bobbins with a blue spool are bobbin thread**, which is of a different thickness. Using upper thread on the bobbin will not work properly.
 We have some thread nets, which are little lengths of plastic netting that expand massively to pull over spools and keep the thread tidy. They're in the plastic box, and look like this:
 
-![Empty, unused thread net, on top of light blue dappled fabric, next to a spool of bright orange thread.](https://i.postimg.cc/RZf6JwR7/threadsaver.jpg)
+![](https://i.postimg.cc/RZf6JwR7/threadsaver.jpg)
 
 To use them, simple pull open one end, and slide it over the spool of thread. Try and keep the thread neat and tidy below, to avoid knots for the next person.
 
@@ -31,19 +31,23 @@ Again, the bobbin must be wound with bobbin thread, which is the thread on the b
 
 In order to thread it, remove the clear plastic cover in the base of the machine, below the needle, by pressing the grey button on the right in towards the clear plate.
 
-![The plate covering the bobbin, showing a clear plate with a bobbin containing white bobbin thread. The grey button is located to the right of the clear plate.](https://i.postimg.cc/QCy91bwb/bobbin-cover.jpg)
+![](https://i.postimg.cc/QCy91bwb/bobbin-cover.jpg)
 
 Take the bobbin out, and place it on the bobbin winding post at the top right of the machine (with the top cover open). Next, either place a spool of bobbin thread on the thread spindle, or use the weighted spindle for larger spools (currently we only have larger spools of bobbin thread) and then follow the threading guide with the black circles surrounding white numbers.
 
-![Part of the top of the machine, showing two separate paths with the numbers 1 and 2 next to them. One of each number is a simple black number; the other is a black circle with a white number inside.](https://i.postimg.cc/Lst1wjg9/thread-guides.jpg)
+![](https://i.postimg.cc/Lst1wjg9/thread-guides.jpg)
 
 Once you've threaded the new bobbin thread across to the bobbin, wind it around the bobbin a couple of times and pull it down past the integrated thread cutter. Next, press the bobbin gently towards the right until it clicks over. At this time, the start/pause button should be lit up in orange; if you press it, it will begin winding the bobbin. Keep an eye out; the bobbin will stop winding when it is full. Cut the thread, press the bobbin back to the left, and remove it from the post.
 
-To return the bobbin to its place in the machine, pay attention to the threading guide shown in the image below (repeated from above).
+To return the bobbin to its place in the machine, pay attention to the threading guide around the bobbin case.
 
-![The plate covering the bobbin, showing a clear plate with a bobbin containing white bobbin thread. Next to, and below the bobbin plate are some diagrams showing how to return the bobbin to its position.](https://i.postimg.cc/QCy91bwb/bobbin-cover.jpg)
+![](https://i.postimg.cc/TwFqXgJp/bobbin-cover-with-arrows.jpg)
 
-Drop the bobbin back in with the loose end facing the correct way as per the guide, and follow the instructions. Once the bobbin is in place and the thread has been cut using the built-in threader (this will occur automatically if you follow the guide), place the end of the bobbin plate into the left-hand side and press the right side down until it clicks.
+Drop the bobbin back in with the loose end facing the correct way as per the guide (green circle), and follow the arrow to pull the thread around (blue arrow). Once the bobbin is in place and the thread has been cut using the built-in cutter (orange arrow), place the end of the bobbin plate into the left-hand side and press the right side down until it clicks.
 
 ### Threading the machine
-The top thread is just as easy as the bobbin. Simply place the spool on the spindle at the top, and follow the numbers without a black circle. Be careful with step 4, drawing the thread all the way to the top and back down, touching the sides of the loop in a counterclockwise motion. 
+The top thread is just as easy as the bobbin. Simply place the spool on the spindle at the top, and follow the numbers without a black circle. Be careful with step 4, drawing the thread all the way to the top and back down, touching the sides of the loop in a counterclockwise motion.
+
+To finish threading the machine, from step 6 becomes a little lairy and I will take more photos and add more explanation next time I'm in. For step 6, you want to pull the thread behind the little metal bar, and then for step 7 you pull it around the round protrusion and then around the little hook at the end of the machine, which conceals a thread cutter. To thread the needle, at this time, you simply pull down the hook at the end of the machine with a firm, smooth movement. Ensure the end of the thread is completely free of the needle before starting to embroider.
+
+### 
