@@ -43,7 +43,7 @@ To return the bobbin to its place in the machine, pay attention to the threading
 
 ![](https://i.postimg.cc/TwFqXgJp/bobbin-cover-with-arrows.jpg)
 
-Drop the bobbin back in with the loose end facing the correct way as per the guide (green circle), and follow the arrow to pull the thread around (blue arrow). Once the bobbin is in place and the thread has been cut using the built-in cutter (orange arrow), place the end of the bobbin plate into the left-hand side and press the right side down until it clicks.
+Drop the bobbin back in with the loose end facing the correct way as per the guide (green circle), and follow the arrow to pull the thread around the grey panel (blue arrow). Once the bobbin is in place and the thread has been cut using the built-in cutter (orange arrow), place the end of the bobbin plate into the left-hand side and press the right side down until it clicks.
 
 ### Threading the machine
 The top thread is just as easy as the bobbin. Simply place the spool on the spindle at the top, and follow the numbers without a black circle. Be careful with step 4, drawing the thread all the way to the top and back down, touching the sides of the loop in a counterclockwise motion.
