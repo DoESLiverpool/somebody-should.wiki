@@ -87,6 +87,7 @@
 
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
+* [AYAB controlled Knitting Machine Ariadne](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne) Has an AYAB board, allowing it to knit images from png etc.
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
