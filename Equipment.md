@@ -27,8 +27,6 @@
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNC Router]] - KinetiC-NC CNC Router machine
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
-* [[Sewing machines]] - We've got two interesting ones
-* [[Knitting machines]] - needs commissioning
 
 ### Printing
 
@@ -88,6 +86,8 @@
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
 * [AYAB controlled Knitting Machine Ariadne](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne) Has an AYAB board, allowing it to knit images from png etc.
+* [[Sewing machines]] 
+Some sewing and knitting machines are still to be documented
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
