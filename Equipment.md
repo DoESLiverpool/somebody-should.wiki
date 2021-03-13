@@ -56,6 +56,12 @@
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
 
+### Fibre Stuff
+* [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
+* [AYAB controlled Knitting Machine Ariadne](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne) Has an AYAB board, allowing it to knit images from png etc.
+* [[Sewing machines]] 
+* Some sewing and knitting machines are still to be documented
+
 ### Misc and Electricals
 
 * [[Belt and disc sander]] - needs commissioning
@@ -82,12 +88,6 @@
 * [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
-
-### Fibre Stuff
-* [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
-* [AYAB controlled Knitting Machine Ariadne](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne) Has an AYAB board, allowing it to knit images from png etc.
-* [[Sewing machines]] 
-Some sewing and knitting machines are still to be documented
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
