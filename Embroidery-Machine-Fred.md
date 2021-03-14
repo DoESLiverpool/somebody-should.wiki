@@ -11,6 +11,7 @@ Inkscape requires you to export your files into PES format.  Inkstitch can deal 
 a. Note the Object ID identified (to be used in the following step)
 
 b. Edit > Find&Replace (Ctrl + F) > tick 'search in - properties'
+
 c.  Either create a space between the overlapping lines or go to
      Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply
 
