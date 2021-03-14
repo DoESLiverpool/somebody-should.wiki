@@ -15,7 +15,9 @@ b. Edit > Find&Replace (Ctrl + F) > tick 'search in - properties'
 c.  Either create a space between the overlapping lines or go to
      Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply
 
+
 2. Re-apply the Embroidery command i.e. export to PES format. i.e. 
+
 Extensions > Inkstitch > Visualise and Export > Embroider... > Apply
 
 
