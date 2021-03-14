@@ -4,6 +4,15 @@ Threaderic, or Fred to his friends, is a Brother Innov-is NV800E embroidery mach
 ### Software
 Fred can be used with the (expensive) Brother software, but he can also be used with [Inkscape](https://inkscape.org/) and the Inkscape extension [Ink/Stitch](https://inkstitch.org/) which are both free and do a very good job. There is a learning curve for both (if not already familiar with Inkscape) so the best bet is to do some experimenting and see what works and what doesn't. Save the resultant file with one of the Brother extensions made available by Ink/Stitch and use a USB stick to take it across to Fred.
 
+Inkscape requires you to export your files into PES format.  Inkstitch can deal with simple objects and automatically export them into the desired format however if your design is complicated then you may come across an overlap or fill error.  These three steps will solve most common problems;
+1. Find the error 
+             a. Note the Object ID identified (to be used in the following step)
+             b. Edit > Find&Replace (Ctrl + F) > tick 'search in - properties'
+             c.  Either create a space between the overlapping lines or go to Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply
+
+2. Re-apply the Embroidery command i.e. export to PES format. i.e. Extensions > Inkstitch > Visualise and Export > Embroider... > Apply
+
+
 ### Stabiliser
 There are different types of stabiliser you can buy and use with Fred. Stabiliser helps keep the fabric in one place while it's being stitched. It's important to remember that each and every stitch warps the fabric slightly; sometimes that has to play into the way you design things.
 
