@@ -24,7 +24,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Notes to be added later
+Reasonably high costs this month, seems that we’ve paid off a number of bills that had mounted up, if we took into account the rates payment we would have made a small loss but nothing to worry about. Income lower than last month but that was a notably high month.
 
 ## Income/Outgoings
 
