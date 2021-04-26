@@ -53,6 +53,7 @@ If you have problems importing a .dxf file from Inkscape into the Laser cutter s
  * http://makeabox.io/ - and another (also not Inkscape-specific)
  * Not an extension as such, but http://www.cambam.co.uk/forum/index.php?topic=1557.0 has a nice collection of single stroke fonts
  * https://github.com/Neon22/inkscape-jigsaw - an extension to create jigsaw puzzles and pieces
+ * https://github.com/buxtronix/living-hinge - generate living hinges with a few patterns based on your size and parameters
 
 ## Laser friendly fonts
 
