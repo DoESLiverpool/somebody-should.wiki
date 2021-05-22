@@ -1,4 +1,4 @@
-![HP Designjet 510](./img/tools/queenvictoria.png)
+![HP Designjet 510](./img/tools/queenvictoria.jpg)
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
