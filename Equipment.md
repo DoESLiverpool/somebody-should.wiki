@@ -36,6 +36,7 @@
 * [[Sticky Label printer]] - label all the things!
 * [[Brother label printer]] - needs commissioning
 * [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
+* [[QueenVictoriaPrinter]] - Produce large scale prints / plans
 
 3D printers:
 * [[Ultimaker]] - most widely supported printer
