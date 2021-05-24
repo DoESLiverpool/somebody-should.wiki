@@ -11,7 +11,7 @@
 * [[LaserCutting]] - read first before using them!
     * [[Sophia the Small|LaserCutterSophia]] • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
-    * [[Monty Burns the Massive|LaserCutterMonty]] *[Not yet operational](https://github.com/DoESLiverpool/somebody-should/issues/955)*
+    * [[Tony the Massive|LaserCutterTony]] *[Not yet operational](https://github.com/DoESLiverpool/somebody-should/issues/955)*
     * [[Training|LaserCutterTraining]]
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
 * [[HarryPlotterVinylCutter]] - smaller, Silhouette Portrait vinyl cutter
