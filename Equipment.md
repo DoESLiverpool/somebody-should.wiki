@@ -60,6 +60,7 @@
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
 * [AYAB controlled Knitting Machine Ariadne](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne) Has an AYAB board, allowing it to knit images from png etc.
+* [Powered semi-industrial Knitting Machine Kath](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineKath) Yet to be commissioned. Has a motor. Works with punch cards (wider than those for Japanese sewing machines). Can't currently be computer controlled
 * [[Sewing machines]] 
 * Some sewing and knitting machines are still to be documented
 
