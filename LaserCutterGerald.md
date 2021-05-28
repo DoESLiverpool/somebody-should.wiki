@@ -11,6 +11,12 @@ This page is for the larger laser cutter which incurs a £2 surcharge.  You shou
 
 See [full safety information below](#safety-precautions)
 
+[View Issues About This Equipment](https://github.com/DoESLiverpool/somebody-should/issues?q=is%3Aissue+is%3Aopen+label%3A%22Tool%3A+Laser+Cutter+-+Large+(Gerald)%22)
+
+[Submit A New Issue](
+https://github.com/DoESLiverpool/somebody-should/issues/new?&labels=Tool:%20Laser%20Cutter%20-%20Large%20(Gerald))
+
+
 ### Booking
 See [[LaserCutting#Booking]] for details on how to book the laser.  Here are quicklinks to the 
 [Gerald Calendar](https://calendar.google.com/calendar/embed?src=doesliverpool.com_3a7t1mug53qbloackgno6u2mqk%40group.calendar.google.com&ctz=Europe/London) and the [booking page](https://doesliverpool.youcanbook.me/) where you can please book only one day at a time.  
