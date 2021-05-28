@@ -11,7 +11,45 @@ This page is for the largest laser cutter which incurs a £2 surcharge.  You sho
 
 See [full safety information below](#safety-precautions)
 
-**Not yet up and running.  This page needs to be filled out once it's finished (see [issue #955](https://github.com/DoESLiverpool/somebody-should/issues/955))**
+### Using the Laser Cutter
+
+- Turn on Power for Machine and Fan at wall. BOTH switches next to cupboard.
+
+- Power on Tony with Green Power button at front of machine.
+
+- Open lid of Tony and manually position laser head to Home position.
+(the left bottom corner works well).
+
+- To focus laser, place your material onto the bed underneath laser. Unscrew small wheel on side of laser head until laser loosens. 
+Use small white measuring stick placed on its side (about 12mm/ 1/2") on top of your material, and set laser head on top of this. Once laser at correct height then tighten wheel. 
+
+### Using the Lightburn Software
+
+- Turn on Lenovo Laptop. Password is BUBBLINO. Open LIGHTBURN software.
+
+- Open your File
+
+- Select your design and drag onto bed. Scroll wheel zooms in and out and also pans.
+You can create multiples by simply using copy and paste.
+(You can select individual parts of design and change it's layer by selecting colour squares at bottom of page).
+
+- select CUT/LAYERS tab (above bed image).
+
+- Double click on layers C01, C02 etc, to bring up CUT SETTING EDITOR.
+
+- Set SPEED and POWER (e.g. for 3mm Ply 20-Speed and 60-Power works well).
+
+- Ensure Output and Air-assist are active (green).
+
+- To CUT select LINE Mode.
+
+- To ENGRAVE select FILL mode.
+
+- Select LASER tab.
+
+- Set START FROM to CURRENT POSITION. Set JOB ORIGIN to BOTTOM LEFT.
+
+- Clicking FRAME will trace the boundary of your design.
 
 ### Safety precautions
 
