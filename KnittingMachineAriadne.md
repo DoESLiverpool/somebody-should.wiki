@@ -18,7 +18,6 @@ Brother KH-900 with AYAB software - allowing it to knit from png files
 ### How it works
 
 This is a Brother KH-900 knitting machine, but we've fitted it with an AYAB board to allow it to knit from png files using the [AYAB software](https://manual.ayab-knitting.com/latest/)
-You create a vector design and load a DXF of it in the laser cutter software, which allows you to select the speed and power of the laser for each group of cuts, line engraving and fill engravings. You then place your material in the laser cutter, upload the cut file from the LaserCut software and can etch and cut your design.
 
 ### Specifications
 
