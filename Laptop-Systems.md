@@ -56,13 +56,13 @@ Then install some basics
 
 $  sudo apt install terminator gnome-tweaks magic-wormhole default-jre
 
-There is an archive I created of downloads of software from the above list. It's currently on the GOLD laptop. Copy this across e.g. with magicwormhole
+There is an archive I created of downloads of software from the above list. It's currently stored on the DoES GitLab repo
 
-**WE NEED TO ARCHIVE THIS SOMEWHERE.**
+https://gitlab.com/DoESLiverpool/PC-Installation-Files/-/blob/master/Downloads-DoES-Install-20210518.tgz
 
-$ wormhole receive 1-x-y
+**If you can't access this talk to a DoES Director, or organiser for access**
 
-This will receive the Downloads-DoES-Install-20210518.tgz or similar. Unpack this
+Download this Downloads-DoES-Install-20210518.tgz or there may be a more recent one. Unpack this
 
 $ cd ~
 $ tar xzvf Downloads-DoES-Install-20210518.tgz
