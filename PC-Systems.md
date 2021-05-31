@@ -1,6 +1,6 @@
 ## Overview
 
-**NOTE: This page is for installed PC systems. We also have some new (to us) laptops which @ajlennon has installed software on as per discussions with @jackiepease. It would be good to harmonise the two install procedures but for now for the laptops (and indeed any newer laptop systems) please see here**
+**NOTE: This page is for installed PC systems. We also have some new (to us) laptops which @ajlennon has installed software on as per discussions with @jackiepease. It would be good to harmonise the two install procedures but for now for the laptops (and indeed any newer laptop systems) please see [here](https://github.com/DoESLiverpool/somebody-should/wiki/Laptop-Systems)**
 
 
 There are four public PCs in the DoES workshop used for running the various items of equipment for which only Windows drivers exist.  All are on the network and sharing the [DoES-samba freenas](https://github.com/DoESLiverpool/somebody-should/wiki/Digital-infrastructure#shared-storage) directory to make it easy to move your files onto them.  Their password is "bubblino".  
