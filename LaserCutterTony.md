@@ -11,6 +11,10 @@ This page is for the largest laser cutter which incurs a £2 surcharge.  You sho
 
 See [full safety information below](#safety-precautions)
 
+### Bed Size
+
+Approximately 1550mm x 1000mm
+
 ### Using the Laser Cutter
 
 - Turn on Power for Machine and Fan at wall. BOTH switches next to cupboard.
