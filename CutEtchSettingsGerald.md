@@ -21,3 +21,5 @@
 | 1.5mm Polypropylene (Celebrations tub) |  |               |   25 | 70 (65) |
 | 3mm Polypropylene (Polystone) |  |               |   5 | 70 (65) |
 | 1mm PETG |  |               |   45 | 70 (70) |
+| 1.5 mm Grip Tape| | |50|70(60)|03/07/2021|
+
