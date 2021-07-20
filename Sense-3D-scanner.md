@@ -1,4 +1,4 @@
-The [Sense 3D scanner](https://www.3dsystems.com/shop/sense) is hand-held device based on structured light (like the Microsoft Kinect) that can scan and reconstruct objects of about half a metre in size to a moderate accuracy.  
+The [Sense 3D scanner](https://support.3dsystems.com/s/article/Sense-Scanner?language=en_US) is hand-held device based on structured light (like the Microsoft Kinect) that can scan and reconstruct objects of about half a metre in size to a moderate accuracy.  
 
 It can be used to scan a person's head and face in enough detail for a recognizable shape to be printed at 1:10 scale in about an hour.
 
