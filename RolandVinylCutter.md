@@ -24,6 +24,10 @@ As you might imagine this can be very delicate, and you’ll want to think caref
 
 # Using the machine
 
+## Video Tutorial
+
+[![image](https://user-images.githubusercontent.com/26458780/127419855-0f6870d7-8c9b-4950-a14a-edf884532be8.png)](https://www.youtube.com/watch?v=JXfMrw7ecsg)
+
 Jackie 30/01/2017 - Currently experimenting with pen plotting - see page 38 of the user manual. Set force to around 60 (should be around 150 for cutting). Set offset to 0 (Pen) - was set to 0.25. There is an option to select "Piece" instead of "Roll", which seems to be good for sheets of paper. 
 
 To use this machine, you'll need to:
@@ -115,7 +119,6 @@ If you find the cuts are still not quite right, the blades might need replacing;
 The vinyl cutter is controlled by the [`does-vinylcutter`](https://github.com/DoESLiverpool/somebody-should/wiki/PC-Systems#overview) PC which is next to the cutter:
 
 * Wake the system up by pressing any key on the keyboard
-* Login with the password `bubblino`.
 * Plug in your USB drive *or* find your file via the `open-share` folder on the desktop:
 
 #### USB
