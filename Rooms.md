@@ -61,7 +61,7 @@ The occulus [[VR kit]] lives here where you can enter another dimension.
 see [[Kitchen supplies]]
 
 ### Ceilings
-The ceiling heights in the spaces is 3.6m.
+The ceiling heights in the spaces are all 3.6m except for the soundproof room which is 2.34m.
 
 # Dinky 3.0 Meeting room
 Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Now has an air conditioning unit which provides good efficient heating. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the `The Tapestry-1-Dinky (20) [Screen]` resource calendar).
