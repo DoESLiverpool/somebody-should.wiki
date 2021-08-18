@@ -9,7 +9,7 @@ https://calendar.google.com/calendar?cid=ZG9lc2xpdmVycG9vbC5jb21fa2VwYm1xa2ZwNm9
 * Tidying Up
  * Your help is appreciated with keeping DoES Liverpool tidy!
  * Tidy up everywhere, the areas you've used, even the areas you haven't used! If someone leaves a cup or other rubbish when vacating a room feel free to point it out!
- * We do have a cleaning lady that comes in once a week and does some hoovering and cleaning but we do need to keep on top of it during the week.
+ * We do have a cleaner that comes in twice a week and does some hoovering and cleaning but we do need to keep on top of it during the week.
 For emptying the bins, see [[waste, recycling and cleaning up]] 
 
 # Main Space
@@ -26,15 +26,15 @@ For emptying the bins, see [[waste, recycling and cleaning up]]
 * Close shutters.
 * Turn off lights if last out.
 
-# Events Space (Dinky)
+# Events Space and Dinky
 
 ## Each Morning
 
-Ideally immediately following the event but should be confirmed the following morning.
+Ideally immediately following an event but should be confirmed the following morning.
 
 * Check floor and surfaces are clean.
 * Remove any litter.
-* Arrange furniture, if there's a daytime event following then arrange for that event, alternatively simply tidy the existing arrangement.
+* Arrange furniture, if there's a daytime event or booking then arrange for that event, alternatively simply tidy the existing arrangement.
 
 # Workshop
 
