@@ -24,7 +24,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Few irregular bills at once making office costs high - bins, water rates, accounting software and replacing a fire extinguisher. Slight loss overall taking into account rates.
+Few irregular bills at once making office costs high - bins, water rates, accounting software and replacing a fire extinguisher. Slight loss overall taking into account rates. No more furlough payments.
 
 ## Income/Outgoings
 
