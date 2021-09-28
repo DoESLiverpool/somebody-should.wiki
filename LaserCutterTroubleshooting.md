@@ -19,11 +19,17 @@ Solutions to common problems are listed further down this page - if they don't h
 * Stop laser cutting (pause if in the middle of a cut) to give the laser tube a chance to cool down.
 * Check the water level in the tank, to make sure there's enough circulating around the cooling system. Ask someone if you don't know how to do this.
 
+### The laser cutter head is moving around but the laser is not cutting at all.
+
+1. The laser cutters have a sensor in the lid to ensure that the lid is closed, [Sheila in particular](https://github.com/DoESLiverpool/somebody-should/issues/1563) has had an issue with this sensor falling down although this has also been a problem on Gerald too.
+2. All of the machines also require a good water flow across the laser tube. They have a flow sensor which detects that the water is moving so if the water is not flowing, most likely because the chiller/cooler is not turned on, then the laser will simply not fire and no cutting will occur.
+    * A problem occurred with Sheila where the laser stopped firing mid-cut which turned out to be due to the chiller being off so Sheila may in fact not have a flow sensor (unless the chiller was accidentally turned off mid-cut).
+
 # Machine-specific Troubleshooting
 
 ## [Gerald](https://github.com/DoESLiverpool/somebody-should/wiki/LaserCutterGerald)
 
-## [Sophia or  Sheila](https://github.com/DoESLiverpool/somebody-should/wiki/LaserCutterSophia)
+## [Sophia or Sheila](https://github.com/DoESLiverpool/somebody-should/wiki/LaserCutterSophia)
 
 ### Shows `Soft Stop` on the control panel and emits double beep sound
 
