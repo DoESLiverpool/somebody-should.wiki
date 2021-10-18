@@ -19,6 +19,7 @@
 | 2mm   Acetal (Delrin) | 250 | 40              |   18 | 70 (70) |
 | 3.5mm corrugated cardboard |  |               |   75 | 70 (60) |
 | 1.5mm Polypropylene (Celebrations tub) |  |               |   25 | 70 (65) |
+| 0.7mm Polypropylene |  |               |   30 | 35 (30) |
 | 3mm Polypropylene (Polystone) |  |               |   5 | 70 (65) |
 | 1mm PETG |  |               |   45 | 70 (70) |
 | 1.5 mm Grip Tape| | |50|70(60)|03/07/2021|
