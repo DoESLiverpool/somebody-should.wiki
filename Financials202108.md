@@ -24,7 +24,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Paid for some laser costs but also took for some room bookings, overal a reasonable profit and assets went up month-on-month.
+Paid for some laser costs but also took for some room bookings, overall a reasonable profit and assets went up month-on-month.
 
 ## Income/Outgoings
 
