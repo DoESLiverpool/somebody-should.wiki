@@ -47,6 +47,8 @@ I found I needed to enter the IP address for the printer rather than allow the i
 
 With this installed successfully you can move to the next step - printing!
 
+
+
 # Printing App Issues
 
 The PowerDriver printer driver appears to only support certain applications or a "product not found" error message pops up. 
@@ -67,13 +69,15 @@ It may be that the 3110DN needs a minimal margin or not. This needs investigatin
 
 Ensure you've sized the image in Word as appropriate bearing in mind A4 size is relatively small for a T-Shirt.
 
-Then print using the PowerDriver printer driver.
+~~Then print using the PowerDriver printer driver.~~
 
-- It may be useful to change the driver preferences preset from Default to Polyester T-Shirt.
-- It may also be useful to change the orientation to landscape if you are using a landscape image.
-- You should set the print mode to **superfine** under the 'Paper' tab in the preferences dialogue and **Best Quality** in the 'Print quality' tab.
+- ~~It may be useful to change the driver preferences preset from Default to Polyester T-Shirt.~~
+- ~~It may also be useful to change the orientation to landscape if you are using a landscape image.~~
+- ~~You should set the print mode to **superfine** under the 'Paper' tab in the preferences dialogue and **Best Quality** in the 'Print quality' tab.~~
 
-What is **important** is that the image must be reversed in in the horizontal direction as the paper is flipped over for heat-pressing. The PowerDriver takes care of this automatically by default so you **do not need to reverse your design yourself**
+As of 21/10/2021 it seems a different printer driver is installed.  It prints just fine, but the instructions ~~crossed out like this~~ no longer apply.
+
+What is **important** is that the image must be reversed in in the horizontal direction as the paper is flipped over for heat-pressing. ~~The PowerDriver takes care of this automatically by default so you **do not need to reverse your design yourself**~~
 
 Once printed you are ready to press onto the T-Shirt.
 
