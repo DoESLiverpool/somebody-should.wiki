@@ -19,7 +19,7 @@ There are a number of steps to run through to create your own printed circuit bo
 
 ## Software
 
- * [http://www.kicad-pcb.org/ KiCad]
+ * [https://www.kicad.org/ KiCad]
  * [http://www.ofitselfso.com/LineGrinder/LineGrinder.php LineGrinder]
  * [https://github.com/winder/Universal-G-Code-Sender Universal GCode Sender]
 
