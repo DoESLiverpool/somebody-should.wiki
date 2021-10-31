@@ -1,7 +1,12 @@
+Patterns for use with the AYAB software need to be provided as png files in 2 colours (this is in standard mode - when we work out how to do 4 colour knitting we'll add instructions for that). As Ariadne has 200 needles (if they're all in place), the file must be a maximum of 200 pixels wide, but can be any height(?).
 
-<img src="https://github.com/DoESLiverpool/somewhere-safe/tree/master/Wiki/ayab_pattern_files/bw_image_1_open.png" width=400>
+The following steps describe how to use GIMP to convert an SVG file into black and white, but most of it should apply to other file types too:
 
-<img src="https://github.com/DoESLiverpool/somewhere-safe/tree/master/Wiki/ayab_pattern_files/bw_image_2_opening.png" width=400>
+* Open GIMP then choose File > Open from the toolbar. Find the image you want and open it:
+> <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/ayab_pattern_files/bw_image_1_open.png" width=400>
+
+* 
+<img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/ayab_pattern_files/bw_image_2_opening.png" width=400>
 
 <img src="https://github.com/DoESLiverpool/somewhere-safe/tree/master/Wiki/ayab_pattern_files/bw_image_3_opened.png" width=400>
 
