@@ -33,7 +33,7 @@ _TO-DO_
 
 ### Step 1: Create your design
 
-Create your design using any software that will produce a png file e.g. from a photo or graphics program. We have had some success with Inkscape and Gimp ([some instructions on preparing a file using GIMP](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne-Preparing-patterns-for-AYAB-using-GIMP). Adjust the width in pixels to the number of needles you want to use, and use only 2 colours (e.g. black and white). Make sure there isn't any antialiasing. Using dithering e.g. in Gimp, can be a good idea in terms of the design and means there isn't a long piece of unused yarn across the back of the output.
+Create your design using any software that will produce a png file e.g. from a photo or graphics program. We have had some success with Inkscape and Gimp ([some instructions on preparing a file using GIMP](https://github.com/DoESLiverpool/somebody-should/wiki/KnittingMachineAriadne-Preparing-patterns-for-AYAB-using-GIMP)). Adjust the width in pixels to the number of needles you want to use, and use only 2 colours (e.g. black and white). Make sure there isn't any antialiasing. Using dithering e.g. in Gimp, can be a good idea in terms of the design and means there isn't a long piece of unused yarn across the back of the output.
 
 As the knitting pixels are short rectangles, you need to stretch the length of your design by approx. x 1.5
 
