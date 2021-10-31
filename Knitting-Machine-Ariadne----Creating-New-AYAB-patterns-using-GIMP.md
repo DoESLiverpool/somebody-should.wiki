@@ -35,11 +35,13 @@ The following steps describe how to use GIMP to convert an SVG file into black a
 * You can use various tools including the pencil tool, to apply the colour to individual pixels / areas:
 > <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/ayab_pattern_files/bw_image_14_pencil_tool.png" width=400>
 
-* To save your file, choose 
+* To save your file, choose File > Export As from the menu bar. Type in the file name and then click on Select File Type (by Extension) and choose PNG Image, then click Export:
 > <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/ayab_pattern_files/bw_image_11_Export As.png" width=400>
 
-* 
+* Uncheck most of the export options as below, and then click Export:
 > <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/ayab_pattern_files/bw_image_12_Export_Options.png" width=400>
+
+You should now have a file that can be used with the AYAB software.
 
 
 
