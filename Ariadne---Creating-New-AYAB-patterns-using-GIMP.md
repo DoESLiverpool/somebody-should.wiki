@@ -1,1 +1,1 @@
-![](https://github.com/DoESLiverpool/somewhere-safe/tree/master/Wiki/ayab_pattern_files/bw_image_1_open.png)
+<img src="https://github.com/DoESLiverpool/somewhere-safe/tree/master/Wiki/ayab_pattern_files/bw_image_1_open.png" width=400>
