@@ -27,7 +27,19 @@ If you've got a Mac or Windows machine you can download a driver from [hp](https
 
 Once connected and installed, you should be able to use the printer in the same way as any other - it might be important to check the output size. Remember to pay for ink and paper used.
 
-### Safety precautions
+### Pricing
+
+Current prices based on the size of print (down the page) and the area covered in ink (across the page). Most of the cost is for ink, so it should be affordable to print sewing patterns etc. which cover a lot of paper but don't use much ink:
+
+|    |  10% |  20% |  30% |  40% |  50% |  60% |  70% |  80% |  90% | 100% | + Paper |
+| ---| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ------- |
+| A0 | 0.90 | 1.80 | 2.70 | 3.60 | 4.50 | 5.40 | 6.30 | 7.20 | 8.10 | 9.00 |  +0.70  |
+| A1 | 0.50 | 0.90 | 1.40 | 1.80 | 2.30 | 2.70 | 3.20 | 3.60 | 4.10 | 4.50 |  +0.40  |
+| A2 | 0.30 | 0.50 | 0.70 | 0.90 | 1.20 | 1.40 | 1.60 | 1.80 | 2.10 | 2.30 |  +0.20  |
+| A3 | 0.20 | 0.30 | 0.40 | 0.50 | 0.60 | 0.70 | 0.80 | 0.90 | 1.10 | 1.20 |  +0.10  |
+| A4 | 0.10 | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 | 0.45 | 0.55 | 0.60 |  +0.05  |
+
+### Safety
 
 The machine is generally safe to use
 
