@@ -25,7 +25,7 @@ Approximately 1550mm x 1000mm
 (the left bottom corner works well).
 
 - To focus laser, place your material onto the bed underneath laser. Unscrew small wheel on side of laser head until laser loosens. 
-Use small white measuring stick placed on its side (about 12mm/ 1/2") on top of your material, and set laser head on top of this. Once laser at correct height then tighten wheel. 
+Use small white measuring stick placed on its side (about 14mm) on top of your material, and set laser head on top of this. Once laser at correct height then tighten wheel. 
 
 ### Using the Lightburn Software
 
