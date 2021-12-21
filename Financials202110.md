@@ -19,7 +19,7 @@ The following reflect the overall status of the finances at the end of the month
 - Visor Project Surplus: £4,494.06
 
 ### *Money Owed*: £1,273.00
-- Outstanding Invoices 10th October: £1,273.00
+- Outstanding Invoices 10th November: £1,273.00
 
 
 ## Notes of interest
@@ -37,7 +37,7 @@ Reasonably uneventful month but also in a good way! Good to have an event bookin
 
 ### less Admin Expenses: £3,262
 - Office Costs: £1,133
-    * Electricity (August usage): £330.85
+    * Electricity (September usage): £330.85
 - Rent: £1,740
 - Web Hosting: £66
 - Computer Software: £49
