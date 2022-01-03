@@ -21,7 +21,7 @@ The printer doesn't currently have a network card, so you'll need a printer cabl
 
 If using Ubuntu Linux, after connecting, open the Printers dialog and the printer should show up as HP_Designjet_510_42in_Printer_
 
-Click on the Settings symbol to the right, select "Printer Details" then "Select from Drivers Database". Choose "HP DeskJet 500 Foomatic/pcl13 (recommended)" from the list and save. There doesn't seem to be a specific 510 driver, but this one works, apart from not automatically cutting the paper roll once the print has finished (there is a button on the right of the printer that allows you to do this manually).
+Click on the Settings symbol to the right, select "Printer Details" then "Select from Drivers Database". Choose "HP DesignJet 500 Foomatic/cdnj500 (recommended)" or the "HP DesignJet 500ps Foomatic dnj650c (recommended)" (**not** one of the DeskJet options, which are easy to find by accident) from the list and save. There doesn't seem to be a specific 510 driver, but this one works, apart from not automatically cutting the paper roll once the print has finished (there is a button on the right of the printer that allows you to do this manually).  @amcewen hasn't worked out whether either of those support the paper cutter, so if you *do* discover anything about that, update this.
 
 If you've got a Mac or Windows machine you can download a driver from [hp](https://support.hp.com/gb-en/drivers/selfservice/hp-designjet-510-printer-series/3737526). Mike reports that once he had run the download, he had to unzip it, then right click on setup.inf. Arthur right clicked on _dsgj510.inf_ and clicked _install_.
 
