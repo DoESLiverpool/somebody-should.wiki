@@ -17,19 +17,16 @@ Approximately 1550mm x 1000mm
 
 ### Using the Laser Cutter
 
-- Turn on Power for Machine and Fan at wall. BOTH switches next to cupboard.
+- Turn on Power for Machine and Fan at wall. BOTH switches next to cupboard. 
 
-- Power on Tony with Green Power button at front of machine.
-
-- Open lid of Tony and manually position laser head to Home position.
-(the left bottom corner works well).
+- Power on Tony with Green Power button at front of machine. If this doesn't work, check whether the emergency stop button (next to the power switch) has been depressed, twist it to release it.
 
 - To focus laser, place your material onto the bed underneath laser. Unscrew small wheel on side of laser head until laser loosens. 
 Use small white measuring stick placed on its side (about 14mm) on top of your material, and set laser head on top of this. Once laser at correct height then tighten wheel. 
 
 ### Using the Lightburn Software
 
-- Turn on Lenovo Laptop. Password is BUBBLINO. Open LIGHTBURN software.
+- Turn on small computer under the monitor. Password is BUBBLINO. Open LIGHTBURN software.
 
 - Open your File
 
