@@ -69,6 +69,7 @@
 * [[Belt and disc sander]] - needs commissioning
 * [[Grinding and polishing wheels]] - needs commissioning
 * [[Electronics Equipment]] - soldering, meters, and other gadgetry
+* [[Reflow-Oven-(Florence)]] - Reflow oven for making PCB's
 * [[Digital Infrastructure]] - all things virtual
 * [[PC Systems]] - computers in the workshop
 * [[Microscope]] - somebody use me!
