@@ -28,7 +28,7 @@ So far we have:
 * Ensure the area around and inside the machine is ***completely clear before turning on*** (marked area)
 * Always leave the machine turned off
 
-See [Using the Reflow Oven] for full instructions.
+See [[Using the Reflow Oven]] for full instructions.
 
 # Troubleshooting
 
