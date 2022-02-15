@@ -7,11 +7,11 @@ A breakdown of our finances for the month.
 
 The following reflect the overall status of the finances at the end of the month.
 
-### *Current Assets*: £14,429.47
-- Current Account: £1,781.21
-- Petty Cash (approximate): £74.86
-- Paypal: £478.24
-- Deposit Account: £12,095.16
+### *Current Assets*: £12,573.23
+- Current Account: £1,806.66
+- Petty Cash (approximate): £90.33
+- Paypal: £581.08
+- Deposit Account: £10,095.16
 
 ### *Liabilities*: £15,888.06
 - Out of Hours Deposits (approximate): £6,150.00
