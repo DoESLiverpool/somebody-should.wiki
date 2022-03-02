@@ -57,7 +57,7 @@ Toolpaths are made using the manufacture workflow. [This post processor](https:/
 See [this guide](https://knowledge.autodesk.com/support/fusion-360/learn-explore/caas/sfdcarticles/sfdcarticles/How-to-add-a-Post-Processor-to-your-Personal-Posts-in-Fusion-360.html) for how to install post processors into fusion.
 
 ### FreeCAD
-Toolpaths are made using the Path workbench.  There is a post-processor called "jgt" that should work for the machine.  
+Toolpaths are made using the Path workbench.  There is a [Freecad post-processor](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) which you can use by adding to your Freecad macros folder.   
 
 # Using the machine
 
