@@ -39,7 +39,7 @@ Smaller profit this month, which taking into account the rates means that we mad
 
 ### less Admin Expenses: £4,092
 - Office Costs: £1,597
-    * Electricity (November usage): £489.22
+    * Electricity (December usage): £489.22
 - Rent: £1,740
 - Web Hosting: £15
 - Computer Software: £100
