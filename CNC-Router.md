@@ -62,6 +62,7 @@ Toolpaths are made using the Path workbench.  There is a [Freecad post-processor
 # Using the machine
 
 _TO-DO_
+[English version manual for the Kinetic NC controller software (PDF)](https://www.cnc-step.com/wp-content/uploads/2018-11-10-User-Manual-KinetiC-NC.pdf) 
 
 ### Safety precautions
 
