@@ -20,7 +20,7 @@ The config for the Marlin firmware on it is stored in https://github.com/DoESLiv
 
 _TO-DO_
 
-* **Build Volume:** ??mm (W) × ??mm (H) × ??mm (D) (??” × ??” × ??”)
+* **Build Volume:** 220mm (W) × 220mm (H) × 250mm (D) (??” × ??” × ??”)
 * **Layer resolution:** ?? 0.15, 0.20, 0.25, 0.30, 0.35, 0.40mm
 * **Print speed:** ?
 * **Travel speed:** ?
