@@ -1,4 +1,4 @@
-![ADD PHOTO OF THE PRINTER HERE](./img/tools/ender.png)
+![resized-image-Promo](https://user-images.githubusercontent.com/94469375/159513696-b870726d-ca39-4178-8402-81557211853e.jpeg)
 
 Quick links: [[Usage|Alex's-Ender#using the machine]] • [[Troubleshooting|Alex's-Ender#troubleshooting]] • [[Maintenance|Alex's-Ender#maintenance]]
 
