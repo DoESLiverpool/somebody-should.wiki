@@ -36,6 +36,7 @@ Reasonable income, new rates bill shows up as a large loss but it's paid in inst
 
 ### less Admin Expenses: £13,888
 - Office Costs: £11,666
+    * Business Rates: £10,603.75
     * Electricity (February usage): £359.03
 - Rent: £1,740
 - Computer Software: £72
