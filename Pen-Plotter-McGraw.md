@@ -26,25 +26,36 @@ Note: this is a quick draft. Please update as necessary.
 ### Some useful software for producing GCODE
 
 #### Inkscape
-You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
-Separate your svg into layers for each colour and process them individually
-Convert any objects into paths
-Choose Extensions -> GCodeTools -> Path To GCode
-The preferences tab allows you to choose where to put the output, but you need to be on the Path to GCode tab before clicking on Apply
-Go to the output folder and edit the Gcode files (!):
+* You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
+* Separate your svg into layers for each colour and process them individually
+* Convert any objects into paths
+* Choose Extensions -> GCodeTools -> Path To GCode
+* The preferences tab allows you to choose where to put the output, but you need to be on the Path to GCode tab before clicking on Apply
+* Go to the output folder and edit the Gcode files (!):
+
 |Before Value          |After Value          |
 |----------------------|---------------------|
-|G00 Z5.000000         |G04 P0.3             |
-|                      |M03 S05              |
+|G00 Z5.000000         |M03 S05              |
+|                      |G04 P0.3             |
 |                      |                     |
 |Z-0.125000            |                     |
 |                      |                     |
-|01  F100.0(Penetrate) |M03 S120             |
-|                      |G04 P0.3             |
+|01  F100.0(Penetrate) |G04 P0.3             |
+|                      |M03 S120             |
 |                      |                     |
 |F400                  |F800                 |
 
 (F400 is the feedrate, the existing value might be ideal if you're using delicate technical pens, but you might be able to go a lot higher - in the tens of thousands - with felt pens)
 
 Naturally we are investigating whether there are better ways of doing this e.g. using existing extensions (maybe InkCut) or writing a postprocessor
+
+#### [DrawingBotV3](https://github.com/SonarSonic/DrawingBotV3)
+* This software allows you to create svg and gcode files from jpg, png etc. without any coding, so it's useful for photos and output from Photoshop or Gimp. [ReadTheDocs here](https://drawingbotv3.readthedocs.io/en/latest/). You can choose the size of paper (A3 landscape is good), and add a value in Padding to create a border.
+
+* Once you've created something you want to export, go to File - Export Settings, click on the GCode settings tab and change the following values:
+* * In Export Settings change G1 F8000 to G1 F800 (or whatever speed you want
+* * Replace value in GCode - Pen Up with M03 S05
+G04 P0.3
+* * Replace value in GCode - Pen Down with G04 P0.3
+M03 S120
 
