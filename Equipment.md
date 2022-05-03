@@ -28,15 +28,16 @@
 * [[CNC Router]] - KinetiC-NC CNC Router machine
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 
-### Printing
+### Printing and Plotting
 
-2D printers:
+2D printers and plotters:
 * [[A4 laser printer|OfficePrinters]] - double-sided monochrome
 * [[A3 ink jet colour printer|OfficePrinters]] - use sparingly, has scanner too
 * [[Sticky Label printer]] - label all the things!
 * [[Brother label printer]] - needs commissioning
 * [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
 * [[QueenVictoriaPrinter]] - Produce large scale prints / plans
+* [[Pen-Plotter-McGraw]] - Produce CNC drawings using pens etc.
 
 3D printers:
 * [[Ultimaker]] - most widely supported printer
