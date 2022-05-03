@@ -1,24 +1,29 @@
 ### Overview
-McGraw is a pen plotter that was converted from a laser engraver. Currently the pen holder uses an elastic band to hold the pen, which means that many different pens can be used. Paper is attached to the table surface inside the plotter frame using low tack painters tape.
+* McGraw is a pen plotter that was converted from a laser engraver. Currently the pen holder uses an elastic band to hold the pen, which means that many different pens can be used. Paper is attached to the table surface inside the plotter frame using low tack painters tape.
 
-We have attached limit switches to help with homing - this should mean that after a pen change the new pen will start in the same place (but you will need to allow for different thickness of pen ...).
+* We have attached limit switches to help with homing - this should mean that after a pen change the new pen will start in the same place (but you will need to allow for different thickness of pen ...).
 
-The maximum size of a plot is around 300mm x 400mm, but using a large plot area increases the risk of the lead catching on the Y-axis stepper motor, so you need to take care.
+* The maximum size of a plot is around 300mm x 400mm, but using a large plot area increases the risk of the lead catching on the Y-axis stepper motor, so you need to take care.
 
-### Software
-McGraw uses GRBL software - follow the instructions [here](https://github.com/DWiskow/grbl1-1g-Servo) to amend the standard version for use with a servo pen up / pen down.
+### Firmware
+* McGraw uses GRBL software - follow the instructions [here](https://github.com/DWiskow/grbl1-1g-Servo) to amend the standard version for use with a servo pen up / pen down
 
-We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw. Open this.
+### GCODE sender
+* We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw. Open this.
 
 ### Plotting from a GCODE file
-Check that McGraw is connected to the PC and switch on the plotter using the red button on the board. You should see red and blue lights on the board
-In UGCS, the Port selection box should contain "/dev/ttyUSB0", the Baud rate should be "115200" and the Firmware should be "GRBL". Click on the Open button. If the plotter is properly connected and switched on, you should hear a slight movement from the servo
-The servo should be in the "Pen Up" position. Attach a pen to the pen holder using an elastic band, ensuring that the tip is only slightly above the writing surface
-In the Machine status box on the left hand side you should see that the Active State is set to "Alarm". Either press the "$H" button to home the pen using the limit switches, or press "$X" to set to 
+* Check that McGraw is connected to the PC and switch on the plotter using the red button on the board. You should see red and blue lights on the board
+* In UGCS, the Port selection box should contain "/dev/ttyUSB0", the Baud rate should be "115200" and the Firmware should be "GRBL". Click on the Open button. If the plotter is properly connected and switched on, you should hear a slight movement from the servo
+* The servo should start off in the Pen Up position. Attach a pen to the pen holder using an elastic band, ensuring that the tip is only slightly above the writing surface
+* In the Machine status box on the left hand side you should see that the Active State is set to "Alarm". Either press the "$H" button to home the pen using the limit switches, or press "$X" and then move the pen to where you want it to start. In either case you'll then need to press "Reset Zero" so the plotter starts at the current position
+* It's a good idea to leave a margin around your plot; that leaves some space to make registration marks (e.g. pen down (M03 S120), X10, X0, Y10, Y0, pen up(M03 S05)) so that you can make sure the next pen starts in the same place.
+* In the File box on the left hand side, click on the Browse button and load your gcode file
+* Click on the Send button to start plotting
 
+### Some useful software for producing GCODE
 
+Inkscape - you can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want.
 
-In UGCS, 
 Inkscape requires you to export your files into PES format.  Inkstitch can deal with simple objects and automatically export them into the desired format however if your design is complicated then you may come across an overlap or fill error.  These two steps will solve most common problems;
 
 1. Find the error 
