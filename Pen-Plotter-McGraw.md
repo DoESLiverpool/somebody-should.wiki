@@ -22,7 +22,8 @@
 
 ### Some useful software for producing GCODE
 
-Inkscape - you can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want.
+#### Inkscape
+ou can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want.
 
 Inkscape requires you to export your files into PES format.  Inkstitch can deal with simple objects and automatically export them into the desired format however if your design is complicated then you may come across an overlap or fill error.  These two steps will solve most common problems;
 
