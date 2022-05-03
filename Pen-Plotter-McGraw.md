@@ -25,7 +25,7 @@ Note: this is a quick draft. Please update as necessary.
 
 ### Some ways to produce GCODE
 
-#### Inkscape
+#### [Inkscape](https://inkscape.org/)
 * You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
 * Separate your svg into layers for each colour and process them individually
 * Convert any objects into paths
