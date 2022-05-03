@@ -23,7 +23,7 @@ Note: this is a quick draft. Please update as necessary.
 * In the File box on the left hand side, click on the Browse button and load your gcode file
 * Click on the Send button to start plotting
 
-### Some useful software for producing GCODE
+### Some ways to produce GCODE
 
 #### Inkscape
 * You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
@@ -58,4 +58,7 @@ Naturally we are investigating whether there are better ways of doing this e.g. 
 G04 P0.3
 * * Replace value in GCode - Pen Down with G04 P0.3
 M03 S120
+* * Save
+* To create your GCode, choose File -> Export Per/Pen -> Export G-Code File. This should create one GCode file for each colour
 
+There are plenty of other programs that will create Gcode - if you find anything useful please add it here
