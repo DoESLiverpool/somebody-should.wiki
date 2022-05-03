@@ -1,4 +1,4 @@
-Note: this is a draft. Please update as necessary
+Note: this is a quick draft. Please update as necessary.
 
 ### Overview
 * McGraw is a pen plotter that was converted from a laser engraver. Currently the pen holder uses an elastic band to hold the pen, which means that many different pens can be used. Paper is attached to the table surface inside the plotter frame using low tack painters tape.
@@ -27,6 +27,24 @@ Note: this is a draft. Please update as necessary
 
 #### Inkscape
 You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
+Separate your svg into layers for each colour and process them individually
+Convert any objects into paths
+Choose Extensions -> GCodeTools -> Path To GCode
+The preferences tab allows you to choose where to put the output, but you need to be on the Path to GCode tab before clicking on Apply
+Go to the output folder and edit the Gcode files (!):
+|Before Value          |After Value          |
+|----------------------|---------------------|
+|G00 Z5.000000         |G04 P0.3             |
+|                      |M03 S05              |
+|                      |                     |
+|Z-0.125000            |                     |
+|                      |                     |
+|01  F100.0(Penetrate) |M03 S120             |
+|                      |G04 P0.3             |
+|                      |                     |
+|F400                  |F800                 |
 
-We are investigating whether there are better ways of doing this e.g. using existing extensions or writing a postprocessor
+(F400 is the feedrate, the existing value might be ideal if you're using delicate technical pens, but you might be able to go a lot higher - in the tens of thousands - with felt pens)
+
+Naturally we are investigating whether there are better ways of doing this e.g. using existing extensions (maybe InkCut) or writing a postprocessor
 
