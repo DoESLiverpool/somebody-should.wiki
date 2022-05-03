@@ -9,9 +9,10 @@
 * McGraw uses GRBL software - follow the instructions [here](https://github.com/DWiskow/grbl1-1g-Servo) to amend the standard version for use with a servo pen up / pen down
 
 ### GCODE sender
-* We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw. Open this.
+* We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw.
 
 ### Plotting from a GCODE file
+* Open UGCS
 * Check that McGraw is connected to the PC and switch on the plotter using the red button on the board. You should see red and blue lights on the board
 * In UGCS, the Port selection box should contain "/dev/ttyUSB0", the Baud rate should be "115200" and the Firmware should be "GRBL". Click on the Open button. If the plotter is properly connected and switched on, you should hear a slight movement from the servo
 * The servo should start off in the Pen Up position. Attach a pen to the pen holder using an elastic band, ensuring that the tip is only slightly above the writing surface
