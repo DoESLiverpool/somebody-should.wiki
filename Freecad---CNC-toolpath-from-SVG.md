@@ -29,7 +29,7 @@ If you encounter scaling problems there is a [suggestion on the Freecad forums](
 * Open the 'Path' workbench and select 'Job' from the 'Path' menu.
 * On the 'General' tab you can give this job a name and description.
 * In 'Output' provide a filename for the Gcode, this should end with the extension .nc
-* Select the 'KineticNC' processor from the dropdown list. NB you will need to copy [this file](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) into 'FreeCAD/Mod/Path/Pathscripts/Post' (Default) and restart FreedCAD to install our postprocessor.
+* Select the 'KineticNC' processor from the dropdown list. NB you will need to copy [this file](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) into your macros folder and restart FreedCAD to install the postprocessor for the DoES KineticNC mill.
 * The 'Setup' tab lets you define the size of your stock and (in theory) determine where the origin is.
 * The 'Tools' tab is where you add and define the different tools you are using for this job. Set the tool dimensions and feedrates here.
 * Click 'OK' to setup this job.
