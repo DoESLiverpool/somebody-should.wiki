@@ -1,4 +1,4 @@
-# Importing an SVG to Freecad and creating a toolpath for the [Kinetc CNC](CNC-Router)
+# Importing an SVG file to Freecad and creating a toolpath for the [Kinetc CNC](CNC-Router)
 
 The Sketch workbench in Freecad is the more usual way to create the shapes that will form a part in Freecad. The drawing functionality is more limited than 2d tools like Inkscape and it might be preferable to import 2d SVG shapes to construct a part. (This guide is based on experience using v0.19 on a Win10 machine, as Freecad is developing it's very likely that your mileage will vary.)
 
