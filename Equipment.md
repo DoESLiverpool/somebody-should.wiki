@@ -27,7 +27,8 @@
 * [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
 * [[CNC Router]] - KinetiC-NC CNC Router machine
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
-
+* [[Router]] - Makita RT0700c - Needs commissioning (In CNC room)
+* [[Belt sander]] - Ryobi EBS1310V - Needs commissioning (In CNC room)
 ### Printing and Plotting
 
 2D printers and plotters:
