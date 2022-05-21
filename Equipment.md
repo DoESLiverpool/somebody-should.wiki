@@ -19,6 +19,7 @@
 * [[Startrite Bandsaw]] - ditto
 * [[Scrollsaw]] - needs commissioning
 * [[Router table]] - needs commissioning
+* [[Jigsaw]] - Jigsaw Energer ENB454JSW - Needs commissioning (In CNC room)
 
 ### Drilling, Milling and Poking
 
