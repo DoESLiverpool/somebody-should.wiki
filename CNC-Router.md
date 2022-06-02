@@ -90,4 +90,9 @@ _TO-DO_
 
 # See also
 
+* For anyone having an issue with the CNC where adaptive clearing is leaving bits on contours. My situation was that the tool although was small enough to go through a gap was not.
+The correct way to do this (Thanks Martin!!!)
+Use adaptive clearing and in the passes section of 2D adaptive select stock to leave and choose a value to leave on your contours (for me 1mm was good).
+Then remove the remaining material by using the 2D contour tool.
+
 * Add useful links here
