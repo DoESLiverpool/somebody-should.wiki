@@ -69,9 +69,11 @@ To find out the IP address from the phone itself dial `***1`. More instructions 
 
 ## Yealink SIP-T20P
 
-We have various of these. To find out the IP address press the `OK` button.
+<img width="773" alt="yealink-phone" src="https://user-images.githubusercontent.com/27243/184032465-d70de36f-303f-474d-858e-8863b904045b.png">
 
-Firmware upgrades can be found here: http://support.yealink.com/documentFront/forwardToDocumentDetailPage?documentId=19
+We have various of these. To find out the IP address press the `OK` button. To turn the volume of the ringer down or up press the left or right of the buttons highlighted in the photo above. You should generally only need to modify the volume of the ringer on the phone in the events room.
+
+Firmware upgrades cannot be found here (as the phone is end of life): http://support.yealink.com/documentFront/forwardToDocumentDetailPage?documentId=19
 
 Had issues upgrading from Safari but Chrome worked fine (although Safari has worked before).
 
@@ -80,7 +82,7 @@ The administration interfaces can be found here:
  * Events room: http://10.0.15.1
  * Room 29: http://10.0.15.2
 
-The main room and room 29 devices are setup for the intercom and the general phone lines, the events room device is just set up for the intercom phone line. Setting up the lines are done under the Account tab with the following properties:
+The main room and room 29 devices are setup for the intercom and the general phone lines, the events room device is set up for the intercom phone line and also a second intercom line that currently is labelled as "Find Out" by the door. Setting up the lines are done under the Account tab with the following properties:
  * Account: Account 1/Account 2
  * Line Active: Enabled (or Disabled if not active!)
  * Label: Door/Enquiries
