@@ -2,7 +2,7 @@ Our waste collections are performed by [B&M](https://www.bandmwaste.com/) and or
 
 As a result, **there is no need to separate out plastic, cardboard, paper, and metal cans** – they will all just end up being incinerated anyway. (If this upsets you, we’d encourage you to take your recyclable waste home with you, where your council will probably take it as part of its household collection service.)
 
-But **you MUST MUST MUST separate out glass**. If glass makes it into the general waste, DoES gets fined. So keep don’t put it in the black bins!
+But **you MUST MUST MUST separate out glass**. If glass makes it into the general waste, DoES gets fined. So don’t put it in the black bins!
 
 There is a small **composting waste** bin in the kitchen for coffee grounds, teabags, applecores, etc, which Julian takes home and empties every now and then. It’s small and silver, and usually lives next to the toaster.
 
