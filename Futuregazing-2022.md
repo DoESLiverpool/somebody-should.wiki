@@ -1,6 +1,6 @@
 # Futuregazing 2022
 
-Thanks everyone for contributing to Futuregazing 2022! Although we acknowledge the wiki is not the best most accessible place for documentation for everyone, I thought it best we got the information here in one place before we lose momentum. We may look into categorising stuff like we started to on our timeline part of the session but for now, we've tried to capture as much info from the event and from everyone's post it notes as possible - if your idea is not here post on the google group it might be on the pink post-its Julie and I could not read due to bad luck with the documenting photographs. 
+Thanks everyone for contributing to Futuregazing 2022! Although we acknowledge the wiki is not the best most accessible place for documentation for everyone, we thought it best we got the information here in one place before we lose momentum. We may look into categorising stuff like we started to on our timeline part of the session but for now, we've tried to capture as much info from the event and from everyone's post it notes as possible - if your idea is not here post on the google group it might be on the pink post-its we could not quite read due to bad luck with the documenting photographs...
 
 ## Building
 
@@ -105,15 +105,15 @@ We know what DoES Stands for, but What is the DoES Method?
 Post-It Responses as follows:
 
 1. What is it ?
-1. Set times/workshops for particular tool s
-1. More Events / Workshop s
+1. Set times/workshops for particular tools
+1. More Events / Workshops
 1. Organise a 'major' event with community involvement *this evolved into a discussion about a barcamp style un-conference*
 1. Extension of community talks - encourage inter learning / workshops to share skills; practical, creative, problem solving, or mindful.
 1. Less tech led ie Communal Fun Steampunk project
-1. An easier way to find resources online who aren't as tech savvy .
-1. 2 obscured post-it s
+1. An easier way to find resources online who aren't as tech savvy.
+1. 2 obscured post-its
 1. Clear Groups?
-1. Collaborate, Challenge, Complet e
+1. Collaborate, Challenge, Complete
 
 ## Desire
 
