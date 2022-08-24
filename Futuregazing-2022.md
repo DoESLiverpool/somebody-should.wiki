@@ -35,6 +35,7 @@ Post-It Responses as follows:
 1. Paid staff to maintain space and equipment
 1. Socials at Ignite
 1. Provide ways and opportunities to ask for help
+1. What do you think your quality of life will look like in five years? [#futuregazing](https://twitter.com/search?q=%23futuregazing)[ #weeknotes](https://twitter.com/search?q=%23weeknotes)
 1. 2 Half pink post-its Could not read
 
 
