@@ -1,6 +1,6 @@
 # Futuregazing 2022
 
-Thanks everyone for contributing to Futuregazing 2022! Although we acknowledge the wiki is not the best most accessible place for documentation for everyone, we thought it best we got the information here in one place before we lose momentum. We may look into categorising stuff like we started to on our timeline part of the session but for now, we've tried to capture as much info from the event and from everyone's post it notes as possible - if your idea is not here post on the google group it might be on the pink post-its we could not quite read due to bad luck with the documenting photographs...
+Thanks everyone for contributing to Futuregazing 2022! Although we acknowledge the wiki is not the best most accessible place for documentation for everyone, we thought it best we got the information here in one place before we lose momentum. We may look into categorising stuff like we started to on our timeline part of the session but for now, we've tried to capture as much info from the event and from everyone's post it notes as possible - if your idea is not here post on the [google group](https://groups.google.com/g/does-liverpool) it might be on the pink post-its we could not quite read due to bad luck with the documenting photographs...
 
 ## Building
 
