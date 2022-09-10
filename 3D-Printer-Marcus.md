@@ -5,29 +5,29 @@ Knottyash Creative edited this page on 09 SEPT 22
 https://github.com/DoESLiverpool/somebody-should.wiki.git
 Creality CR 6 Max
 
-Quick links: Usage • Troubleshooting • Maintenance
+**Quick links**: Usage • Troubleshooting • Maintenance
 
-Nickname "Marcus" 	Make "Creality CR 6 Max"	Model "CR 6 Max"	Where	"Workshop"     
+**Nickname** "Marcus" 	**Make** "Creality CR 6 Max"	**Model** "CR 6 Max"	**Where**	"Workshop"     
 
-Manual	"Online"  Status "Operational"
+**Manual**	"Online"  Status "Operational"
 
-Class Green Equipment
+**Class Green Equipment**
 
 See full safety information below
 
-Overview
+**Overview**
 These machines print physical 3D objects, making them ideal for prototyping product designs.
 
 The machines are good at replicating a design, but printing can take a long time. If you need high volume, consider using resin or injection moulding instead (you can use a 3D-printed object to cast the moulds).
 
 
-How it works
+**How it works**
 
 You design an object using 3D modelling software, then load it into Cura and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it starts printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
 
 You might need to control the print speed, temperature and several other factors to get the best results.
 
-Specifications
+**Specifications**
 Company:
 Creality
 Technology:
@@ -76,7 +76,7 @@ Dimensions imperial:
 
 
 
-Using the machine
+**Using the machine**
 To use this machine, you'll need to:
 
 Follow safety precautions
@@ -88,17 +88,17 @@ Let's get started...
 
 
 
-Safety precautions
+**Safety precautions**
 This is a consumer-oriented machine, so it's very safe to use. Just be careful of the "hot end" that does the printing, it gets... hot.
 
 Class Green Equipment
 
 
 
-Workshop Safety
+**Workshop Safety**
 
 
-Step 1: Design 3D object
+### Step 1: Design 3D object
 
 
 We recommend you create this using Cura, which is developed by Creality
@@ -106,12 +106,12 @@ It can import most of the common 3D file formats fairly reliably
 Learn from Creality Tips & Tricks
 
 
-Step 2: Obtain materials
+### ### Step 2: Obtain materials
 
 
 See Materials: 3D Printer Filament - you'll need 2.85mm PLA, ABS, etc.
 
-Step 3: Convert to G-Code
+### ### Step 3: Convert to G-Code
 
 Load Cura and open (STL file) or import your 3D model
 Get the SD card from the front slot in the Creality, and put it in your computer
@@ -120,14 +120,14 @@ From the menu: File > Print
 This creates the G-code file
 Save it to the SD card
 
-Step 4: Print the object
+### ### Step 4: Print the object
 
 Put the SD card back in the front slot of the Creality
 Use the dial on the front select your file, then press GO.
 
 
 
-Hints & tips
+**Hints & tips**
 
 Here's an online troubleshooting guide for the most common 3D printing problems.
 The filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it to the tighter curvature so it doesn't spring loose when you feed it into the machine.
@@ -136,7 +136,7 @@ Cura: You can adjust various settings in Cura (such as the layer height) as well
 Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 2.85mm thick PLA.
 
 
-Changing from ABS to PLA filament
+**Changing from ABS to PLA filament**
 Because ABS has a higher melting point than PLA, any that is left in the printer head won't extrude well at PLA temperatures and is likely to cause blockages.
 
 Check whether you actually need to change the filament at all - could you use ABS, or is there another printer you could use which already has PLA
@@ -151,7 +151,7 @@ Reassemble anything you've had to take apart
 Feed through enough material to get rid of any remaining ABS, then reset the material type to PLA
 
 
-Minimising waste
+**Minimising waste**
 
 Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament, so consider reducing the infill (side effect: reduces the rigidity of object).
 
@@ -160,7 +160,7 @@ Recycle: Depending on the plastic used, it can go in the recycling bins near the
 Disposal: If all else fails, put waste in the workshop bin
 It would be n
 
-Troubleshooting
+**Troubleshooting**
 
 If the advice below doesn't solve the problem, try Creality troubleshooting. If all else fails, please create a new issue to let us know.
 
@@ -170,7 +170,7 @@ If yours doesn't stick to the printer base panel, usually because it has a small
 Too much threading/printing too thin
 You can adjust the speed and temperature of the plastic extrusion while it is running if you are getting too much threading or the material is too thin.
 
-Maintenance
+**Maintenance**
 
 If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)
 Label the issue: Tool: 3D Printer - Creality  or Tool: 3D Printer - Creality CR 6 Max as applicable
@@ -180,7 +180,7 @@ If parts need purchasing, add a Shopping label
 Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers.
 iMakr sells spare parts
 
-Consumables: Materials: 3D Printer Filament
+**Consumables**: Materials: 3D Printer Filament
 We've been recommended to upgrade to an Olsen Block for the UM2; it allows removing the nozzle (for changing or cleaning) without having to remove the entire heater block.
 See also
 Wikipedia: 3D Printing
