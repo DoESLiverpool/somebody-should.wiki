@@ -45,9 +45,9 @@
 * [[Ultimaker]] - most widely supported printer
 * [[UpCycled]] - Formerly the [[Up3dPrinter]], but with new electronics.
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
-* [[Matt's Ender]] - needs commissioning
-* [[Alex's Ender]] - needs commissioning
-* [[Alex's Creality]] - needs commissioning
+* ~[[Matt's Ender]] - needs commissioning
+* ~[[Alex's Ender]] - needs commissioning
+* ~[[Alex's Creality]] - needs commissioning
 * [[Howard | Creality LD 002R LCD Resin 3D Printer (Howard)]] - Creality LD 002R LCD Resin 3D Printer
 * ~[[RepRapPrusaMendel]] - quite old but good quality prints and Ming has recently added a Pi to control it. Might be good with flexible filaments~
 * Consumables: [[Materials: 3D Printer Filament]]
