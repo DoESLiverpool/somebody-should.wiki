@@ -3,13 +3,13 @@ Knottyash Creative edited this page on 09 SEPT 22
  
 
 https://github.com/DoESLiverpool/somebody-should.wiki.git
-Creatlity CR 6 Max
+Creality CR 6 Max
 
 Quick links: Usage • Troubleshooting • Maintenance
 
-Nickname	Make	Model	Where	Manual	Issue Tracker	Status
-"Marcus"	Creality CR 6 Max Workshop	online	Tool: 3D Printer - Creality CR 6 Max	TBC
+Nickname "Marcus" 	Make "Creality CR 6 Max"	Model "CR 6 Max"	Where	"Workshop"     
 
+Manual	"Online"  Status "Operational"
 
 Class Green Equipment
 
@@ -173,7 +173,7 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
 Maintenance
 
 If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)
-Label the issue: Tool: 3D Printer - Creality 2 or Tool: 3D Printer - Creality CR 5 Max as applicable
+Label the issue: Tool: 3D Printer - Creality  or Tool: 3D Printer - Creality CR 6 Max as applicable
 If broken, add a Broken label (this triggers various systems to flag the machine unavailable)
 If maintenance is required, add a Maintenance label (the machine is working, but needs TLC)
 If parts need purchasing, add a Shopping label
