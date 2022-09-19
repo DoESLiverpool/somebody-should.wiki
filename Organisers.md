@@ -5,11 +5,14 @@ The organisers team is a number of people who have volunteered to keep DoES Live
 A DoES Liverpool Organiser MAY:
 * Respond to hello@doesliverpool.com emails
     * This requires an account on the SupportBee CRM system
+* Answer the phone to visitors/enquiries (more often than typical members)
 * Be on the organisers private mailing list
 * Be on the organisers WhatsApp group
+* Be able to accept card payments
 * Have access to the bank account
 * Have access to the FreeAgent accounting system
 * Be responsible for opening and closing the space
+* Post updates to the DoES Liverpool website and social media accounts
 * Supervise community events
 * Supervise Maker Night / Maker Day
 * Be in the organiser group on GitHub
