@@ -3,6 +3,7 @@ All portable devices (so anything with a mains plug on it) should be PAT tested 
 * Russ Cottier
 * Adrian McEwen
 * Paul Geering
+* Mike Gorman
 
 The results of the PAT testing are recorded in https://docs.google.com/spreadsheets/d/1TUdTJlK5FCumf9jfq-RXyQ1-jTulLGPEBmIIyPqTHUA/edit?usp=sharing
 
