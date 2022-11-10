@@ -33,6 +33,7 @@
  * The machine ***must always be attended*** while in use 
  * Ensure the area around and inside the machine is ***completely clear before turning on*** (marked area)
  * Always leave the machine turned off
+NB These instructions refer to the previous version of the firmware, the new menu may be slightly different.
 
  1. Switch on the reflow oven with the switch on the back
  1. Press `F3` then choose the right reflow profile.  `wave3` should work for most lead-free soldering
@@ -47,6 +48,8 @@
  1. Press `S` to stop the reflow (and turn off the buzzer)
  1. Open the drawer to let it cool more quickly
  1. Wait for it to cool to below 45 degrees before removing from the oven
+
+If you need to set a custom heating profile refer to these instructions [https://github.com/UnifiedEngineering/T-962-improvements/wiki/Configuring-a-temperature-profile-for--reflow](https://github.com/UnifiedEngineering/T-962-improvements/wiki/Configuring-a-temperature-profile-for--reflow)
 
 ## Quality Control
 
