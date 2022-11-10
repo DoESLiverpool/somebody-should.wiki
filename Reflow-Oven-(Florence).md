@@ -11,11 +11,11 @@ This machine runs through a heat profile to let you solder a full PCB of compone
 
 ### History
 
-There are some improvements that can be done to these machines that are outlined at https://github.com/UnifiedEngineering/T-962-improvements
 
 So far we have:
  * [Checked the earth connection](https://github.com/DoESLiverpool/somebody-should/issues/1045)
  * [Replaced the masking tape with kaptop tape](https://github.com/DoESLiverpool/somebody-should/issues/1045)
+ * Updated the firmware to [https://github.com/UnifiedEngineering/T-962-improvements](https://github.com/UnifiedEngineering/T-962-improvements)
 
 # Using the machine
 
