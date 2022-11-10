@@ -33,7 +33,7 @@
  * The machine ***must always be attended*** while in use 
  * Ensure the area around and inside the machine is ***completely clear before turning on*** (marked area)
  * Always leave the machine turned off
-NB These instructions refer to the previous version of the firmware, the new menu may be slightly different.
+ * NB These instructions refer to the previous version of the firmware, the new menu may be slightly different.
 
  1. Switch on the reflow oven with the switch on the back
  1. Press `F3` then choose the right reflow profile.  `wave3` should work for most lead-free soldering
