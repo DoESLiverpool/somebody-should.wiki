@@ -12,3 +12,4 @@ Setting up this page to collect any links and sources of information we've had s
 
 ### Notes & Links
  * https://open-innovations.org/blog/2021-11-26-announcing-the-diversity-dashboard
+ * https://twitter.com/tonymc39/status/1595820937848430593?s=46&t=fY-HAqSwJbOCIpBpFdAPhw
