@@ -1,7 +1,7 @@
 
 ## Coffee
 ### Filter Coffee
-We get freshly ground coffee from https://www.92degreescoffee.com and http://www.boldstreetcoffee.co.uk/ regularly. (Granular coffee including decaf is also available.)
+We get freshly ground coffee from https://www.92degreescoffee.com and http://www.boldstreetcoffee.co.uk/ regularly. (Instant coffee including decaf is usually available.)
 
  * dispose of old filter and grounds (in composting or kitchen bin)
  * coffee is kept in the fridge. (If there is more than one bag, use the bag on the higher shelf first.)
@@ -9,12 +9,13 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
  * (if there are no filters left, check in the bottom black cupboard underneath.
  * ... and if there are no filters there, speak to Adrian)
  * Rinse the coffee jug, and fill up to the "12 cups" level.
- * Use 1 and a 1/4 measuring cups of coffee in the filter
- * Press the button on the [[Sonoff POW2|Sonoff switches]] (if the red LED light is off).  This measures the power and switches the coffee off after a suitable time (see [issue #1114](https://github.com/DoESLiverpool/somebody-should/issues/1114)).
+ * Fill the measuring pot with coffee to the 120 mark, if you can't find this measuring pot there's a black plastic measuring spoon with a very long handle which can be used instead. 5 level scoops should be enough for 12 cups of water in the jug *
  * Press the bottom button on the machine to start the coffee (if it is off). 
 
+\* TBC but seems like it should be about right.
+
 #### Restocking the coffee
-We currently (summer 2019) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to email `roastery AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
+We currently (late 2022) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to email `roastery AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
 
 > Hi,
 >
