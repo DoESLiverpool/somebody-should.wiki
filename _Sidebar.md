@@ -1,20 +1,24 @@
+☝️ Filter all pages above!
+
 WiFi: DoES Liverpool, password: `decafbad00`
 
-* [[Home]]
-* [[Location]]
-* [Laser Cutting](LaserCutting)
-* [[Equipment]]
-* [[Maker Night]]
-* [Task list](https://github.com/DoESLiverpool/somebody-should/issues)
-* [[Booking Rooms]]
-* [[Membership and Access]]
-* [[Friends of DoES]]
-* [[Out of Hours and Lone Working]]
-* [[Rooms]]
-* [[Workshop safety]] 👷
-* [[Locking up procedure]] 
-* [[Fire Escape Procedure]] 🚒
+* [Wiki Home](Home)
+* Making
+    * [[Maker Night]]
+    * [[Equipment]]
+    * [Laser Cutting](LaserCutting)
+* Get involved
+    * [Task list](https://github.com/DoESLiverpool/somebody-should/issues)
+    * [[Membership and Access]]
+    * [[Friends of DoES]]
+* In The Space
+    * [[Location]]
+    * [[Rooms]]
+    * [[Booking Rooms]]
+    * [[Workshop safety]] 👷
+    * [[Out of Hours and Lone Working]]
+    * [[Locking up procedure]] 
+    * [[Fire Escape Procedure]] 🚒
 
 or
-* Edit the [[_Sidebar]]
-* Filter all pages below
+* [Edit the Sidebar](https://github.com/DoESLiverpool/somebody-should/wiki/_Sidebar/_edit)
