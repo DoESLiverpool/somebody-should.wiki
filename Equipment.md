@@ -42,7 +42,7 @@
 * [[Pen-Plotter-McGraw]] - Produce CNC drawings using pens etc.
 
 3D printers:
-* [[Marcus]](https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus) A Creality CR 6 Max with 400mm x 400mm bed size
+* [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
 * [[Ultimaker]] - most widely supported printer
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
 * Consumables: [[Materials: 3D Printer Filament]]
