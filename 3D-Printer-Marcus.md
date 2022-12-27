@@ -1,19 +1,10 @@
-Creality
-Knottyash Creative edited this page on 09 SEPT 22
- 
+![Creality CR-6 MAX](./img/tools/CR-6-MAX.jpg)
 
-https://github.com/DoESLiverpool/somebody-should.wiki.git
-Creality CR 6 Max
+| Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
+| -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
+| "Marcus" | [Shenzhen Creality 3D Technology Co, Ltd](https://www.creality.com/products/creality-cr-6-max-3d-printer) | CR-6 MAX| [Workshop](../Rooms) | [online](https://www.creality.com/pages/download-cr-6-max?spm=..page_1934481.products_display_1.1) | [Tool: 3D Printer - CR-6 MAX (Marcus)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20CR-6%20MAX%20%28Marcus%29) | TBC |
 
-**Quick links**: Usage • Troubleshooting • Maintenance
-
-**Nickname** "Marcus" 	**Make** "Creality CR 6 Max"	**Model** "CR 6 Max"	**Where**	"Workshop"     
-
-**Manual**	"Online"  Status "Operational"
-
-**Class Green Equipment**
-
-See full safety information below
+![Class Green Equipment](./img/risk/class-green.png)
 
 **Overview**
 These machines print physical 3D objects, making them ideal for prototyping product designs.
