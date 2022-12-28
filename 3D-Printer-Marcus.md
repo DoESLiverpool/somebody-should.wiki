@@ -1,6 +1,6 @@
 ![Creality CR-6 MAX 3D Printer](./img/tools/CR-6-MAX.jpg)
 
-Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimaker#troubleshooting]] • [[Maintenance|Ultimaker#maintenance]]
+Quick links: [[Usage|3D-Printer-Marcus#using the machine]] • [[Troubleshooting|3D-Printer-Marcus#troubleshooting]] • [[Maintenance|3D-Printer-Marcus#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
@@ -8,19 +8,31 @@ Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimak
 
 ![Class Green Equipment](./img/risk/class-green.png)
 
-**Overview**
+# Overview
+
 These machines print physical 3D objects, making them ideal for prototyping product designs.
 
 The machines are good at replicating a design, but printing can take a long time. If you need high volume, consider using resin or injection moulding instead (you can use a 3D-printed object to cast the moulds).
 
 
-**How it works**
+# How it works
 
-You design an object using 3D modelling software, then load it into Cura and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it starts printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
+You design an object using 3D modelling software, then load it into [Cura](https://ultimaker.com/software/ultimaker-cura) and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it starts printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
 
-You might need to control the print speed, temperature and several other factors to get the best results.
+You have to choose the type of printer in Cura. There isn't a file for CR-6 Max, so choose "Creality CR-6 SE" then choose "Machine Settings" and change the width, depth and height to 400mm.
 
-**Specifications**
+Note: Creality have [their own slicer](https://www.creality.com/pages/download-cr-6-max) but we haven't used this - Cura seems fine.
+
+You might need to control the print speed, temperature and several other factors to get the best results. Here's some settings that have worked so far:
+
+| Material | Season | Bed Temp (C) | Nozzle Temp (C) | Retraction Distance (mm) |
+| -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
+| PETG | Summer | 70 | 230 | 10 |
+| PETG | Winter | 80 | 245 | 10 |
+
+(the printer is by a window, so is badly affected by the outside temperature)
+
+# Specifications
 Company:
 Creality
 Technology:
@@ -38,7 +50,7 @@ Material system:
 Open material system
 Build size (XYZ)
 Print size metric:
-400 x 400 x 400 mm
+
 Print size imperial:
 15.7 x 15.7 x 15.7 inches
 Properties
@@ -67,7 +79,12 @@ Dimensions metric:
 Dimensions imperial:
 28.5 x 25.1 x 27.2 inches
 
-
+* **Build volume:** 400 x 400 x 400 mm
+* **Layer thickness:** 100 - 400 Microns
+* **Max. extruder temp.: ** 500 °F / 260 °C
+* **Filament diameter:** 1.75 mm recommended
+* **Nozzle diameter:** 0.4 mm swappable
+* **Printing technology:** Fused Filament Fabrication (FFF)
 
 **Using the machine**
 To use this machine, you'll need to:
@@ -79,44 +96,36 @@ Set printer filament
 Print the object
 Let's get started...
 
-
-
 **Safety precautions**
 This is a consumer-oriented machine, so it's very safe to use. Just be careful of the "hot end" that does the printing, it gets... hot.
 
 Class Green Equipment
-
-
 
 **Workshop Safety**
 
 
 ### Step 1: Design 3D object
 
-
-We recommend you create this using Cura, which is developed by Creality
-It can import most of the common 3D file formats fairly reliably
-Learn from Creality Tips & Tricks
-
+* We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
+* It can import most of the common 3D file formats fairly reliably
+* Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
 ### ### Step 2: Obtain materials
 
-
-See Materials: 3D Printer Filament - you'll need 2.85mm PLA, ABS, etc.
+See Materials: 3D Printer Filament - you'll need 1.75mm PLA, PETG, ABS, etc.
 
 ### ### Step 3: Convert to G-Code
 
-Load Cura and open (STL file) or import your 3D model
-Get the SD card from the front slot in the Creality, and put it in your computer
-If your computer doesn't have an SD card slot, use one of the computers in the workshop
-From the menu: File > Print
-This creates the G-code file
-Save it to the SD card
-
+* [Load Cura](https://ultimaker.com/software/ultimaker-cura) and open (STL file) or import your 3D model
+* Get the SD card from the front slot in the Ultimaker, and put it in your computer
+    * If your computer doesn't have an SD card slot, use one of the computers in the workshop
+* From the menu: `File` > `Print`
+    * This creates the G-code file
+    * Save it to the SD card
 ### ### Step 4: Print the object
 
-Put the SD card back in the front slot of the Creality
-Use the dial on the front select your file, then press GO.
+Put the SD card back in the front slot of the printer.
+Use the touchscreen  on the front select your file, then press GO.
 
 
 
