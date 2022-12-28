@@ -106,10 +106,10 @@ Here's an [online troubleshooting guide](https://www.simplify3d.com/support/prin
 If the advice below doesn't solve the problem, you can [download the manual here](https://www.creality.com/pages/download-cr-6-max). If all else fails, please create a new issue to let us know.
 
 ## The object isn't sticking to the printer base
-If yours doesn't stick to the printer base panel, usually because it has a small contact area, you can spread a dash of Pitstick on to help stick it down
+If your print doesn't stick to the printer base panel (unlikely with PETG - use blue painters tape to protect glass if using), usually because it has a small contact area, you can spread a dash of Prittstick on to to help stick it down
 
-## Too much threading/printing too thin
-You can adjust the speed and temperature of the plastic extrusion while it is running if you are getting too much threading or the material is too thin.
+## Too much stringing/printing too thin
+You can adjust the speed and temperature of the plastic extrusion while it is running if you are getting too much stringing or the material is too thin. Stringing can also be reduced by increasing the retraction distance.
 
 # Maintenance
 
