@@ -79,7 +79,7 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 ### Step 4: Print the object
 
 Put the SD card back in the front slot of the printer.
-Using the touchscreen  on the front, choose print, select your file, then press GO.
+Using the touchscreen  on the front, choose print, select your file, then press start (see instructions in manual, especially regarding preheating)
 
 ### Hints & tips
 
