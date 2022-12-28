@@ -37,7 +37,7 @@ You might need to control the print speed, temperature and several other factors
 * **Nozzle diameter:** 0.4 mm swappable
 * **Printing technology:** Fused Filament Fabrication (FFF)
 
-**Using the machine**
+# Using the machine
 To use this machine, you'll need to:
 
 Follow safety precautions
@@ -45,27 +45,29 @@ Design 3D object
 Convert to G-Code
 Set printer filament
 Print the object
+
 Let's get started...
 
-**Safety precautions**
+### Safety precautions
+
 This is a consumer-oriented machine, so it's very safe to use. Just be careful of the "hot end" that does the printing, it gets... hot.
 
-Class Green Equipment
+![Class Green Equipment](./img/risk/class-green.png)
 
-**Workshop Safety**
-
+* [[Workshop Safety]]
 
 ### Step 1: Design 3D object
+
 
 * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
 * It can import most of the common 3D file formats fairly reliably
 * Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
-### ### Step 2: Obtain materials
+### Step 2: Obtain materials
 
-See Materials: 3D Printer Filament - you'll need 1.75mm PLA, PETG, ABS, etc.
+See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 
-### ### Step 3: Convert to G-Code
+### Step 3: Convert to G-Code
 
 * [Load Cura](https://ultimaker.com/software/ultimaker-cura), then choose your printer. There isn't a file for CR-6 Max, so choose "Creality CR-6 SE" then choose "Machine Settings" and change the width, depth and height to 400mm (this only has to be done once)
 * Note: Creality have [their own slicer](https://www.creality.com/pages/download-cr-6-max) but we haven't used this - Cura seems fine.
@@ -75,26 +77,22 @@ See Materials: 3D Printer Filament - you'll need 1.75mm PLA, PETG, ABS, etc.
 * From the menu: `File` > `Print`
     * This creates the G-code file
     * Save it to the SD card
-### ### Step 4: Print the object
+### Step 4: Print the object
 
 Put the SD card back in the front slot of the printer.
 Using the touchscreen  on the front, choose print, select your file, then press GO.
 
-# Hints & tips
+### Hints & tips
 
-Here's an online troubleshooting guide for the most common 3D printing problems.
-The filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it to the tighter curvature so it doesn't spring loose when you feed it into the machine.
+* Here's an [online troubleshooting guide](https://www.simplify3d.com/support/print-quality-troubleshooting/) for the most common 3D printing problems.
+* The filament can come on a coil, rather than a roll, so you will need to roll it up on one of the empty spools before you can use it. Take care not to get everything tangled by looping the coil on a broomstick, and wind it as tightly as you can. Recommended also to stand the spool on a heated bed of the printer for ten-twenty minutes to adapt it to the tighter curvature so it doesn't spring loose when you feed it into the machine.
+* Preheat the bed: the print will stick better. Do that from settings.
+* Using PETG: We've had issues when using PETG on the Ultimakers where the prints stick too well and delaminates the glass bed when you try to remove them. Although the Creality bed is different, it is glass, so it seems worth taking the same precaution of covering the bed with blue painters tape (wiped down with isopropyl alcohol before first use).
+* Make sure the nozzle and bed temperature are correct (these can be reset by GCODE)
+* Cura: You can adjust various settings in Cura (such as the layer height) as well as load multiple STL files into the same build
+* Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 1.75mm thick PLA (not the 2.85mm filament used by the Ultimakers).
 
-Preheat the bed: the print will stick better if you preheat the bed. Do that from settings.
-
-Using PETG: We've had issues when using PETG on the Ultimakers where the prints stick too well and delaminates the glass bed when you try to remove them. Although the Creality bed is different, it is glass, so it seems worth taking the same precaution of covering the bed with blue painters tape (wiped down with isopropyl alcohol before first use).
-
-Make sure the nozzle and bed temperature are correct (these can be reset by GCODE)
-
-Cura: You can adjust various settings in Cura (such as the layer height) as well as load multiple STL files into the same build
-Unloading/reloading filament: Follow the instructions on the machine. Make sure you don't put the wrong filament in. It should be 1.75mm thick PLA (not the 2.85mm filament used by the Ultimakers).
-
-# Minimising waste
+### Minimising waste
 
 Reduce: Does a solid object need to be solid inside? Often it doesn't - a hollow object will use up less filament, so consider reducing the infill (side effect: reduces the rigidity of object).
 
@@ -116,14 +114,12 @@ You can adjust the speed and temperature of the plastic extrusion while it is ru
 
 # Maintenance
 
-If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)
-Label the issue: Tool: 3D Printer - Creality  or Tool: 3D Printer - Creality CR 6 Max as applicable
-If broken, add a Broken labgiel (this triggers various systems to flag the machine unavailable)
-If maintenance is required, add a Maintenance label (the machine is working, but needs TLC)
-If parts need purchasing, add a Shopping label
-Spare parts are kept in a box in the 3D printer supplies cupboard underneath the printers.
-iMakr sells spare parts
+* If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)
+* Label the issue: Tool: 3D Printer - CR-6 MAX (Marcus)
+* If broken, add a Broken labgiel (this triggers various systems to flag the machine unavailable)
+* If maintenance is required, add a Maintenance label (the machine is working, but needs TLC)
+* If parts need purchasing, add a Shopping label
+* Spare parts are kept in a box in the 3D printer supplies cupboard (in the alcove with the heat presses).
+* iMakr sells spare parts
 
-# Consumables
-
-Materials: 3D Printer Filament 1.75mm
+* Consumables: [[Materials: 3D Printer Filament]]
