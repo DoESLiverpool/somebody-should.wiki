@@ -1,5 +1,7 @@
 ![Creality CR-6 MAX 3D Printer](./img/tools/CR-6-MAX.jpg)
 
+Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimaker#troubleshooting]] • [[Maintenance|Ultimaker#maintenance]]
+
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | "Marcus" | [Shenzhen Creality 3D Technology Co, Ltd](https://www.creality.com/products/creality-cr-6-max-3d-printer) | CR-6 MAX| [Workshop](../Rooms) | [online](https://www.creality.com/pages/download-cr-6-max?spm=..page_1934481.products_display_1.1) | [Tool: 3D Printer - CR-6 MAX (Marcus)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20CR-6%20MAX%20%28Marcus%29) | Active |
