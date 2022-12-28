@@ -61,7 +61,6 @@ This is a consumer-oriented machine, so it's very safe to use. Just be careful o
 
 * We recommend you create this using [Cura](https://ultimaker.com/en/products/cura-software), which is developed by Ultimaker
 * It can import most of the common 3D file formats fairly reliably
-* Learn from [Ultimaker Tips & Tricks](https://ultimaker.com/en/resources/tips-tricks)
 
 ### Step 2: Obtain materials
 
