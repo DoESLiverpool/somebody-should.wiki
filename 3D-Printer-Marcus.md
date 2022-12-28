@@ -1,4 +1,6 @@
-![Creality CR-6 MAX](./img/tools/CR-6-MAX.jpg)
+![Ultimaker 2](./img/tools/ultimaker-2.png)
+
+![Creality CR-6 MAX 3D Printer](./img/tools/CR-6-MAX.jpg)
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
