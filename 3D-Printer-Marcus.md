@@ -40,11 +40,11 @@ You might need to control the print speed, temperature and several other factors
 # Using the machine
 To use this machine, you'll need to:
 
-Follow safety precautions
-Design 3D object
-Convert to G-Code
-Set printer filament
-Print the object
+* Follow safety precautions
+* Design 3D object
+* Convert to G-Code
+* Set printer filament
+* Print the object
 
 Let's get started...
 
