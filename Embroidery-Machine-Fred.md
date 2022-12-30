@@ -13,7 +13,7 @@ a. Note the Object ID identified (to be used in the following step)
 b. Edit > Find&Replace (Ctrl + F) > tick 'search in - properties'
 
 c.  Either create a space between the overlapping lines or go to
-     Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply ([see Ink/Stitch website for more details and extra options (https://inkstitch.org/docs/fill-tools))
+     Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply ([see Ink/Stitch website for more details and other options] (https://inkstitch.org/docs/fill-tools))
 
 2. Re-apply the Embroidery command i.e. export to PES format. i.e. 
 
