@@ -4,7 +4,7 @@ Threaderic, or Fred to his friends, is a Brother Innov-is NV800E embroidery mach
 ### Software
 Fred can be used with the (expensive) Brother software, but he can also be used with [Inkscape](https://inkscape.org/) and the Inkscape extension [Ink/Stitch](https://inkstitch.org/) which are both free and do a very good job. There is a learning curve for both (if not already familiar with Inkscape) so the best bet is to do some experimenting and see what works and what doesn't. Save the resultant file with one of the Brother extensions made available by Ink/Stitch and use a USB stick to take it across to Fred.
 
-Inkscape requires you to export your files into PES format.  Inkstitch can deal with simple objects and automatically export them into the desired format however if your design is complicated then you may come across an overlap or fill error.  These two steps will solve most common problems (another approach is to try the "Break Apart Fill Objects" option from Ink/Stitch: > Ink/Stitch > Fill Tools > Break Apart Fill Objects - [see Ink/Stitch website for more details](https://inkstitch.org/docs/fill-tools)).
+Inkscape requires you to export your files into PES format.  Inkstitch can deal with simple objects and automatically export them into the desired format however if your design is complicated then you may come across an overlap or fill error.  These two steps will solve most common problems:
 
 1. Find the error 
 
@@ -13,8 +13,7 @@ a. Note the Object ID identified (to be used in the following step)
 b. Edit > Find&Replace (Ctrl + F) > tick 'search in - properties'
 
 c.  Either create a space between the overlapping lines or go to
-     Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply
-
+     Extensions> Inkstitch > Fill Tools > Break Apart > Simple > Click Apply ([see Ink/Stitch website for more details and extra options (https://inkstitch.org/docs/fill-tools))
 
 2. Re-apply the Embroidery command i.e. export to PES format. i.e. 
 
