@@ -25,7 +25,7 @@
 
 * ~[[Pillar drill]] - make holes in stuff~
 * [[DrillPressSergeant]] - make holes in stuff
-* [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky)
+* [[Arcitype]] - large experimental 3D CNC mill/router (in Dinky) -- a [[Duet General Controller]] is being built
 * [[CNC Router]] - KinetiC-NC CNC Router machine
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 * [[Router]] - Makita RT0700c - Needs commissioning (In CNC room)
