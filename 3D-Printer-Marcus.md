@@ -21,12 +21,12 @@ You design an object using 3D modelling software, then load it into [Cura](https
 
 You might need to control the print speed, temperature and several other factors to get the best results. Here's some settings that have worked so far:
 
-| Material | Season | Bed Temp (C) | Nozzle Temp (C) | Retraction Distance (mm) |
-| -------- | ------ | ------------ | --------------- | -------------------------|
-| PETG | Summer | 70 | 230 | 10 |
-| PETG | Winter | 80 | 245 | 10 |
+| Material | Season | Bed Temp (C) | Nozzle Temp (C) | Retraction Distance (mm) | Support Pattern | Support Wall Line Count | Support Density |
+| -------- | ------ | ------------ | --------------- | -------------------------| --------------- | ----------------------- | Support Density |
+| PETG | Summer | 70 | 230 | 10 | Lines | 0 | 20% | 
+| PETG | Winter | 80 | 245 | 10 | Lines | 0 | 20% |
 
-(the printer is by a window, so is badly affected by the outside temperature)
+(print quality is badly affected by low air temperature, even though the printer has now been moved away from the window)
 
 # Specifications
 
