@@ -25,6 +25,7 @@ You might need to control the print speed, temperature and several other factors
 | -------- | ------ | ------------ | --------------- | -------------------------| --------------- | ----------------------- | --------------------- |
 
 | PETG | Summer | 70 | 230 | 10 | Lines | 0 | 20% | 
+
 | PETG | Winter | 80 | 245 | 10 | Lines | 0 | 20% |
 
 (print quality is badly affected by low air temperature, even though the printer has now been moved away from the window)
