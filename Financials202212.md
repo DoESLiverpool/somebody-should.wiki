@@ -38,7 +38,7 @@ Invoiced for a three month regular use of the event room, other income spread we
 
 ### less Admin Expenses: £3,923
 - Office Costs: £1,241
-    * Electricity (October usage): £317.96
+    * Electricity (November usage): £317.96
 - Rent: £1,740
 - Web Hosting: £21
 - Computer Software: £52
