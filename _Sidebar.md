@@ -21,7 +21,7 @@ WiFi: DoES Liverpool, password: `decafbad00`
     * [[Locking up procedure]] 
     * [[Fire Escape Procedure]] 🚒
 * Bank and PayPal Details
-    * [[DoES-Liverpool-Bank-Details]]
+    * [DoES Liverpool Bank Details](DoES-Liverpool-Bank-Details)
 
 or
 * [Edit the Sidebar](https://github.com/DoESLiverpool/somebody-should/wiki/_Sidebar/_edit)
