@@ -15,13 +15,7 @@ We get freshly ground coffee from https://www.92degreescoffee.com and http://www
 \* TBC but seems like it should be about right.
 
 #### Restocking the coffee
-We currently (late 2022) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to email `roastery AT 92degreescoffee.com` the day before we want it (preferably before 2pm).  Something along the lines of:
-
-> Hi,
->
-> Can I order a kilo of coffee, roaster's choice, ground for paper filter; for pickup from Hardman Street in the morning
-> 
->Thanks
+We currently (early 2023) get our coffee from 92 Degrees at the top of Hardman Street.  We get it in one kilo bags, and tend to go with whatever they've got in stock (for variety and to save having to remember the particular blend we use) - a bag costs around £23.  You can just drop in and get some on-spec (they get their main coffee orders on Tuesdays and Fridays), but we tend to order via [the 92 Degrees trade website](https://92degrees.trade).  Any of the Organisers will have access to the login details to order more.
 
 ### Aeropress
 There is an AeroPress in the Kitchen, top drawer with the cutlery. (It might be at the back of the draw, so have a good look if you don't see it)
