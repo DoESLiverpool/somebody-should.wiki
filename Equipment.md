@@ -21,7 +21,7 @@
 * [[Router table]] - needs commissioning
 * [[Jigsaw]] - Jigsaw Energer ENB454JSW - Needs commissioning (In CNC room)
 
-### Drilling, Milling and Poking
+### Drilling, Milling, Poking and polishing
 
 * ~[[Pillar drill]] - make holes in stuff~
 * [[DrillPressSergeant]] - make holes in stuff
@@ -30,6 +30,11 @@
 * [[CNCMill]] - smaller CNC mill/router (Proxxon in Workshop)
 * [[Router]] - Makita RT0700c - Needs commissioning (In CNC room)
 * [[Belt sander]] - Ryobi EBS1310V - Needs commissioning (In CNC room)
+* [[Belt and disc sander]] - needs commissioning
+* [[Grinding and polishing wheels]] - needs commissioning
+* [[Rock tumbler]] - needs commissioning
+
+
 ### Printing and Plotting
 
 2D printers and plotters:
@@ -47,7 +52,7 @@
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
 * Consumables: [[Materials: 3D Printer Filament]]
 
-### Heat (transferring and sticking)
+### Heat (transferring, sticking and soldering)
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
@@ -55,6 +60,8 @@
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
+* [[Reflow-Oven-(Florence)]] - Reflow oven for making PCB's
+* [[Electronics Equipment]] - soldering, meters, and other gadgetry
 
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
@@ -63,20 +70,16 @@
 * [[Sewing machines]] 
 * Some sewing and knitting machines are still to be documented
 
-### Misc and Electricals
+### Sound and vision and knowledge
 
-* [[Belt and disc sander]] - needs commissioning
-* [[Grinding and polishing wheels]] - needs commissioning
-* [[Electronics Equipment]] - soldering, meters, and other gadgetry
-* [[Reflow-Oven-(Florence)]] - Reflow oven for making PCB's
 * [[Digital Infrastructure]] - all things virtual
+* [[Pico4 VR]] - Virtual reality for the masses, or at least anyone who wants to
 * [[PC Systems]] - computers in the workshop
 * [[Microscope]] - somebody use me!
 * [[Sense 3D scanner]] - Scan your bust and print it.
 * [Hitachi CP-EX400 projector](http://www.hitachidigitalmedia.com/en-gb/discontinued-products/projectors/education/cp-ex400) (resolution 1024x768) can be found in Events room with long VGA cable and HDMI converter.
 * [Dell 3400MP](https://www.dell.com/support/home/uk/en/ukdhs1/product-support/product/dell-3400mp/manuals) (resolution 1024x768) is small and very portable in its own carrier case.  Sitting at the bottom of the bookshelf next to the stationary cupboard in Room 29, possibly behind a large Amazon box.
 * [[PA System]] in the Events room needs instructions for use
-* [[Rock tumbler]] - needs commissioning
 
 ### CAD/CAM Software
 
