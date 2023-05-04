@@ -75,7 +75,7 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
     * If your computer doesn't have an SD card slot, use one of the computers in the workshop
 * From the menu: `File` > `Print`
     * This creates the G-code file
-    * Save it to the SD card
+    * Save it to the SD card (***Some Creality printers, depending on the mainboard, have a 16 character limit for the filename***)
 ### Step 4: Print the object
 
 Put the SD card back in the front slot of the printer.
