@@ -14,9 +14,15 @@ HP LaserJet Pro 200 Color. Works fine, but is currently very low on toner.
 
 Requires a _wired_ network connection, or USB connection. Is not wireless.
 
+### White and blue A3 Colour Laser printer
+
+The Xerox Phaser 7100, currently in the nook by the Liver Bird.  It's still getting set up, but has been used to print successfully via USB.  You need to use the "bypass tray" that folds down at the front to load A4 into it at present.
+
+The [manual is somewhere-safe](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/Manuals/A3-Colour-Laser-Xerox-p7100_user_guide_en.pdf).
+
 ### Black A3 Colour Inkjet printer with built in scanner
 
-Works fine, although the first few pages can sometimes come out quite splotchy, if the printer’s not been used in a long time.
+~~Works fine, although the first few pages can sometimes come out quite splotchy, if the printer’s not been used in a long time.~~  The printer side of this no longer works, it's kept just for use as a scanner.
 
 Works over Wifi, wired ethernet, or USB.
 
