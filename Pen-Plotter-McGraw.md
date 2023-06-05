@@ -40,7 +40,7 @@ Note: this is a quick draft. Please update as necessary.
 |                      |                     |
 |Z-0.125000            |                     |
 |                      |                     |
-|01  F100.0(Penetrate) |G04 P0.3             |
+|G01  F100.0(Penetrate)|G04 P0.3             |
 |                      |M03 S120             |
 |                      |                     |
 |F400                  |F800                 |
