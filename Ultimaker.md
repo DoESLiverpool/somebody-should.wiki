@@ -5,7 +5,7 @@ Quick links: [[Usage|Ultimaker#using the machine]] • [[Troubleshooting|Ultimak
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
 | "Felicity" | [Ultimaker B.V.](https://ultimaker.com/en/products) | 2 | [Workshop](../Rooms) | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2) | [Tool: 3D Printer - Ultimaker 2](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%202) | TBC |
-| "Prints Adam" | [Ultimaker B.V.](https://ultimaker.com/en/products) | 2 Extended | [Workshop](../Rooms) | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2-extended) | [Tool: 3D Printer - Ultimaker 2 Extended](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
+| "Prints Adam" | [Ultimaker B.V.](https://ultimaker.com/en/products) | 2 Extended +| [Workshop](../Rooms) | [online](https://ultimaker.com/en/resources/manuals/ultimaker-3d-printers/ultimaker-2-extended) | [Tool: 3D Printer - Ultimaker 2 Extended +](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20Ultimaker%20Extended) | TBC |
 
 ![Class Green Equipment](./img/risk/class-green.png)
 
@@ -27,7 +27,7 @@ You might need to control the print speed, temperature and several other factors
 
 * **Build volume:**
     * Ultimaker 2: 22.3 cm (W) × 22.3 cm (H) × 20.5 cm (D)
-    * Ultimaker 2 Extended: 22.3 cm (W) × 22.3 cm (H) × 30.5 cm (D)
+    * Ultimaker 2+ Extended: 22.3 cm (W) × 22.3 cm (H) × 30.5 cm (D)
 * **Layer resolution:** Up to 20 microns
 * **Print speed:** 30 - 300 mm/s
 * **Travel speed:** 30 - 350 mm/s
@@ -37,7 +37,7 @@ You might need to control the print speed, temperature and several other factors
 * **Operating heated bed temperature:** 50°C – 100°C
 * **Printing technology:** Fused Filament Fabrication (FFF)
 
-**Note:** Prints Adam now has an Olsson block, which aims to make it easier to change the nozzle. There are additional nozzles (0.25, 0.6, 0.8mm) and a replacement thermostat in the 3DP supplies cupboard. Instructions for changing the nozzle are here: https://ultimaker.com/en/resources/50623-change-the-nozzle, although it is expected that people will probably carry on using the 0.4mm nozzle as a default.
+**Note:** Prints Adam now has the 2+ Upgrade kit so will need a different profile for slicing. (Using a profile for the 2 series printer will cause the extruder to run backwards!) There are additional nozzles (0.25, 0.6, 0.8mm) in the 3DP supplies cupboard. Instructions for changing the nozzle are here: https://ultimaker.com/en/resources/50623-change-the-nozzle, although it is expected that people will probably carry on using the 0.4mm nozzle as a default.
 
 # Using the machine
 
