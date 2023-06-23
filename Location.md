@@ -29,7 +29,8 @@ A 3 minute walk away, on Monument Place, outside Sayers Bakery, opposite TJ Hugh
 # Nearby places to eat
 
 * **Guac ‘n‘ Roll** – 1 minute away, next to Critical Hit Café, on Kempston Street. Amazing vegan food. Eat in or take away. Open Thursday–Sunday.
-* **Bee Bee’s Café** – 2 minutes away, opposite Bulky Bobs. Our nearest greasy spoon, good for breakfast sarnies and barms. Opens 9am.
-* **Café Marmalade** – 5 minutes away, on Pembroke Place, opposite the Liverpool Pram Centre. Popular with students. Good range of food. Cosy atmosphere. Opens 9am.
-* **Torino Italian Café** – 5 minutes away, in the Accelerator Building on Daulby Street (the one with the big curved glass front).
+* **Bee Bee’s Café** – 2 minutes away, opposite the pharmacy on the semi-pedestrianised part of London Road. Our nearest greasy spoon, good for breakfast sarnies and barms. Opens 9am.
+* **Bekas Café** – 3 minutes away, on Pembroke Place, opposite Monument Place market square. Iranian café with a limited food selection, but good cakes, sweets, and turkish/arabic coffees. Relaxing atmosphere.
+* **Café Marmalade** – 3 minutes away, on Pembroke Place, opposite the Prime Prams. Popular with students. Good range of food. Cosy atmosphere. Opens 9am.
+* **Torino Italian Café** – 5 minutes away, in the Accelerator Building on Daulby Street (the one with the big curved glass front). Mini pizzas and panini. Limited stock, so tends to run out by mid-afternoon.
 * **The Brain Charity café** – 5 minutes away, on Norton Street. Run mostly to cater for events held at the Brain Charity, but food is available to eat-in. Cheap and cheerful. Open 9–5.
