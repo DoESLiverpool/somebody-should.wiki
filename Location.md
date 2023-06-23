@@ -12,9 +12,9 @@ Once you find our entrance on Kempston Street, ring the intercom to be let in an
 
 # Public transport
 
-We are a 10 minute walk (4 minute bike ride) from Lime Street Station.
+We are a 10 minute walk (4 minute bike ride) from Lime Street Station. The fastest way there, if you’re running for a train, is to head down the left-hand side of London Road, past the school uniform shop and Boots chemist, then when you reach Lazeez Kurdish Charcoal Grill, turn left onto Hotham Street – this will bring you to the side entrance (Lord Nelson Street entrance) of Lime Street Station, opposite Ma Egerton’s pub.
 
-We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place bus stops (opposite the Tesco and Costa Coffee on London Road) which lead to destinations including: Queen Square and Liverpool ONE interchanges, Dale Street, Norris Green, St Helens, and Huyton.
+We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place bus stops (opposite the London Road Tesco and Post Office) which lead to destinations including: Queen Square and Liverpool ONE interchanges, Dale Street, Norris Green, St Helens, and Huyton.
 
 # Car parking
 
@@ -24,13 +24,13 @@ Car parking on the street is free after 6pm, but expensive and limited to 2 hour
 
 # Nearest post box
 
-A 3 minute walk away, on Monument Place, outside Sayers Bakery, opposite TJ Hughes.
+A 3 minute walk away, on Monument Place, opposite TJ Hughes. A little further down is [Monument Place Post Office](https://www.postoffice.co.uk/branch-finder/4564200/monument-place), which is open from 9am to 5:30pm.
 
 # Nearby places to eat
 
 * **Guac ‘n‘ Roll** – 1 minute away, next to Critical Hit Café, on Kempston Street. Amazing vegan food. Eat in or take away. Open Thursday–Sunday.
 * **Bee Bee’s Café** – 2 minutes away, opposite the pharmacy on the semi-pedestrianised part of London Road. Our nearest greasy spoon, good for breakfast sarnies and barms. Opens 9am.
 * **Bekas Café** – 3 minutes away, on Pembroke Place, opposite Monument Place market square. Iranian café with a limited food selection, but good cakes, sweets, and turkish/arabic coffees. Relaxing atmosphere.
-* **Café Marmalade** – 3 minutes away, on Pembroke Place, opposite the Prime Prams. Popular with students. Good range of food. Cosy atmosphere. Opens 9am.
+* **Café Marmalade** – 3 minutes away, on Pembroke Place, opposite Prime Prams. Popular with students. Good range of food. Cosy atmosphere. Opens 9am.
 * **Torino Italian Café** – 5 minutes away, in the Accelerator Building on Daulby Street (the one with the big curved glass front). Mini pizzas and panini. Limited stock, so tends to run out by mid-afternoon.
 * **The Brain Charity café** – 5 minutes away, on Norton Street. Run mostly to cater for events held at the Brain Charity, but food is available to eat-in. Cheap and cheerful. Open 9–5.
