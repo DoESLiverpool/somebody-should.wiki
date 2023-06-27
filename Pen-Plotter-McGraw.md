@@ -1,19 +1,19 @@
 Note: this is a quick draft. Please update as necessary.
 
-### Overview
+# Overview
 * McGraw is a pen plotter that was converted from a laser engraver. Currently the pen holder uses an elastic band to hold the pen, which means that many different pens can be used. Paper is attached to the table surface inside the plotter frame using low tack painters tape.
 
 * We have attached limit switches to help with homing - this should mean that after a pen change the new pen will start in the same place (but you will need to allow for different thickness of pen ...).
 
 * The maximum size of a plot is around 300mm x 400mm, but using a large plot area increases the risk of the lead catching on the Y-axis stepper motor, so you need to take care.
 
-### Firmware
+# Firmware
 * McGraw uses GRBL software - follow the instructions [here](https://github.com/DWiskow/grbl1-1g-Servo) to amend the standard version for use with a servo pen up / pen down
 
-### GCODE sender
-* We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw.
+# Plotting from a GCODE file
 
-### Plotting from a GCODE file
+We've mainly been using Universal GCode Sender ([UGCS](https://winder.github.io/ugs_website/#classic)) to send GCode to the plotter (it seems you have to use the "Classic" version with Linux). That's installed on the Linux PC next to McGraw.
+
 * Open UGCS
 * Check that McGraw is connected to the PC and switch on the plotter using the red button on the board. You should see red and blue lights on the board
 * In UGCS, the Port selection box should contain "/dev/ttyUSB0", the Baud rate should be "115200" and the Firmware should be "GRBL". Click on the Open button. If the plotter is properly connected and switched on, you should hear a slight movement from the servo
@@ -23,13 +23,22 @@ Note: this is a quick draft. Please update as necessary.
 * In the File box on the left hand side, click on the Browse button and load your gcode file
 * Click on the Send button to start plotting
 
-### Some ways to produce GCODE
+# Some ways to produce GCODE
 
-#### [Inkscape](https://inkscape.org/)
-* You can create svg files in Inkscape or import them from other programs such as P5JS. IMPORTANT: Inkscape uses it's own version of the SVG standard that contains size information. If you just open a vanilla SVG file, it will probably come out at the wrong size, so best to import it and then set it to the size you want
-* Separate your svg into layers for each colour and process them individually
-* Convert any objects into paths
-* Choose Extensions -> GCodeTools -> Path To GCode
+## [Inkscape](https://inkscape.org/)
+
+You can create svg files in Inkscape or import them from other programs such as P5JS.
+
+**Note:** `Path To GCode` expects your Inkscape file to have a pixel density of 1mm==1px. This is Inkscape’s default, but if you create an SVG somewhere else, and then open it with Inkscape, the density will be wrong, _even if_ you scale your objects down to an A3 document size inside Inkscape.
+
+So, for best results, you should create a brand new A3 document in Inkscape, and then copy and paste your artwork into it.
+
+Then, to convert to GCode:
+
+* Separate your SVG into layers for each colour and process them individually
+* (Ensure your document has at least one layer)
+* Convert any objects into paths (`Ctrl-Shift-C` on Linux/PC, `Cmd-Shift-C` on Mac)
+* Choose `Extensions` -> `GCodeTools` -> `Path To GCode`
 * The preferences tab allows you to choose where to put the output, but you need to be on the Path to GCode tab before clicking on Apply
 * Go to the output folder and edit the Gcode files (!):
 
@@ -49,7 +58,7 @@ Note: this is a quick draft. Please update as necessary.
 
 Naturally we are investigating whether there are better ways of doing this e.g. using existing extensions (maybe InkCut) or writing a postprocessor
 
-#### [DrawingBotV3](https://github.com/SonarSonic/DrawingBotV3)
+## [DrawingBotV3](https://github.com/SonarSonic/DrawingBotV3)
 * This software allows you to create svg and gcode files from jpg, png etc. without any coding, so it's useful for photos and output from Photoshop or Gimp. [ReadTheDocs here](https://drawingbotv3.readthedocs.io/en/latest/). You can choose the size of paper (A3 landscape is good), and add a value in Padding to create a border.
 
 * Once you've created something you want to export, go to File - Export Settings, click on the GCode settings tab and change the following values:
