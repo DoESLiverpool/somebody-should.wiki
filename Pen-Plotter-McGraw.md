@@ -40,27 +40,21 @@ Then, to convert to GCode:
 * Convert any objects into paths (`Ctrl-Shift-C` on Linux/PC, `Cmd-Shift-C` on Mac)
 * Choose `Extensions` -> `GCodeTools` -> `Path To GCode`
 * The preferences tab allows you to choose where to put the output, but you need to be on the Path to GCode tab before clicking on Apply
-* Go to the output folder and edit the Gcode files (!):
+* Go to the output folder and hand-edit the Gcode files (!) to replace the `before` patterns, below, with the `after`s:
 
-|Before Value          |After Value          |
-|----------------------|---------------------|
-|G00 Z5.000000         |M03 S05              |
-|                      |G04 P0.3             |
-|                      |                     |
-|Z-0.125000            |                     |
-|                      |                     |
-|G01  F100.0(Penetrate)|G04 P0.3             |
-|                      |M03 S120             |
-|                      |                     |
-|F400                  |F800                 |
+| before | what it does | after | what it does |
+| :--- | :--- | :--- | :--- |
+| `G00 Z5.000000` | rapid travel to XYZ `0,0,5` | `M03 S05; G04 P0.3` | set spindle speed to `5` (pen up) then dwell for 0.3 seconds |
+| `Z-0.125000` | a coordinate 0.125mm below the surface |  | nothing (so `0`) |
+| `G01 F100.0(Penetrate)` | linear move at feed rate `100` | `G04 P0.3; M03 S120` | dwell for 0.3 seconds then set spindle speed to `120` (pen down)
+| `F400` | speed `400` | `F800` | speed `800` |
 
 (F400 is the feedrate, the existing value might be ideal if you're using delicate technical pens, but you might be able to go a lot higher - in the tens of thousands - with felt pens)
 
-Naturally we are investigating whether there are better ways of doing this e.g. using existing extensions (maybe InkCut) or writing a postprocessor
+Naturally we are investigating whether there are better ways of doing this e.g. using existing extensions (maybe InkCut) or writing a postprocessor.
 
 ## [DrawingBotV3](https://github.com/SonarSonic/DrawingBotV3)
 * This software allows you to create svg and gcode files from jpg, png etc. without any coding, so it's useful for photos and output from Photoshop or Gimp. [ReadTheDocs here](https://drawingbotv3.readthedocs.io/en/latest/). You can choose the size of paper (A3 landscape is good), and add a value in Padding to create a border.
-
 * Once you've created something you want to export, go to File - Export Settings, click on the GCode settings tab and change the following values:
  * In Export Settings change `G1 F8000` to `G1 F800` (or whatever speed you want
  * Replace value in GCode - Pen Up with `M03 S05; G04 P0.3`
