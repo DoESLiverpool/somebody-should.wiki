@@ -62,12 +62,10 @@ Naturally we are investigating whether there are better ways of doing this e.g. 
 * This software allows you to create svg and gcode files from jpg, png etc. without any coding, so it's useful for photos and output from Photoshop or Gimp. [ReadTheDocs here](https://drawingbotv3.readthedocs.io/en/latest/). You can choose the size of paper (A3 landscape is good), and add a value in Padding to create a border.
 
 * Once you've created something you want to export, go to File - Export Settings, click on the GCode settings tab and change the following values:
-* * In Export Settings change G1 F8000 to G1 F800 (or whatever speed you want
-* * Replace value in GCode - Pen Up with M03 S05
-G04 P0.3
-* * Replace value in GCode - Pen Down with G04 P0.3
-M03 S120
-* * Save
-* To create your GCode, choose File -> Export Per/Pen -> Export G-Code File. This should create one GCode file for each colour
+ * In Export Settings change `G1 F8000` to `G1 F800` (or whatever speed you want
+ * Replace value in GCode - Pen Up with `M03 S05; G04 P0.3`
+ * Replace value in GCode - Pen Down with `G04 P0.3; M03 S120`
+ * Save
+* To create your GCode, choose `File` -> `Export Per/Pen` -> `Export G-Code File`. This should create one GCode file for each colour
 
 There are plenty of other programs that will create Gcode - if you find anything useful please add it here
