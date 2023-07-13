@@ -68,7 +68,8 @@ There is a [Freecad post-processor](https://github.com/DoESLiverpool/somewhere-s
 # Using the machine
 
 _TO-DO_
-[English version manual for the Kinetic NC controller software (PDF)](https://www.cnc-step.com/wp-content/uploads/2018-11-10-User-Manual-KinetiC-NC.pdf) 
+[English version manual for the Kinetic NC controller software (PDF)](https://www.cnc-step.com/wp-content/uplo
+ads/2018-11-10-User-Manual-KinetiC-NC.pdf) 
 
 ### Safety precautions
 
