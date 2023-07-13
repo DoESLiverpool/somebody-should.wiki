@@ -57,6 +57,10 @@ Toolpaths are made using the manufacture workflow. [This post processor](https:/
 See [this guide](https://knowledge.autodesk.com/support/fusion-360/learn-explore/caas/sfdcarticles/sfdcarticles/How-to-add-a-Post-Processor-to-your-Personal-Posts-in-Fusion-360.html) for how to install post processors into fusion.
 
 ### FreeCAD
+
+Our good friend [Jo Hinchcliffe](https://mastodon.social/@concretedog) has written an excellent guide to using Freecad.
+[https://hackspace.raspberrypi.com/books/freecad](https://hackspace.raspberrypi.com/books/freecad)
+
 Toolpaths are made using the Path workbench. A brief guide to creating a part from an SVG can be found at [https://github.com/DoESLiverpool/somebody-should/wiki/Freecad---CNC-toolpath-from-SVG](https://github.com/DoESLiverpool/somebody-should/wiki/Freecad---CNC-toolpath-from-SVG)   
 
 There is a [Freecad post-processor](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) which you can use by adding to your Freecad macros folder.   
