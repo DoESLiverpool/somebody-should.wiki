@@ -10,16 +10,16 @@ See [full safety information below](#safety-precautions)
 
 # About
 
-This machine is used to produce large scale prints, up to 48" in width, using rolls of paper).
+This machine is used to produce large scale prints, up to 42" in width, using rolls of paper.
 
 It currently doesn't have a network card, so you'll need a printer cable to connect it to your laptop.
 
 
 # How it works
 
-The printer doesn't currently have a network card, so you'll need a printer cable to connect it to your laptop.
+The printer doesn't currently have a network card, so you'll need a plug in with the USB cable to connect it to your laptop.
 
-Once connected and set up, you should be able to use the printer in the same way as any other - it might be important to check the output size. Remember to pay for ink and paper used.
+Once connected and set up, you should be able to use the printer in the same way as any other.  **If you're using the roll of paper, check the `Paper Menu` -> `Page Format` menu on the printer to check it's set to a useful size** (It often seems to set itself to A3 or A4 and then stops printing after 30cm or so). Remember to pay for ink and paper used.
 
 # Set up: Ubuntu
 
