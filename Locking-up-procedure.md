@@ -40,4 +40,3 @@ Some of these procedures will be automated via MQTT and the sonoffs when we get 
 
 ## Things to turn on
 * Fill [[dishwasher]] with dirty dishes and turn on
-* Turn on the rock tumbler if there's a job for it.
