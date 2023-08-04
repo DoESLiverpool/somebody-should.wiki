@@ -2,6 +2,8 @@
 
 The Ricoh 3110DN is a gel inkjet printer which can also take special sublimation ink cartridges for printing onto t-shirts, mugs and similar items. Also acrylic- or polyester-based fabrics such as satin and faux suede, and acrylic sheet.
 
+![Ricoh Aficio SG 311dn](./img/tools/ricoh-aficio-sg-311dn.jpg)
+
 # Costs
 
 The inks are expensive. 
