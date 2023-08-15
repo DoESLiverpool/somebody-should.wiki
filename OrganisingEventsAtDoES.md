@@ -6,22 +6,17 @@ There's not a huge amount to do for a general user group event...
 
  1. Have an idea for a possible user group (you've probably already done this step, congratulations! ;-)
  1. Tweet or post to the [DoES Liverpool mailing list](http://bit.ly/DoESList) to see if there's any other interest in the event
- 1. Find a free slot in the [DoES calendar](http://doesliverpool.com/calendar/) and check the ["Events"] page
-  You should also check for clashes with other local events on the [Liverpool Digital Events Calendar](http://liverpooldigitalevents.com)
- 1. Check with one of the [organisers](mailto:hello@doesliverpool.com) (or tweet [@DoESLiverpool](https://twitter.com/doesliverpool))
- 1. Promote the event - If you're not sure where to start, ask on the mailing list or chat with PaulFreeman
+ 1. Find a free slot in the [DoES calendar](http://doesliverpool.com/calendar/)
+ 1. Check with one of the [organisers](mailto:hello@doesliverpool.com) (or toot [@DoESLiverpool@does.social](https://does.social/@doesliverpool))
+ 1. Promote the event - If you're not sure where to start, ask on the mailing list or chat with Adrian McEwen.
  1. Turn up and run it :-)
 
 For more complicated events, then [talk to us](mailto:hello@doesliverpool.com) :-)
 
 ## Things To Consider ##
 
-Most events at DoES people arrive around 6:30pm for a 7pm start and events with earlier start times have had people turning up 
+For most events at DoES, people arrive around 6:30pm for a 7pm start and events with earlier start times have had people turning up 
 late because they haven't checked the start time. So always be careful to promote your start time too particularly if trying something different.
-
-We do have WiFi, but it is under load at a full event - In particular, you can expect YouTube to stall if you're using it in 
-a presentation, so always try to have videos downloaded in advance if your need to use them. 
-(In the future we plan to have physical network cables for presenters to help with connectivity)
 
 The Tapestry Building can be accessed 24/7 but you will want to make sure that you are setup to access the building out of hours if that is when you want to run the event. We will generally prefer that an organiser is present to help opening up and closing up if you are new to the community. 
 
@@ -41,12 +36,20 @@ You might find [calculator](http://calculate-this.com/how-many-pizzas-buy-calcul
 Our new events room can offer flexible layouts, depending on usage.
 
 #### Conference Style Layout ####
-Seating for up to about 30 people, a projector that does 1024x786, and a screen.
+Seating for up to about 30 people, a projector with HDMI, and a screen.
 At a push, we could squeeze in 40.
 
 #### Social Meeting Layout ####
 Group of tables plus seating around for about 12 people.
 We can expand on this for an extra couple of desks to 14 to 16.
+
+## Workshops ##
+
+DoES Liverpool itself tends not to run courses or workshops for people to learn new skills.  That's because it's often part of how our community members earn a living, so we'd much rather support *them* running courses and workshops!
+
+We've had people run courses on laser-cutting, wearable tech, PCB design, CAD and more.  There's definitely an appetite within the community (and it's good to bring new folk into the space) to learn new things and techniques for making.
+
+It's not possible to exclusively book the makerspace; however access to the makerspace areas can be part of a workshop/course.
 
 ## Costs ##
 
