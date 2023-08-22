@@ -38,13 +38,13 @@
 ### Printing and Plotting
 
 2D printers and plotters:
-* [[A4 laser printer|OfficePrinters]] - double-sided monochrome
+* [[A4 laser printer|OfficePrinters-and-Scanner]] - double-sided monochrome
 * [[Sticky Label printer]] - label all the things!
 * [[Brother label printer]] - needs commissioning
 * [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
 * [[QueenVictoriaPrinter]] - Produce large scale prints / plans
 * [[Pen-Plotter-McGraw]] - Produce CNC drawings using pens etc.
-* [[A4 Scanner - Hercules|OfficePrinters]] - 2d scans in colour and greyscale
+* [[A4 Scanner - Hercules|OfficePrinters-and-Scanner]] - 2d scans in colour and greyscale
 
 3D printers:
 * [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
