@@ -18,6 +18,12 @@ The [manual is somewhere-safe](https://github.com/DoESLiverpool/somewhere-safe/b
 
 Spare cartridges are kept in the Room 29 stationery cupboard.  [Raise an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) if you take the last of any of them so we can reorder more (and for extra points, find where we last ordered from in the [closed issues for this printer](https://github.com/DoESLiverpool/somebody-should/issues?q=label%3A%22Tool%3A+Colour+Inkjet+Printer%22+is%3Aclosed) and order more - we'll reimburse the expense)
 
+# A4 Scanner - Hercules
+
+![Canon CanoScan LIDE 50](./img/tools/CanoScanLIDE50.jpg)
+
+This works with xscan which is already installed on Ubuntu 23.04. We don't yet have drivers for Windows or Mac - [see Somebody Should Issue 1851](https://github.com/DoESLiverpool/somebody-should/issues/1851)
+
 # Dye Sublimation Printer - Bella
 
 ![Ricoh Aficio SG 311dn](./img/tools/ricoh-aficio-sg-311dn.jpg)
