@@ -22,7 +22,7 @@ Spare cartridges are kept in the Room 29 stationery cupboard.  [Raise an issue](
 
 ![Canon CanoScan LIDE 50](./img/tools/CanoScanLIDE50.jpg)
 
-This works with xscan which is already installed on Ubuntu 23.04. We don't yet have drivers for Windows or Mac - [see Somebody Should Issue 1851](https://github.com/DoESLiverpool/somebody-should/issues/1851)
+This works with [xsane](https://manpages.ubuntu.com/manpages/trusty/man1/xsane.1.html) which is already installed on Ubuntu 23.04 - looks like it is available for Mac too. We don't yet have drivers for Windows - [see Somebody Should Issue 1851](https://github.com/DoESLiverpool/somebody-should/issues/1851)
 
 # Dye Sublimation Printer - Bella
 
