@@ -8,14 +8,6 @@ Requires a _wired_ network connection, or USB connection. Is not wireless.
 
 Purchased as part of [Issue#230](https://github.com/DoESLiverpool/somebody-should/issues/230).
 
-# A4 colour double-sided laser printer
-
-![HP LaserJet Pro 200 Color M251n](./img/tools/hp-laserjet-pro-200-color-m251n.jpg)
-
-**HP LaserJet Pro 200 Color M251n.** Works fine, but is currently very low on toner.
-
-Requires a _wired_ network connection, or USB connection. Is not wireless.
-
 # A3 colour laser printer
 
 ![Xerox Phaser 7100](./img/tools/xerox-phaser-7100.jpg)
