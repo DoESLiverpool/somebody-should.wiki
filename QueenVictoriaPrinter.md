@@ -21,6 +21,8 @@ The printer doesn't currently have a network card, so you'll need a plug in with
 
 Once connected and set up, you should be able to use the printer in the same way as any other.  **If you're using the roll of paper, check the `Paper Menu` -> `Page Format` menu on the printer to check it's set to a useful size** (It often seems to set itself to A3 or A4 and then stops printing after 30cm or so). Remember to pay for ink and paper used.
 
+The printer will not automatically cut off your print when it has finished. You need to press the button with a cut sheet icon below the orange X button to cut off your print. There is a large guillotene currently left of Queen Victoria.
+
 # Set up: Ubuntu
 
 If using Ubuntu Linux, after connecting, open the Printers dialog and the printer should show up as HP_Designjet_510_42in_Printer_
