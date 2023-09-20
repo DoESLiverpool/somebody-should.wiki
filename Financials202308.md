@@ -23,7 +23,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Large outgoing for new laser filtration device, other than that all fairly reasonably.
+Large outgoing for new laser filtration device and FreeAgent subscription, other than that all fairly reasonably.
 
 ## Income/Outgoings
 
@@ -41,10 +41,10 @@ Large outgoing for new laser filtration device, other than that all fairly reaso
 - Office Costs: £1,896
     * Electricity (July usage): £655.52
 - Rent: £1,958
+- Web Hosting: £15
 - Computer Software: £233
 - Office Equipment: £2,246
 - Internet & Telephone: £223
-- Accommodation and Meals: £15
 - Bank/Finance Charges: £7
 - Insurance: £28
 - Realized Currency Exchange Gain/Loss: £0
@@ -54,7 +54,7 @@ Large outgoing for new laser filtration device, other than that all fairly reaso
 
 ### *Operating Profit*: -£526
 
-Generated from a FreeAgent report exported on 2023-09-19 20:18:35 +0100, also summary `financial-summary-202308.yaml`
+Generated from a FreeAgent report exported on 2023-09-20 20:32:23 +0100, also summary `financial-summary-202308.yaml`
 
 More information about this [[FinancialsReport]]
 
