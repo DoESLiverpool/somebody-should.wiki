@@ -3,7 +3,7 @@ DoES Liverpool has a [board of directors](https://github.com/DoESLiverpool/someb
 ## 2023
  * [September](https://docs.google.com/document/d/1ko5wNgZz5FFwu1bXimckHjKZcUeWz_buK7jq68UC1v0/edit?usp=sharing)
  * [August](https://docs.google.com/document/d/1vH9SVA1V3U7VEYZaUM712md1YejILD0J15SFF4Y0HLs/edit?usp=sharing)
- * [July)(https://docs.google.com/document/d/12n9vXFfECdY3BRK-zPh3lf_5gKczBeEi7O1XgPF4Qq8/edit?usp=sharing)
+ * [July](https://docs.google.com/document/d/12n9vXFfECdY3BRK-zPh3lf_5gKczBeEi7O1XgPF4Qq8/edit?usp=sharing)
  * [June](https://docs.google.com/document/d/19l2WsAr7e-uxdh_7GpsIa-78RZUViqOQ6T3hc6Mbj24/edit?usp=sharing)
  * [May](https://docs.google.com/document/d/1K-sDwznA3E8Qe8o2RQbOFGUOK-D-WRwaIaoSGexnObs/edit?usp=sharing)
  * [April](https://docs.google.com/document/d/1lTmxlqiXanptrBeoGLxueJjn4sb52oX6R9xkVFA_Wp8/edit?usp=sharing)
