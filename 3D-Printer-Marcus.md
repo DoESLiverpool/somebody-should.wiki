@@ -80,6 +80,7 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 
 Put the SD card back in the front slot of the printer.
 Using the touchscreen  on the front, choose print, select your file, then press start (see instructions in manual, especially regarding preheating)
+NB if the printer cannot read the card you may have inserted it upside down. It should be inserted with the label facing down.
 
 ### Hints & tips
 
