@@ -1,6 +1,8 @@
 ### Overview
 Threaderic, or Fred to his friends, is a Brother Innov-is NV800E embroidery machine. He can be used, in conjunction with stabiliser and thread, to machine embroider designs onto fabric of various types.
 
+[Online manuals here](https://support.brother.com/g/b/manualtop.aspx?c=gb&lang=en&prod=hf_inov800eeuk) - there are hard copies in the Fibre Arts room.
+
 ### Software
 Fred can be used with the (expensive) Brother software, but he can also be used with [Inkscape](https://inkscape.org/) and the Inkscape extension [Ink/Stitch](https://inkstitch.org/) which are both free and do a very good job. There is a learning curve for both (if not already familiar with Inkscape) so the best bet is to do some experimenting and see what works and what doesn't. Save the resultant file with one of the Brother extensions made available by Ink/Stitch and use a USB stick to take it across to Fred.
 
