@@ -36,7 +36,7 @@ Very similar to last month. Imcreased costs due to  some usage of the courtyard 
 ### less Admin Expenses: £4,919
 - Office Costs: £2,040
     * Electricity (Courtyard): £40.30
-    * Electricity (October usage): £974.44
+    * Electricity (November usage): £974.44
 - Rent: £1,958
 - Computer Software: £43
 - Internet & Telephone: £90
