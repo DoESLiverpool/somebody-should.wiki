@@ -23,7 +23,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Very similar to last month. Imcreased costs due to  some usage of the courtyard accessible space and more bad debts written off make things look worse but overall not too bad with the increased costs,
+Very similar to last month. Increased costs due to  some usage of the courtyard accessible space and more bad debts written off make things look worse but overall not too bad with the increased costs,
 
 ## Income/Outgoings
 
