@@ -71,11 +71,11 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 * [Load Cura](https://ultimaker.com/software/ultimaker-cura), then choose your printer. There isn't a file for CR-6 Max, so choose "Creality CR-6 SE" then choose "Machine Settings" and change the width, depth and height to 400mm (this only has to be done once)
 * Note: Creality have [their own slicer](https://www.creality.com/pages/download-cr-6-max) but we haven't used this - Cura seems fine.
 * Open (STL file) or import your 3D model
-* Get the SD card from the front slot in the printer, and put it in your computer
-    * If your computer doesn't have an SD card slot, use one of the computers in the workshop
-* From the menu: `File` > `Print`
-    * This creates the G-code file
-    * Save it to the SD card (***Some Creality printers, depending on the mainboard, have a 16 character limit for the filename***)
+* Slice it in Cura and save the G-code file.
+* In your browser, go to octopi.local and log in with username doesliverpool and password bubblino.
+* Upload your G-code file and click print.
+* !!! Do not touch the screen on the 3D printer while the print is in progress - it will crash. 
+    
 ### Step 4: Print the object
 
 Put the SD card back in the front slot of the printer.
