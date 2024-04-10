@@ -25,6 +25,10 @@ See [[LaserCutting#Booking]] for details on how to book the laser.  Here are qui
 The DoES Liverpool Laser Cutter is an older version of [this one from HPC Laser](http://hpclaser.co.uk/index.php?main_page=product_info&cPath=1&products_id=2).  The bed size is 1200mm by 900mm.
 
 ## Check list
+
+***THESE INSTRUCTIONS ARE OUT OF DATE***
+Volunteers to update them to match Lightburn would be most welcome.  (Ideally helping out with [this issue to update the laser-cutting area of the wiki in general](https://github.com/DoESLiverpool/somebody-should/issues/1599))
+
 ##### General prep
   1. Turn laser on 5 minutes before cutting using the large red rotary lock switch (apols. on exact name of switch)
   1. Power up PC Shuttle Login with Bubblino password) and import your files. No wifi card on this machine
