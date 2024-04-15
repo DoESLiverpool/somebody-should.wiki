@@ -49,7 +49,7 @@ _TO-DO_
 # Maintenance
 
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
-    * Label the issue: `Tool: Microscope - Sergeant`
+    * Label the issue: `Tool: Microscope (trinocular) - Quincy`
     * If broken, add `Broken` label
     * If maintenance required, add `Maintenance` label
     * If parts or consumables need purchasing, add `Shopping` label
