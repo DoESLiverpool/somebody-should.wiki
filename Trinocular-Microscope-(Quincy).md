@@ -1,10 +1,10 @@
-![Chester Machines Tools D13R](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/Equipment/DrillSergeant.jpg)
+![Trinocular microscope](https://raw.githubusercontent.com/DoESLiverpool/somewhere-safe/master/Wiki/Equipment/TrinocularMicroscope.png)
 
 Quick links: [[Usage|Trinocular-Microscope-(Quincy)#using the machine]] • [[Troubleshooting|Trinocular-Microscope-(Quincy)#troubleshooting]] • [[Maintenance|Trinocular-Microscope-(Quincy)#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Quincy | Minsvision | [MS30101](https://www.aliexpress.com/item/32880372287.html) | [[CNC Workshop\|Rooms#metal-working-room]] | TBC | [Tool: Microscope (trinocular) - Quincy](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Microscope%20%28trinocular%29%20-%20Quincy) | TBC |
+| Quincy | Minsvision | [MS30101](https://www.aliexpress.com/item/32880372287.html) | [[Electronics workbench\|Rooms#along-the-window-wall]] | TBC | [Tool: Microscope (trinocular) - Quincy](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Microscope%20%28trinocular%29%20-%20Quincy) | TBC |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 
