@@ -54,7 +54,7 @@
 
 ### Electronics (making and measuring)
 * [[Reflow-Oven-(Florence)]] - Reflow oven for making PCBs
-* [[Binocular-Microscope-(Quincy)]] - Seeing small things when you solder them
+* [[Trinocular-Microscope-(Quincy)]] - Seeing small things when you solder them
 * [[Electronics Equipment]] - soldering, meters, and other gadgetry
 
 ### Heat (transferring, sticking, etc.)
