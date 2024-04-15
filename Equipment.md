@@ -52,7 +52,12 @@
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
 * Consumables: [[Materials: 3D Printer Filament]]
 
-### Heat (transferring, sticking and soldering)
+### Electronics (making and measuring)
+* [[Reflow-Oven-(Florence)]] - Reflow oven for making PCBs
+* [[Binocular-Microscope-(Quincy)]] - Seeing small things when you solder them
+* [[Electronics Equipment]] - soldering, meters, and other gadgetry
+
+### Heat (transferring, sticking, etc.)
 
 * [[StripHeater]] - bend/fold plastic
 * [[Heatpress]] - imprint vinyl or sublimation transfers on fabric
@@ -60,8 +65,6 @@
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
-* [[Reflow-Oven-(Florence)]] - Reflow oven for making PCB's
-* [[Electronics Equipment]] - soldering, meters, and other gadgetry
 
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
