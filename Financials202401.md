@@ -38,7 +38,7 @@ Turnover up slightly, costs down slightly too. Nothing too notable this month al
 
 ### less Admin Expenses: £4,683
 - Office Costs: £2,400
-    * Electricity (October usage): £800.33
+    * Electricity (December usage): £800.33
 - Rent: £1,958
 - Computer Software: £96
 - Internet & Telephone: £217
