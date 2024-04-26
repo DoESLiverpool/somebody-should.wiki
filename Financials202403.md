@@ -26,7 +26,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Office costs look high as two monthly business rates bills show up but they are not due yet. Future reports will list the following month's rates bill in office costs. Electricity not billed as previous readings were taken late due to a change in supplier.
+Office costs look high as two monthly business rates bills show up but they are not due yet. Future reports will list the following month's rates bill in office costs. Electricity not billed as previous readings were taken late due to a change in supplier. Should be noted that rent and rates have increased this month.
 
 ## Income/Outgoings
 
