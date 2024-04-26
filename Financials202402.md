@@ -38,7 +38,7 @@ Electricity very high, partly due to being taken later in the month. Turnover st
 
 ### less Admin Expenses: £5,197
 - Office Costs: £2,696
-    * Electricity (October usage): £1,158.71
+    * Electricity (January and February usage): £1,158.71
 - Rent: £1,958
 - Computer Software: £60
 - Office Equipment: £40
