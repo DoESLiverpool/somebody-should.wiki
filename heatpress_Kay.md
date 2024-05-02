@@ -2,7 +2,7 @@ Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpre
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Kay | Adkins | BETA Maxi Swing Press 50x38cm | [[Alcove\|Rooms#alcove]] | https://aadkins.com/wp-content/uploads/documentation/BETA-MAXI-MANUAL-1.pdf| [Tool: Heat Press Kay](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press%20-%20Kay) | TBC |
+| Kay | Adkins | BETA Maxi Swing Press 50x38cm | [[Alcove\|Rooms#alcove]] | https://aadkins.com/wp-content/uploads/documentation/BETA-MAXI-MANUAL-1.pdf| [Tool: Heat Press Kay](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press%20-%20Kay) | In use |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
