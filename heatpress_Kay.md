@@ -1,15 +1,13 @@
-![heatpress_Kay]
-
 Quick links: [[Usage|Heatpress#using the machine]] • [[Troubleshooting|Heatpress#troubleshooting]] • [[Maintenance|Heatpress#maintenance]]
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Kay | ? | ? | [[Alcove\|Rooms#alcove]] | ? | [Tool: Heat Press](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press%20-%20Kay) | TBC |
+| Kay | ? | ? | [[Alcove\|Rooms#alcove]] | https://aadkins.com/wp-content/uploads/documentation/BETA-MAXI-MANUAL-1.pdf| [Tool: Heat Press Kay](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Heat%20Press%20-%20Kay) | TBC |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
 
-See [full safety information below](#safety-precautions)
+See [full safety information for heat presses here](#safety-precautions)
 
 # Overview
 
