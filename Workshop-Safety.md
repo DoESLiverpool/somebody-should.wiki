@@ -79,4 +79,4 @@ Our equipment and tools are categorised in to three groups based on risk potenti
 * Alert a member of staff as soon as possible
 * If the wound is serious, seek assistance and call 999 for ambulance
     * The workshop address is [on the website](https://doesliverpool.com/postal-address/)
-* Ensure the incident is recorded in the accident log
+* Ensure the incident is recorded in the [accident log](https://docs.google.com/forms/d/e/1FAIpQLSd5ZvLM_mfn50U4SWkmHmbmmYJGuMgmmJP729AeMaQ-yWIgGQ/viewform?usp=sf_link)
