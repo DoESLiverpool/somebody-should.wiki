@@ -14,7 +14,7 @@ The following reflect the overall status of the finances at the end of the month
 - Deposit Account: £4,183.30
 
 ### *Liabilities*: 
-- Out of Hours Deposits (approximate): 
+- Out of Hours Deposits (approximate): £7,240
 
 ### *Money Owed*: £920.00
 - Outstanding Invoices 18th June: £920.00
