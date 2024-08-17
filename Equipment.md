@@ -45,6 +45,7 @@
 * [[QueenVictoriaPrinter]] - Produce large scale prints / plans
 * [[Pen-Plotter-McGraw]] - Produce CNC drawings using pens etc.
 * [[A4 Scanner - Hercules|OfficePrinters-and-Scanner]] - 2d scans in colour and greyscale
+* [[Hand-Printing]] - Various hand-printing kit inc. letter presses, lino.
 
 3D printers:
 * [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
