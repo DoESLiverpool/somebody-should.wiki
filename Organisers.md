@@ -1,4 +1,8 @@
-The organisers team is a number of people who have volunteered to keep DoES Liverpool running smoothly. More general information is available on the [[People]] page, this page lists some of the things these people are expected to do:
+The organisers team is a number of people who have volunteered to keep DoES Liverpool running smoothly. More general information is available on the [[People]] page, this page lists some of the things these people are expected to do.
+
+We generally aim to have at least one Organiser in the space during "Business Hours". They will need to carry out the tasks on the [Day to Day](https://github.com/DoESLiverpool/somebody-should/wiki/Running-the-Space#day-to-day) section of the "Running the Space" page.
+
+The following is a general list of tasks that Organisers do:
 
 *(This reuses the MUST/SHOULD/MAY categories [often seen in tech specifications](https://tools.ietf.org/html/rfc2119))*
 
@@ -28,7 +32,6 @@ Not all organisers will have access to all of the things on this list.
 * Cash box
 * FreeAgent - accounting system
 * DropBox share
-* SupportBee
 * DoES Liverpool Google GSuite setup
 * DoES Liverpool website
 * DoES Liverpool calendars
@@ -36,17 +39,3 @@ Not all organisers will have access to all of the things on this list.
 * VOIP setup
 
 (Some of these things are simply covered by having access to the passwords but some people are more comfortable than others to access and modify the resources)
-
-## Adding a user to SupportBee
-
-* Log in to https://doesliverpool.supportbee.com/
-* Admin
-* Users
-* "+ User" (Top right)
-* Enter email address
-* Fill in form, Role is probably Admin
-* Click on "Teams" and select teams, probably Organisers, not Accounts (unless they need to get Accounts emails!)
-* Click on "Notifications"
-    * Notify them on new reply of all tickets - this ensures everyone gets all emails to stop double replying
-    * Notify them of all comments - we don't use this much yet but probably useful
-* Click "Add User"
