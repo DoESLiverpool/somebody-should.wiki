@@ -2,15 +2,13 @@
 
 During business hours the phone is used for access to the space so should be answered if you hear it ringing. If it is someone at the intercom asking for entry then you would dial **3** to open the shutter. If you are working out of hours then you are welcome to ignore the phone as people who should be in the space will have access via their fobs. Greet anyone who has accessed building this way where possible. ***Don't just buzz anyone in.***
 
-The main phone is cordless, and lives in its recharge bay in the centre of the main room. The main phone has a jolly "The Entertainer" ringtone *unless the call is coming from the intercom* in which case it will be a more insistent phone ringing noise (with a long pause between rings). As stated, please do answer the phone as it may be someone trying to get in.
+The main phone is in the workshop space is on the workshop desks. There is also a phone in Room 29 near to the door. As stated, please do answer the phone as it may be someone trying to get in. Both phones use different tones depending on whether the call is the intercom or a general enquiry, the enquiries are the lower tone.
 
-There is also a phone in the events room. This phone will only ring for the intercom so can be answered or not depending on whether you are in the space out of business hours or not. If you are hosting an event and do not expect more guests to arrive feel free to reduce the volume using the volume down key on the phone. It would be appreciated if you turn this up again when you leave.
-
-There is also a phone in Room 29 next to the photocopier. This phone will also only ring for the intercom so can be answered or not depending on whether you are in the space out of business hours or not. If you are working during an event and its regular ringing is distracting you feel free to reduce the volume using the volume down key on the phone. It would be appreciated if you turn this up again when you leave.
+There is also a phone in the events room. This phone will only ring for the intercom so can be answered or not depending on whether you are in the space out of business hours or not. If you are hosting an event and do not expect more guests to arrive feel free to reduce the volume using the volume down key on the phone. It would be appreciated if you turn this up again when you leave. If you are expecting people to arrive though please don't just expect someone else to let them in unless you have agreed this with other people in the space.
 
 # Please do answer the phone, during business hours
 
-Someone may be trying to get in. If it's a general enquiry then even if you can't really help and ask them to please email instead, it still gives a better impression of us.
+Someone may be trying to get in. If it's a general enquiry then even if you can't really help and ask them to please email hello@doesliverpool.com instead, it still gives a better impression of us.
 
 ## Some general tips:
 
