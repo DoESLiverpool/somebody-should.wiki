@@ -25,8 +25,7 @@ See here for a summary of the [[roles performed by the directors|Director Roles]
 The grievance team aim to deal with any difficulties within the DoES Liverpool community that can't be resolved informally. Please see [[Grievance-Procedure]] for further details. This is the current list of members:
 
 * Chris Thompson: chris-grievanceteam@doesliverpool.com	
-* Helen Campbell: helen-grievanceteam@doesliverpool.com
-* JR Petersen: jr-grievanceteam@doesliverpool.com
+* JR Peterson: jr-grievanceteam@doesliverpool.com
 * Snoof Hattersley: snoof-grievanceteam@doesliverpool.com
 * Zarino Zappia: zarino-grievanceteam@doesliverpool.com
 * Adrian McEwen: adrian@doesliverpool.com
