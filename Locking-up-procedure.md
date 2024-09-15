@@ -10,8 +10,8 @@ Some of these procedures will be automated via MQTT and the sonoffs when we get 
 
 ## Heating
 * Make sure the ceiling (or wall) mounted heating/aircon units are all off.
-    * The two in the main room have a remote control unit, usually left by the coffee machine.
-    * Dinky has a remote control unit which should be in its mount by the light switch.
+    * The two in the main room have a remote control unit, usually left on Sean's desk.
+    * The Fibre Arts room has a remote control unit which should be in its mount by the light switch.
     * The Room 29 control unit is on the wall by the internal windows.
     * The events room unit is on the wall to the right of the door as you enter.
     * (Think about turning off the heating half an hour before you leave to save electricity.)
