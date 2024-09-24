@@ -4,6 +4,8 @@ We now have rooms set up as resources in our GSuite account, the following rooms
 * Dinky - For the smaller meeting room off the main room.
 * *Sound* - This is actually a special calendar used to book "sound levels". If you expect your event to be particularly noisy, or to be affected by other people's noise, you can use this calendar to ensure happiness between neighbours. This calendar is shared with other tenants in the building.
 
+Please see our [Fire Risk Assessment](https://github.com/DoESLiverpool/somebody-should/wiki/Fire-Risk-Assessment) for room capacities.
+
 For people who have an account on the `DoESLiverpool.com` domain you will need to [follow these instructions](https://support.google.com/a/answer/60766) to get the calendars to show up in your "My Calendars" list. For other people we can give you individual access to the calendars and you can create entries within them.
 
 If adding events to calendars please now consider the best way to do it. From now on the "Events" calendar would be for telling people about events, not for availability, similarly the "Visitors" calendar is only for the Door Bot screen or keeping people internally informed about visitors. To book a room and make sure there are no clashes you *must* use the resource. There are two ways to do this:
