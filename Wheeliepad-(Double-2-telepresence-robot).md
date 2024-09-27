@@ -31,3 +31,7 @@ The robot is named “Wheeliepad”, and is a Double 2 ("Double" is the company 
 
 Sometimes, when a remote visitor tries to start a session on the Wheeliepad, their connection immediately cuts out, and the Wheeliepad’s screen shows a large red "Not connected to Bluetooth" warning. We assume this is a bug in the Double app. If this happens, switch to the iPad Settings, disable Bluetooth, re-enable Bluetooth, and then re-connect to the Double device (see above).
 
+# RTFM
+
+- [Double 2 user manual (PDF)](https://www.doublerobotics.com/Double-User-Manual.pdf)
+- [Double 2 setup guide](https://doublerobotics.my.site.com/s/article/double-setup-guide) – including how to use the app
