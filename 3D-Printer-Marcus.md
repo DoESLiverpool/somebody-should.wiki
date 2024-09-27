@@ -72,15 +72,12 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 * Note: Creality have [their own slicer](https://www.creality.com/pages/download-cr-6-max) but we haven't used this - Cura seems fine.
 * Open (STL file) or import your 3D model
 * Slice it in Cura and save the G-code file.
-* In your browser, go to [octopi.local](http://octopi.local) and log in with username doesliverpool and password bubblino.
-* Upload your G-code file and click print.
-* !!! Do not touch the screen on the 3D printer while the print is in progress - it will crash. 
     
 ### Step 4: Print the object
 
-Put the SD card back in the front slot of the printer.
-Using the touchscreen  on the front, choose print, select your file, then press start (see instructions in manual, especially regarding preheating)
-NB if the printer cannot read the card you may have inserted it upside down. It should be inserted with the label facing down.
+* In your browser, go to [octopi.local](http://octopi.local) and log in with username doesliverpool and password bubblino.
+* Upload your G-code file and click print.
+* !!! Do not touch the screen on the 3D printer while the print is in progress - it will crash. 
 
 ### Hints & tips
 
