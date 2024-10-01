@@ -41,4 +41,4 @@ How do we manage the space?  And the interpersonal relationships (and frictions)
 * It's hard to know what can be used (or done) in the space without getting permission
 * It would be good for there to be more delegation of power to others, but that needs to come alongside trust being built
 
-We should have a Doodle poll, like we did for this meeting, to work out when to have the hack-the-space and community meetings; and probably aim for month (particularly initially as we've somewhat of a backlog of work to tackle :grin:)
+We should have a Doodle poll, like we did for this meeting, to work out when to have the hack-the-space and community meetings; and probably aim for monthly (particularly initially as we've somewhat of a backlog of work to tackle :grin:)
