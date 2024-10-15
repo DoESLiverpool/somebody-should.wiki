@@ -18,6 +18,8 @@ The [manual is somewhere-safe](https://github.com/DoESLiverpool/somewhere-safe/b
 
 Spare cartridges are kept in the Room 29 stationery cupboard.  [Raise an issue](https://github.com/DoESLiverpool/somebody-should/issues/new) if you take the last of any of them so we can reorder more (and for extra points, find where we last ordered from in the [closed issues for this printer](https://github.com/DoESLiverpool/somebody-should/issues?q=label%3A%22Tool%3A+Colour+Inkjet+Printer%22+is%3Aclosed) and order more - we'll reimburse the expense)
 
+This printer is quite tricky to use. See the thread in [Issue #1821](https://github.com/DoESLiverpool/somebody-should/issues/1821) for tricks and tips.
+
 # A4 Scanner - Hercules
 
 ![Canon CanoScan LIDE 50](./img/tools/CanoScanLIDE50.jpg)
