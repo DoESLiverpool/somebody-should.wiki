@@ -167,7 +167,7 @@ Solutions to common problems are listed further down this page - if they don't h
 * Make sure you open your DXF using File > Import in the LaserCut software, if you try to open the file directly from Windows Explorer you'll just get a blank document.
 
 # Maintenance
-* Sheila has 2 knife beds, one knife and one honeycomb. Put whichever you want to use on top of the other.
+* Sheila has 2 beds, one knife and one honeycomb. Put whichever you want to use on top of the other.
 * To clean the beds, buy suitable cleaner for oven shelves e.g. Oven Pride from Home Bargains. Put the laser cutter bed in the plastic bag with the cleaner, following the instructions. Leave until the next day then rinse. Pieces of debris in the honeycomb should be easier to remove once cleaned.
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
     * Label the issue: `Tool: Laser Cutter - Sheila)`
