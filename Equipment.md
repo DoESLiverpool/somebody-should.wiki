@@ -9,7 +9,7 @@
 ### Cutters
 
 * [[LaserCutting]] - read first before using them!
-    * [[Sophia the Small|LaserCutterSophia]] • [[Manual|UserGuideSophia]] • [[Etch Settings|CutEtchSettingsSophia]] • [[Maintenance|MaintenanceSophia]]
+    * [[Sheila|LaserCuttersheila]]
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Tony the Massive|LaserCutterTony]]
     * [[Training|LaserCutterTraining]]
