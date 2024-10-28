@@ -4,7 +4,7 @@ Quick links: [[Booking|LaserCutterSheila#booking]] • [[Usage|LaserCutterSheila
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Sheila" | [Smoke and Mirrors](https://smokeandmirrors.store/pages/blacknose-manual) | CW3000| [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [[UserGuideSophia]] | [Tool: Laser Cutter - Sheila](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20%28Sheila) | TBC |
+| "Sheila" | [Smoke and Mirrors](https://smokeandmirrors.store/pages/blacknose-manual) | CW3000| [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [[UserGuideSheila]] | [Tool: Laser Cutter - Sheila](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20%28Sheila) | TBC |
 
 ![Class Red Equipment](./img/risk/class-red.png) 
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
