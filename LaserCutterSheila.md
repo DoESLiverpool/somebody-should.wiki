@@ -34,7 +34,7 @@ The work area (bed size) is supposedly A3, but because the bed adjustment posts 
 
 ### History
 
-_TO-DO_
+Sheila used to belong to Little Sandbox (a maker space run by Chris and Snoof) and was used for visor production during COVID. When Little Sandbox ceased trading, some of their equipment was transferred to DoES Liverpool, including Sheila.
 
 # Booking
 
