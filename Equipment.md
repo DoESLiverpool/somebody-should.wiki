@@ -9,7 +9,7 @@
 ### Cutters
 
 * [[LaserCutting]] - read first before using them!
-    * [[Sheila|LaserCuttersheila]]
+    * [[Sheila|LaserCuttersheila]] - A3 laser cutter
     * [[Gerald the Gigantic|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Tony the Massive|LaserCutterTony]]
     * [[Training|LaserCutterTraining]]
