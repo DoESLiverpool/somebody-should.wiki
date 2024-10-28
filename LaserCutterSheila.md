@@ -15,7 +15,7 @@ See [full safety information below](#safety-precautions)
 
 This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making. See [a video](https://youtu.be/uBhYgjeMwEA) of what it looks like inside the laser cutter in action.
 
-It's great for replicating complex designs in various materials. If you want to work with larger materials, use the bigger laser cutter - Gerald. If you want to work with materials that aren't compatible with laser cutters, we have some drilling and milling machines that you can use as an alternative.
+It's great for replicating complex designs in various materials. If you want to work with larger materials, use one of our bigger laser cutters - Gerald or Tony. If you want to work with materials that aren't compatible with laser cutters, we have some drilling and milling machines that you can use as an alternative.
 
 ### How it works
 
@@ -23,10 +23,8 @@ You create a vector design and load a DXF of it in the laser cutter software, wh
 
 ### Specifications
 
-* Cutting Depth: up to 6 mm wood and acrylic _thinner is better_
-* Kerf:  0.2 mm (width of cut made by the laser)
 * Positioning Precision: ±0.25mm
-* Work Area: 420 x 300 mm _...ish, see notes below_
+* Work Area: Approx. A3 (see manual)
 
 The work area (bed size) is supposedly A3, but because the bed adjustment posts encroach on the work area, we can only fit specific sizes of material:
 
@@ -183,3 +181,4 @@ Solutions to common problems are listed further down this page - if they don't h
 # See also
 
 * [[Gerald|LaserCutterGerald]] - the gigantic laser cutter
+* [[Tony|LaserCutterTony]] - the massive laser cutter
