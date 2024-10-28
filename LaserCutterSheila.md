@@ -13,7 +13,7 @@ See [full safety information below](#safety-precautions)
 
 # Overview
 
-This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making. See [a video](https://youtu.be/uBhYgjeMwEA) of what it looks like inside the laser cutter in action.
+This machine uses a laser to etch and/or cut sheets of card, wood and plastic to a design of your making. 
 
 It's great for replicating complex designs in various materials. If you want to work with larger materials, use one of our bigger laser cutters - Gerald or Tony. If you want to work with materials that aren't compatible with laser cutters, we have some drilling and milling machines that you can use as an alternative.
 
