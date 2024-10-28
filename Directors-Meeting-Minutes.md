@@ -1,6 +1,12 @@
 DoES Liverpool has a [board of directors](https://github.com/DoESLiverpool/somebody-should/wiki/People#directors) that meets once a month to consider the health of the DoES Liverpool company and community and discuss legal matters and future plans. We aim to publish the entire minutes here but do record confidential minutes for matters relating to personal privacy.
 
 ## 2024
+ * [October](https://docs.google.com/document/d/1XZkWqd4s1KBMPxEtdqY3byBQoq4dyYPXbc1jQmYUcd0/edit?usp=sharing)
+ * [September](https://docs.google.com/document/d/1DSsxRgtDkWpfzKtow-6ZedFQIqlhEEXXS3-xS_V5Fno/edit?usp=sharing)
+ * [August](https://docs.google.com/document/d/1iE6RNMMQYxf1he4kyl7ppG8DfDXsWwIwNBjZez9Dz4Y/edit?usp=sharing)
+ * [July](https://docs.google.com/document/d/1ROet96DBgCImbvbgcJqlLi0NKCq6nX7WgZHXOl2hhYY/edit?usp=sharing)
+ * [June](https://docs.google.com/document/d/1jLNjQrGYYv58bAdx-bs8reDKXxho3fkJMf2OX_0FLWI/edit?usp=sharing)
+ * [May](https://docs.google.com/document/d/1QiZjzZWuRrUC0fDQZa7C4Np3FTdPOHS5CFywDVCEKgk/edit?usp=sharing)
  * [April](https://docs.google.com/document/d/1QAYIfNhDQbSRil-0F3rPdqW2NiK7D08GeU5VFpBp5FI/edit?usp=sharing)
  * [March](https://docs.google.com/document/d/1n52xqkdQGwKz0p6Io4tqCVdkmANDY4dcuwOwi2XN3Bk/edit?usp=sharing)
  * [February](https://docs.google.com/document/d/1IvBn0NxfAC5b2hGGu-uJXDhO4HnfXondXRkt-nBCmfA/edit?usp=sharing)
