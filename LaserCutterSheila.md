@@ -84,8 +84,6 @@ Vector image files (in DXF, version R14/2004, in mm) can be created from most CA
 
 Many users create vector drawings in Inkscape, as it is free and available for Windows, Mac and Linux. For more information and specific guidance on using Inkscape for designing for laser cutting, please see [[Laser Cutter Inkscape|LaserCutterInkscape]].
 
-[TBD: Alex to sit in with Jackie next time she does an inducation to capture the walkthrough of how to use the software and then create some pictures for a workflow]
-
 ### Step 2: Obtain materials
 
 A list of materials suitable for laser cutting and suppliers can be found on the [[Laser Materials|LaserMaterials]] page.
@@ -93,7 +91,7 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 > #### ⚠️  **DO NOT USE THE FOLLOWING MATERIALS!** ⚠️ 
 >  
 > * **PVC or Vinyl** - they release harmful gasses that are known to be corrosive to lung tissue if inhaled, and can also significantly damage the laser cutter
-> * **Metals** - Sophia isn't powerful enough to cut metals, and they can reflect the laser beam causing significant damage
+> * **Metals** - None of our laser cutters are suitable/powerful enough to cut metals, and metals can reflect the laser beam causing significant damage
 > * Anything not known to be safe: Ask a member of DoES team first!
 >  
 > See also: Hackaday has a [starting point](http://hackaday.com/2015/03/14/how-to-identify-plastics-before-laser-cutting-them/) showing how start identifying an unknown plastic.
@@ -171,14 +169,15 @@ Solutions to common problems are listed further down this page - if they don't h
 * Make sure you open your DXF using File > Import in the LaserCut software, if you try to open the file directly from Windows Explorer you'll just get a blank document.
 
 # Maintenance
-
+* Sheila has 2 knife beds, one knife and one honeycomb. Put whichever you want to use on top of the other.
+* To clean the beds, buy suitable cleaner for oven shelves e.g. Oven Pride from Home Bargains. Put the laser cutter bed in the plastic bag with the cleaner, following the instructions. Leave until the next day then rinse. Pieces of debris in the honeycomb should be easier to remove once cleaned.
 * If the machine is broken or needs maintenance, create an issue in the issue tracker (link in _Troubleshooting_ above)
     * Label the issue: `Tool: Laser Cutter - Sheila)`
     * If broken, add `Broken` label, otherwise add the `Bug` label
     * If general maintenance required, add `Maintenance` label
     * If parts or consumables need purchasing, add `Shopping` label
-* See [[MaintenanceSophia]] for guidance on common maintenance tasks
-* _where to buy spare parts?_
+
+
 * Consumables: [[Laser Materials|LaserMaterials]]
 
 # See also
