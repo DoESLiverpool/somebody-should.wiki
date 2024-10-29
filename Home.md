@@ -1,9 +1,9 @@
 | [[Rooms]] | [[Location]] | [[Equipment]] | [[Membership and access]] | [Calendar](https://doesliverpool.com/calendar) | [Book a laser cutter](LaserCutting#booking) | [Issues](https://github.com/DoESLiverpool/somebody-should/issues) |
 |---|---|---|---|---|---|---|
 
-**Making** - DoESLiverpool at its heart is all about making, and we like our kit, so naturally the DoES Workshop with all its ****[[Equipment]]**** and ****[[Digital infrastructure]]**** is a most exciting place to be.  ****[[Maker Night]]**** (held every Thursday evening, as well as one Saturday every month) is core to our maker community, and the best place to meet the community of makers and hackers and learn.  
+**Making** - DoESLiverpool at its heart is all about making, and we like our kit, so naturally the DoES Workshop with all its ****[[Equipment]]**** and ****[[Digital infrastructure]]**** is a most exciting place to be.  ****[[Maker Night]]**** (held every Thursday evening from 7pm - 9:30pm, as well as on the second Saturday of every month from midday to 6pm) is core to our maker community, and the best place to meet the community of makers and hackers and learn.  
 
-Maker-night is free and open to all.  For other times, see [[Membership and access]].
+Maker Night is free and open to all.  For other times, see [[Membership and access]].
 
 **Working** - Behind the workshop is a quiet and serious co-working space.  You can either [Book a desk](https://doesliverpool.com/book-a-desk/) or come on the day, or buy a monthly membership.  Monthly members get a permanent desk and drawers where they can lock up their things.  Don't just remote work at your job from home or a coffee shop, come to a living place where you can get some essential stimulation.
 
@@ -14,14 +14,14 @@ Maker-night is free and open to all.  For other times, see [[Membership and acce
 Liverpool
 L3 8HL_ [(see map)](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409,-2.9705017,20.5z/data=!4m5!3m4!1s0x0:0xd8d540019856f7ce!8m2!3d53.410534!4d-2.9703836?hl=en-GB). This wiki includes a page about [our location and nearby amenities](Location). And also [car parking](Parking).
 
-**Prices** - We currently offer two pricing bands, one for Members and one for Non-Members.
- * Membership costs £10 per calendar month.
- * A monthly desk is £165 (£180 for non-members)
- * Monthly workshop access is £50 (£65)
- * Out of hours workshop access is £25 (£35). Out of hours access allows usage before 9:30am and after 5:30pm, and all day at weekends. Any time used during regular business hours is still charged at the normal day rate.
- * Hotdesking/Daily workshop use is £10 per day/£5 per half day (£12/£6)
- * Flexi Desking is £70 pcm (£80). This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
- * Registered Address and Mailbox is £79 (£99)
+**Prices**
+ * Membership costs £10 per month.
+ * A monthly desk is £210 per month, including membership.
+ * Monthly workshop access is £72 pounds per month, including membership.
+ * Out of hours workshop access is £42 per month, including membership. Out of hours access allows usage before 9:30am and after 5:30pm, and all day at weekends. Any time used during regular business hours is still charged at the normal day rate.
+ * Hotdesking/Daily workshop use is £15 per day/£7.50 per half day (£13/£6.50 if you're a member).
+ * Flexi Desking is £96 per month, including membership. This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
+ * Registered Address and Mailbox is £149 per year, not including membership.
 
 **Payment** - You can set up a Paypal account for a desk or workshop access using the [DoES website](https://doesliverpool.com/services/) or a standing order for one-off or recurrent payments using these [details](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Bank-Details).
 
