@@ -3,7 +3,7 @@
 **Time:** 2:00 PM - 4:00 PM
 
 ## Attendance
-Various members including Alex, Chris, Chris, Andy, Anita, Sanna, Alex, Jackie, Julian, Paul H, Adrian, Zarino, Snoof, Jackie, Terry, Mike, and new deskers
+Various members including Alex, Chris, Chris, Andy, Anitha, Sanna, Alex, Jackie, Julian, Paul H, Adrian, Zarino, Snoof, Jackie, Terry, Mike, and new deskers
 
 ## Previous Actions Review
 - Assets and expenditure needs collating (Owner: Snoof)
