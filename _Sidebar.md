@@ -12,6 +12,7 @@ WiFi: DoES Liverpool, password: `decafbad00`
     * [Task list](https://github.com/DoESLiverpool/somebody-should/issues)
     * [[Membership and Access]]
     * [[Friends of DoES]]
+    * [Directors Meetings](Directors-Meeting-Minutes)
 * In The Space
     * [[Location]]
     * [[Rooms]]
