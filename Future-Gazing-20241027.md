@@ -49,10 +49,10 @@ Various members including Alex, Chris, Chris, Andy, Anita, Sanna, Alex, Jackie, 
 - Julian: Create and distribute university/college notice board posters
 - Jackie: Set up Doodle poll for next Future Gazing meeting
 - Andy: Begin PAT testing program
-- Andy, Snoof, Sannah, Liz, and Terry: Establish Fabric Arts setup
+- Andy, Snoof, Sannah, Liz, and Terry: Establish Fibre Arts setup
 
 **Documentation**
-- Guest: Conduct Wiki user testing
+- Anitha: Conduct Wiki user testing
 - Andy: Document processes on Wiki
 
 ## Next Meeting
