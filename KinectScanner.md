@@ -57,6 +57,6 @@ https://groups.google.com/forum/?fromgroups=#!topic/makerbot/8B8M3ZCyieY
 There are several free - trial and pay for services available which can be used with just a camera
 these include:
  * http://www.arc3d.be/ 
-
+ * https://alicevision.org/#photogrammetry
 ###Setting up 3d scanned scene / image for 3d Printer
 Instructions to follow 
