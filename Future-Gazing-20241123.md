@@ -6,7 +6,7 @@
 
 ## Attendance
 
-Various members including Adrian, Andy, Chris H, Chris T, Graeme (remote), Jackie, Kirsty (remote), Mike, Neil, Snoof, Zarino
+Adrian, Andy, Chris H, Chris T, Graeme (remote), Jackie, Kirsty (remote), Mike, Neil, Snoof, Zarino
 
 ## Previous Actions Review
 
