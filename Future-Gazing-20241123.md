@@ -66,15 +66,15 @@ Adrian, Andy, Chris H, Chris T, Graeme (remote), Jackie, Kirsty (remote), Mike, 
 
 ## Actions
 
-- Snoof to [set up github team](https://github.com/orgs/DoESLiverpool/teams) for fibre arts room.
-- Jackie to find out when we can visit NWCM, and organise, perhaps as a joint trip with Jelly folks.
-- Snoof to organise another Hack The Space day to:
+- **Snoof** to [set up github team](https://github.com/orgs/DoESLiverpool/teams) for fibre arts room.
+- **Jackie** to find out when we can visit NWCM, and organise, perhaps as a joint trip with Jelly folks.
+- **Snoof** to organise another Hack The Space day to:
    - tidy up machine room
    - do some PAT testing
    - replacing pen plotter furniture with gray desks (Snoof and Jackie know what this means)
-- Mike to add Caroline K’s resin printer (which needs a new FEP) to [Alex’s spreadsheet of stuff looking for a new home](https://docs.google.com/spreadsheets/d/1NvREAvV4DaU7sq99NuDD_jgXGSaJzorvlr77tRBX-WY/edit?gid=0#gid=0).
-- Kirsty and Neil to organise Christmas party! Some graphics, posters in the space, email to the Google Group.
-- Everyone to look through [Alex’s spreadsheet of stuff looking for a new home](https://docs.google.com/spreadsheets/d/1NvREAvV4DaU7sq99NuDD_jgXGSaJzorvlr77tRBX-WY/edit?gid=0#gid=0) – add anything else you know of, remove anything you think we should keep.
+- **Mike** to add Caroline K’s resin printer (which needs a new FEP) to [Alex’s spreadsheet of stuff looking for a new home](https://docs.google.com/spreadsheets/d/1NvREAvV4DaU7sq99NuDD_jgXGSaJzorvlr77tRBX-WY/edit?gid=0#gid=0).
+- **Kirsty** and Neil to organise Christmas party! Some graphics, posters in the space, email to the Google Group.
+- **Everyone** to look through [Alex’s spreadsheet of stuff looking for a new home](https://docs.google.com/spreadsheets/d/1NvREAvV4DaU7sq99NuDD_jgXGSaJzorvlr77tRBX-WY/edit?gid=0#gid=0) – add anything else you know of, remove anything you think we should keep.
 
 ## Next Meeting
 
