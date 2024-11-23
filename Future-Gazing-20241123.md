@@ -1,5 +1,7 @@
-## Future Gazing
+## Community Meeting
+
 **Date:** Saturday, November 23rd, 2024
+
 **Time:** 4:00 PM - 6:00 PM
 
 ## Attendance
@@ -34,11 +36,9 @@ Various members including Adrian, Andy, Chris H, Chris T, Graeme (remote), Jacki
    - Adrian: Good idea to try it out in a small area first (like the Machine Room) to learn whether it works/helps or not. We tried pegboards in the past, but got bogged down in metric-vs-imperial debates, ridiculously (most of the 3D-printable materials online were American, and therefore imperial).
    - Andy: Bit worried we can provide storage, but it’s useless if people don’t _put_ stuff back in storage after they’re done with it. Another "process" thing to be documented.
 - Jackie: Alex and Shreya have [put together a list of things that look like they could be disposed of / sold on ebay](https://docs.google.com/spreadsheets/d/1NvREAvV4DaU7sq99NuDD_jgXGSaJzorvlr77tRBX-WY/edit?usp=sharing) (Alex’s son has volunteered to list it on ebay) – they’re looking for comments from the community.
-
 - Luke is happy to take one of the Form2 3D printers that were earmarked for adoption, and Carl’s old (smallish) laser cutter.
    - He can take the software dongle from Sophia, too, since she’s not working right now, and we want to replace her controller anyway.
 - Caroline K donated a big resin printer, which Mike and Sean got working, but it really needs a new FEP release film, which is a bit tricky to source.
-
 - Mike: Been meaning, for years, to put a big cupboard on the wall in the kitchen. But is it worth it, if we’re not sure we’re staying in this space long-term?
    - Adrian: Perhaps focus on other stuff first?
 
