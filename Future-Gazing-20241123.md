@@ -80,5 +80,6 @@ Adrian, Andy, Chris H, Chris T, Graeme (remote), Jackie, Kirsty (remote), Mike, 
 
 - Topics to address:
   - Update on decluttering
+  - Bringing more people into the space (advertising?  marketing?  events?)
   - …TBC
 - Date: 4pm, Saturday 4th January
