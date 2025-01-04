@@ -1,5 +1,5 @@
 ☝️ Filter all pages above!<br>
-(Full search available on the top left of page)
+(Full search available on the top of page)
 
 WiFi: DoES Liverpool, password: `decafbad00`
 
