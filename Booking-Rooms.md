@@ -1,4 +1,19 @@
-We now have rooms set up as resources in our GSuite account, the following rooms are set up:
+# Booking Dinky
+
+Use <https://newdinky.youcanbook.me>
+
+(Note for admins: this will create a calendar event against the `The Tapestry-1-Dinky (20) [Screen]` resource in Google Calendar, see below.)
+
+# Booking the Event space
+
+Contact [hello@doesliverpool.com](mailto:hello@doesliverpool.com) to book.
+
+See more information under [[Rooms]].
+
+# Booking rooms manually, via Google Calendar
+
+The following rooms are set up as resources in our Google Workspace account:
+
 * Main Room - For the main room, workshop, etc. Mainly used for Maker Night, Plastic Playgroup...
 * Events Room - For the big events room
 * Dinky - For the smaller meeting room off the main room.
