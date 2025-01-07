@@ -2,6 +2,8 @@
 
 We rent approximately 4,350sqft or 404sq/m of space. There are two [[Doorbot|Digital-infrastructure#doorbot]] controlled doors into the site with a kitchen hatch between them (currently blocked off).
 
+If you want to book a room, see [[Booking Rooms]].
+
 # Event Space
 _Straight ahead at the top of the stairs._  Far wall is all windows.
 
