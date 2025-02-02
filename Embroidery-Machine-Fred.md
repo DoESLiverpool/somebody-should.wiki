@@ -32,6 +32,8 @@ We have a vast selection of thread specifically for machine embroidery, in a cle
 
 **Threads with a blue spool are bobbin thread**, which is of a different thickness. Using upper thread on the bobbin will not work properly.
 
+Fred's bobbins need to be size 11.5, which are 11.5 mm tall. These are clear plastic. An ongoing effort is in progress to mark Fred-compatible bobbins with a sharpie.
+
 We have some thread nets, which are little lengths of plastic netting that expand massively to pull over spools and keep the thread tidy. They're in the plastic box, and look like this:
 
 ![](https://i.postimg.cc/RZf6JwR7/threadsaver.jpg)
