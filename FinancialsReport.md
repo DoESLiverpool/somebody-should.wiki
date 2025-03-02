@@ -20,6 +20,40 @@ FreeAgent actually has a great description of the categories [on their website](
  * Web Hosting - We use various online services to host DNS, websites and other online services (e.g. the laser booking system) payments for those should show up here (unless they get bunched into office costs).
  * Fixtures & Fittings - These do not actually show up on these reports.
 
+## Links to Reports
+
+### 2025
+
+[[Financials202501]]
+
+### 2024
+
+[[Financials202401]] [[Financials202402]] [[Financials202403]] [[Financials202404]] [[Financials202405]] [[Financials202406]] [[Financials202407]] [[Financials202408]] [[Financials202409]] [[Financials202410]] [[Financials202411]] [[Financials202412]]
+
+### 2023
+
+[[Financials202301]] [[Financials202302]] [[Financials202303]] [[Financials202304]] [[Financials202305]] [[Financials202306]] [[Financials202307]] [[Financials202308]] [[Financials202309]] [[Financials202310]] [[Financials202311]] [[Financials202312]]
+
+### 2022
+
+[[Financials202201]] [[Financials202202]] [[Financials202203]] [[Financials202204]] [[Financials202205]] [[Financials202206]] [[Financials202207]] [[Financials202208]] [[Financials202209]] [[Financials202210]] [[Financials202211]] [[Financials202212]]
+
+### 2021
+
+[[Financials202101]] [[Financials202102]] [[Financials202103]] [[Financials202104]] [[Financials202105]] [[Financials202106]] [[Financials202107]] [[Financials202108]] [[Financials202109]] [[Financials202110]] [[Financials202111]] [[Financials202112]]
+
+### 2020
+
+[[Financials202001]] [[Financials202002]] [[Financials202003]] [[Financials202004]] [[Financials202005]] [[Financials202006]] [[Financials202007]] [[Financials202008]] [[Financials202009]] [[Financials202010]] [[Financials202011]] [[Financials202012]]
+
+### 2019
+
+[[Financials201901]] [[Financials201902]] [[Financials201903]] [[Financials201904]] [[Financials201905]] [[Financials201906]] [[Financials201907]] [[Financials201908]] [[Financials201909]] [[Financials201910]] [[Financials201911]] [[Financials201912]]
+
+### 2018
+
+[[Financials201810]] [[Financials201811]] [[Financials201812]]
+
 ## Generation of the reports
 
 The reports are generated using a ruby script found here: https://github.com/DoESLiverpool/financial-report/blob/master/lib/tasks/generate.rake
