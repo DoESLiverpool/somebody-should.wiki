@@ -1,0 +1,43 @@
+# Community Meeting Minutes
+
+Each month (generally) we have a meeting for the community to come together for planning and discussing relevant issues (things to do, upcoming events, etc.)
+
+## Standard Agenda
+
+* Roll call (a brief(!) run round the room for everyone to share their name)
+* Review of actions from the last meeting
+* Team updates (can be as short as "nothing to report" if there's nothing to report)
+  * Laser-maintenance team
+  * Fibre-arts team
+  * 3D printer team
+* Somebody-should issue triage (reviewing a half-dozen issues short-listed before the meeting)
+* [specific agenda items for this meeting; accompanied by the name of the person proposing them, who should give a brief overview at the start?]
+* Any Other Business
+
+## Minutes from previous meetings
+
+### 2025
+
+[[Future-Gazing-20250104]] [[CommunityMeetingMinutes20250202]]
+
+### 2024
+
+Although listed as "Future-Gazing" these were close to community meetings, so we're including them here too.
+
+[[Future-Gazing-20240929]] [[Future-Gazing-20241027]] [[Future-Gazing-20241123]]
+
+### 2020
+
+[[Community-Meeting-20200220]] [[Community-Meeting-20200820]] [[Community-Meeting-20200917]] [[Community-Meeting-20201015]] [[Community-Meeting-20201119]]
+
+### 2019
+
+[[Community-Meeting-20190117]] [[Community-Meeting-20190221]] [[Community-Meeting-20190321]] [[Community-Meeting-20190425]] [[Community-Meeting-20190620]] [[Community-Meeting-20190718]] [[Community-Meeting-20190815]] [[Community-Meeting-20190919]] [[Community-Meeting-20191017]] [[Community-Meeting-20191128]]
+
+### 2018
+
+[[CommunityMeeting20180816]] [[CommunityMeeting20180920]] [[Community-Meeting-20181018]] [[Community-Meeting-20181115]] [[Community-Meeting-20181220]] [[CommunityMeetingAgenda20180621]] [[CommunityMeetingMinutes20180118]] [[CommunityMeetingMinutes20180215]] [[CommunityMeetingMinutes20180322]] [[CommunityMeetingMinutes20180517]]
+
+### 2017
+
+[[CommunityMeetingMinutes20171019]] [[CommunityMeetingMinutes20171116]] [[CommunityMeetingMinutes20171216]]
