@@ -13,6 +13,9 @@ WiFi: DoES Liverpool, password: `decafbad00`
     * [[Membership and Access]]
     * [[Friends of DoES]]
     * [Directors Meetings](Directors-Meeting-Minutes)
+    * [Community Meetings](Community-Meeting-Minutes)
+    * [Financials Reports](FinancialsReport)
+    * [Future Gazing](DoES-Liverpool-Future-gazing)
 * In The Space
     * [[Location]]
     * [[Rooms]]
