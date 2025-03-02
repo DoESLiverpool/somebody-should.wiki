@@ -1,12 +1,15 @@
 **What:** A session open to the entire DoES Liverpool community to get together and ponder how we could/should/might develop in the future. So anyone who has ever taken part in a meetup or group or used a machine welcome to contribute.
 
-**When:** ***Friday 26th July 2019 6pm*** to allow day-time members to chip in before heading home, and let those with day-jobs call in after work
+**When:** ***Ideally at least once-a-year***
 
 **How:** Led by @amcewen and @cheapjack, as they ran through a similar process a while back at a workshop run by Hannah Stewart and Liz Corbin and we've stolen their idea (with their permission of course) and hacked it for our own purposes.
 
-**Next Steps:** People can respond to the [notes from the meeting here](https://github.com/DoESLiverpool/somebody-should/wiki/Future-Gazing-Notes)
-
 <img src="https://domesticscience.org.uk/criticalkits/images/futuregazing.jpg" width="600">
+
+## Notes from Previous Sessions
+
+[[Future-Gazing-20250104]] [[Future-Gazing-20241123]] [[Future-Gazing-20241027]] [[Future-Gazing-20240929]] [[Futuregazing-2022]]
+[[Future-gazing-2019-07-28]] [[Future-Gazing-Notes]]
 
 ## Building Blocks
 
