@@ -4,7 +4,7 @@ neil, jackie, adrian, mike, chris t., shane, jake t.
 
 # summary of actions
 
-(note: if you're reading this in tHe fUtURe, these are all the tasks we came up with in this meeting. you should check in with their asignees via telepathic link from the back seat of your flying car)
+(note: if you're reading this in tHe fUtURe, these are all the tasks we came up with in this meeting. you should check in with their assignees via telepathic link from the back seat of your flying car)
 
 improve cnc(note from scribe: i might've got this wrong two months running?) induction process
 encourage people to review DoES on Google Maps
