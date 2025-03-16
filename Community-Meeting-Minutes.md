@@ -18,7 +18,7 @@ Each month (generally) we have a meeting for the community to come together for 
 
 ### 2025
 
-[[Future-Gazing-20250104]] [[CommunityMeetingMinutes20250202]]
+[[Future-Gazing-20250104]] [[CommunityMeetingMinutes20250202]] [[CommunityMeetingMinutes20250302]]
 
 ### 2024
 
