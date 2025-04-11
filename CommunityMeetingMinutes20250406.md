@@ -39,7 +39,7 @@ Mike (chair), Jackie, Andy, Snoof, Chris H, Liz (minutes), Chris
 ### Fibre Arts
 - Jake has good knowledge of knitting machine.
 - People are dumping stuff in the Fibre Arts room making the room untidy and not easy to use. 
-- Materials and equipment aren’t being put away after use. Fibre Arts team may bin stuff that is left out. Mike suggests a code of conduct for use of the room.
+- Materials and equipment aren’t being put away after use. **Fibre Arts team may bin stuff that is left out.** Mike suggests a code of conduct for use of the room.
 - Lighting in the Fibre Arts room: Halogen light needs repairing. Sewing machine light needs replacing. Andy is looking into options for better lighting in the space. The Fibre Arts Team will discuss it further.
 
 ### Mice: 
