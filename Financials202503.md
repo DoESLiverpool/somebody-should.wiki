@@ -59,4 +59,4 @@ Generated from a FreeAgent report exported on 2025-04-15 10:45:14 +0100, also su
 
 More information about this [[FinancialsReport]]
 
-[< Previous 202602](Financials202602) | [Next 202604 >](Financials202604)
+[< Previous 202502](Financials202502) | [Next 202504 >](Financials202504)
