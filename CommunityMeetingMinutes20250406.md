@@ -12,7 +12,7 @@ Mike (chair), Jackie, Andy, Snoof, Chris H, Liz (minutes), Chris
 
 - Bins labelled and email sent re mice but food is still being left in bins other than the kitchen.
 
-- Crisp storage purchased to deter mice. **Lid needs to stay on!!! And crips need to stay in!!!**
+- Crisp storage purchased to deter mice. **Lid needs to stay on!!! And crisps need to stay in!!!**
 
 - Old business cards located. Will be replaced when run out.
 
