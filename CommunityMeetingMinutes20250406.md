@@ -31,7 +31,7 @@ Mike (chair), Jackie, Andy, Snoof, Chris H, Liz (minutes), Chris
 
 **Tony**
 - Mike has replacement coupling and will fit in the near future.
-- Mike will price up server drives to fix.
+- Mike will price up servo drives to fix.
 - Mike will purchase replacement lens and repair. Will purchase new lenses for all lasers.
 
 **Sheila**: buy a replacement switch to ensure the door is locked (Mike)
