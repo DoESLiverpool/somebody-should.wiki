@@ -50,7 +50,7 @@ Adrian (chair), Snoof (notes), Liz, Andy, Chris H, Mike, Jackie (online), Neil (
 
 ### Mice: 
 - Jackie found mouse droppings on the desk where MiaB had previously been stored, and under the letter tray on the next desk.
-- Hack the Space 5/4/2025 uncovered significant evidence of mice under desks. Food **really** needs to be either in kitchen bin or securely stored in the kitchen.
+- Hack the Space 6/4/2025 uncovered significant evidence of mice under desks. Food **really** needs to be either in kitchen bin or securely stored in the kitchen.
 - Hopefully the droppings are historical, as no live sightings for a while.
 
 
