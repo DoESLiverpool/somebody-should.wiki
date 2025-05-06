@@ -49,9 +49,9 @@ Adrian (chair), Snoof (notes), Liz, Andy, Chris H, Mike, Jackie (online), Neil (
 
 
 ### Mice: 
-- Jackie found mouse droppings in MiaB storage and on Darth Gleeson's desk.
-- Hack the Space 4/5/2025 uncovered significant evidence of mice under desks. Food **really** needs to be either in kitchen bin or securely stored in the kitchen.
-- Hopefully the droppings are historical but no live sightings for a while.
+- Jackie found mouse droppings on the desk where MiaB had previously been stored, and under the letter tray on the next desk.
+- Hack the Space 5/4/2025 uncovered significant evidence of mice under desks. Food **really** needs to be either in kitchen bin or securely stored in the kitchen.
+- Hopefully the droppings are historical, as no live sightings for a while.
 
 
 ## Marketing:
@@ -88,7 +88,7 @@ Adrian (chair), Snoof (notes), Liz, Andy, Chris H, Mike, Jackie (online), Neil (
 
 
 ## Upcoming events:
-Makefest Wirral 10/05 – do you want to be part of the DoES stand at Wirral MF let us know. Setting up times: Friday from 3-5, Saturday from 8.30. Public comes in from 10 on the Saturday. DoES stand could do with more helpers, Jackie to update google group.
+Makefest Wirral 10/05 – do you want to be part of the DoES stand at Wirral MF let us know. Setting up times: Friday from 4-5, Saturday from 8.40. Public comes in from 10 on the Saturday. DoES stand could do with more helpers, Jackie to update google group.
 
 Makefest Liverpool 05/07 - so does anyone want a) to be part of the DoES stand or b) have their own stand (there is a google form for people who want their own stand – on the google group and will be in week notes)
 
