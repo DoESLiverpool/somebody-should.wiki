@@ -2,7 +2,7 @@
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------------- | ------ |
-| "Queen Victoria" | [HP](https://hp.com) | HP Designjet 510 | [[Workshop\|Rooms]] | [ Manuals](https://support.hp.com/gb-en/product/hp-designjet-510-printer-series/3737526/manuals) | [Tool: Printer (Large) - Queen Victoria](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Printer%20%28Large%29%20-%20Queen%20Victoria)| TBC |
+| "Queen Victoria" | [HP](https://hp.com) | HP Designjet 510 | Dinky / Fibre Arts Room | [ Manuals](https://support.hp.com/gb-en/product/hp-designjet-510-printer-series/3737526/manuals) | [Tool: Printer (Large) - Queen Victoria](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Printer%20%28Large%29%20-%20Queen%20Victoria)| TBC |
 
 ![Class Green Equipment](./img/risk/class-green.png)
 
