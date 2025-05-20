@@ -24,7 +24,7 @@ FreeAgent actually has a great description of the categories [on their website](
 
 ### 2025
 
-[[Financials202501]]
+[[Financials202501]] [[Financials202502]] [[Financials202503]] [[Financials202504]]
 
 ### 2024
 
