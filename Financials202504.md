@@ -1,7 +1,7 @@
-# Financials April 2026
+# Financials April 2025
 A breakdown of our finances for the month.
 
-[< Previous 202603](Financials202603) | [Next 202605 >](Financials202605)
+[< Previous 202503](Financials202503) | [Next 202505 >](Financials202505)
 
 ## Summary
 
@@ -60,4 +60,4 @@ Generated from a FreeAgent report exported on 2025-05-20 20:11:06 +0100, also su
 
 More information about this [[FinancialsReport]]
 
-[< Previous 202603](Financials202603) | [Next 202605 >](Financials202605)
+[< Previous 202503](Financials202503) | [Next 202505 >](Financials202505)
