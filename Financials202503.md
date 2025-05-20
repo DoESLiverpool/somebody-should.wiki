@@ -1,7 +1,7 @@
 # Financials March 2025
 A breakdown of our finances for the month.
 
-[< Previous 202602](Financials202502) | [Next 202504 >](Financials202504)
+[< Previous 202502](Financials202502) | [Next 202504 >](Financials202504)
 
 ## Summary
 
