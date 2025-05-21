@@ -29,12 +29,13 @@ Had to refund 4 months of money for a desk that wasn't used. Also had a subscrip
 
 ## Income/Outgoings
 
-### Sales: £6,277
+### Turnover: £6,277
+- Sales: £6,277
 
 ### add Other Income: £28
 - Grant Income: £28
 
-- Gross Profit: £6,305
+### Gross Profit: £6,305
 
 ### less Admin Expenses: £7,008
 - Office Costs: £4,026
