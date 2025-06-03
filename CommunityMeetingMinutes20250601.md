@@ -45,7 +45,7 @@ Adrian, Snoof(Chair), Chris H(notes), Jackie, Chris T, Jake, Sean, John
     We are not expecting any more rises in rent/rates both have risen after 5 years     
     There are no expected big payments coming in the next months.
 
-- The bottom line is we need to act now. Discussion about running workshops Adrian and Chris, and Andy have run workshops but other community members need to. [#1975](https://github.com/DoESLiverpool/somebody-should/issues/1975)
+- The bottom line is we need to act now. Discussion about running workshops Adrian, Snoof, Neil and Chris, and Andy have run workshops but other community members need to. [#1975](https://github.com/DoESLiverpool/somebody-should/issues/1975)
 
 - Should we start charging for laser inductions at Makernight/day. Suggested that tool library has laser cutters so it would be worth checking their offer.
     Could we offer a one day laser course, which used to be a thing ~£50/person with some coming back to the space.
