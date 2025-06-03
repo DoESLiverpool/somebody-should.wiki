@@ -14,6 +14,10 @@ Each month (generally) we have a meeting for the community to come together for 
 * [specific agenda items for this meeting; accompanied by the name of the person proposing them, who should give a brief overview at the start?]
 * Any Other Business
 
+## Next meeting
+- Add items to the standard agenda here
+[29th June 2025](https://github.com/DoESLiverpool/somebody-should/wiki/CommunityMeetingMinutes20250629)
+
 ## Minutes from previous meetings
 
 ### 2025
