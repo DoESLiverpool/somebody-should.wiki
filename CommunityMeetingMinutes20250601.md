@@ -8,7 +8,7 @@ Adrian, Snoof(Chair), Chris H(notes), Jackie, Chris T, Jake, Sean, John
 - AV documentation still to be done (Adrian and Jake) - no updates, Jake to look at. [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
 - Post-induction emails not sorted yet, Jackie to address. 
 - Induction processes to be reviewed. GitHub induction deemed unnecessary. - no updates, left until after makefest with Mike G
-- Mice still and issue - no action
+- Mice still an issue - no action
 
 ## TEAM UPDATES
 ### 3D Printing
@@ -82,7 +82,7 @@ Adrian, Snoof(Chair), Chris H(notes), Jackie, Chris T, Jake, Sean, John
 
 - Zarino has updated posters for the stand for Makefests to promote membership
 - Anyone who is an organiser can access password for taking card payments. Jackie happy to give a demo if needed
-**Action: Jackie to look at tap to pay card reader device**
+**Action: Jackie to look at tap to pay card reader device**, issue [#2046](https://github.com/DoESLiverpool/somebody-should/issues/2046)
 
 ## Website
 
