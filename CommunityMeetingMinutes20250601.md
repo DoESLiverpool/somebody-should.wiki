@@ -6,7 +6,7 @@ Adrian, Snoof(Chair), Chris H(notes), Jackie, Chris T, Jake, Sean, John
 
 - Improving CNC induction process - no updates
 - AV documentation still to be done (Adrian and Jake) - no updates, Jake to look at. [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
-- Post-induction emails not sorted yet, Jackie to address. 
+- Post-induction emails not sorted yet, Jackie to address [#2047](https://github.com/DoESLiverpool/somebody-should/issues/2047). 
 - Induction processes to be reviewed. GitHub induction deemed unnecessary. - no updates, left until after makefest with Mike G
 - Mice still an issue - no action
 
