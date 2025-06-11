@@ -87,7 +87,7 @@ Adrian, Snoof(Chair), Chris H(notes), Jackie, Chris T, Jake, Sean, John
 ## Website
 
 - No progress from last meeting, actions carried forward.
-- Repair Café only on facebook at the moment, people are moving away from facebook so how do we include this in the DoES website? Could be wiki, could be a page (Mike to talk to Mike or Jackie or Neil if page on website).
+- Repair Café only on facebook at the moment, people are moving away from facebook so how do we include this in the DoES website? Could be wiki, could be a page (Mike to talk to Jackie or Neil if page on website).
 - Neil has revamped the website and is gathering feedback to make what exists work for everyone. Will discuss Repair Café page with Mike.
 
 
