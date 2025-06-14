@@ -34,9 +34,9 @@ Plastic bottles, tin cans, paper, cardboard, metal, fabrics, plywood, acrylic �
 
 If a black bin is almost full, take it out.
 
-There are two massive bright yellow wheelie bins in locked sheds under the fire escape, next to Melodic Distraction. Ask someone to show you, if you’re not sure. The code to open the sheds’ numeric padlocks is printed on the robot bin in the kitchen.
+There are two massive bright yellow wheelie bins in locked sheds under the fire escape, next to Melodic Distraction. Ask someone to show you, if you’re not sure. The code to open the sheds’ numeric padlocks is 2015.
 
-Glass, if you’re taking it down, goes into a separate container under the fire escape (not the bright yellow wheelie bins). Again, ask someone to show you if you’re not sure. The bar staff at Melodic Distraction are also happy to help.
+Glass, if you’re taking it down, goes into a separate container under the fire escape (not the bright yellow wheelie bins). Again, ask someone to show you if you’re not sure. The bar staff at Commune are also happy to help.
 
 **We don’t pay people to take out our bins for us – it’s your duty, as a user of the space, to take out the bins when they are full.** It literally takes 3 minutes.
 
