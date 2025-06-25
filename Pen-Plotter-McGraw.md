@@ -44,7 +44,7 @@ Then, to convert to GCode:
 
 | before | what it does | after | what it does |
 | :--- | :--- | :--- | :--- |
-| `G00 Z5.000000` | rapid travel to XYZ `0,0,5` | `M03 S05; G04 P0.3` | set spindle speed to `5` (pen up) then dwell for 0.3 seconds |
+| `G00 Z0.000000` | rapid travel to XYZ `0,0,5` | `M03 S05; G04 P0.3` | set spindle speed to `5` (pen up) then dwell for 0.3 seconds |
 | `Z-0.125000` | a coordinate 0.125mm below the surface |  | nothing (so `0`) |
 | `G01 F100.0(Penetrate)` | linear move at feed rate `100` | `G04 P0.3; M03 S120` | dwell for 0.3 seconds then set spindle speed to `120` (pen down)
 | `F400` | speed `400` | `F800` | speed `800` |
