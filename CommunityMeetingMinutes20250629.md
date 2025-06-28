@@ -34,6 +34,7 @@
 - Accompanied by the name of the person proposing them, who should give a brief overview at the start
 - How can we all bring more people into the space?  We need to increase DoES' income.  Another 4 desk members, or 10 workshop members, or 17 off-peak workshop members, or... How do we find them?  What can you do to help with that? (Adrian)
 - Workshops.  Related to the previous item, but focused on workshop events following the [workshop survey](https://docs.google.com/forms/d/e/1FAIpQLSfdA_t1dYNBtpkOFUCiklviQZcrSBFrD0xphoA3INYUlpBJIg/viewform?usp=dialog)  (Adrian)
+- Safer Spaces request from safe space Merseyside (Snoof)
 
 ## Any Other Business
 
