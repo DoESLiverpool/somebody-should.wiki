@@ -1,3 +1,5 @@
+## [Link to join remotely](https://ca.meet.coop/b/adr-ctr-trg)
+
 ## Attendees
 - Roll call (a brief(!) run round the room for everyone to share their name)
 
