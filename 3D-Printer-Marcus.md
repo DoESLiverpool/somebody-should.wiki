@@ -110,7 +110,7 @@ If your print doesn't stick to the printer base panel (unlikely with PETG - use 
 You can adjust the speed and temperature of the plastic extrusion while it is running if you are getting too much stringing or the material is too thin. Stringing can also be reduced by increasing the retraction distance.
 
 ## If using Octopi and the nozzle is oscillating around, but not reaching, the correct temperature
-You can run PID auto tune through Octopi and save these settings[PID tuning](https://www.3dmakerengineering.com/blogs/3d-printing/pid-tuning-marlin-firmware). This is part of the firmware install process and referred to in https://github.com/CR6Community/Marlin/issues/336. 
+You can run PID auto tune through Octopi and save these settings [PID tuning](https://www.3dmakerengineering.com/blogs/3d-printing/pid-tuning-marlin-firmware). This is part of the firmware install process and referred to in https://github.com/CR6Community/Marlin/issues/336. 
 
 # Maintenance
 
