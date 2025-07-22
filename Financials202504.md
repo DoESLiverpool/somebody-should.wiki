@@ -17,7 +17,7 @@ The following reflect the overall status of the finances at the end of the month
 - Out of Hours Deposits (approximate): £7,890.00
 
 ### *Money Owed*: £1,748.00
-- Outstanding Invoices 10th April: £1,748.00
+- Outstanding Invoices 10th May: £1,748.00
 
 ### *Turnover Last 12 Months*: £80,042.00
 - Last 12 Months, to end of this month: £80,042.00
