@@ -17,7 +17,7 @@ The following reflect the overall status of the finances at the end of the month
 - Out of Hours Deposits (approximate): £7,940.00
 
 ### *Money Owed*: £1,246.00
-- Outstanding Invoices 10th May: £1,246.00
+- Outstanding Invoices 10th June: £1,246.00
 
 ### *Turnover Last 12 Months*: £80,039.00
 - Last 12 Months, to end of this month: £80,039.00
@@ -39,7 +39,7 @@ Business rates is showing up twice which inflates our apparent loss although the
 
 ### less Admin Expenses: £7,741
 - Office Costs: £4,933
-    * Electricity (March usage): £390.98
+    * Electricity (April usage): £390.98
 - Rent: £2,392
 - Computer Software: £108
 - Internet & Telephone: £217
