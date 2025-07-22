@@ -25,7 +25,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Business rates was on previous month's invoice so not showing on this one. Had a lot of mailboxes, fifteen, with only 3 of them not being paid. Did have an up-front payment of a few desks which will help cashflow but will reduce invome the following months.
+Business rates was on previous month's invoice so not showing on this one. Had a lot of mailboxes, fifteen, with only 3 of them not being paid. Did have an up-front payment of a few desks which will help cashflow but will reduce income the following months.
 
 ## Income/Outgoings
 
