@@ -20,7 +20,7 @@ The machines are good at replicating a design, but printing can take a long time
 
 ### How it works
 
-You design an object using 3D modelling software, then load it in to [Cura](https://ultimaker.com/software/ultimaker-cura) and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it start printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
+You design an object using 3D modelling software (for advanced design there's lots of useful info in [the guide Design for 3D-Printing](https://blog.rahix.de/design-for-3d-printing/)), then load it in to [Cura](https://ultimaker.com/software/ultimaker-cura) and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it start printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
 
 You might need to control the print speed, temperature and several other factors to get the best results.
 
