@@ -28,6 +28,7 @@ Each month (generally) we have a meeting for the community to come together for 
 * [[CommunityMeetingMinutes20250406]]
 * [[CommunityMeetingMinutes20250504]]
 * [[CommunityMeetingMinutes20250601]]
+* [[CommunityMeetingMinutes20250629]]
 
 ### 2024
 
