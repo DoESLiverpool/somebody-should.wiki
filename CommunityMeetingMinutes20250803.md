@@ -2,6 +2,8 @@
 
 ## Attendees
 
+## Kris from Safe Space Merseyside is attending to tell us about being a safe space - letting them speak first as they don't necessarily want to attend the entire meeting.
+
 ## Actions from the last meeting
 - AV documentation (Adrian and Jake) [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
     * Progressed, not finished, ducks are available for hanging headphones, microphone holder might be good. Jake has written some instructions. Setup definitely works.
@@ -27,8 +29,6 @@
     * No progress 
 - Optimism (Adrian & Chris T)
     * Chris and Adrian spent an evening getting their dev setups back up and running, so some progress but definitely more to be done
-- MRWA grant for sewing courses (Fibre arts team)
-    * No progress yet
 - Add /help page to website (Jackie to talk to Neil)
     * Appears to be done
 - Add repair cafe page to website (Carried over: Neil to talk to Mike)
@@ -78,9 +78,6 @@
     * A selection of people have courses almost ready to go and that we can advertise at Makefest. If anyone else has ideas get in touch with Jackie by Thursday.
     * Adrian has been looking at a hosted software replacement for [Meetup.com](http://meetup.com/), is temporarily hosting something at [events.mcqn.com](http://events.mcqn.com/)
     * Mike suggests working on the process for running an event, probably post-makefest.
-- Safer Spaces request from Safe Space Merseyside (Snoof)
-    * General agreement that we do want to be considered a safe space, only questions were whether we do enough.
-    * Suggested it might be good if Safe Space Merseyside could run a session at DoES and advise if there's more we could be doing
 
 ## Agenda items for this meeting
 - Fibre arts getting more cluttered again
