@@ -16,7 +16,7 @@ Each month (generally) we have a meeting for the community to come together for 
 
 ## Next meeting
 - Add items to the standard agenda here
-[29th June 2025](https://github.com/DoESLiverpool/somebody-should/wiki/CommunityMeetingMinutes20250803)
+[3rd August 2025](https://github.com/DoESLiverpool/somebody-should/wiki/CommunityMeetingMinutes20250803)
 
 ## Minutes from previous meetings
 
