@@ -2,7 +2,7 @@
 
 ## Attendees
 
-Attendees: Kris and Sarah from Safe Space Merseyside were here initially to share details about being a safe space; Mike; Liz; Snoof; Chris H; Chris T; Jackie; Adrian
+Attendees: Kris and Sarah from Safe Space Merseyside were here initially to share details about being a safe space; Mike; Liz; Snoof; Chris H; Chris T; Jackie (Chair); Adrian (Minutes)
 
 ## Kris from Safe Space Merseyside is attending to tell us about being a safe space - letting them speak first as they don't necessarily want to attend the entire meeting.
 - They're a directory of companies/organisations which provide safe spaces
