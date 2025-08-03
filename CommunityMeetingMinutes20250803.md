@@ -47,7 +47,7 @@ Attendees: Kris and Sarah from Safe Space Merseyside were here initially to shar
 
 ## TEAM UPDATES
 ### 3D Printing
-- Bed height issues are solved, Jackie has still had failed prints.
+- Bed height issues with Marcus are solved, Jackie has still had failed prints.
 - The two Ultimakers are running nicely at the moment
 
 ### Laser
