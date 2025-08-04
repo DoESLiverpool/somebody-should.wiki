@@ -63,8 +63,8 @@ Attendees: Kris and Sarah from Safe Space Merseyside were here initially to shar
 ### Fibre Arts
 - It's getting cluttered again.
 - Can people please try to keep it tidier, push chairs back in, not leave things out, etc.
-- Overlocker Bernie isn't running at the moment
-- [ACTION] Liz to open an issue about overlocker Bernie not working
+- Overlocker Bernie isn't running at the moment.
+- [ACTION] Liz to open an issue about overlocker Bernie not working. Issue opened.
 
 ## Somebody-should issue triage
 - Nothing prepared this month
