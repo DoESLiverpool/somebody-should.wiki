@@ -64,7 +64,7 @@ Attendees: Kris and Sarah from Safe Space Merseyside were here initially to shar
 - It's getting cluttered again.
 - Can people please try to keep it tidier, push chairs back in, not leave things out, etc.
 - Overlocker Bernie isn't running at the moment.
-- [ACTION] Liz to open an issue about overlocker Bernie not working. Issue opened.
+- [ACTION] Liz to open an issue about overlocker Bernie not working. Issue opened. Issue closed. Bernie is now working again.
 
 ## Somebody-should issue triage
 - Nothing prepared this month
