@@ -4,10 +4,12 @@ This page is for the largest laser cutter which incurs a £2 surcharge.  You sho
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Tony" | CadCamTechnology | [FB1800](http://www.cct-uk.com/fb1800.htm) | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | TBC | [Tool: Laser Cutter - Monster (Tony)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Monster%20%28Tony%29) | TBC |
+| "Tony" | CadCamTechnology | [FB1800](http://www.cct-uk.com/fb1800.htm) | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [FB-Series-Manual](https://github.com/user-attachments/files/21958154/FB-Series-Instruction-Manual.pdf)| [Tool: Laser Cutter - Monster (Tony)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Monster%20%28Tony%29) | TBC |
 
 ![Class Red Equipment](./img/risk/class-red.png) 
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
+
+
 
 See [full safety information below](#safety-precautions)
 
