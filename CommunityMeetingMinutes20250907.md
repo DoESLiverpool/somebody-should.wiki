@@ -33,7 +33,8 @@ Attendees:
 - Finances
 
 ## Any Other Business
-- Open Day
+* Open Day
+* Mice
 
 ## Date of next meeting
 - Sunday 5th October 2025
