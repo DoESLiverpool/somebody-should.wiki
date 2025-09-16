@@ -29,6 +29,9 @@ If using Ubuntu Linux, after connecting, open the Printers dialog and the printe
 
 Click on the Settings symbol to the right, select "Printer Details" then "Select from Drivers Database". Choose "HP DesignJet 500 Foomatic/cdnj500 (recommended)" or the "HP DesignJet 500ps Foomatic dnj650c (recommended)" (**not** one of the DeskJet options, which are easy to find by accident) from the list and save. There doesn't seem to be a specific 510 driver, but this one works, apart from not automatically cutting the paper roll once the print has finished (there is a button on the right of the printer that allows you to do this manually).  @amcewen hasn't worked out whether either of those support the paper cutter, so if you *do* discover anything about that, update this.
 
+If the drivers don't appear in the printer setup dialog, downloading the PPD directly for the cdnj500 from [OpenPrint](https://www.openprinting.org/printer/HP/HP-DesignJet_500ps) works. 
+Note: The "recommended" driver on that page (the dnj650c) did not seem to work (comes up with an error whenever sending to the print queue).
+
 # Set up: Windows
 
 [Download a driver from HP.](https://support.hp.com/gb-en/drivers/selfservice/hp-designjet-510-printer-series/3737526)
