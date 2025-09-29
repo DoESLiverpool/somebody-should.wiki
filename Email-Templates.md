@@ -23,3 +23,15 @@ This page is a *Work In Progress* and needs lots more examples and review.
 > Ironically DoES doesn't really *do* things for you, we provide a space in which you can do the things for yourself. Would you like me to post your request on our mailing list to see if one of our members would be interested in doing the job for you?
 
 (Really we should offer to help them do it themselves more in this example)
+
+3. I would like a mailbox
+
+> Just a little info before you get set up, as well as what we need from you.
+>
+> Our mailbox service allows you to use our address for your business purposes, such as HMRC and Companies House. We'll store any mail that we receive until you are able to collect. We generally ask that it is only used for letters as we do not have a huge amount of storage for parcels, but if you are expecting something larger, just let us know.
+>
+> Cost is £149 per year, or £15 a month. There is no contract, so if you do not want to continue with the service just let us know and we'll cancel any recurring invoices.
+>
+> To set up, you simply confirm the email I should send an invoice to and, once you've paid, you're ready to go! 
+>
+> If you have any further questions, please just ask,
