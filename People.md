@@ -30,7 +30,6 @@ The grievance team aim to deal with any difficulties within the DoES Liverpool c
 * Adrian McEwen: adrian@doesliverpool.com
 * Jackie Pease: jackie@doesliverpool.com
 * John McKerrell: john@doesliverpool.com
-* Laura Pullig: laura@doesliverpool.com
 * Caroline Alcock: caroline@doesliverpool.com
 
 In case of a grievance that has not been resolved through informal discussions, you can put the complaint in writing to one of the grievance team by emailing any of the above or grievances@doesliverpool.com (in which case the email will be received by all grievance team members). Please note that your email will be received by some grievance team members on their personal email address (those with `-grievanceteam` in the address). For clarity we want to point out that DoES Liverpool has no control over those email accounts.
@@ -39,7 +38,6 @@ In case of a grievance that has not been resolved through informal discussions, 
 The safeguarding team can advise on any safeguarding matters arising within the DoES Liverpool community. Please see [[DoES-Liverpool-Safeguarding-Policy]] for further details. This is the current list of members:
 
 * Caroline Alcock: caroline@doesliverpool.com
-* Laura Pullig: laura@doesliverpool.com
 
 ## Laser Cutter Maintenance Team
 This team aims to keep the laser cutters in tip-top condition, to document how they're doing it and to educate more people in the community. You can see more details on GitHib, here: https://github.com/orgs/DoESLiverpool/teams/laser-maintenance/members
