@@ -48,6 +48,7 @@ Attendees:
 * Future Gazing Day: Theme/Date
 * Liverpool MakeFest
 * Christmas Party
+* DoES Liverpool in a Box
 
 ## Date of next meeting
 - Sunday 1st November 2025
