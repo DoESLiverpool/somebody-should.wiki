@@ -16,7 +16,6 @@ Currently we have 5 directors:
 * Adrian McEwen: adrian@doesliverpool.com
 * Jackie Pease: jackie@doesliverpool.com
 * John McKerrell: john@doesliverpool.com
-* Laura Pullig: laura@doesliverpool.com
 * Caroline Alcock: caroline@doesliverpool.com
 
 See here for a summary of the [[roles performed by the directors|Director Roles]]
