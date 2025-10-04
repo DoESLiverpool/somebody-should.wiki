@@ -45,6 +45,12 @@ The safeguarding team can advise on any safeguarding matters arising within the 
 ## Laser Cutter Maintenance Team
 This team aims to keep the laser cutters in tip-top condition, to document how they're doing it and to educate more people in the community. You can see more details on GitHib, here: https://github.com/orgs/DoESLiverpool/teams/laser-maintenance/members
 
+## Fibre Arts Team
+Looking after the Fibre Arts Room, its machines, etc.  See the list of members at https://github.com/orgs/DoESLiverpool/teams/fibre-arts-team
+
+## 3D Printer Maintenance Team
+Looking after the resin and filament 3D printers.  See the list of members at https://github.com/orgs/DoESLiverpool/teams/3dprintermaintenance
+
 ## Networking Team
 DoES Liverpool has a great networking setup now and a team of people keeping an eye on things. If you have any specific requests these should go in as an [issue](https://github.com/DoESLiverpool/somebody-should/issues). You can see who's in the networking team [here](https://github.com/orgs/DoESLiverpool/teams/networking)
 
