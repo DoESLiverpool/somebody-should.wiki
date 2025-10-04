@@ -15,8 +15,7 @@ Each month (generally) we have a meeting for the community to come together for 
 * Any Other Business
 
 ## Next meeting
-- [[CommunityMeetingMinutes20250907]]
-- Add items to the standard agenda here
+- [[CommunityMeetingMinutes20251005]]
 
 ## Minutes from previous meetings
 
@@ -30,6 +29,7 @@ Each month (generally) we have a meeting for the community to come together for 
 * [[CommunityMeetingMinutes20250601]]
 * [[CommunityMeetingMinutes20250629]]
 * [[CommunityMeetingMinutes20250803]]
+- [[CommunityMeetingMinutes20250907]]
 
 ### 2024
 
