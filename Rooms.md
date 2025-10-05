@@ -17,9 +17,9 @@ Two layouts:
 * Social meeting layout
   Groups of tables with seating for ~12 people. Desks can be used to extend number of people to 14-16
 
-Approximately 6.5m x 10m
+Approximately 6.5m x 10m.
 
-There is around 55 chairs of varying style and quality.
+There are around 55 chairs of varying style and quality, and a [PA with microphones](https://github.com/DoESLiverpool/somebody-should/wiki/Events-Room-Audio-Setup).
 
 # Main Room
 _Doors on left at top of stairs._  Has one pillar in the middle, but otherwise is an enormous open space.  
