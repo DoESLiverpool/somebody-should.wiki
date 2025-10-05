@@ -33,7 +33,7 @@ You might find [calculator](http://calculate-this.com/how-many-pizzas-buy-calcul
 
 ## Facilities in the Event Room ##
 
-Our new events room can offer flexible layouts, depending on usage.
+Our new events room can offer flexible layouts, depending on usage.  There is also a [PA with three microphones](https://github.com/DoESLiverpool/somebody-should/wiki/Events-Room-Audio-Setup).
 
 #### Conference Style Layout ####
 Seating for up to about 30 people, a projector with HDMI, and a screen.
