@@ -4,19 +4,19 @@
 
 Attendees: 
 
-* @amcewen (chair)
+* [Adrian](https://github.com/amcewen/) (chair)
 * Mike
-* @mdales (minutes)
+* [Michael](https://github.com/mdales/) (minutes)
 * Jake
-* @goatchurchprime
-* @JackiePease
+* [Julian](https://github.com/goatchurchprime)
+* [Jackie](https://github.com/JackiePease/)
 * Martin
 * Chris
 * Terry
 
 Apologies:
 
-* @johnmckerrell
+* [John McKerrell](https://github.com/johnmckerrell)
 
 
 ## Actions from the last meeting
@@ -41,15 +41,15 @@ Notes:
 (no note == no update)
 
 * AV documentation - documentation/tidying still to do. Documentation needs to be put on somewhere safe wiki (Jake)
-* More workshops - 3D-printing workshop had some attendance. Mike looking to run some electronics workshop. Jake and @JackiePease to do embroidery workshop. Need to work out how people can pay for workshop - can they use the DoES eventbright account for that - decision is yes.
-* Optimism: @amcewen worked on some email "stuff" - not finished yet.
+* More workshops - 3D-printing workshop had some attendance. Mike looking to run some electronics workshop. Jake and [Jackie](https://github.com/JackiePease/) to do embroidery workshop. Need to work out how people can pay for workshop - can they use the DoES eventbright account for that - decision is yes.
+* Optimism: [Adrian](https://github.com/amcewen/) worked on some email "stuff" - not finished yet.
 * Tap to pay: looking for old phone to use for that.
 
 ## TEAM UPDATES
 
 ### 3D Printing
 
-@JackiePease reports: One is still broken. Other one getting a lot of use. Terry to liase with @huffeec about what it was he did when he tried to fix it last.
+[Jackie](https://github.com/JackiePease/) reports: One is still broken. Other one getting a lot of use. Terry to liase with [Chris H](https:/github.com/huffeec/) about what it was he did when he tried to fix it last.
 
 ### Laser
 
@@ -65,7 +65,7 @@ Mike reports:
 
 ### Fibre Arts
 
-email update from @LizTaylor404
+email update from [Liz](https://github.com/LizTaylor404)
 
 * Thanks to Andy for fixing industrial sewing machine
 * Accessibility issue with door not closing - bag is being left behind door that stops it opening properly
@@ -76,10 +76,10 @@ These are tagged with the [Meeting Actions label](https://github.com/DoESLiverpo
 
 Notes:
 
-* There are three vinyl cutter related issues for labelling the toilets. @JackiePease to teach Terry and Jake how to use vinyl cutter.
+* There are three vinyl cutter related issues for labelling the toilets. [Jackie](https://github.com/JackiePease/) to teach Terry and Jake how to use vinyl cutter.
 * Network issue for laser cutter room needs updating
 * We have reward t-shirt outstanding as an issue for 7 years, is it time to close that.
-* Wall of names: @amcewen to update ticket, downgrade from engraved brick to fancy acrylic, and ask @DoESsean for list of names.
+* Wall of names: [Adrian](https://github.com/amcewen/) to update ticket, downgrade from engraved brick to fancy acrylic, and ask [Seán](https://github.com/DoESsean) for list of names.
 
 ## Agenda items meeting
 
@@ -95,12 +95,12 @@ Notes:
 * Liverpool MakeFest
  * At last Makefest existing board stepped down and want to hand over to DoES - we need to decided if we want to do that.
  * Perhaps for after future gazing day? 
- * Current expression of interest is: @mdales @JackiePease Mike and potentially Dan (not here)
- * @amcewen and @huffeec met with library, and know there is a new Denise at Library.
+ * Current expression of interest is: [Michael](https://github.com/mdales/) [Jackie](https://github.com/JackiePease/) Mike and potentially Dan (not here)
+ * [Adrian](https://github.com/amcewen/) and [Chris H](https://github.com/huffeec) met with library, and know there is a new Denise at Library.
 * Christmas Party
  * Need to find a volunteer to organise it they want it.
 * DoES Liverpool in a Box
- * @JackiePease took a museum in a box and bits from DoES to Transition Towns Liverpool event.
+ * [Jackie](https://github.com/JackiePease/) took a museum in a box and bits from DoES to Transition Towns Liverpool event.
  * There is a DoES museum in a box account
  * Needs a set of things with tags and audio added to the account
  * Similarly for a slideshow of images to put on a laptop
@@ -110,7 +110,7 @@ Notes:
 ## Any Other Business
 
 * Mike reports: Make looking for advice on setting up in Huyton a maker space. They might look to attend a maker night here. 
-* Chris reports: Can there be antennas be put on the roof? We previously had tentative approval, but can we check with Jason if we can do that. What antennas would that be? About TV antenna size. TODO: @JackiePease to message Jenny.
+* Chris reports: Can there be antennas be put on the roof? We previously had tentative approval, but can we check with Jason if we can do that. What antennas would that be? About TV antenna size. TODO: [Jackie](https://github.com/JackiePease/) to message Jenny.
 
 ## Date of next meeting
 - Sunday 2nd November 2025
