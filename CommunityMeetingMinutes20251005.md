@@ -56,7 +56,7 @@ Notes:
 
 Mike reports:
 
-* No known issues on Shiela.
+* No known issues on Shiela. note from @DaveBenji - issue #2089 re Sheila computer replacement
 * Gerald still not cleared for use due to intermittent laser firing. Marked as "don't" use
 * Tony okay.
 * Laser cutter offered from Make. Looks to move a week on wed or week after. Will need six to eight people, early evening (6pm). Gerald will need to be gone. Will raise ask for help on google group. Then once in place need to find out what is needed to make it work.
@@ -114,3 +114,5 @@ Notes:
 
 ## Date of next meeting
 - Sunday 2nd November 2025
+
+additional note from @DaveBenji
