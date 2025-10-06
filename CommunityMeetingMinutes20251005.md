@@ -41,7 +41,7 @@ Notes:
 (no note == no update)
 
 * AV documentation - documentation/tidying still to do. Documentation needs to be put on somewhere safe wiki (Jake)
-* More workshops - 3D-printing workshop had some attendance. Mike looking to run some electronics workshop. Jake and [Jackie](https://github.com/JackiePease/) to do embroidery workshop. Need to work out how people can pay for workshop - can they use the DoES eventbright account for that - decision is yes.
+* More workshops - 3D-printing workshop had some attendance. Mike looking to run some electronics workshop. Jake and [Jackie](https://github.com/JackiePease/) to do braiding workshop. Need to work out how people can pay for workshop - can they use the DoES eventbright account for that - decision is yes.
 * Optimism: [Adrian](https://github.com/amcewen/) worked on some email "stuff" - not finished yet.
 * Tap to pay: looking for old phone to use for that.
 
