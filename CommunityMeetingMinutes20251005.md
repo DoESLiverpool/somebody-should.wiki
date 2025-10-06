@@ -49,14 +49,14 @@ Notes:
 
 ### 3D Printing
 
-[Jackie](https://github.com/JackiePease/) reports: One is still broken. Other one getting a lot of use. Terry to liase with [Chris H](https:/github.com/huffeec/) about what it was he did when he tried to fix it last.
+[Jackie](https://github.com/JackiePease/) reports: Marcus is still broken. The Ultimakers are getting a lot of use. Terry to liaise with [Chris H](https:/github.com/huffeec/) about what it was he did when he tried to fix it last.
 
 ### Laser
 
 
 Mike reports:
 
-* No know issues on Shiela.
+* No known issues on Shiela.
 * Gerald still not cleared for use due to intermittent laser firing. Marked as "don't" use
 * Tony okay.
 * Laser cutter offered from Make. Looks to move a week on wed or week after. Will need six to eight people, early evening (6pm). Gerald will need to be gone. Will raise ask for help on google group. Then once in place need to find out what is needed to make it work.
@@ -68,7 +68,7 @@ Mike reports:
 email update from [Liz](https://github.com/LizTaylor404)
 
 * Thanks to Andy for fixing industrial sewing machine
-* Accessibility issue with door not closing - bag is being left behind door that stops it opening properly
+* Accessibility issue with door not closing - bag was left behind door in a position that stopped it opening properly
 
 ## Somebody-should issue triage
 
@@ -93,12 +93,12 @@ Notes:
  * Todo: chat for Adrian and Jake
  * Discussion on now we can reach the entire membership. Google Groups is the main way currently.
 * Liverpool MakeFest
- * At last Makefest existing board stepped down and want to hand over to DoES - we need to decided if we want to do that.
+ * At last Makefest existing board stepped down and want to hand over to DoES - we need to decide if we want to do that.
  * Perhaps for after future gazing day? 
  * Current expression of interest is: [Michael](https://github.com/mdales/) [Jackie](https://github.com/JackiePease/) Mike and potentially Dan (not here)
  * [Adrian](https://github.com/amcewen/) and [Chris H](https://github.com/huffeec) met with library, and know there is a new Denise at Library.
 * Christmas Party
- * Need to find a volunteer to organise it they want it.
+ * Need to find volunteers to organise it.
 * DoES Liverpool in a Box
  * [Jackie](https://github.com/JackiePease/) took a museum in a box and bits from DoES to Transition Towns Liverpool event.
  * There is a DoES museum in a box account
@@ -109,7 +109,7 @@ Notes:
 
 ## Any Other Business
 
-* Mike reports: Make looking for advice on setting up in Huyton a maker space. They might look to attend a maker night here. 
+* Mike reports: Make looking for advice on setting up a maker space in Huyton. They might look to attend a maker night here. 
 * Chris reports: Can there be antennas be put on the roof? We previously had tentative approval, but can we check with Jason if we can do that. What antennas would that be? About TV antenna size. TODO: [Jackie](https://github.com/JackiePease/) to message Jenny.
 
 ## Date of next meeting
