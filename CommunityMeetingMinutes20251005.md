@@ -84,28 +84,27 @@ Notes:
 ## Agenda items meeting
 
 * Finances
- ** Rates changes happened but not a big change yet
- * Slight profit for month but generally holding steady right now
- * Still looking to get more members
+    * Rates changes happened but not a big change yet
+    * Slight profit for month but generally holding steady right now
+    * Still looking to get more members
 * Future Gazing Day: Theme/Date
- * Todo pick a date for this. Maybe alongside other events or is that too busy?
- * Topic suggestions open. Jake wonders can we get submissions from members ahead of time. Use google group?
- * Todo: chat for Adrian and Jake
- * Discussion on now we can reach the entire membership. Google Groups is the main way currently.
+    * Todo pick a date for this. Maybe alongside other events or is that too busy?
+    * Topic suggestions open. Jake wonders can we get submissions from members ahead of time. Use google group?
+    * Todo: chat for Adrian and Jake
+    * Discussion on now we can reach the entire membership. Google Groups is the main way currently.
 * Liverpool MakeFest
- * At last Makefest existing board stepped down and want to hand over to DoES - we need to decide if we want to do that.
- * Perhaps for after future gazing day? 
- * Current expression of interest is: [Michael](https://github.com/mdales/) [Jackie](https://github.com/JackiePease/) Mike and potentially Dan (not here)
- * [Adrian](https://github.com/amcewen/) and [Chris H](https://github.com/huffeec) met with library, and know there is a new Denise at Library.
+    * At last Makefest existing board stepped down and want to hand over to DoES - we need to decide if we want to do that.
+    * Perhaps for after future gazing day? 
+    * Current expression of interest is: [Michael](https://github.com/mdales/) [Jackie](https://github.com/JackiePease/) Mike and potentially   Dan (not here)
+    * [Adrian](https://github.com/amcewen/) and [Chris H](https://github.com/huffeec) met with library, and know there is a new Denise at Library.
 * Christmas Party
- * Need to find volunteers to organise it.
+    * Need to find volunteers to organise it.
 * DoES Liverpool in a Box
- * [Jackie](https://github.com/JackiePease/) took a museum in a box and bits from DoES to Transition Towns Liverpool event.
- * There is a DoES museum in a box account
- * Needs a set of things with tags and audio added to the account
- * Similarly for a slideshow of images to put on a laptop
- * Jake to mock up some business cards
-
+    * [Jackie](https://github.com/JackiePease/) took a museum in a box and bits from DoES to Transition Towns Liverpool event.
+    * There is a DoES museum in a box account
+    * Needs a set of things with tags and audio added to the account
+    * Similarly for a slideshow of images to put on a laptop
+    * Jake to mock up some business cards
 
 ## Any Other Business
 
