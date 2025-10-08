@@ -84,7 +84,7 @@ Notes:
 ## Agenda items meeting
 
 * Finances
- * Rates changes happened but not a big change yet
+ ** Rates changes happened but not a big change yet
  * Slight profit for month but generally holding steady right now
  * Still looking to get more members
 * Future Gazing Day: Theme/Date
