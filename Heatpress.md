@@ -135,7 +135,7 @@ Laminating pouches are found in the stationery cupboard in Room 29. Place the sh
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts or consumables need purchasing, add `Shopping` label
 * <where spare parts are stored?>
-* MDP supplies sell [clothing vinyl](https://www.mdpsupplies.co.uk/categories/clothing-vinyl.asp) and also [cheap garments](http://www.mdpsupplies.co.uk/garments.asp) (remember to add VAT)
+* MDP supplies sell [clothing vinyl](https://www.mdpsupplies.co.uk/clothing-vinyl) and also [cheap garments](https://www.mdpsupplies.co.uk/garments) (remember to add VAT)
 
 # See also
 
