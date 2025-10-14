@@ -70,7 +70,7 @@ A vector image is used to instruct the cutter where to cut:
 ### Step 2: Obtain materials
 
 * We have some scraps of Vinyl lying around, which you are free to use and test with, however we suggest you buy your own for any extensive work
-* [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
+* [MDP supplies](https://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies) on the Wirral stock it - they do quick delivery, or you can collect directly from their shop
 * We recommend 610mm width, in any length you require; if in doubt, contact us before buying
 
 ### Step 3: Place vinyl in cutter
@@ -225,7 +225,7 @@ This is normal, it means it's run out of numbers (defined by your vector image) 
     * If broken, add `Broken` label (this triggers various systems to flag the machine unavailable)
     * If maintenance required, add `Maintenance` label (the machine is working, but needs TLC)
     * If parts or consumables need purchasing, add `Shopping` label
-* [MDP supplies](http://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies.asp) on the Wirral stock vinyl
+* [MDP supplies](https://www.mdpsupplies.co.uk/categories/sign-vinyl-supplies) on the Wirral stock vinyl
 
 # See also
 
