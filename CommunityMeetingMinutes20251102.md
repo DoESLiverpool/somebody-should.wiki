@@ -53,12 +53,12 @@ email update from [Liz](https://github.com/LizTaylor404)
 
 ## Somebody-should issue triage
 
+  * The issues are those [labelled with the `Meeting Actions` label](https://github.com/DoESLiverpool/somebody-should/issues?q=state%3Aopen%20label%3A%22Meeting%20Actions%22)
+
 ## Agenda items meeting
+
+### Hack the Space days (added by Adrian)
 
 ## Any Other Business
 
 ## Date of next meeting
-
-
-
-
