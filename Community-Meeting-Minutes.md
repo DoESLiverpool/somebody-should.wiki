@@ -11,6 +11,7 @@ Each month (generally) we have a meeting for the community to come together for 
   * Fibre-arts team
   * 3D printer team
 * Somebody-should issue triage (reviewing a half-dozen issues short-listed before the meeting)
+  * The issues are those [labelled with the `Meeting Actions` label](https://github.com/DoESLiverpool/somebody-should/issues?q=state%3Aopen%20label%3A%22Meeting%20Actions%22)
 * [specific agenda items for this meeting; accompanied by the name of the person proposing them, who should give a brief overview at the start?]
 * Any Other Business
 
