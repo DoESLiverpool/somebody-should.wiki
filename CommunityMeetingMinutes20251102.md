@@ -14,7 +14,7 @@ Apologies: John, Liz
 Mike looking to run some electronics workshop. Jake and [Jackie](https://github.com/JackiePease/) to do braiding workshop.
 - [ ] Create events space booking document that can be used for promotion (Chris T)
 - [ ] Optimism (Adrian & Chris T)
-- [ ] Jackie/John to ask Neil to make the calendar more prominent on the website, also the finding ways to pay, and issue #2063
+- [ ] Jackie/John to ask Neil to make the calendar more prominent on the website, also the finding ways to pay, and issue #2063 (JP18112025 - Issue #2063 was closed on 4 August)
 - [ ] Investigate tap to pay device, looking for old phone to use for that (Jackie)
 - [ ] Procedure to induct event organisers (Jackie & Mike)
 - [x] Snoof to send Safe Space Merseyside a short bio to add to their directory
@@ -31,7 +31,7 @@ Mike looking to run some electronics workshop. Jake and [Jackie](https://github.
 - [x] DoES Liverpool in a Box  Needs a set of things with tags and audio added to the account
       Similarly for a slideshow of images to put on a laptop
       Jake to mock up some business cards
-- [x] Can there be antennas be put on the roof? TODO: [Jackie](https://github.com/JackiePease/) to message Jenny.
+- [x] Can there be antennas be put on the roof? Jackie messaged Jennie. Paul H, Chris T and Mike G consulting on details
 - [x] additional note from @DaveBenji ??
 
 Notes 
@@ -139,12 +139,12 @@ email update from [Liz](https://github.com/LizTaylor404)
 - Could we ask on google groups what needs working on, to focus community on work needed to be done
 - Would a whiteboard with issues help this engagement? 
 - Does the teams approach help and could that inform?
-- Eds github interface might enourage more contributions
+- Eds github interface might encourage more contributions
 
 #### Actions
-- Organise an event on 17th Jan 
+- Organise an event on 17th Jan (Jackie)
 - Organise a Pat test event (Mike)
-- Raise an issue on google groups to ask for what needs doing and for people to do it.
+- Raise an issue on google groups to ask for what needs doing and for people to do it (Jackie)
 - Set up whiteboard to give another route to contribute (Chris)
 
 
