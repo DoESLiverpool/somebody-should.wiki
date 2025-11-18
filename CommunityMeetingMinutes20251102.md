@@ -153,4 +153,4 @@ email update from [Liz](https://github.com/LizTaylor404)
 ## Any Other Business
 
 ## Date of next meeting
-6th December
+7th December
