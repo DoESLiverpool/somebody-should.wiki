@@ -17,7 +17,7 @@ The following reflect the overall status of the finances at the end of the month
 - Out of Hours Deposits (approximate): £8,190.00
 
 ### *Money Owed*: £899.00
-- Outstanding Invoices from this month, checked 10th October: £899.00
+- Outstanding Invoices from this month, checked 10th November: £899.00
 
 ### *Turnover Last 12 Months*: £84,428.00
 - Last 12 Months, to end of this month: £84,428.00
@@ -42,7 +42,7 @@ Lower rates payment but payment to surveyors. Sizable materials payment.
 
 ### less Admin Expenses: £6,411
 - Office Costs: £3,812
-    * Electricity (August usage): £443.18
+    * Electricity (September usage): £443.18
 - Rent: £2,393
 - Computer Software: £113
 - Internet & Telephone: £37
