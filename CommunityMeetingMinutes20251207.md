@@ -32,7 +32,7 @@ Mike looking to run some electronics workshop. Jake and [Jackie](https://github.
 - [ ] Organise a hack the space event on 17th Jan 
 - [ ] Organise a Pat test event (Mike)
 - [ ] Raise an issue on google groups to ask for what needs doing at Hack the Space and for people to do it.
-- [ ] Set up whiteboard to give another route to contribute to issues in the space (Chris)
+- [ ] Set up whiteboard to give another route to contribute to issues in the space (Chris H)
 
 Notes 
 
@@ -55,6 +55,8 @@ Notes
 ## Agenda items meeting
 
 ### Finances
+
+How to access the event space booking calendar? How do organisers access the room booking calendar. It used to be visible on the website so this is possibly related to #2069 (Chris H)
 
 
 ## Date of next meeting
