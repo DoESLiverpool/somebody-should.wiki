@@ -1,10 +1,9 @@
 ## [Link to join remotely](https://ca.meet.coop/b/adr-ctr-trg)
 
-## Attendees
+## Attendees 
 
-Attendees: 
-
-Apologies: 
+Attendees: Michael(chair), Adrian, Terry, Snoof, Nabila, Chris H (Chair), Mike, Ali, Jackie, Chris T
+Apologies: Alex, John
 
 ## Actions from the last meeting
 - [ ] AV documentation - documentation/tidying still to do. Documentation needs to be put on somewhere safe wiki (Jake) [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
@@ -34,7 +33,14 @@ Mike looking to run some electronics workshop. Jake and [Jackie](https://github.
 - [ ] Raise an issue on google groups to ask for what needs doing at Hack the Space and for people to do it.
 - [ ] Set up whiteboard to give another route to contribute to issues in the space (Chris H)
 
-Notes 
+Notes./Actions 
+* AV- Action - fasten hooks to the wall #2045
+* Post induction emails Action - Need someone to talk through code, and wording and show people how to do it. #2047 Terry to meet Jackie
+* Induction process to be reviewed - Carried over No issue Mike to raise an issue
+* Workshops - Actions Jackie to run braiding (Jan), Mike electronics. Michael to run cad event when he is here, sometime next year. Ali to run a similar CNC event
+Event space booking document - 
+Optimism 
+
 
 
 ## TEAM UPDATES
@@ -58,5 +64,6 @@ Notes
 
 How to access the event space booking calendar? How do organisers access the room booking calendar. It used to be visible on the website so this is possibly related to #2069 (Chris H)
 
+Ten working 3d printing course (Jackie)
 
 ## Date of next meeting
