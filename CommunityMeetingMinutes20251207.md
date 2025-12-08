@@ -2,7 +2,7 @@
 
 ## Attendees 
 
-Attendees: Michael(chair), Adrian, Terry, Snoof, Nabila, Chris H (Chair), Mike, Ali, Jackie, Chris T, Dione
+Attendees: Michael(chair), Adrian, Terry, Snoof, Nabila, Chris H (Chair), Mike, Ali, Jackie, Chris T, Dionne
 Apologies: Alex, John
 
 ## Actions from the last meeting
@@ -40,8 +40,8 @@ Notes./Actions
 * Workshops - Actions Jackie to run braiding (Jan), Mike electronics. Michael to run cad event when he is here, sometime next year. Ali to run a similar CNC event
 * Event space booking document - Needs to speak to JR about photographs.
 * Optimism - Carried over "It's close"
-* Calendar/payment on website resolved #2063 Action Jackie to talk to Dione and Terry
-* Tap to pay device Dione to advise Jackie
+* Calendar/payment on website resolved #2063 Action Jackie to talk to Dionne and Terry
+* Tap to pay device Dionne to advise Jackie
 * Procedure to induct event organisers Action Jackie and Mike to meet
 * Lasercutter to Birkenhack Mike to raise an issue
 * Quote for Large printer - #1806 is the latest issue
@@ -98,7 +98,7 @@ Mike to arrange something at a makerday to get a refresher. Action: Mike to send
 
 Can/should we target emails to people who have recent inductions? Action: Jackie to send email
 
-Terry, Dione and Jackie to organise 3hr workshops around laser cutting in January Action: Meeting after this meeting
+Terry, Dionne and Jackie to organise 3hr workshops around laser cutting in January Action: Meeting after this meeting
 
 Mike suggests vouchers to be sold as xmas presents
 
@@ -141,7 +141,7 @@ Cover stitch still not commissioned but getting a sign to discourage people from
 How to access the event space booking calendar? How do organisers access the room booking calendar. It used to be visible on the website so this is possibly related to #2069 (Chris H)
 Action: Jackie to send a link to people to show us how to access this
 
-Ten week working 3d printing course (Jackie)
+Ten week 3d printing course (Jackie)
 
 ## Date of next meeting
 Sunday 4th Jan 2026
