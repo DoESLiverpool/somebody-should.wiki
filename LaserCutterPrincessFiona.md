@@ -19,7 +19,11 @@ Approximately 1270mm x 900mm
 
 ### Using the Laser Cutter
 
-- Turn on Power for Machine and Fan at wall. BOTH switches next to cupboard. 
+- Turn on Power for Machine using the main switch on the wall. 
+
+[](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpeg)
+
+BOTH switches next to cupboard. 
 
 - Power on Tony with Green Power button at front of machine. If this doesn't work, check whether the emergency stop button (next to the power switch) has been depressed, twist it to release it.
 
