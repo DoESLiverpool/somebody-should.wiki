@@ -19,7 +19,7 @@ Approximately 1270mm x 900mm
 
 ### Using the Laser Cutter
 
-- Turn on Power for Machine using the main switch on the wall. 
+- Turn on Power for Machine using the main switch on the wall.
 
 ![](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpeg)
 
