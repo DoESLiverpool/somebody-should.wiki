@@ -1,4 +1,4 @@
-We have two laser cutters here at DoES, known as [Sophia (the Smaller)](LaserCutterSophia) and [Gerald (the Gigantic)](LaserCutterGerald). 
+We have three laser cutters here at DoES, known as [Sophia (the Smaller)](LaserCutterSophia),[Princess Fiona](LaserCutterPrincessFiona) and [Tony (the Massive)](LaserCutterTony). 
 
 You can [book either laser for the day or half-day](#booking) **one day at a time**. They’re easy to use, but **please read this whole section before booking or emailing us.**
 
