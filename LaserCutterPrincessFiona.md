@@ -1,1 +1,1 @@
-![](https://github.com/DoESLiverpool/somewhere-safe/raw/master/Wiki/LaserCutters/Fiona Main.jpeg)
+![](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Main.jpeg))
