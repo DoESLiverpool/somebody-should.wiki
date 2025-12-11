@@ -32,7 +32,7 @@ Use small white measuring stick placed on its side (about 14mm) on top of your m
 
 ### Using the Lightburn Software
 
-- Turn on small computer under the monitor. Password is BUBBLINO. Open LIGHTBURN software.
+- Turn on the laptop opposite the laser control panel. Password is bubblino (make sure this is in lowercase only). Open LIGHTBURN software.
 
 - Open your File
 
