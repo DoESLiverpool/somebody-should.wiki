@@ -4,4 +4,4 @@ This page is for the large laser cutter which incurs a £2 surcharge.  You shoul
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| "Princess Fiona" | | FL-1290 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [Ruida Controller Manual](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/RDC6442GU-DFM-RD-Control-System-V1.3-Manual.pdf)| [Tool: Laser Cutter - Monster (Tony)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Monster%20%28Tony%29) | TBC |
+| "Princess Fiona" | | FL-1290 | [Workshop](https://github.com/DoESLiverpool/somebody-should/wiki/Rooms#laser-workshop) | [Ruida Controller Manual](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/RDC6442GU-DFM-RD-Control-System-V1.3-Manual.pdf)| [Tool: Laser Cutter - Monster (Tony)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Laser%20Cutter%20-%20Large%20%28Princess%20Fiona%29) | TBC |
