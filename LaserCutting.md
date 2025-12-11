@@ -3,7 +3,7 @@ We have three laser cutters here at DoES, known as [Sophia (the Smaller)](LaserC
 You can [book either laser for the day or half-day](#booking) **one day at a time**. They’re easy to use, but **please read this whole section before booking or emailing us.**
 
 ### Workshop Access
-To use the laser cutters you will need to arrange access to our workshop, letting you use any of our machines, including 3D printers, a vacuum former, vinyl cutter and much more. Entry to the workshop, which includes use of the laser is £15 a day, or £7.50 a half-day. Use of the larger laser has a £2 daily surcharge. Use of the lasers is included in the anytime workshop membership of £65/month but you will still need to book and continue to pay the larger laser surcharge, see our workshop page [here](https://doesliverpool.com/workshop/). You can also use the laser cutters at our weekly [[Maker-night]]
+To use the laser cutters you will need to arrange access to our workshop, letting you use any of our machines, including 3D printers, a vacuum former, vinyl cutter and much more. Entry to the workshop, which includes use of the laser is £15 a day, or £7.50 a half-day. Use of the larger laser has a £2 daily surcharge. Use of the lasers is included in the anytime workshop membership of £72/month but you will still need to book and continue to pay the larger laser surcharge, see our workshop page [here](https://doesliverpool.com/workshop/). You can also use the laser cutters at our weekly [[Maker-night]]
 
 ### How Laser Cutting works
 We don’t cut for you, but offer you the opportunity to cut your own projects. You will have a short induction, and then we’ll leave you to experiment. Most people find their way around very quickly, and come out with great pieces of work. You’ll need your own flash drive to transfer files to the laser computers, and we suggest you create your design before you come.
@@ -16,14 +16,18 @@ We have some material, mostly smaller (300mm square, 3mm thick) sections of plyw
 ### Laser Cutter Sizes
 Sophia is in theory A3, but the fixings holding up the bed intrude into this area, limiting the size. See [[LaserCutterSophia]] for more details on the bed size. This laser cuts ply and acrylic up to 6mm depth, but is best at 3mm or thinner.
 
-[[LaserCutterGerald]] should only be booked when you require the extra size or power. The bed size is 1,200mm by 900mm. This laser will cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet. For comparison A0 size is 841mm x 1189mm.
+[[LaserCutterPrincessFiona]] can be booked when you require the extra size or power. The bed size is 1,270mm by 900mm. For comparison A0 size is 841mm x 1189mm. This laser will cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet. The bed of this laser is also moveable, so can be used for cutting thicker material. 
+
+[[LaserCutterTony]] is our largest laser cutter. The bed size is approx. 1,500mm by 1000mm. This laser will also cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet.
 
 ### Files and Software
-The lasers run LaserCut 5 which can be temperamental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
+The lasers cutter Sophia runs LaserCut 5 which can be temperamental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
+
+The other laser cutters, Princess Fiona and Tony, both run Lightburn software (http://https://lightburnsoftware.com/), which is pretty much an industry standard for laser cutting and is very capable. This software is installed on the associated PC's for the lasers and is very flexible in the type of files it can import and use.
 
 We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Corel Draw (on our computer) and export as .dxf. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]].
 
-You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]].
+You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]] if you want to use Illustrator files with Sophia. Lightburn can read Illustrator files directly.
 
 ### Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
