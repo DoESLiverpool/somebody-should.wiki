@@ -15,7 +15,7 @@ See [full safety information below](#safety-precautions)
 
 ### Bed Size
 
-Approximately 1550mm x 1000mm
+Approximately 1270mm x 900mm
 
 ### Using the Laser Cutter
 
