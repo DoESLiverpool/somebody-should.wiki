@@ -68,7 +68,7 @@
 * [[VacuumFormer]] - mould plastic over top surface of an object
 * [[Injection moulder]] - to be used one day
 * [[Glues and solvents]] - it doesn't create heat or form anything
-* [[Vevor 58mm Button Maker ‐ Arcade]] (https://github.com/DoESLiverpool/somebody-should/wiki/Vevor-58mm-Button-Maker-%E2%80%90-Arcade) - this also doesn't heat anything
+* [Vevor 58mm Button Maker ‐ Arcade] (https://github.com/DoESLiverpool/somebody-should/wiki/Vevor-58mm-Button-Maker-%E2%80%90-Arcade) - this also doesn't heat anything
 
 ### Fibre Stuff
 * [Embroidery Machine Fred](https://github.com/DoESLiverpool/somebody-should/wiki/Embroidery-Machine-Fred)
