@@ -26,9 +26,11 @@ You put a bit in the chuck, tighten the chuck, and then start the drill. Place y
 
 Next you need to turn in the drill. There is a yellow and red stop switch on the front of the drill, if you lift the yellow cover up slightly, this should pop open and expose the two switches. Press the green switch to start the drill.
 
-Now you can lower the drill to make the hole, and then raise it up again quite a bit afterwards so it's not getting in the way of moving your material. Press the red stop switch to stop the drill.
+Now you can lower the drill to make the hole, and then raise it up again quite a bit afterwards so it's not getting in the way of moving your material. 
 
 Repeat as necessary.
+
+Press the red stop switch to stop the drill.
 
 Please remove the bit when you are done and put it back where you found it, or the next person (who will not know where it belongs) will put it aside and it will get lost.
 
