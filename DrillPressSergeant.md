@@ -22,7 +22,13 @@ It's useful for small ad-hoc jobs. For higher volume production consider using a
 
 ### How it works
 
-You put a bit in the chuck, tighten the chuck with a key, and then start the drill. Place your material on the drill bed and position it roughly under the drill bit. Use the levers on the drill to bring the drill bit closer to your material, but not touching, then adjust the position of the material so the drill bit is exactly over where you want to drill. Now you can lower the drill to make the hole, and then raise it up again quite a bit afterwards so it's not getting in the way of moving your material. Repeat as necessary.
+You put a bit in the chuck, tighten the chuck, and then start the drill. Place your material on the drill bed and position it roughly under the drill bit. Use the levers on the drill to bring the drill bit closer to your material, but not touching, then adjust the position of the material so the drill bit is exactly over where you want to drill. 
+
+Next you need to turn in the drill. There is a yellow and red stop switch on the front of the drill, if you lift the yellow cover up slightly, this should pop open and expose the two switches. Press the green switch to start the drill.
+
+Now you can lower the drill to make the hole, and then raise it up again quite a bit afterwards so it's not getting in the way of moving your material. Press the red stop switch to stop the drill.
+
+Repeat as necessary.
 
 Please remove the bit when you are done and put it back where you found it, or the next person (who will not know where it belongs) will put it aside and it will get lost.
 
@@ -62,9 +68,8 @@ _need infos on what materials can be drilled, where to get them_
 
 ### Step 1: Prepare drill
 
-* You'll need a drill bit - they are in the drawer near the drill
+* You'll need a drill bit - they are mosstly in the drawer grey drawers in the main maker space.
     * _need info about what drill bit to use for different materials, etc_
-* Use the chuck key (it's usually attached to the drill by a bit of wire) to tighten the drill bit in the chuck
 
 Depending on the height of your material, you'll want to use either the base table or the moveable one that slides up and down.
 
@@ -79,7 +84,7 @@ Depending on the height of your material, you'll want to use either the base tab
 
 _need info here about speed setting; small diameter drills may need higher speeds_
 
-* Lift the flap on the front of the drill at the top, and press the green button to turn on the drill
+* Lift the yellow flap on the front of the drill at the top, and press the green button to turn on the drill
 * Place your material on the platform
     * If it's a big piece of material, get someone to assist you - don't risk injury!
 * To drill a hole:
@@ -87,6 +92,7 @@ _need info here about speed setting; small diameter drills may need higher speed
     * Reposition your material as necessary so the drill bit is directly above where you want to drill
     * Slowly lower the drill bit in to your material to make the hole
     * Once the hole is made, raise the drill bit up again to leave plenty of room for moving your material
+ 
 * Repeat as necessary for any additional holes
 
 ### Step 3: Reset the drill
@@ -94,7 +100,7 @@ _need info here about speed setting; small diameter drills may need higher speed
 * Turn off the drill using the red button at the top of the front of the drill
 * Wait for the chuck and bit to stop spinning - ensure they are completely stopped
 * Carefully remove your material and place on a nearby workbench or table
-* Using the chuck key, loosen the chuck and retrieve the drill bit
+* Loosen the chuck and retrieve the drill bit
     * ⚠️ The drill bit may be very hot - be careful!
 * Put the drill bit back in the drawer so it doesn't get lost
 
