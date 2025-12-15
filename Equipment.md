@@ -10,7 +10,7 @@
 
 * [[LaserCutting]] - read first before using them!
     * [[Sheila|LaserCuttersheila]] - A3 laser cutter
-    * [[Princess Fiona|LaserCutterGerald]] • [[Etch Settings|CutEtchSettingsGerald]]
+    * [[Princess Fiona|LaserCutterPrincessFiona]] • [[Etch Settings|CutEtchSettingsGerald]]
     * [[Tony the Massive|LaserCutterTony]]
     * [[Training|LaserCutterTraining]]
 * [[RolandVinylCutter]] - cut shapes in to vinyl sheets
