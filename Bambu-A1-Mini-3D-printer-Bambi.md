@@ -58,10 +58,10 @@ adapt it to the tighter curvature so it doesn't spring loose when you
 feed it into the machine.</li>
 <li>Preheat the bed: the print will stick better. Do that from settings.</li>
 <li>Make sure the nozzle and bed temperature are correct (these can be reset by GCODE)</li>
-<li>Cura: You can adjust various settings in Cura (such as the layer height) as well as load multiple STL files into the same build</li>
+<li>Bambu Studio: You can adjust various settings in Bambu Studio (such as the layer height) as well as load multiple STL files into the same build</li>
 <li>Unloading/reloading filament: Follow the instructions on the 
 machine. Make sure you don't put the wrong filament in. It should be 
-1.75mm thick PLA (not the 2.85mm filament used by the Ultimakers).</li>
+1.75mm thick (not the 2.85mm filament used by the Ultimakers).</li>
 </ul>
 <div class="markdown-heading"><h3 class="heading-element">Minimising waste</h3><a id="user-content-minimising-waste" class="anchor" aria-label="Permalink: Minimising waste" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#minimising-waste"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Reduce:
  Does a solid object need to be solid inside? Often it doesn't - a 
@@ -71,18 +71,14 @@ hollow object will use up less filament, so consider reducing the infill
 <p>Disposal: If all else fails, put waste in the workshop bin</p>
 <div class="markdown-heading"><h1 class="heading-element">Troubleshooting</h1><a id="user-content-troubleshooting" class="anchor" aria-label="Permalink: Troubleshooting" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#troubleshooting"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>Here's an <a href="https://www.simplify3d.com/support/print-quality-troubleshooting/" rel="nofollow">online troubleshooting guide</a> for the most common 3D printing problems.</p>
 <p>If the advice below doesn't solve the problem, you can <a href="https://www.creality.com/pages/download-cr-6-max" rel="nofollow">download the manual here</a>. If all else fails, please create a new issue to let us know.</p>
-<div class="markdown-heading"><h2 class="heading-element">The object isn't sticking to the printer base</h2><a id="user-content-the-object-isnt-sticking-to-the-printer-base" class="anchor" aria-label="Permalink: The object isn't sticking to the printer base" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#the-object-isnt-sticking-to-the-printer-base"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
- your print doesn't stick to the printer base panel (unlikely with PETG -
- use blue painters tape to protect glass if using), usually because it 
-has a small contact area, you can spread a dash of Prittstick on to to 
-help stick it down</p>
+<div class="markdown-heading"><h2 class="heading-element">The object isn't sticking to the printer base</h2><a id="user-content-the-object-isnt-sticking-to-the-printer-base" class="anchor" aria-label="Permalink: The object isn't sticking to the printer base" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#the-object-isnt-sticking-to-the-printer-base"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>If
+ your print doesn't stick to the printer base panel), usually because it 
+has a small contact area, you can spread a dash of Prittstick on to help stick it down</p>
 <div class="markdown-heading"><h2 class="heading-element">Too much stringing/printing too thin</h2><a id="user-content-too-much-stringingprinting-too-thin" class="anchor" aria-label="Permalink: Too much stringing/printing too thin" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#too-much-stringingprinting-too-thin"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>You
  can adjust the speed and temperature of the plastic extrusion while it 
 is running if you are getting too much stringing or the material is too 
 thin. Stringing can also be reduced by increasing the retraction 
 distance.</p>
-<div class="markdown-heading"><h2 class="heading-element">If using Octopi and the nozzle is oscillating around, but not reaching, the correct temperature</h2><a id="user-content-if-using-octopi-and-the-nozzle-is-oscillating-around-but-not-reaching-the-correct-temperature" class="anchor" aria-label="Permalink: If using Octopi and the nozzle is oscillating around, but not reaching, the correct temperature" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#if-using-octopi-and-the-nozzle-is-oscillating-around-but-not-reaching-the-correct-temperature"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>You can run PID auto tune through Octopi and save these settings <a href="https://www.3dmakerengineering.com/blogs/3d-printing/pid-tuning-marlin-firmware" rel="nofollow">PID tuning</a>. This is part of the firmware install process and referred to in <a href="https://github.com/CR6Community/Marlin/issues/336">https://github.com/CR6Community/Marlin/issues/336</a>.</p>
-<div class="markdown-heading"><h1 class="heading-element">Maintenance</h1><a id="user-content-maintenance" class="anchor" aria-label="Permalink: Maintenance" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#maintenance"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>
 <p>If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)</p>
 </li>
@@ -107,9 +103,6 @@ distance.</p>
 <li>
 <p>Consumables: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Materials%3A-3D-Printer-Filament">Materials: 3D Printer Filament</a></p>
 </li>
-</ul>Quick links: [Usage](https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#using-the-machine) • [Troubleshooting](https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#troubleshooting) • [Maintenance](https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#maintenance)
-Nickname 	Make 	Model 	Where 	Manual 	Issue Tracker 	Status
-"Marcus" 	[Shenzhen Creality 3D Technology Co, Ltd](https://www.creality.com/products/creality-cr-6-max-3d-printer) 	CR-6 MAX 	[Workshop](https://github.com/DoESLiverpool/somebody-should/Rooms) 	[online](https://www.creality.com/pages/download-cr-6-max?spm=..page_1934481.products_display_1.1) 	[Tool: 3D Printer - CR-6 MAX (Marcus)](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%203D%20Printer%20-%20CR-6%20MAX%20%28Marcus%29) 	Active
 
 Class Green Equipment
 Overview
