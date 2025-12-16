@@ -5,13 +5,13 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 "Bambi" | Bambu Lab | A1 mini | Workshop | online | Tool: 3D Printer - Bambu A1 Mini - Bambi | Active
 
 
-<div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
+<div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>
-<strong>Build volume:</strong> 400 x 400 x 400 mm</li>
+<strong>Build volume:</strong> 180 x 180 x 180 mm</li>
 <li>
 <strong>Layer thickness:</strong> 100 - 400 Microns</li>
 <li>
-<strong>Max extruder temp:</strong> 500 °F / 260 °C</li>
+<strong>Max hot end temp:</strong> 300 °C</li>
 <li>
 <strong>Filament diameter:</strong> 1.75 mm recommended</li>
 <li>
@@ -28,14 +28,14 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 <li>Print the object</li>
 </ul>
 <p>Let's get started...</p>
-<div class="markdown-heading"><h3 class="heading-element">Safety precautions</h3><a id="user-content-safety-precautions" class="anchor" aria-label="Permalink: Safety precautions" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#safety-precautions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>This
+<div class="markdown-heading"><h3 class="heading-element">Safety precautions</h3><a id="user-content-safety-precautions" class="anchor" aria-label="Permalink: Safety precautions" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#safety-precautions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>This
  is a consumer-oriented machine, so it's very safe to use. Just be 
 careful of the "hot end" that does the printing, it gets... hot.</p>
 <p><img src="https://github.com/DoESLiverpool/somebody-should/wiki/img/risk/class-green.png" alt="Class Green Equipment"></p>
 <ul>
 <li><a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Workshop-Safety">Workshop Safety</a></li>
 </ul>
-<div class="markdown-heading"><h3 class="heading-element">Step 1: Design 3D object</h3><a id="user-content-step-1-design-3d-object" class="anchor" aria-label="Permalink: Step 1: Design 3D object" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#step-1-design-3d-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
+<div class="markdown-heading"><h3 class="heading-element">Step 1: Design 3D object</h3><a id="user-content-step-1-design-3d-object" class="anchor" aria-label="Permalink: Step 1: Design 3D object" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#step-1-design-3d-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>We recommend you create this using <a href="https://ultimaker.com/en/products/cura-software" rel="nofollow">Cura</a>, which is developed by Ultimaker</li>
 <li>It can import most of the common 3D file formats fairly reliably</li>
 </ul>
@@ -57,7 +57,7 @@ depth and height to 400mm (this only has to be done once)</li>
 </ul>
 <div class="markdown-heading"><h3 class="heading-element">Hints &amp; tips</h3><a id="user-content-hints--tips" class="anchor" aria-label="Permalink: Hints &amp; tips" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#hints--tips"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>Here's an <a href="https://www.simplify3d.com/support/print-quality-troubleshooting/" rel="nofollow">online troubleshooting guide</a> for the most common 3D printing problems.</li>
-<li>The filament can come on a coil, rather than a roll, so you will 
+<li>The filament can come on a coil, rather than a roll, in which case you will 
 need to roll it up on one of the empty spools before you can use it. 
 Take care not to get everything tangled by looping the coil on a 
 broomstick, and wind it as tightly as you can. Recommended also to stand
@@ -65,11 +65,6 @@ broomstick, and wind it as tightly as you can. Recommended also to stand
 adapt it to the tighter curvature so it doesn't spring loose when you 
 feed it into the machine.</li>
 <li>Preheat the bed: the print will stick better. Do that from settings.</li>
-<li>Using PETG: We've had issues when using PETG on the Ultimakers where
- the prints stick too well and delaminates the glass bed when you try to
- remove them. Although the Creality bed is different, it is glass, so it
- seems worth taking the same precaution of covering the bed with blue 
-painters tape (wiped down with isopropyl alcohol before first use).</li>
 <li>Make sure the nozzle and bed temperature are correct (these can be reset by GCODE)</li>
 <li>Cura: You can adjust various settings in Cura (such as the layer height) as well as load multiple STL files into the same build</li>
 <li>Unloading/reloading filament: Follow the instructions on the 
@@ -100,10 +95,10 @@ distance.</p>
 <p>If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)</p>
 </li>
 <li>
-<p>Label the issue: Tool: 3D Printer - CR-6 MAX (Marcus)</p>
+<p>Label the issue: Tool: 3D Printer - Bambu A1 Mini - Bambi</p>
 </li>
 <li>
-<p>If broken, add a Broken labgiel (this triggers various systems to flag the machine unavailable)</p>
+<p>If broken, add a Broken label (this triggers various systems to flag the machine unavailable)</p>
 </li>
 <li>
 <p>If maintenance is required, add a Maintenance label (the machine is working, but needs TLC)</p>
@@ -226,14 +221,12 @@ Maintenance
 
     Label the issue: Tool: 3D Printer - CR-6 MAX (Marcus)
 
-    If broken, add a Broken labgiel (this triggers various systems to flag the machine unavailable)
+    If broken, add a Broken label (this triggers various systems to flag the machine unavailable)
 
     If maintenance is required, add a Maintenance label (the machine is working, but needs TLC)
 
     If parts need purchasing, add a Shopping label
 
-    Spare parts are kept in a box in the 3D printer supplies cupboard (in the alcove with the heat presses).
-
-    iMakr sells spare parts
+    Spare parts are kept in a box in the 3D printer supplies cupboard (in the alcove with the heat presses). Spare parts are widely available (e.g. directly from Bambu Lab or Amazon)
 
     Consumables: [Materials: 3D Printer Filament](https://github.com/DoESLiverpool/somebody-should/wiki/Materials%3A-3D-Printer-Filament)
