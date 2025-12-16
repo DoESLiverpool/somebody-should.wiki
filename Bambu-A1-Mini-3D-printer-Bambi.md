@@ -1,4 +1,4 @@
-![Photo of a A1 Mini 3D printer](https://cdn1.bambulab.com/a1/video/print-8bbbda52c0ea5/0.jpg)
+![Photo of a A1 Mini 3D printer](https://store.bblcdn.com/s4/default/e7681d88b46a40efba2ac256e4a28458/A1_mini.jpg__op__resize,m_lfit,w_750__op__format,f_auto__op__quality,q_80)
 <p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#maintenance">Maintenance</a></p>
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
