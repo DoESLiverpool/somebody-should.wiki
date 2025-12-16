@@ -1,8 +1,8 @@
-<p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#maintenance">Maintenance</a></p>
+<p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#maintenance">Maintenance</a></p>
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 -- | -- | -- | -- | -- | -- | --
-"Marcus" | Shenzhen Creality 3D Technology Co, Ltd | CR-6 MAX | Workshop | online | Tool: 3D Printer - CR-6 MAX (Marcus) | Active
+"Bambi" | Shenzhen Creality 3D Technology Co, Ltd | CR-6 MAX | Workshop | online | Tool: 3D Printer - CR-6 MAX (Marcus) | Active
 
 
 <p>(print quality is badly affected by low air temperature, even though the printer has now been moved away from the window)</p>
