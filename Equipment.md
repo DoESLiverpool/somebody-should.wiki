@@ -48,7 +48,7 @@
 * [[Hand-Printing]] - Various hand-printing kit inc. letter presses, lino.
 
 3D printers:
-* [[Bambu-A1-Mini-3D-printer]] A Bambu A1 Mini, bed size 180mm x 180mm.
+* [[[Bambu-A1-Mini-3D-printer-Bambi](https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi/)r]] A Bambu A1 Mini, bed size 180mm x 180mm.
 * [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
 * [[Ultimaker]] - most widely supported printer
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
