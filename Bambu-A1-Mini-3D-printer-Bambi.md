@@ -20,7 +20,7 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 <li>
 <strong>Printing technology:</strong> Fused Filament Fabrication (FFF)</li>
 </ul>
-<div class="markdown-heading"><h1 class="heading-element">Using the machine</h1><a id="user-content-using-the-machine" class="anchor" aria-label="Permalink: Using the machine" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#using-the-machine"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>To use this machine, you'll need to:</p>
+<div class="markdown-heading"><h1 class="heading-element">Using the machine</h1><a id="user-content-using-the-machine" class="anchor" aria-label="Permalink: Using the machine" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#using-the-machine"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>To use this machine, you'll need to:</p>
 <ul>
 <li>Follow safety precautions</li>
 <li>Design 3D object</li>
