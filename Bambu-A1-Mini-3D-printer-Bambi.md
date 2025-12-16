@@ -1,4 +1,4 @@
-![Photo of a A1 Mini 3D printer](https://store.bblcdn.com/s4/default/e7681d88b46a40efba2ac256e4a28458/A1_mini.jpg__op__resize,m_lfit,w_750__op__format,f_auto__op__quality,q_80)
+![Photo of a A1 Mini 3D printer](https://csm.bblcdn.com/hub/16d9c6f7f8c44fd1bc3ba3c4e67e1764.jpg)
 <p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#maintenance">Maintenance</a></p>
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
@@ -98,7 +98,7 @@ distance.</p>
 <p>Spare parts are kept in a box in the 3D printer supplies cupboard (in the alcove with the heat presses).</p>
 </li>
 <li>
-<p>iMakr sells spare parts</p>
+<p>Spare parts are widely available from Bambu Lab and other retailers, including Amazon</p>
 </li>
 <li>
 <p>Consumables: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Materials%3A-3D-Printer-Filament">Materials: 3D Printer Filament</a></p>
@@ -190,7 +190,7 @@ Troubleshooting
 
 Here's an [online troubleshooting guide](https://www.simplify3d.com/support/print-quality-troubleshooting/) for the most common 3D printing problems.
 
-If the advice below doesn't solve the problem, you can [download the manual here](https://www.creality.com/pages/download-cr-6-max). If all else fails, please create a new issue to let us know.
+If the advice below doesn't solve the problem, you can [download the manual here](https://wiki.bambulab.com/en/a1-mini/manual). If all else fails, please create a new issue to let us know.
 The object isn't sticking to the printer base
 
 If your print doesn't stick to the printer base panel (unlikely with PETG - use blue painters tape to protect glass if using), usually because it has a small contact area, you can spread a dash of Prittstick on to to help stick it down
