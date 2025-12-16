@@ -2,10 +2,9 @@
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 -- | -- | -- | -- | -- | -- | --
-"Bambi" | Shenzhen Creality 3D Technology Co, Ltd | CR-6 MAX | Workshop | online | Tool: 3D Printer - CR-6 MAX (Marcus) | Active
+"Bambi" | Bambu Lab | A1 mini | Workshop | online | Tool: 3D Printer - Bambu A1 Mini - Bambi | Active
 
 
-<p>(print quality is badly affected by low air temperature, even though the printer has now been moved away from the window)</p>
 <div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>
 <strong>Build volume:</strong> 400 x 400 x 400 mm</li>
