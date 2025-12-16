@@ -37,23 +37,15 @@ careful of the "hot end" that does the printing, it gets... hot.</p>
 <li><a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Workshop-Safety">Workshop Safety</a></li>
 </ul>
 <div class="markdown-heading"><h3 class="heading-element">Step 1: Design 3D object</h3><a id="user-content-step-1-design-3d-object" class="anchor" aria-label="Permalink: Step 1: Design 3D object" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#step-1-design-3d-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
-<li>Create a 3D file using your favourite CAD software (check that the file format you are using can be imported into Bambu Studio). [FreeCAD]("https://www.freecad.org/") is one example which is used regularly at DoES Liverpool. If you want to make a more sculptural form then [Blender]("https://www.blender.org/") might be a good alternative, and Bambu Studio also allows svg files, such as those created by [Inkscape]("https://www.inkscape.org/"), to be imported and made into 3D objects within the program.</li>
+<li>Find a 3D file online or create your own using your favourite CAD software (check that the file format you are using can be imported into Bambu Studio). [FreeCAD]("https://www.freecad.org/") is one example which is used regularly at DoES Liverpool. If you want to make a more sculptural form then [Blender]("https://www.blender.org/") might be a good alternative, and Bambu Studio also allows svg files, such as those created by [Inkscape]("https://www.inkscape.org/"), to be imported and made into 3D objects within the program.</li>
 </ul>
 <div class="markdown-heading"><h3 class="heading-element">Step 2: Obtain materials </h3><a id="user-content-step-2-obtain-materials" class="anchor" aria-label="Permalink: Step 2: Obtain materials" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#step-2-obtain-materials"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><p>See <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Materials%3A-3D-Printer-Filament">Materials: 3D Printer Filament</a> - you'll need 1.75mm PLA, ABS, etc.</p>
 <div class="markdown-heading"><h3 class="heading-element">Step 3: Convert to G-Code</h3><a id="user-content-step-3-convert-to-g-code" class="anchor" aria-label="Permalink: Step 3: Convert to G-Code" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#step-3-convert-to-g-code"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>
-<a href="https://ultimaker.com/software/ultimaker-cura" rel="nofollow">Load Cura</a>,
- then choose your printer. There isn't a file for CR-6 Max, so choose 
-"Creality CR-6 SE" then choose "Machine Settings" and change the width, 
-depth and height to 400mm (this only has to be done once)</li>
-<li>Note: Creality have <a href="https://www.creality.com/pages/download-cr-6-max" rel="nofollow">their own slicer</a> but we haven't used this - Cura seems fine.</li>
-<li>Open (STL file) or import your 3D model</li>
-<li>Slice it in Cura and save the G-code file.</li>
-</ul>
-<div class="markdown-heading"><h3 class="heading-element">Step 4: Print the object</h3><a id="user-content-step-4-print-the-object" class="anchor" aria-label="Permalink: Step 4: Print the object" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#step-4-print-the-object"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
-<li>In your browser, go to <a href="http://octopi.local" rel="nofollow">octopi.local</a> and log in with username doesliverpool and password bubblino.</li>
-<li>Upload your G-code file and click print.</li>
-<li>!!! Do not touch the screen on the 3D printer while the print is in progress - it will crash.</li>
+<a href="https://bambulab.com/en/download/studio" rel="nofollow">Load Bambu Studio</a>,
+ then choose your printer. If you are on the DoES Liverpool network, the printer should show up. The first time you use it you will need to get a code from the printer</li>
+<li>Import your 3D model</li>
+<li>Slice and print your file by choosing appropriate options.</li>
 </ul>
 <div class="markdown-heading"><h3 class="heading-element">Hints &amp; tips</h3><a id="user-content-hints--tips" class="anchor" aria-label="Permalink: Hints &amp; tips" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Marcus#hints--tips"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 <li>Here's an <a href="https://www.simplify3d.com/support/print-quality-troubleshooting/" rel="nofollow">online troubleshooting guide</a> for the most common 3D printing problems.</li>
