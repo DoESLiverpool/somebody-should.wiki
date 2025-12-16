@@ -10,7 +10,7 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 <li>
 <strong>Build volume:</strong> 180 x 180 x 180 mm</li>
 <li>
-<strong>Layer thickness:</strong> 100 - 400 Microns</li>
+<strong>Layer thickness:</strong> 0.08 - 0.28mm</li>
 <li>
 <strong>Max hot end temp:</strong> 300 °C</li>
 <li>
