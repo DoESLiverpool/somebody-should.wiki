@@ -19,18 +19,20 @@ Approximately 1270mm x 900mm
 
 ### Using the Laser Cutter
 
-- Turn on Power for Machine using the main switch on the wall.
-
-![](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpeg)
+- Turn on Power for Machine using the main switch on the wall. It only has 2 postions and is a little stiff to turn.
 
 <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpg?raw=true">
 
 - You will also need to switch on the extractor fan before starting any cutting. This is located under the whiteboard by the cupboard.
 
-- Power on Tony with Green Power button at front of machine. If this doesn't work, check whether the emergency stop button (next to the power switch) has been depressed, twist it to release it.
+- There are a few other switches to check if the laser doesn't turn on immediately. There are 3 red switches on the side of the machine, as in the photograph below. These should all be turned on. 
 
-- To focus laser, place your material onto the bed underneath laser. Unscrew small wheel on side of laser head until laser loosens. 
-Use small white measuring stick placed on its side (about 14mm) on top of your material, and set laser head on top of this. Once laser at correct height then tighten wheel. 
+<img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Side%20Switches.jpg?raw=true">
+
+If this doesn't work, check whether the emergency stop button (above the display) has been depressed, twist it to release it.
+
+- To focus laser, place your material onto the bed underneath laser. There is a focus stick spcifically for this laser cutter, this loosely hangs on a ridge of the laser cutter and should be flat on your material when the laser is in focus. Using the toggle switch on the side of the laser cutter (above the 3 red switches in the photograph above), move the bed up and down till the the focus stick is flat on your material. You should only need to re-focus the laser if the material thickness you are using changes.
+
 
 ### Using the Lightburn Software
 
