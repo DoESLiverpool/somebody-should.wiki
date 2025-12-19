@@ -23,7 +23,7 @@ Approximately 1270mm x 900mm
 
 ![](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpeg)
 
-https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpg?raw=true
+<img src"https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Wall%20Switch.jpg?raw=true">
 
 - You will also need to switch on the extractor fan before starting any cutting. This is located under the whiteboard by the cupboard.
 
