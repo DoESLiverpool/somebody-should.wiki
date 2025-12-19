@@ -33,6 +33,8 @@ If this doesn't work, check whether the emergency stop button (above the display
 
 - To focus laser, place your material onto the bed underneath laser. There is a focus stick spcifically for this laser cutter, this loosely hangs on a ridge of the laser cutter and should be flat on your material when the laser is in focus. Using the toggle switch on the side of the laser cutter (above the 3 red switches in the photograph above), move the bed up and down till the the focus stick is flat on your material. You should only need to re-focus the laser if the material thickness you are using changes.
 
+- The final things to check are that the chiller is switched on. This is located at the back rear corner of the laser cutter and should normally be left switched on all of the time (It is controlled by the main switch on the wall). We have noticed that some users have switched this off in the past, so it is something to be aware of. If the chiller is off, the laser won't fire. Finally, there is a key switch on the front of the machine, next the the emergency stop button, this is the laser power switch. It also needs to be turned on for the laser to fire (if the key won't come out, it is turned on).
+
 
 ### Using the Lightburn Software
 
