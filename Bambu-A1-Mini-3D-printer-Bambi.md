@@ -78,6 +78,9 @@ has a small contact area, you can spread a dash of Prittstick on to help stick i
  can adjust the speed and temperature of the plastic extrusion while it is running if you are getting too much stringing or the material is too thin. Stringing can also be reduced by increasing the retraction 
 distance.</p>
 <li>
+<p>Note:The information on the Bambu Labs site is excellent, and is definitely the place to start. If you're still stuck, there is also lots of useful information on YouTube e.g. I found this useful when troubleshooting filament stuck in the extruder [Unclogging Your Bambu Lab A1 Mini 3D Printer: A Step-by-Step Guide to Clearing Jams](https://www.youtube.com/watch?v=cNBu2mcOH8E)
+</li>
+<li>
 <p>If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)</p>
 </li>
 <li>
