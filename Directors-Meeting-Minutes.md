@@ -1,6 +1,8 @@
 DoES Liverpool has a [board of directors](https://github.com/DoESLiverpool/somebody-should/wiki/People#directors) that meets once a month to consider the health of the DoES Liverpool company and community and discuss legal matters and future plans. We aim to publish the entire minutes here but do record confidential minutes for matters relating to personal privacy.
 
 ## 2025
+ * [July](https://docs.google.com/document/d/1vpAjEtxqafg2gD6-OIz9EgyjmvdiEwUDIM6TwvwJawA/edit?usp=sharing)
+ * [June](https://docs.google.com/document/d/11Ux2d3rnmM-IFg8PdasrasY1DmWhhVhGtNEJmeg5XaY/edit?usp=sharing)
  * [May](https://docs.google.com/document/d/19_h6pHDZZ2_rRgRc8lZYABGUHMhfmfNy2b_vqRaC8Bs/edit?usp=sharing)
  * [April](https://docs.google.com/document/d/1me6ZQAo0N-mMzXErZduTKrHV-ggH0erR9HnxqCY6LQc/edit?usp=sharing)
  * [March](https://docs.google.com/document/d/1gFiEYOs6RnnDA0AovevYHzS8FMFT5bVQCLdrXIScgNY/edit?usp=sharing)
