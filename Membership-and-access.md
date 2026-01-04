@@ -14,7 +14,7 @@ Keep up to date by joining the [Email list](https://groups.google.com/forum/#!fo
 
 ## Who is in charge?
 
-The simple answer is "everyone!"  In practice there are [[Community Meetings|Community-Meeting-Minutes]] with minutes and agendas, which you can go to if you like. There is also a group of "Organisers" who have volunteered to take on some of the roles listed on [[Organisers|this page]]. You can email them at hello@doesliverpool.com .
+The simple answer is "everyone!"  In practice there are [[Community Meetings|Community-Meeting-Minutes]] with minutes and agendas, which you can go to if you like. There is also a group of "Organisers" who have volunteered to take on some of the roles listed on [[this page| Organisers]]. You can email them at hello@doesliverpool.com .
 
 For the most part we are a **Do**-ocracy.  So we "Do" stuff rather than talk about it (this does apply to putting the bins out!)  
 
