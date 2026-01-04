@@ -16,7 +16,7 @@ Each month (generally) we have a meeting for the community to come together for 
 * Any Other Business
 
 ## Next meeting
-- [[CommunityMeetingMinutes20251207]]
+- [[CommunityMeetingMinutes20260104]]
 
 ## Minutes from previous meetings
 
@@ -26,7 +26,7 @@ Each month (generally) we have a meeting for the community to come together for 
 
 ### 2025
 
-* [[Future-Gazing-20250104]] 
+* [[Future-Gazing-20250104]]
 * [[CommunityMeetingMinutes20250202]] 
 * [[CommunityMeetingMinutes20250302]] 
 * [[CommunityMeetingMinutes20250406]]
