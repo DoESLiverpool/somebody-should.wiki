@@ -25,6 +25,6 @@ L3 8HL_ [(see map)](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409
 
 **Payment** - You can set up a Paypal account for a desk or workshop access using the [DoES website](https://doesliverpool.com/services/) or a standing order for one-off or recurrent payments using these [details](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Bank-Details).
 
-**Out of hours and locking up** - Sometimes people work late, in which case please consult the [[Out of Hours and Lone Working]] procedure.  There is also a [[locking up procedure]] if you are among the last to leave the building.  There is no sleeping in the hackspace.  
+**Out of hours and locking up** - Sometimes people work late, you must have an induction for this and it should be logged, please consult the [[Out of Hours and Lone Working]] procedure.  There is also a [[locking up procedure]] if you are among the last to leave the building.  There is no sleeping in the hackspace.  
 
 **Safe Spaces Policy and Grievance Procedure** - DoES Liverpool provides a friendly, welcoming space that supports all members of the community. Please see [[DoES Liverpool Safe Spaces Policy]] and [[Grievance Procedure]] for further details.
