@@ -7,56 +7,58 @@ Apologies: Alex, John
 
 ## Actions from the last meeting
 - [ ] AV documentation - documentation/tidying still to do. Documentation needs to be put on somewhere safe wiki (Jake) [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
+* AV- Action - fasten hooks to the wall #2045
 - [ ] Post-induction emails, (Jackie)
+* Post induction emails Action - Need someone to talk through code, and wording and show people how to do it. #2047 Terry to meet Jackie
 - [ ] Induction processes to be reviewed (Mike and Jackie)
+* Induction process to be reviewed - Carried over No issue Mike to raise an issue
 - [ ] Run more workshops (Everyone) [#1985](https://github.com/DoESLiverpool/somebody-should/issues/1985)
+* Workshops - Actions Jackie to run braiding (Jan), Mike electronics. Michael to run cad event when he is here, sometime next year. Ali to run a similar CNC event
 Mike looking to run some electronics workshop. Jake and [Jackie](https://github.com/JackiePease/) to do braiding workshop.
 - [ ] Create events space booking document that can be used for promotion (Chris T)
+* Event space booking document - Needs to speak to JR about photographs.
 - [ ] Optimism (Adrian & Chris T)
+* Optimism - Carried over "It's close"
 - [ ] Jackie/John to ask Neil to make the calendar more prominent on the website, also the finding ways to pay, and issue #2063
+* Calendar/payment on website resolved #2063 Action Jackie to talk to Dionne and Terry
 - [ ] Investigate tap to pay device, looking for old phone to use for that (Jackie)
+* Tap to pay device Dionne to advise Jackie
 - [ ] Procedure to induct event organisers (Jackie & Mike)
+* Procedure to induct event organisers Action Jackie and Mike to meet
 - [X] Mike to liaise with Birkenhack to give them laser-cutter Karl
+* Lasercutter to Birkenhack Mike to raise an issue
 - [X] Ed will get a quote for getting the large format Epson printer functional again
+* Quote for Large printer - #1806 is the latest issue
 - [ ] Wall of names: [Adrian](https://github.com/amcewen/) to update ticket, downgrade from engraved brick to fancy acrylic, and ask [Seán](https://github.com/DoESsean) for list of names.
+* Wall of names - Carry on with sample Chris provided to complete this issue
 - [ ] Future Gazing Day: Theme/Date Todo pick a date for this.
 - [ ] Future Gazing Day: Theme/Date Todo: chat for Adrian and Jake
+* Future gazing day - January sometime Adrian to do a poll
 - [X] Christmas Party  Need to find volunteers to organise it.
+* Christmas party - Happening on Friday, advertised
 - [X] Marcus needs a clean. See issue #2061 
+* Marcus need a clean carried #2061
 - [ ] Other unused printers in the space may need auditing / removing Where is the Up? Wiki may need a tidy
+* Audit of 3d printers / wiki  Carried over
 - [X] Website has incorrect details on 3d printers Michael to open issue to fix this. #2102
+* Website is out of date re 3d printers 3d printer team to action #2102 
 - [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking
+* Sewing machine signage and instructions - carried over. Snoof to raise issue about labelling more generally and name machines to make them easier to track. #2114 (names) #2115 (feet)
 - [ ] People who make things at DoES #1523 Jackie to do this
+* New page to website, people who make things at DoES. Carried over Jackie to action
 - [X] Badge maker #2087 Needs blanks to make progress, Jackie to investigate. 
+* Badge maker - #2087 
 - [ ] Organise a hack the space event on 17th Jan 
+* Hack the space event 17th Jan - Carried over Issue f
 - [ ] Organise a Pat test event (Mike)
+* Pat test event - Carried over
 - [X] Raise an issue on google groups to ask for what needs doing at Hack the Space and for people to do it.
 - [ ] Set up whiteboard to give another route to contribute to issues in the space (Chris H)
+* Whiteboard issues list - Carried over
 
 Notes./Actions 
-* AV- Action - fasten hooks to the wall #2045
-* Post induction emails Action - Need someone to talk through code, and wording and show people how to do it. #2047 Terry to meet Jackie
-* Induction process to be reviewed - Carried over No issue Mike to raise an issue
-* Workshops - Actions Jackie to run braiding (Jan), Mike electronics. Michael to run cad event when he is here, sometime next year. Ali to run a similar CNC event
-* Event space booking document - Needs to speak to JR about photographs.
-* Optimism - Carried over "It's close"
-* Calendar/payment on website resolved #2063 Action Jackie to talk to Dionne and Terry
-* Tap to pay device Dionne to advise Jackie
-* Procedure to induct event organisers Action Jackie and Mike to meet
-* Lasercutter to Birkenhack Mike to raise an issue
-* Quote for Large printer - #1806 is the latest issue
-* Wall of names - Carry on with sample Chris provided to complete this issue
-* Future gazing day - January sometime Adrian to do a poll
-* Christmas party - Happening on Friday, advertised
-* Marcus need a clean carried #2061
-* Audit of 3d printers / wiki  Carried over 
-* Website is out of date re 3d printers 3d printer team to action #2102 
-* Sewing machine signage and instructions - carried over. Snoof to raise issue about labelling more generally and name machines to make them easier to track. #2114 (names) #2115 (feet)
-* New page to website, people who make things at DoES. Carried over Jackie to action
-* Badge maker - #2087 
-* Hack the space event 17th Jan - Carried over Issue f
-* Pat test event - Carried over
-* Whiteboard issues list - Carried over
+
+
 
 
 ## TEAM UPDATES
