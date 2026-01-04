@@ -14,8 +14,8 @@ Keep up to date by joining the [Email list](https://groups.google.com/forum/#!fo
 
 ## Who is in charge?
 
-The simple answer is "everyone!"  In practice there are [[Organisers Meetings]] with minutes and agendas, which you can go to if you like (or email them at hello@doesliverpool.com ).
+The simple answer is "everyone!"  In practice there are [[Community Meetings|Community-Meeting-Minutes]] with minutes and agendas, which you can go to if you like. There is also a group of "Organisers" who have volunteered to take on some of the roles listed on [[Organisers|this page]]. You can email them at hello@doesliverpool.com .
 
-For the most part we are a **Do**-ocracy.  So we "Do" stuff rather than talk about it (this applies to the washing up).  
+For the most part we are a **Do**-ocracy.  So we "Do" stuff rather than talk about it (this does apply to putting the bins out!)  
 
 Our main organising hub is the [somebody-should list](https://github.com/DoESLiverpool/somebody-should/issues), where we have used a computer software bug-tracking system to keep track of all the stuff that is/isn't/should be going on.  Please post up issues there as you encounter them -- or browse it for ideas for what you could do to make things better.
