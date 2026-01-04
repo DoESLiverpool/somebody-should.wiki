@@ -20,6 +20,10 @@ Each month (generally) we have a meeting for the community to come together for 
 
 ## Minutes from previous meetings
 
+### 2026
+
+* [[CommunityMeetingMinutes20260104]]
+
 ### 2025
 
 * [[Future-Gazing-20250104]] 
