@@ -10,7 +10,7 @@ There is a small **composting waste** bin in the kitchen for coffee grounds, tea
 
 ### Glass
 
-Glass currently collects along the wall in the kitchen. Until we work out a better system for this, add your glass to this collection.
+Glass is collected in a crate in the kitchen. When this is full, please empty it into the wheelie bin marked "Glass" - this is usually in the open space at the bottom of the fire escape, but, if it has just been emptied, it might be on the other side of Commune.
 
 ### Compostable waste
 
