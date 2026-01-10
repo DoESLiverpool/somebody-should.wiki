@@ -21,6 +21,12 @@ More people to help out with this would be great!  You don't need a specific ele
 
 Devices should be tested and results logged in the spreadsheet.  If a device fails, raise a new issue and record the number in the appropriate column.
 
+### Asset Labels
+
+We have a pack of asset labels, kept in a white padded envelope next to the PAT tester.  When devices are tested, we put an asset label onto the device, as the `Device ID`.  (We've reserved enough labels for the devices tested before we got them, so `<old ID number>` -> `D/0<ID number>`.  Any new devices should have an ID higher than `D/0600`)
+
+They'll still get a PAT test pass/fail sticker, but the asset labels should mitigate against the PAT test label fading or coming off.
+
 ### Leakage Current
 
 Some devices show up as a failure on the PAT tester due to leakage current.  *Some* times that could still be a pass.  This was investigated during [issue #1641](https://github.com/DoESLiverpool/somebody-should/issues/1641).  From [this summary](https://github.com/DoESLiverpool/somebody-should/issues/1641#issuecomment-1029341808):
