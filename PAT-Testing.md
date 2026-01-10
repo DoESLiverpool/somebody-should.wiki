@@ -27,6 +27,19 @@ We have a pack of asset labels, kept in a white padded envelope next to the PAT 
 
 They'll still get a PAT test pass/fail sticker, but the asset labels should mitigate against the PAT test label fading or coming off.
 
+### Colour-coded Tags
+
+For an easy way to check when something was tested we're adding colour-coded cable ties to any mains lead on a device.  For IEC leads this can replace a "pass" PAT test sticker, as they're liable to fall off anyway and we'll have an asset label to refer to the test results.
+
+The colour changes each year, so we can tell which should and shouldn't be in use at a glance.
+
+| Year  | Colour |
+|-------|--------|
+| 2025  | Purple |
+| 2026  | Yellow |
+
+The ties, and a flush cutter, are kept in a cardboard box next to the PAT tester
+
 ### Leakage Current
 
 Some devices show up as a failure on the PAT tester due to leakage current.  *Some* times that could still be a pass.  This was investigated during [issue #1641](https://github.com/DoESLiverpool/somebody-should/issues/1641).  From [this summary](https://github.com/DoESLiverpool/somebody-should/issues/1641#issuecomment-1029341808):
