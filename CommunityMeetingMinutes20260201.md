@@ -71,6 +71,7 @@ Notes./Actions
 ### Finances
 
 ### Other
+* Wirral Makefest - Saturday 25th April 2026
 
 
 ## Date of next meeting
