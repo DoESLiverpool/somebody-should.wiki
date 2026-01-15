@@ -35,3 +35,17 @@ Our hello@does email address often has similar sort of questions asked. To allow
 > To set up, you simply confirm the company name you would be using and the email I should send an invoice to then, once you've paid, you're ready to go! 
 >
 > If you have any further questions, please just ask,
+
+4. I want to host an event at DoES
+
+> It's great to hear that you're interested in holding an event at DoES Liverpool.
+>
+> Our standard costs are £120/day (£60 for a half day), or if it makes sense for your event, e.g. for a workshop that you are charging per-person, we can charge a £15/person fee instead. For this you get exclusive use of the event room for the duration of your event and access to the toilets and kitchen where you're welcome to make tea and coffee.
+>
+> If you are running a community event that is free to attend, we can sometimes offer the events room for free although this does depend on availability.
+>
+> To check availability it's best to get in touch at hello@doesliverpool.com, we do have an events calendar here which gives a guide - https://doesliverpool.com/maker-events/ - but this doesn't necessarily include private events.
+>
+> We also require that everybody attending events at DoES Liverpool follows our safe spaces policy that can be found at the following link or on the "Code of Conduct" posters in the space - https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Safe-Spaces-Policy
+>
+> If you have any more questions, just ask.
