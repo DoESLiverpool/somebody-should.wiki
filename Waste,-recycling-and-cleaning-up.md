@@ -10,8 +10,7 @@ There is a small **composting waste** bin in the kitchen for coffee grounds, tea
 
 ### Glass
 
-Glass is collected in a crate in the kitchen. When this is full, please empty it into the wheelie bin marked "Glass". This is usually in the yard at the bottom of the fire escape, but, if it has just been emptied, it might be on the other side of Commune.
-
+Glass is collected in a crate in the kitchen. If the bin is full, take a moment to empty it into the wheelie bin labelled “Glass”. This is usually in the yard, under the fire escape from Queensway’s container, although if it’s just been emptied it may be on the other side of Commune.    
 ### Compostable waste
 
 Compostable waste like food offcuts and teabags can go into the composting bin on the kitchen worktop, if there’s space.
