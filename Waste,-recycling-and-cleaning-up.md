@@ -4,7 +4,7 @@ As a result, **there is no need to separate out plastic, cardboard, paper, and m
 
 But **you MUST MUST MUST separate out glass**. If glass makes it into the general waste, DoES gets fined. So don’t put it in the black bins!
 
-There is a small **composting waste** bin in the kitchen for coffee grounds, teabags, applecores, etc, which Julian takes home and empties every now and then. It’s small and silver, and usually lives next to the toaster.
+There is a **composting waste** canister in the kitchen for coffee grounds, teabags, applecores, etc, which Julian takes home and empties every now and then. It’s black and grey, and usually lives by the wall opposite the sink.
 
 ## What to do with your waste
 
