@@ -4,7 +4,7 @@
 
 **HP LaserJet Pro M402dn.** Shows up as **NPICC4D02**, or as **HP-Laserjet-M604-M605-M606** when you try to print from Linux.
 
-This printer is located in the main space near the heat presses
+This printer is located in the main space near the heat presses.
 
 Requires a _wired_ network connection, or USB connection. Is not wireless.
 
@@ -14,7 +14,7 @@ Purchased as part of [Issue#230](https://github.com/DoESLiverpool/somebody-shoul
 
 **HP LaserJet Pro M401dn.** Shows up as **NPIDB4D99**.
 
-This printer is located in room 29 in the rear left corner as you come into the room
+This printer is located in room 29 in the rear left corner as you come into the room.
 
 Requires a _wired_ network connection, or USB connection. Is not wireless.
 
