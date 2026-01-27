@@ -38,7 +38,8 @@
 ### Printing and Plotting
 
 2D printers and plotters:
-* [[A4 laser printer|OfficePrinters-and-Scanner]] - double-sided monochrome
+* [[A4 laser printers|OfficePrinters-and-Scanner]] - double-sided monochrome
+* [[A3 laser printer|OfficePrinters-and-Scanner]] - double-sided colour
 * [[Sticky Label printer]] - label all the things!
 * [[Brother label printer]] - needs commissioning
 * [[Ricoh-3110DN-Sublimation-Printer-(Bella)]] - Produce sublimation printed transfers for t-shirts, mugs, etc.
