@@ -16,6 +16,10 @@ We are a 10 minute walk (4 minute bike ride) from Lime Street Station. The faste
 
 We are a 5 minute walk from the Greek Street / Pembroke Place / Monument Place bus stops (opposite the London Road Tesco and Post Office) which lead to destinations including: Queen Square and Liverpool ONE interchanges, Dale Street, Norris Green, St Helens, and Huyton.
 
+# Bikes
+
+If you are coming by bike there are bike racks under the stairs on the ground floor. You are also welcome to bring your bike up and store it in the events space if you prefer.
+
 # Car parking
 
 Car parking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends). The going day rate for private carparks is £3.50 a day.
