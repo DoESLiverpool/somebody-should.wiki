@@ -1,8 +1,15 @@
 # Parking
 
-There is on street parking local to DoESLiverpool on Kempston Street and it is free in the evening from 6pm. 
+There is on street parking local to DoESLiverpool on Kempston Street and it is now only free in the evening after 11pm. 
 
-As ever in the daytime parking in the city centre can be difficult and depends on demand, so we would encourage you to use public transport wherever possible! 😄 During the day there's paid on-street parking available for up to two hours (£1.10 per hour), and at the following car parks:
+As ever in the daytime parking in the city centre can be difficult and depends on demand, so we would encourage you to use public transport wherever possible! 😄 During the day there's paid on-street parking available for up to four hours. The costs are quite high as well
+* £2.00 for 30 minutes
+* £4.00 for 1 hour
+* £6.00 for 2 hours
+* £10.00 for 4 hours
+
+There are a number of car parks in easy walking distance from DoES, as follows:
+
 * Grove Street and Kingsley Road have 4 hours free parking but with 2 hour no return (updated 24/06/24)
 * Lambert St - 69 spaces - £4.20/day, open 07:30 - 19:30 - [map](https://www.google.co.uk/maps/place/Craven+St+Car+Park/@53.4100994,-2.9742462,182m/data=!3m1!1e3!4m13!1m7!3m6!1s0x487b213d09d29177:0x6abbd300dee0533a!2sLambert+St,+Islington,+Liverpool+L3+8NG!3b1!8m2!3d53.4101901!4d-2.974065!3m4!1s0x487b213d0c156783:0xd084df630f759955!8m2!3d53.4099559!4d-2.9735331), [more info](https://liverpool.gov.uk/parking-roads-and-travel/find-parking/council-car-parks/) - 2 minute walk
 * Kempston St - 45 spaces - £4.20/day, open 07:30 - 19:30 - [map](https://www.google.co.uk/maps/place/Clifford+Street+Carpark/@53.4101622,-2.9745648,362m/data=!3m1!1e3!4m5!3m4!1s0x487b213daa6aeac3:0x77a8a59f5476a2be!8m2!3d53.4104296!4d-2.9741333), [more info](https://liverpool.gov.uk/parking-roads-and-travel/find-parking/council-car-parks/) - 3 minute walk
