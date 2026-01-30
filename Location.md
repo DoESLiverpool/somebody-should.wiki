@@ -22,7 +22,7 @@ If you are coming by bike there are bike racks under the stairs on the ground fl
 
 # Car parking
 
-Car parking on the street is free after 6pm, but expensive and limited to 2 hours during the day (even at weekends). The going day rate for private carparks is £3.50 a day.
+Car parking on the street is now only free after 11pm, it is alow quite expensive and limited to 4 hours during the day (even at weekends). The going day rate for private carparks is now £4-5 per 2 hours.
 
 [Read more on the Parking page.](Parking)
 
