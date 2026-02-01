@@ -30,8 +30,7 @@ but others welcome to get involved, talk to Chris or Adrian if you want to help.
 - [ ] Jackie to send a link to people to show us how to access more calendars
 - [ ] John to check if the evening events payments are showing up in the cost of doing epic and the charts
 - [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help
-- [ ] Chris to create physical broken labels that can be put in place on broken equipment
-- [ ] John to check if the evening events payments are showing up in the cost of doing epic and the charts
+- [ ] Chris T to create physical broken labels that can be put in place on broken equipment
 
 Notes./Actions 
 
