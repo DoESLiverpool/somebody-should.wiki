@@ -1,6 +1,6 @@
 See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minutes]]
 
-## [Link to join remotely](https://ca.meet.coop/b/adr-ctr-trg)
+## [Link to join remotely](https://meet.jit.si/DoESLiverpoolCommunityMeeting)
 
 ## Attendees 
 
