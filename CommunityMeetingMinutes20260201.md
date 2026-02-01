@@ -73,6 +73,7 @@ Notes./Actions
 ### Other
 * Wirral Makefest - Saturday 25th April 2026
 * University of Liverpool Sustainability Fair - Thursday 26 February 2026
+* Talk(s) at Transition Towns Liverpool - Tuesday 10th February 2026 (added by Adrian)
 
 ## Date of next meeting
 Sunday 1st February 2026
