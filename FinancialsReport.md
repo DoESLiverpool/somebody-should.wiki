@@ -22,6 +22,9 @@ FreeAgent actually has a great description of the categories [on their website](
 
 ## Links to Reports
 
+### 2026
+
+
 ### 2025
 
 [[Financials202501]] [[Financials202502]] [[Financials202503]] [[Financials202504]] [[Financials202505]] [[Financials202506]] [[Financials202507]] [[Financials202508]] [[Financials202509]] [[Financials202510]] [[Financials202511]] [[Financials202512]]
