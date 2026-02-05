@@ -31,6 +31,10 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 * It is possible to generate 3D forms for STL export
 * See John O'Shea for help
 
+### [Designspark Mechanical](https://www.rs-online.com/designspark/mechanical-software)
+ * Free for "Explorer" version
+ * Can produce .stl files directly
+
 ### Libraries of 3D Things:
 * [GrabCAD](https://grabcad.com/library)
 * [Thingverse](http://www.thingiverse.com/)
@@ -39,10 +43,6 @@ If you're new to 3D modelling, here's a [series of video tutorials](https://www.
 ### [Simplify3D](https://www.simplify3d.com/)
 * Expensive $149 USD
 * Useful for complex prints and more control over slicing
-
-### [Designspark Mechanical](https://www.rs-online.com/designspark/mechanical-software)
- * Free for "Explorer" version
- * Can produce .stl files directly
 
 ### See also:
 
