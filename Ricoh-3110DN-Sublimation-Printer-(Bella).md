@@ -105,7 +105,7 @@ After ironing the t-shirt place the transfer sheet ink side down in the appropri
 
 Lift up and hey presto... A printed t-shirt!
 
-JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Printing on acrylic sheet also works well (see settings below).(http://sawgrasseurope.indigofiles.com/education/EN07_-_How_to_Sublimate_Acrylic_Panels_In_A_Flat_Heat_Press.pdf) and wood (using spray on coating: http://www.digicoat.com).
+JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep the transfer sheet in place and avoid blurring. Printing on acrylic sheet also works well (see settings below) and wood (using spray on coating: http://www.digicoat.com).
 
 **Ensure to turn off the heat press after use. Close the heat press after use and warn anybody in the workshop that it will remain hot for some time**
 
@@ -116,4 +116,9 @@ JP: Printed on acrylic satin using the same settings. Use Kapton tape to keep th
 | Polyester t-shirts| 200 | 60 ||
 | Polyester Satin | 200 | 60 ||
 | Acrylic felt | 200 | 50 ||
-| 3mm Acrylic sheet | 180 | 120| NEEDS MORE EXPERIMENTATION - Some started melting; also would be good to cool down in machine to prevent warping |
+| 3mm Acrylic sheet | 180 | 120| NEEDS MORE EXPERIMENTATION - Some started melting; also would be good to cool down in machine to prevent warping** |
+
+
+** Further testing on 3mm acrylic we have settled on a technique that uses the settings as above. After the 120s we carefully remove the piece onto a flat piece of material, cover with a second flat piece and clamp it into a cold heatpress for 30 mins to make sure it cools flat. Sheets of baking paper top and bottom, both while sublimating and as butter in the flat material sandwich are needed.
+
+
