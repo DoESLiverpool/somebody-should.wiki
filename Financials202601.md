@@ -40,7 +40,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ### less Admin Expenses: £5,976
 - Office Costs: £3,110
-    * Electricity (December usage): £513.18
+    * Electricity (December usage): £523.51
 - Rent: £2,393
 - Computer Software: £140
 - Internet & Telephone: £218
