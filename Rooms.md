@@ -41,11 +41,11 @@ See [[LaserCutting]]
 ### Along the window wall
 There are desks set up for Sewing Machines and Knitting Machines on one side of the room, the other side is home for our Electronics bench along with [microscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Microscope), [oscilloscopes](https://github.com/DoESLiverpool/somebody-should/wiki/Electronics-Equipment#oscilloscopes), and PCB construction area.
 
-### Door to Dinky 3.0 Meeting room
+### Door to Fibre Arts Room
 See below
 
-### Door to Soundproof room
-Normally locked.  Fitted out as a user testing lab by Find Out Digital.
+### Door to Dinky Meeting Room
+See below
 
 ### Fire escape
 
@@ -65,10 +65,18 @@ see [[Kitchen supplies]]
 ### Ceilings
 The ceiling heights in the spaces are all 3.6m except for the soundproof room which is 2.34m.
 
-# Dinky 3.0 Meeting room
-Our second meeting room, smaller than the events room but still a decent size. Available for use for meetings, phone calls, etc. Now has an air conditioning unit which provides good efficient heating. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the `The Tapestry-1-Dinky (20) [Screen]` resource calendar).
+# Dinky Meeting room
+(Note that this is labelled Soundproof room on the diagram above)
+
+Our second meeting room, smaller than the events room. Available for use for meetings, phone calls, etc. Does not have windows or heating currently. Can be booked using the [Dinky Room booking system](https://newdinky.youcanbook.me/) (for those who have access, this updates the `The Tapestry-1-Dinky (20) [Screen]` resource calendar).
 
 Approximately 5m x 5.5m
+
+# Fibre Arts room
+(Note that this is labelled as Dinky on the diagram above)
+
+Now the home of all things "fibre arts", this includes a large table for cutting out on along with sewing machines, knitting machines and lots of other things relating to the fibre arts. Has an air conditioning unit which provides good efficient heating. 
+
 
 # Co-working Room 29.2, quieter co-working space
 A quieter office space, good for office work without the traffic of the main room.
