@@ -63,7 +63,8 @@ Our good friend [Jo Hinchcliffe](https://mastodon.social/@concretedog) has writt
 
 Toolpaths are made using the Path workbench. A brief guide to creating a part from an SVG can be found at [https://github.com/DoESLiverpool/somebody-should/wiki/Freecad---CNC-toolpath-from-SVG](https://github.com/DoESLiverpool/somebody-should/wiki/Freecad---CNC-toolpath-from-SVG)   
 
-There is a [Freecad post-processor](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) which you can use by adding to your Freecad macros folder.   
+~~There is a [Freecad post-processor](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Workshop/CNCMill/kineticnc_post.py) which you can use by adding to your Freecad macros folder.~~   
+The Freecad [CAM workbench](https://wiki.freecad.org/CAM_Workbench) has KineticNCBeamicon2 post processor which largely works for this machine. NB If your version of FreeCAD is from before the implementation of [these fixes](https://blog.freecad.org/2025/09/10/wip-wednesday-10-september-2025/) you may see errors with a missing carriage return between M05 and M09 codes, this can be edited in the Kineticnc software.
 
 # Using the machine
 
