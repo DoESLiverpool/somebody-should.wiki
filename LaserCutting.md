@@ -25,7 +25,7 @@ The lasers cutter Sophia runs LaserCut 5 which can be temperamental when importi
 
 The other laser cutters, Princess Fiona and Tony, both run Lightburn software (http://https://lightburnsoftware.com/), which is pretty much an industry standard for laser cutting and is very capable. This software is installed on the associated PC's for the lasers and is very flexible in the type of files it can import and use.
 
-We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program. Our recommended process for best results is to export from Inkscape to .eps, then to import the .eps into Corel Draw (on our computer) and export as .dxf. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]].
+We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program - export as .dxf for LaserCut 5, .dxf or .svg for Lightburn. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]].
 
 You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]] if you want to use Illustrator files with Sophia. Lightburn can read Illustrator files directly.
 
