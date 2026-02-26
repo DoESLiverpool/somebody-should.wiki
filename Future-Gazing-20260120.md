@@ -4,7 +4,7 @@ Given our not-great financial situation we started with a review of where things
 
 ## Brainstorming Ideas
 
-We had 
+We then had an idea generation session where everyone checked out a handful of prompts and noted down ideas/responses/etc. on large sheets of paper; discussing them with others nearby as they did so.
 
 ### How do we bring more folk in?  What sort of people do we want to join the community?  How do we find them?
 
@@ -67,3 +67,12 @@ We had
 * Calendar for upcoming year: e.g. plans for tidying
 * What stops people from staying after coming in once (through coworking, maker nights, etc.)  What about the space doesn't work for them?  Are they intimidated?  Can't use equipment?  Don't have ideas?  Need a 'better' co-working space?  etc.
 * Stock photos on website
+
+## Group Discussion
+
+Following the idea generation session, we did a round of "dot voting": everyone reviewed the sheets of ideas, etc.; placing up to five :heavy_check_mark: votes against the ones they were interested in; and we tallied up which were the more popular.
+
+Then those were discussed as a group.  There wasn't a lot of time left to discuss things so we only covered a couple of items.  If there's anything of particular interest to discuss further we can pull it out as an item in a community meeting.
+
+* We discussed Room 29: how to make it easier for newcomers to know which desks are available or not; whether monitors are available to use; etc.  Maybe have a hack-the-space focused on those sort of topics?
+* There was talk of getting more students into the space.  Maybe approaching the societies, who are generally on Instagram.
