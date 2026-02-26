@@ -4,29 +4,24 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 
 ## Attendees 
 
-Attendees: Julian, John McK (Minuting), Andy G, Ali, Terry (Chairing), Adrian, Chris T, Mike G, Chris H, Neil, Jackie, Martin R, Snoof
-Apologies: Liz
+Attendees: John McK , Ali, Adrian, Chris T, Mike G (Minuting), Jackie (Chairing), Martin R, Sanna, Michael
+Apologies: None
 
 ## Actions from the last meeting
-- [ ] AV documentation - documentation/tidying still to do. Documentation needs to be put on somewhere safe wiki (Jake) [#2045](https://github.com/DoESLiverpool/somebody-should/issues/2045)
 - [ ] Post-induction emails, (Jackie)
 - [ ] Induction processes to be reviewed (Mike and Jackie)
-- [ ] Run more workshops (Everyone) [#1985](https://github.com/DoESLiverpool/somebody-should/issues/1985)
+- [ ] Run more workshops (Everyone) [#1985](https://github.com/DoESLiverpool/somebody-should/issues/1985) (Michael Dale) proposed a CAD show-and-tell workshop. (Sanna) will be running workshops to support the Circular Arts network
 - [ ] Create events space booking document that can be used for promotion (Chris T)
-- [ ] Investigate tap to pay device, looking for old phone to use for that (Jackie) https://github.com/DoESLiverpool/somebody-should/issues/2046
+- [ ] Investigate tap to pay device, Neil put QR code on Seans Desk - Jackie to reprint (Jackie) https://github.com/DoESLiverpool/somebody-should/issues/2046
 - [ ] Procedure to induct event organisers (Jackie & Mike)
-- [ ] Wall of names: [Adrian](https://github.com/amcewen/) to update ticket, downgrade from engraved brick to fancy acrylic, and ask [Seán](https://github.com/DoESsean) for list of names.
-but others welcome to get involved, talk to Chris or Adrian if you want to help.
-- [ ] Future Gazing Day: Theme/Date Todo pick a date for this.
-- [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking
-- [ ] People who make things at DoES [#1523] Jackie to do this
-- [ ] Organise a hack the space event on 17th Jan 
+- [ ] Wall of names: A number of tiles have been made by (Chris H). Ongoing.
+- [ ] Future Gazing Day: This took place on 20th January. (Adrian) to capture results on wiki
+- [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. Ongoing.
+- [ ] People who make things at DoES [#1523] Neil has built a page on our website. (Jackie) to send out an email on our Google Group to find makers to populate this page
 - [ ] Organise a Pat test event (Mike)
-- [ ] Set up whiteboard to give another route to contribute to issues in the space (Chris H)
 - [ ] Mike still talking to people interested in taking Gerald
-- [ ] Mike to send an issue to the Google Groups about a refresher/upgrade for working with Fiona Laser Cutter
 - [ ] Jackie to target emails to people who had recent inductions
-- [ ] Mike to email google groups to recruit new members to the maintenance team
+- [ ] Mike to email google groups to recruit new members to the maintenance team. Ongoing.
 - [ ] Jackie to send a link to people to show us how to access more calendars
 - [ ] John to check if the evening events payments are showing up in the cost of doing epic and the charts
 - [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help
@@ -39,11 +34,21 @@ Notes./Actions
 
 ### Laser
 
-#### Fiona 
+#### Fiona
+
+Major safety issue with laser firing when lid open now resolved. Fiona now back in service.
+New focus stick prototype cut and in use. Will evaluate improvements with user feedback
+Still to fit spotter laser, which is a few hours work and the machine will be down whilst this is undertaken. 
 
 #### Sheila
 
+New lid sensor switch obtained. Still to be fitted.
+Will evaluate laptop PC donated Dave Benji, as a replacement for the ailing old PC.
+
 #### Tony
+
+Had a recent alignement issue that was quickly resolved, will monitor to see how frequently this occurs.
+Issue with laser cuts stalling part way through still to be diagnosed.
 
 #### Gerald 
 
@@ -53,10 +58,11 @@ Notes./Actions
 
 ### Fibre Arts
 
-
+No updates, no one from Fibre Arts team attended meeting
 
 ### 3D Printing
 
+Some issues with both Ultimakers. Issues to be raised on Github
 
 
 ## Somebody-should issue triage
@@ -76,4 +82,4 @@ Notes./Actions
 * EufyMaker
 
 ## Date of next meeting
-Sunday 1st February 2026
+Sunday 1st March 2026
