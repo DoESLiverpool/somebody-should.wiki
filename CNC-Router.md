@@ -72,6 +72,9 @@ _TO-DO_
 [English version manual for the Kinetic NC controller software (PDF)](https://www.cnc-step.com/wp-content/uplo
 ads/2018-11-10-User-Manual-KinetiC-NC.pdf) 
 
+#### NB: Details of the new Spindle motor can be found in this [issue](https://github.com/DoESLiverpool/somebody-should/issues/1921)
+
+
 ### Safety precautions
 
 **This needs to be documented**
