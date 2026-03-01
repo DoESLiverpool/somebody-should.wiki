@@ -77,11 +77,23 @@ No updates.
 
 ### Finances
 
+* As before, something keeping a close eye on.
+
 ### Other
 * Wirral Makefest - Saturday 25th April 2026
-* University of Liverpool Sustainability Fair - Thursday 26 February 2026
+* University of Liverpool Sustainability Fair - Thursday 26 February 2026. 
+** Mike G went, was interesting, might be a collaboration with them setting up a repair cafe.
+** As an aside repair cafe getting busy and more voluneteers might be needed
 * Talk(s) at Transition Towns Liverpool - Tuesday 10th February 2026 (added by Adrian)
+** Adrian went and gave an overview of DoES
+** Mike talked about repair cafe
+** Sanna talked about circular arts network
+** Tracy talked about playgroup(?)
+* Liverpool Social/People Planet Pint - event last week ran films about repair cafe and similar, and showed DoES intro film. Adrian did a Q&A talking about DoES
 * EufyMaker
+** Documents signed, expected perhaps end of March
+
+* Stitch Remix at Crosby Library. Jackie attending with plastic tactics hat.
 
 ## Date of next meeting
-Sunday 1st March 2026
+Sunday 29th March 2026
