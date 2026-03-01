@@ -4,7 +4,7 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 
 ## Attendees 
 
-Attendees: Adrian, Chris H, Ali, Snoof, Michael, Mike G
+Attendees: Adrian, Chris H, Ali, Snoof, Michael (minutes), Mike G (chair)
 Apologies: None
 
 ## Actions from the last meeting
@@ -22,51 +22,55 @@ Apologies: None
 - [ ] Mike to email google groups to recruit new members to the maintenance team. Ongoing.
 - [x] Jackie to send a link to people to show us how to access more calendars. Adrian documented this on wiki given access to organisers.
 - [ ] John to check if the evening events payments are showing up in the cost of doing epic and the charts
-- [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help
+- [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help. Discussion about making a cover for the cover-stitch machine (Mike and Snoof).
 - [ ] Chris T to create physical broken labels that can be put in place on broken equipment
 
 Notes./Actions 
 
 ## TEAM UPDATES
 
-
 ### Laser
 
 #### Fiona
 
-Major safety issue with laser firing when lid open now resolved. Fiona now back in service.
-New focus stick prototype cut and in use. Will evaluate improvements with user feedback
-Still to fit spotter laser, which is a few hours work and the machine will be down whilst this is undertaken. 
+* Fiona (a laser cutter) behaving lately. 
+* Spotter laser being added to Fiona, expected online soon. 
+* Testing rotary table, software parameters need tweaking, hoping to add soon. 
+* Only issue currently is laptop used to run Lightburn using odd resolution making it hard to use - might swap laptops with Shelia (another laser cutter).
 
 #### Sheila
 
-New lid sensor switch obtained. Still to be fitted.
-Will evaluate laptop PC donated Dave Benji, as a replacement for the ailing old PC.
+* Sheila (a laser cutter) behaving.
+* Seems to be an update to Laser Cut 5.3 that works with newer Windows, Mike to test this.
+* Replacement switch for lid acquired to be added.
 
 #### Tony
 
-Had a recent alignement issue that was quickly resolved, will monitor to see how frequently this occurs.
-Issue with laser cuts stalling part way through still to be diagnosed.
+* Added new lighting to lid.
+* No other issues with Tony (a laser cutter).
 
 #### Gerald 
 
+* In dicussions with potential new owners.
+
 #### General
 
-
+* Looking at stand offs that lift the material off the bed
 
 ### Fibre Arts
 
-No updates, no one from Fibre Arts team attended meeting
+No updates.
 
 ### 3D Printing
 
-Some issues with both Ultimakers. Issues to be raised on Github
-
+* Babi and Markus (both 3D printers) both working
+* Others need investigation.
+* Creality printer printing twice as large. Jackie thinks that might be a slicer issue.
+* Need to order 3D-printer grease for some machines.
 
 ## Somebody-should issue triage
 
   * The issues are those [labelled with the `Meeting Actions` label](https://github.com/DoESLiverpool/somebody-should/issues?q=state%3Aopen%20label%3A%22Meeting%20Actions%22)
-
 
 
 ## Agenda items meeting 
