@@ -8,7 +8,7 @@ Attendees: Adrian, Chris T, Ali, Snoof, Michael, Mike G
 Apologies: None
 
 ## Actions from the last meeting
-- [ ] Post-induction emails, (Jackie)
+- [ ] Post-induction emails, blocked on Jackie and Terry meeting (Jackie)
 - [ ] Induction processes to be reviewed (Mike and Jackie)
 - [ ] Run more workshops (Everyone) [#1985](https://github.com/DoESLiverpool/somebody-should/issues/1985) (Michael Dale) proposed a CAD show-and-tell workshop. (Sanna) will be running workshops to support the Circular Arts network
 - [ ] Create events space booking document that can be used for promotion (Chris T)
