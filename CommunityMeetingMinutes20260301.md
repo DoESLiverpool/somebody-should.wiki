@@ -12,9 +12,8 @@ Apologies: None
 - [ ] Induction processes to be reviewed (Mike and Jackie)
 - [ ] Run more workshops (Everyone) [#1985](https://github.com/DoESLiverpool/somebody-should/issues/1985) Jackie ran rope making workshop. Badge making workshop didn't run due to lack of attendance - rescheduled for April. (Michael Dales) proposed a CAD show-and-tell workshop. (Sanna) will be running workshops to support the Circular Arts network.
 - [ ] Create events space booking document that can be used for promotion (Chris T)
-- [ ] Investigate tap to pay device, Neil put QR code on Seans Desk - Jackie to reprint (Jackie) https://github.com/DoESLiverpool/somebody-should/issues/2046
 - [ ] Procedure to induct event organisers (Jackie & Mike)
-- [ ] Wall of names: A number of tiles have been made by (Chris H). Ongoing.
+- [ ] Wall of names: A number of tiles have been made by (Chris H). 1/3rd complete (Mike G) to assist.
 - [ ] Future Gazing Day: This took place on 20th January. (Adrian) to capture results on wiki
 - [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. Ongoing.
 - [ ] People who make things at DoES [#1523] Neil has built a page on our website. (Jackie) to send out an email on our Google Group to find makers to populate this page
