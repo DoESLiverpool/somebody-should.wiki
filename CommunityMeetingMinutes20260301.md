@@ -20,7 +20,7 @@ Apologies: None
 - [ ] Organise a Pat test event (Mike) - estimated 29th March. In contact with Library and repair cafe teams who are interested.
 - [ ] Mike still talking to people interested in taking Gerald
 - [ ] Mike to email google groups to recruit new members to the maintenance team. Ongoing.
-- [x] Jackie to send a link to people to show us how to access more calendars. Adrian documented this on wiki.
+- [x] Jackie to send a link to people to show us how to access more calendars. Adrian documented this on wiki given access to organisers.
 - [ ] John to check if the evening events payments are showing up in the cost of doing epic and the charts
 - [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help
 - [ ] Chris T to create physical broken labels that can be put in place on broken equipment
