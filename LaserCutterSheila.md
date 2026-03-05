@@ -97,16 +97,20 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 ### Step 3: Turn on 5 minutes before use
 
 * Turn laser on 5 minutes before cutting
+    * There is a large switch sat on top of the machine that turns on power for the laser as well as it's acilliaries (chiller and air assist pump). Turn this 90 degrees clockwise to switch on power to the laser.
     * Turn key (on the right side of the machine) to start laser cutter
     * It makes a lot of noise so you'll know when it's on
     * If it beeps press `Escape` to reset
-* Place exhaust tube out of window pointing **up**
+    * Turn on the laptop next to the laser cutter. This uses the DoES standard password to login to Windows which is also shown in the top corner of the large whiteboard.
+    * Turn on the laser extrator fan before starting any laser operations (using the mains switch by the bandsaw) There is a also a label for the switch on the big whiteboard.
+    * **CLOSE THE DOOR**. The noise of the fan and cutter is distracting for those working in the main area
  
 ### Step 4: Prepare and Cut
 
 > ℹ️  **You need to do this for each cut!**
 
-* **CLOSE THE DOOR**. The noise of the fan and cutter is distracting for those working in the main area
+* On the laptop next to the laser cutter, load the software Lasercut.
+* Load any pre-prepared files using a USB drive. This must be in the Autocad .dwg format to be compatible with the Lasercut software. You may need to temporarily unplug the exteral mouse to free up a port to do this.
 * Make sure layers are in the correct order, i.e. etching before cutting
 * Make sure you have specified the correct settings for each layer:
     * Cut (follow the line) vs. Engrave (pass backwards and forwards and fire the laser inside an enclosed area)
@@ -123,7 +127,7 @@ A list of materials suitable for laser cutting and suppliers can be found on the
 * Close the lid of the laser cutter
 * Press Start to start cutting.
 * DO NOT LEAVE THE ROOM WHILE THE LASER CUTTER IS OPERATIONAL
-* You can work on your designs in the room but MUST proactively and frequently monitor the progress of the cut.
+* You can work on your designs in the room but you MUST proactively and frequently monitor the progress of the cut.
 
 **LEAVING THE ROOM WHILE THE LASER CUTTER IS OPERATIONAL / NOT MONITORING THE CUT APPROPRIATELY MAY RESULT IN YOUR ACCESS TO THE WORKSHOP BEING REVOKED**
 
@@ -180,5 +184,5 @@ Solutions to common problems are listed further down this page - if they don't h
 
 # See also
 
-* [[Gerald|LaserCutterGerald]] - the gigantic laser cutter
+* [[Princess Fiona|LaserCutterPrincessFiona]] - the big green laser cutter
 * [[Tony|LaserCutterTony]] - the massive laser cutter
