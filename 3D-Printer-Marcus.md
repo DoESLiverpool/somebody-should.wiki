@@ -17,7 +17,7 @@ The machines are good at replicating a design, but printing can take a long time
 
 # How it works
 
-You design an object using 3D modelling software, then load it into [Cura](https://ultimaker.com/software/ultimaker-cura) and export it as a G-code file. The G-code file is then transferred to the 3D printer via an SD card. You select the file (on SD card) to print using the controls on the printer, and then it starts printing the physical 3D object. It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
+You design an object using 3D modelling software, then load it into [a G-code generator for 3D printers](https://alternativeto.net/software/orca-slicer/)(Bambu Studio or Orca slicer are recommended) and export it as a G-code file. The G-code file what the printer needs in order to print the object. This goes for all printers but the transfer method varied (you can do it via wifi like how you would use a normal printer or by transfering the file to an sd card). It does this by heating filament (plastic thread) until it melts, then spits tiny blobs (like plastic pixels) iteratively, layer by layer, to build up the 3-dimensional object.
 
 You might need to control the print speed, temperature and several other factors to get the best results. Here's some settings that have worked so far:
 
@@ -68,14 +68,15 @@ See [[Materials: 3D Printer Filament]] - you'll need 1.75mm PLA, ABS, etc.
 
 ### Step 3: Convert to G-Code
 
-* [Load Cura](https://ultimaker.com/software/ultimaker-cura), then choose your printer. There isn't a file for CR-6 Max, so choose "Creality CR-6 SE" then choose "Machine Settings" and change the width, depth and height to 400mm (this only has to be done once)
+* Load your G-code generator of choice (see above), then choose your printer. There isn't a file for CR-6 Max, so choose "Creality CR-6 SE" then choose "Machine Settings" and change the width, depth and height to 400mm (this only has to be done once)
 * Note: Creality have [their own slicer](https://www.creality.com/pages/download-cr-6-max) but we haven't used this - Cura seems fine.
 * Open (STL file) or import your 3D model
-* Slice it in Cura and save the G-code file.
+* Slice it and save the G-code file.
     
 ### Step 4: Print the object
 
 * In your browser, go to [octopi.local](http://octopi.local) and log in with username doesliverpool and password bubblino.
+  * Alternatively, you could also connect to the octopi server through Bambu studio or Orca slicer (Other 3D priting software may also have that option) 
 * Upload your G-code file and click print.
 * !!! Do not touch the screen on the 3D printer while the print is in progress - it will crash. 
 
