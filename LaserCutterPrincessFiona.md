@@ -25,6 +25,8 @@ Approximately 1270mm x 900mm
 
 - You will also need to switch on the extractor fan before starting any cutting. This is located under the whiteboard by the cupboard.
 
+- If the extraction is not efficient open the small front door using the 2 grey catches to improve the airflow
+
 - There are a few other switches to check if the laser doesn't turn on immediately. There are 3 red switches on the side of the machine, as in the photograph below. These should all be turned on. 
 
 <img src="https://github.com/DoESLiverpool/somewhere-safe/blob/master/Wiki/LaserCutters/Fiona%20Side%20Switches.jpg?raw=true">
