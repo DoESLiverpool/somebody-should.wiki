@@ -26,7 +26,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-7 mailboxes and all paid!. 3 events room day bookings although one not paid for yet. Accountants fees are a large expense, currently unpaid.
+7 mailboxes and all paid! 3 events room day bookings although one not paid for yet. Accountants fees are a large expense, currently unpaid.
 
 ## Income/Outgoings
 
