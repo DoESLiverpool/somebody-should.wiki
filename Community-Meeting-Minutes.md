@@ -16,12 +16,13 @@ Each month (generally) we have a meeting for the community to come together for 
 * Any Other Business
 
 ## Next meeting
-- [[CommunityMeetingMinutes20260201]]
+- [[CommunityMeetingMinutes20260329]]
 
 ## Minutes from previous meetings
 
 ### 2026
 
+* [[CommunityMeetingMinutes20260329]]
 * [[CommunityMeetingMinutes20260301]]
 * [[CommunityMeetingMinutes20260201]]
 * [[CommunityMeetingMinutes20260104]]
