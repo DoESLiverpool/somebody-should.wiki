@@ -68,6 +68,14 @@ We then had an idea generation session where everyone checked out a handful of p
 * What stops people from staying after coming in once (through coworking, maker nights, etc.)  What about the space doesn't work for them?  Are they intimidated?  Can't use equipment?  Don't have ideas?  Need a 'better' co-working space?  etc.
 * Stock photos on website
 
+### Who are our stakeholders?
+
+![A 2 by 2 grid where people have listed some of our stakeholders; with influence level on one axis, and how interested they are on the other](https://github.com/DoESLiverpool/somewhere-safe/blob/master/FutureGazing/FutureGazing20260120-stakeholders.jpg?raw=true)
+
+### Urgency/Importance
+
+![A 2 by 2 grid listing some tasks; urgency is on one axis, and importance is on the other](https://github.com/DoESLiverpool/somewhere-safe/blob/master/FutureGazing/FutureGazing20260120-grid.jpg?raw=true)
+
 ## Group Discussion
 
 Following the idea generation session, we did a round of "dot voting": everyone reviewed the sheets of ideas, etc.; placing up to five :heavy_check_mark: votes against the ones they were interested in; and we tallied up which were the more popular.
@@ -76,3 +84,5 @@ Then those were discussed as a group.  There wasn't a lot of time left to discus
 
 * We discussed Room 29: how to make it easier for newcomers to know which desks are available or not; whether monitors are available to use; etc.  Maybe have a hack-the-space focused on those sort of topics?
 * There was talk of getting more students into the space.  Maybe approaching the societies, who are generally on Instagram.
+
+We didn't get too many things discussed in the group discussion, but people are welcome to pull items that were discussed out for follow-up conversations in a community meeting.
