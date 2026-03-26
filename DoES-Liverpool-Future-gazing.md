@@ -8,7 +8,7 @@
 
 ## Notes from Previous Sessions
 
-[[Future-Gazing-20250104]] [[Future-Gazing-20241123]] [[Future-Gazing-20241027]] [[Future-Gazing-20240929]] [[Futuregazing-2022]]
+[[Future-Gazing-20260120]] [[Future-Gazing-20250104]] [[Future-Gazing-20241123]] [[Future-Gazing-20241027]] [[Future-Gazing-20240929]] [[Futuregazing-2022]]
 [[Future-gazing-2019-07-28]] [[Future-Gazing-Notes]]
 
 ## Building Blocks
