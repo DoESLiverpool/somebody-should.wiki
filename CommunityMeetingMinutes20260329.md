@@ -5,7 +5,7 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 ## Roll call / Attendees 
 
 Attendees: 
-Apologies: None
+Apologies: Chris H
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, blocked on Jackie and Terry meeting (Jackie)
@@ -44,6 +44,7 @@ Notes./Actions
 ### Other
 
 * Wirral Makefest - Saturday 25th April 2026
+* Wall of Names- update from Chris. 9 are done I'll find some time to push this on. 
 
 ## Date of next meeting
 Sunday 3rd May 2026
