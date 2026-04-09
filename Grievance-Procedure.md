@@ -1,5 +1,5 @@
 # Community Member Grievance Procedure
-This document is designed for community members experiencing difficulties with other community members and sits alongside DoES Liverpool’s Safe Spaces Policy. Both are to be followed by organisers and directors in response to one or more incidents.
+This document is designed for community members experiencing difficulties with other community members and sits alongside DoES Liverpool’s [Safe Spaces Policy](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Safe-Spaces-Policy). Both are to be followed by organisers and directors in response to one or more incidents.
 
 Most difficulties can be settled through the normal channels of communication. We encourage and expect non-formal options to have been explored before making a complaint and where possible before a complaint becomes formal. Please refer to section 1.1
 Where this is not possible, the purpose of a community member Grievance Procedure is to provide for the orderly resolution of joint problems in a fair and open way.   Please refer to section 1.2
