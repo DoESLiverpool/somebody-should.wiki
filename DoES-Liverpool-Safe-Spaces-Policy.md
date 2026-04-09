@@ -6,7 +6,7 @@ DoES Liverpool intends to provide everyone with a harassment-free environment, r
 
 All members, guests and attendees of events should abide by the following policy at DoES Liverpool and all its online meeting places.
 
-All members should understand that they can be held liable for acts of bullying, harassment, victimisation and unlawful discrimination, and that such acts will be dealt with under DoES Liverpool’s grievance procedure, and appropriate action will be taken.
+All members should understand that they can be held liable for acts of bullying, harassment, victimisation and unlawful discrimination, and that such acts will be dealt with under DoES Liverpool’s [[grievance procedure]], and appropriate action will be taken.
 
 Further, sexual harassment can amount to a criminal matter, such as in sexual assault allegations. In addition, harassment under the [Protection from Harassment Act 1997](https://www.legislation.gov.uk/ukpga/1997/40/contents) – which is not limited to circumstances where harassment relates to a protected characteristic – is a criminal offence.
 
