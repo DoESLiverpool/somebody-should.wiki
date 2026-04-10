@@ -6,7 +6,7 @@ If you’d like to keep up to date with DoES Liverpool, find out what the commun
 
 Come and introduce yourself to the [[equipment]], [[makers]] and what is possible.  
 
-**Runs every Thursday from 7:00pm - 9:30pm and the second Saturday of every month from 10am to 5pm.**  
+**Runs every Thursday from 7:00pm - 9:30pm and the second Saturday of every month from midday to 6pm.**  
 
 **Check the [Calendar](https://doesliverpool.com/calendar/) for final confirmation.**
 
