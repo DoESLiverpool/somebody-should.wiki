@@ -71,6 +71,8 @@ Take the bobbin out, and place it on the bobbin winding post at the top right of
 
 ![](https://i.postimg.cc/Lst1wjg9/thread-guides.jpg)
 
+This [short You Tube tutorial](https://www.youtube.com/shorts/MFLvEt9ry_w?feature=share) will show you how to put the thread on the bobbin to enable it to wind on smoothly.
+
 Once you've threaded the new bobbin thread across to the bobbin, wind it around the bobbin a couple of times and pull it down past the integrated thread cutter. Next, press the bobbin gently towards the right until it clicks over. At this time, the start/pause button should be lit up in orange; if you press it, it will begin winding the bobbin. Keep an eye out; the bobbin will stop winding when it is full, but the machine will keep humming. Press start/pause to stop it, cut the thread, press the bobbin back to the left, and remove it from the post.
 
 To return the bobbin to its place in the machine, pay attention to the threading guide around the bobbin case.
