@@ -18,7 +18,7 @@ The following reflect the overall status of the finances at the end of the month
 - Circular Arts Network Funding: £3,474.87
 
 ### *Money Owed*: £448.00
-- Outstanding Invoices from this month, checked 10th February: £448.00
+- Outstanding Invoices from this month, checked 10th March: £448.00
 
 ### *Turnover Last 12 Months*: £82,767.00
 - Last 12 Months, to end of this month: £82,767.00
