@@ -1,0 +1,1 @@
+This needs the full standard page setting up, but as a start noting that it takes 100x610mm sanding belts
