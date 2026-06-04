@@ -26,7 +26,7 @@ The following reflect the overall status of the finances at the end of the month
 
 ## Notes of interest
 
-Reallocated money around the Circular Arts Network which has shown as a large income although some money had already been allocted. 6 mailboxes only 1 of which is paid for though. Also invoiced for 5 days in the events room. Large annual water rates bill had a large impact and many invoices currently unpaid.
+Reallocated money around the Circular Arts Network which has shown as a large income although some money had already been allocted. 6 mailboxes only 1 of which is paid for though. Also invoiced for 5 days in the events room. Large annual water rates bill had a large impact and also had air conditioner maintenance. Many invoices currently unpaid too.
 
 ## Income/Outgoings
 
