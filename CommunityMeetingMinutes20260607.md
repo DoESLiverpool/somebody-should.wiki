@@ -4,8 +4,8 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 
 ## Roll call / Attendees 
 
-Attendees: Michael D, Sanna, Jackie, Charlie, Ali, Adrian, Mike G (joined later)
-Apologies: Chris H
+Attendees: 
+Apologies: 
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, blocked on Jackie and Terry meeting (Jackie)
