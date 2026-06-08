@@ -21,7 +21,7 @@ No progress
 - [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking.
 No progress, Sanna arranged for some to be fixed but some feet pedals are missing? Will come back and do another half day to complete
 - [ ] People who make things at DoES [#1523] Neil has built a page on our website. (Jackie) to send out an email on our Google Group to find makers to populate this page
-No progress
+No progress (Jackie08062026 - This was done, but I must have not committed my update to the issue)
 - [ ] Organise a Pat test event (Mike)
 No progress- Lots of interest just need to pick a date "Definitely this month"
 - [x] Mike still talking to people interested in taking Gerald
