@@ -7,6 +7,7 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 
 ## Roll call / Attendees 
 Attendees: John (Chair), Adrian, Mike, Snoof, Chris(Minutes), Sanna
+
 Apologies: 
 
 ## Actions from the last meeting
