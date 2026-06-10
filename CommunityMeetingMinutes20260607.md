@@ -98,7 +98,7 @@ Bambu A1 mini getting a lot of use, there are queues on makernights. Jackie and 
 
 ### Makefest
 
-New team added 
+New team added to team updates on the agenda
 
 Event to happen on Sunday 13th Sept, in Does and Scale, spaces rented. Team are looking at raising more funding. Would like to get the fabric district involved to make it more of a festival. Mike looking at closing the street behind DoES for this.
 
