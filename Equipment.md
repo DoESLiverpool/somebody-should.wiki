@@ -53,7 +53,7 @@
 * [[3D-Printer-Eileen]] - A Bambu P1S, bed size  256mm x 256mm
 * [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
 * [[Ultimaker]] - most widely supported printer
-* [[UV-Texture-Printer-Vivi]] - A EufyMake E1 UV Texture Printer
+* [[UV‐Texture‐Printer‐Vivi]] - A EufyMake E1 UV Texture Printer
 * ~[[MakerbotCupCake]] - more of a museum piece these days~
 * Consumables: [[Materials: 3D Printer Filament]]
 
