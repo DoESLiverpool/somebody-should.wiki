@@ -1,4 +1,4 @@
-We have three laser cutters here at DoES, known as [Sophia (the Smaller)](LaserCutterSophia), [Princess Fiona](LaserCutterPrincessFiona) and [Tony (the Massive)](LaserCutterTony). 
+We have three laser cutters here at DoES, known as [Sheila (A3 size)](LaserCutterSheila), [Princess Fiona](LaserCutterPrincessFiona) and [Tony (the Massive)](LaserCutterTony). 
 
 You can [book either laser for the day or half-day](#booking) **one day at a time**. They’re easy to use, but **please read this whole section before booking or emailing us.**
 
@@ -14,20 +14,20 @@ Inductions generally occur on Saturday morning and cost £20 per person. You can
 We have some material, mostly smaller (300mm square, 3mm thick) sections of plywood and acrylic in various colours. Occassionally we have larger sheets of of mdf, but would suggest you bring your own if you want larger or unsual pieces to cut. The laser will cut most materials, including ply, mdf, acrylic, card, paper, leather, and cloth, and will etch glass. You can’t cut metal (reflects the laser) or vinyl or PVC (corrosive gases). See [[LaserMaterials]] for a list of materials suppliers.
 
 ### Laser Cutter Sizes
-Sophia is in theory A3, but the fixings holding up the bed intrude into this area, limiting the size. See [[LaserCutterSophia]] for more details on the bed size. This laser cuts ply and acrylic up to 6mm depth, but is best at 3mm or thinner.
+Sheila is around A3. See [[LaserCutterSheila]] for more details on the bed size. This laser cuts ply and acrylic up to 6mm depth, but is best at 3mm or thinner.
 
 [[LaserCutterPrincessFiona]] can be booked when you require the extra size or power. The bed size is 1,270mm by 900mm. For comparison A0 size is 841mm x 1189mm. This laser will cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet. The bed of this laser is also moveable, so can be used for cutting thicker material. 
 
 [[LaserCutterTony]] is our largest laser cutter. The bed size is approx. 1,500mm by 1000mm. This laser will also cut up to 10mm acrylic, ply, mdf and wood, but works best with 6mm or thinner sheet.
 
 ### Files and Software
-The lasers cutter Sophia runs LaserCut 5 which can be temperamental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
+Laser cutter Sheila runs LaserCut 5, which can be temperamental when importing, especially complex files. It imports .dxf files (R14 in millimeters), which can be exported from most vector or CAD programs.
 
 The other laser cutters, Princess Fiona and Tony, both run Lightburn software (http://https://lightburnsoftware.com/), which is pretty much an industry standard for laser cutting and is very capable. This software is installed on the associated PC's for the lasers and is very flexible in the type of files it can import and use.
 
 We recommend Inkscape (http://inkscape.org) as a free, opensource vector editing program - export as .dxf for LaserCut 5, .dxf or .svg for Lightburn. More information about using Inkscape for preparing Laser Cutter files can be found at [[LaserCutterInkscape]].
 
-You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]] if you want to use Illustrator files with Sophia. Lightburn can read Illustrator files directly.
+You can also use Adobe Illustrator, one of our members has written a short guide for exporting files here [[LaserCutterIllustrator]] if you want to use Illustrator files with Sheila. Lightburn can read Illustrator files directly.
 
 ### Booking
 The laser cutters are a shared resource, so to stop the laser being booked up for long periods, you may only book the next time you want to come in. If you’d like more days, you can book further sessions once you’ve had your current session.
