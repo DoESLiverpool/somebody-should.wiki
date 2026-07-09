@@ -1,9 +1,9 @@
-![Photo of a A1 Mini 3D printer](https://csm.bblcdn.com/hub/16d9c6f7f8c44fd1bc3ba3c4e67e1764.jpg)
+![Photo of a BambuLab P1S 3D printer](https://csm.bblcdn.com/hub/16d9c6f7f8c44fd1bc3ba3c4e67e1764.jpg)
 <p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#maintenance">Maintenance</a></p>
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 -- | -- | -- | -- | -- | -- | --
-"Bambi" | Bambu Lab | A1 mini | Workshop | online | Tool: 3D Printer - Bambu A1 Mini - Bambi | Active
+"Eileen" | Bambu Lab | P1S | Workshop | online | [Tool: 3D Printer - Bambu P1S - Eileen](https://github.com/DoESLiverpool/somebody-should/issues?q=state%3Aopen%20label%3A%22Tool%3A%203D%20Printer%20-%20Bambu%20P1S%20-%20Eileen%22) | Active
 
 
 <div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/Bambu-A1-Mini-3D-printer-Bambi#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
