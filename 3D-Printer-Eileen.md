@@ -1,4 +1,4 @@
-![Photo of a BambuLab P1S 3D printer](https://csm.bblcdn.com/hub/16d9c6f7f8c44fd1bc3ba3c4e67e1764.jpg)
+![Photo of a BambuLab P1S 3D printer]()
 <p>Quick links: <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Eileen/#using-the-machine">Usage</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Eileen#troubleshooting">Troubleshooting</a> • <a class="internal present" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Eileen#maintenance">Maintenance</a></p>
 
 Nickname | Make | Model | Where | Manual | Issue Tracker | Status
@@ -8,12 +8,12 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 
 <div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Eileen#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 
-Bambu Lab P1S is a fully enclosed 3D printer with fans and carbon filters for advanced filaments and odor reduction. Perfect for printing ABS and other high-temp filaments.
+Bambu Lab P1S is a fully enclosed 3D printer with fans and carbon filters for advanced filaments and odor reduction. Perfect for printing ABS and other high-temp filaments. On loan from Mike Gorman.
 
 <li>
-<strong>Build volume:</strong> 180 x 180 x 180 mm</li>
+<strong>Build volume:</strong> 256 x 256 x 256 mm</li>
 <li>
-<strong>Layer thickness:</strong> 0.08 - 0.28mm</li>
+<strong>Layer thickness:</strong> 0.05 - 0.35mm</li>
 <li>
 <strong>Max hot end temp:</strong> 300 °C</li>
 <li>
