@@ -8,7 +8,7 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 
 <div class="markdown-heading"><h1 class="heading-element">Specifications</h1><a id="user-content-specifications" class="anchor" aria-label="Permalink: Specifications" href="https://github.com/DoESLiverpool/somebody-should/wiki/3D-Printer-Eileen#specifications"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></div><ul>
 
-Bambu Lab P1S is a fully enclosed 3D printer with fans and carbon filters for advanced filaments and odor reduction. Perfect for printing ABS and other high-temp filaments. On loan from Mike Gorman.
+The Bambu Lab P1S is a fully enclosed 3D printer with fans and carbon filters for advanced filaments and odor reduction. Perfect for printing ABS and other high-temp filaments. On loan from Mike Gorman.
 
 <li>
 <strong>Build volume:</strong> 256 x 256 x 256 mm</li>
