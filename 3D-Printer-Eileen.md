@@ -87,7 +87,7 @@ distance.</p>
 <p>If the machine is broken or needs maintenance, create an issue in the issue tracker (link in Troubleshooting above)</p>
 </li>
 <li>
-<p>Label the issue: Tool: 3D Printer - Bambu A1 Mini - Bambi</p>
+<p>Label the issue: Tool: 3D Printer - Bambu P1S - Eileen</p>
 </li>
 <li>
 <p>If broken, add a Broken label (this triggers various systems to flag the machine unavailable)</p>
