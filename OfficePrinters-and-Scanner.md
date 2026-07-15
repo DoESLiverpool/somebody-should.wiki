@@ -6,7 +6,7 @@
 
 This printer is located in the main space near the heat presses.
 
-Requires a _wired_ network connection, or USB connection. Is not wireless.
+Requires a _wired_ network connection, or USB connection. Is not wireless.  It often complains about a paper jam and instructs you to open the front to investigate; usually the jam is actually at the back, although you still have to open the front after clearing the jam to satisfy the printer that you've followed its instructions.
 
 Purchased as part of [Issue#230](https://github.com/DoESLiverpool/somebody-should/issues/230).
 
