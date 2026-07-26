@@ -59,3 +59,10 @@ The testing process for Sonoffs is:
    * there is no weight suspended just on the cables
 2. Test as an extension for RPE (which should be low) and Rinsulation (which should be high) and it must fail on the polarity test (because the live connection will be disconnected).  If the polarity test passes, that will be a FAIL for the Sonoff.
 3. Test as a Class II device
+
+### PAT Testing Workshop
+
+In July 2026, Mike Gorman presented two workshops on an Introduction to PAT Testing. The presentation from these workshops is linked below.
+
+[events/PAT Testing Workshop 25JUL2026.odp
+](https://github.com/DoESLiverpool/somewhere-safe/blob/master/events/PAT%20Testing%20Workshop%2025JUL2026.odp)
