@@ -64,5 +64,5 @@ The testing process for Sonoffs is:
 
 In July 2026, Mike Gorman presented two workshops on an Introduction to PAT Testing. The presentation from these workshops is linked below.
 
-[events/PAT Testing Workshop 25JUL2026.odp
+[PAT Testing Workshop 25JUL2026.odp
 ](https://github.com/DoESLiverpool/somewhere-safe/blob/master/events/PAT%20Testing%20Workshop%2025JUL2026.odp)
