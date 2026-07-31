@@ -3,7 +3,7 @@ See here for the full list of [[Community Meeting Minutes|Community-Meeting-Minu
 ## [Link to join remotely](https://meet.jit.si/DoESLiverpoolCommunityMeeting)
 
 ## Roll call / Attendees
-Attendees: [Jackie](https://github.com/JackiePease), [Michael D](https://github.com/mdales/) (chair/minutes), [Adrian](https://github.com/amcewen) (minutes), [Mike G](https://github.com/magman2112), Kris, Sarah, Chris H, Chris T, Omar, Nathan, Sanna, Neil, Eric, Ali
+Attendees: [Jackie](https://github.com/JackiePease), [Michael D](https://github.com/mdales/) (chair/minutes), [Adrian](https://github.com/amcewen) (minutes), [Mike G](https://github.com/magman2112), Kris, Sarah, Chris H, Chris T, Omar, Nathan, Sanna, Neil, Eric, Ali, Martin
 
 Notes/summary of the discussion at the "reinvigoration/financial planning" meeting, that we had to start working out our plan to stabilize DoES' finances.
 
