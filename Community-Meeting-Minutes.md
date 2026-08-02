@@ -23,6 +23,7 @@ Each month (generally) we have a meeting for the community to come together for 
 ### 2026
 
 * [[CommunityMeetingMinutes20260729]] (extra meeting to discuss plans/finances)
+* [[CommunityMeetingMinutes20260705]]
 * [[CommunityMeetingMinutes20260607]]
 * [[CommunityMeetingMinutes20260503]]
 * [[CommunityMeetingMinutes20260329]]
