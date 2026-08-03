@@ -19,7 +19,7 @@ Attendees:
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, Jackie to arrange a meeting (Jackie)
-Jackie asked Dion to help, currently waiting for a response
+Jackie asked Dionne to help, currently waiting for a response
 - [ ] Induction processes to be reviewed (Mike and Jackie)
 No progress
 - [ ] Create events space booking document that can be used for promotion (Chris T)
