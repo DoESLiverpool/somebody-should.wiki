@@ -19,36 +19,36 @@ Attendees:
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, Jackie to arrange a meeting (Jackie)
-Jackie asked Dionne to help, currently waiting for a response
+    - Jackie asked Dionne to help, currently waiting for a response
 - [ ] Induction processes to be reviewed (Mike and Jackie)
-No progress
+    - No progress
 - [ ] Create events space booking document that can be used for promotion (Chris T)
-No movement. It was noted that the event space tidy-up is nearly done so someone (unspecifed) should take photos.
+    - No movement. It was noted that the event space tidy-up is nearly done so someone (unspecifed) should take photos.
 - [ ] Procedure to induct event organisers (Jackie & Mike)
-Kris has made a check list for the room in terms of cleaning and use. Will make some physical posters also.
-- [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. (Sanna)
-Sanna to schedule with Emma on fibre arts teams. Not all machines are named yet - audit required. Adrian's Mum has donated another sewing machine.
+    - Kris has made a check list for the room in terms of cleaning and use. Will make some physical posters also.
+- [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. (Fibre Arts Team)
+    - Sanna to schedule with Emma on fibre arts teams. Not all machines are named yet - audit required. Adrian's Mum has donated another sewing machine.
 - [x] Organise a Pat test event (Mike).
-Completed. Presentation put on wiki. Perhaps do more in future, but consider this as closed.
+    - Completed. Presentation put on wiki. Perhaps do more in future, but consider this as closed.
 - [ ] Need to do more PAT testing, which can be done as part of hack the space (Mike G)
-New item to be tracked here. #1860
+    - New item to be tracked here. #1860
 - [ ] Mike to email google groups to recruit new members to the laser maintenance team. (Mike G)
-Mike G has had no replies for date, so will pick one and set up the event.
+    - Mike G has had no replies for date, so will pick one and set up the event.
 - [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help. (Michael D and Snoof).
-Posters are up, hard to know what effect they are having. No progress on photos.
+    - Posters are up, hard to know what effect they are having. No progress on photos.
 - [ ] Chris T to create physical broken labels that can be put in place on broken equipment
-No progress. Chris T looking at 3D-printing a label. Chris asked how many labels needed, Adrian pointed out you can look at the broken tag in the DoES Liverpool somebody should issues.
+    - No progress. Chris T looking at 3D-printing a label. Chris asked how many labels needed, Adrian pointed out you can look at the broken tag in the DoES Liverpool somebody should issues.
 - [ ] Adrian to ask on the Google Group if anyone wants to design a flyer
-Adrian has asked, and the responses so far suggested AI, but given we have no wording and we want to attract creatives and designers who generally are displaced by using AI for such things it probably isn't the right answer here. Kris offered to help lay it out on Canva, but there is a concern with ongoing maintenance of that. Sanna offered to work with Kris to come out with this. Adrian has sent out details with what bits already exist for this. Mike G flags it needs to be ready before Makefest. Chris T suggested using QR code with redirect to let us track success. Action is with Kris and Sanna.
+    - Adrian has asked, and the responses so far suggested AI, but given we have no wording and we want to attract creatives and designers who generally are displaced by using AI for such things it probably isn't the right answer here. Kris offered to help lay it out on Canva, but there is a concern with ongoing maintenance of that. Sanna offered to work with Kris to come out with this. Adrian has sent out details with what bits already exist for this. Mike G flags it needs to be ready before Makefest. Chris T suggested using QR code with redirect to let us track success. Action is with Kris and Sanna.
 - [ ] Add cleaning bed to laser induction spreadsheet/form and tell Darren (Jackie)
-No progress
+    - No progress
 - [ ] Ask Powei at Eufy about sponsoring a children's event (Jackie)
-Jackie spoke to Powei, going to do a regular event.
+    - Jackie spoke to Powei, going to do a regular event.
 - [x] Pull together a meeting for community engagement on donation (see finances) (Adrian)
-Was on Wednesday 29th.
+    - Was on Wednesday 29th.
 - [x] Follow up on group discussion with updated finances (John)
 - [ ] Review DoES income and usage to work out if overall charitable status would be of benefit to space sustainability (John, but other help would be appreciated).
-John has done some looking, but nothing conclusive.
+    - John has done some looking, but nothing conclusive.
 
 ## TEAM UPDATES
 
@@ -56,11 +56,11 @@ John has done some looking, but nothing conclusive.
 
 Mike G provided update:
 
-Fione: Mike has been looking into improving kerf performance on Fiona adjusting the focus distance.
+Fiona: Mike has been looking into improving kerf performance on Fiona adjusting the focus distance.
 
 No other issues on others.
 
-Mike as picked up some fire detectors for use with the lasers.
+Mike has picked up some fire detectors for use with the lasers.
 
 ### Fibre Arts
 
@@ -84,7 +84,7 @@ Still thinking of getting another A1-mini given success of first one.
 
 Jackie applied for funding from local councillor, which has initial approval, so the paperwork for that needs to be filled in, but looking likely. Date still fixed at 13th September. Will take place in the Tapestry building, but not inside DoES itself due to security concerns. Specific tours might be organised if volunteers can be found.
 
-Makfest be at Scale and Fabric Studios, despite transition in who runs those spaces - landlord still happy for the event to go ahead.  Jackie looking into insurance for the event with the DoES insurance provider.
+Makfest will be at Scale and Fabric Studios, despite transition in who runs those spaces - landlord still happy for the event to go ahead.  Jackie looking into insurance for the event with the DoES insurance provider.
 
 Unlike previous Makefests, where DoES has run a collective stand, this time individuals from DoES will be encouraged to apply to have their own stand. The [call is here](https://liverpoolmakefest.org/2026/07/2026-call-for-makers/).
 
@@ -116,11 +116,11 @@ Happened 29th Wednesday - [minutes by Adrian are here](https://github.com/DoESLi
 
 Michael asked does Adrian/John have what they think the benefactor needs, Adrian felt they had a list of actions that had names on them from the meeting.
 
-John notes if DoES put prices upm then we'd need to be VAT registered, as the additional income will take us over the VAT threshold. VAT would be partially absorbed by DoES reclaiming VAT on its expenses (sans rates and wages) - though might still mean a higher than inflation rise for members. Discussion on making it automatic every year that prices increase in April.
+John notes if DoES put prices up then we'd need to be VAT registered, as the additional income will take us over the VAT threshold. VAT would be partially absorbed by DoES reclaiming VAT on its expenses (sans rates and wages) - though might still mean a higher than inflation rise for members. Discussion on making it automatic every year that prices increase in April.
 
 Aim would be to update on October 1st, then in April ever year. Need to be transparent - show how it is linked to costs. There was a discussion about should it be linked to inflation or DoES costs, and the concensus to DoES actual costs.
 
-Community discussion for review if we get to a point where income becomes more than what is needed to meet outgoings - do we lower prices or invest in  DoES's capacity.
+Community discussion for review if we get to a point where income becomes more than what is needed to meet outgoings - do we lower prices or invest in DoES's capacity.
 
 John highlighted the Liverpool Tool Library sliding scale of payments as another possible way of structuring membership.
 
