@@ -16,7 +16,6 @@ Attendees:
 * Sanna
 * Nathan
 
-Apologies:
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, Jackie to arrange a meeting (Jackie)
