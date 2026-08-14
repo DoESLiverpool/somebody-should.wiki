@@ -6,8 +6,6 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 --- | --- | --- | --- | --- | --- | ---
 "Vivi" | eufyMake | E1 | [Workshop](Workshop) | [eufyMake support](https://service.eufymake.com/product-description/a08J10000018M9hIAE) | [Issue Tracker](https://github.com/DoESLiverpool/somebody-should/issues?q=state%3Aopen%20label%3A%22Tool%3A%20eufyMake%20E1%20UV%20Texture%20Printer%20-%20Vivi%22) | Active
 
-[Workshop Safety](Workshop-Safety)
-
 # About
 
 Vivi is DoES Liverpool's eufyMake E1 desktop UV printer.
