@@ -108,7 +108,7 @@ If you're not sure, ask before putting it in the machine.
 
 We've had issues with substrates that warp when exposed to the hot UV resin, which is hot. Materials like PLA and thin acrylic work ok with flat prints, but warp when relief printing. As well as dragging resin across the surface of the print, this can cause damage to the print heads. Don't use PLA or PETG except with flat prints. Acrylic 5mm thick or greater is recommended by eufy.
 
-#Attachments
+# Attachments
 
 The printer has a [UV DTF Laminating Machine](https://service.eufymake.com/product-description/a08J1000000YmMcIAK) for producing stickers (useful for surfaces that can't fit in the machine) and a [Rotary Printing Attachment](https://service.eufymake.com/product-description/a08e200000F00CIAAZ) for printing on cylindrical surfaces. Links are to the eufy site for manuals and videos.
 
