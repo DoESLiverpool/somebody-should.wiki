@@ -8,7 +8,7 @@ Nickname | Make | Model | Where | Manual | Issue Tracker | Status
 
 # About
 
-Vivi is DoES Liverpool's eufyMake E1 desktop UV printer.
+Vivi is DoES Liverpool's eufyMake E1 desktop UV printer. We have it on 12 months loan from eufy (started April 2026).
 
 Unlike a conventional printer, Vivi jets UV-curable ink directly onto suitable objects. It can print full-colour artwork and can build up the ink in multiple layers to produce raised, tactile 3D textures.
 
@@ -106,7 +106,11 @@ Before starting, consider:
 
 If you're not sure, ask before putting it in the machine.
 
-We've had issue with materials that warp when exposed to the UV resin, which is hot. Materials like PLA and thin acrylic work ok with flat prints, but warp when relief printing. As well as dragging resin across the surface of the print, this can cause damage to the print heads. Don't use PLA or PETG except with flat prints. Acrylic 5mm thick or greater is recommended by eufy.
+We've had issues with substrates that warp when exposed to the hot UV resin, which is hot. Materials like PLA and thin acrylic work ok with flat prints, but warp when relief printing. As well as dragging resin across the surface of the print, this can cause damage to the print heads. Don't use PLA or PETG except with flat prints. Acrylic 5mm thick or greater is recommended by eufy.
+
+#Attachments
+
+The printer has a [UV DTF Laminating Machine](https://service.eufymake.com/product-description/a08J1000000YmMcIAK) for producing stickers (useful for surfaces that can't fit in the machine) and a [Rotary Printing Attachment](https://service.eufymake.com/product-description/a08e200000F00CIAAZ) for printing on cylindrical surfaces. Links are to the eufy site for manuals and videos.
 
 # Power
 
