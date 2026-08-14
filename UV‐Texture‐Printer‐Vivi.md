@@ -110,7 +110,9 @@ We've had issue with materials that warp when exposed to the UV resin, which is 
 
 # Power
 
-Please don't switch the printer off when you've finished using it. Vivi performs automatic maintenance/cleaning routines to keep the print heads in good condition, so, when it's not being used, it should normally remain connected to mains power and in its low-power idle state. 
+There is a small button at the bottom of one of the short sides of the printer. This is red when the printer is in sleep mode. Press it to wake the printer up - it may take a few seconds for it to turn green so that the printer can be used. 
+
+Please don't switch the printer off when you've finished using it. It performs automatic maintenance/cleaning routines to keep the print heads in good condition, so, when it's not being used, it should normally remain connected to mains power and in its low-power idle state. 
 
 Don't unplug it unless a DoES organiser specifically tells you to (if the printer is not showing as connected in the studio software, then this can be fixed by power cycling the printer, but only leave off for 10 seconds).
 
