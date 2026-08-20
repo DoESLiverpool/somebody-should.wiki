@@ -104,6 +104,9 @@
 * [Parking advice](https://github.com/DoESLiverpool/somewhere-safe/blob/master/Parking/ParkingAdvice.md) and how to get here
 * [[Waste, recycling and cleaning up]]: Vacuum cleaner, bin bags, scraps
 * [[Pull-up banner]]: Pull up banner/stand for use at events
+* [DoES Nix](https://github.com/DoESLiverpool/nixcfgs/tree/master/hosts/doesnix#what-is-it): A Samba share named that is accessible via the 'network' tab of the file manager on most operating systems and a Mosquitto MQTT Broker broadcasting on mDNS at mqtt.local. Can be used for much more in the future.
+
+
 
 ### Wishlist
  * _[[Hot air rework station]] - work in progress
