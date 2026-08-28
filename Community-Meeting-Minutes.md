@@ -16,7 +16,7 @@ Each month (generally) we have a meeting for the community to come together for 
 * Any Other Business
 
 ## Next meeting
-- [[CommunityMeetingMinutes20260802]]
+- [[CommunityMeetingMinutes20260908]]
 
 ## Minutes from previous meetings
 
