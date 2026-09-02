@@ -86,12 +86,13 @@ What requires induction:
 
 ### Fibre arts room
 
-    * Workbench
-    * Tooling:
-        * Sewing machines
-        * Sewing kits
-        * CNC Embroidery machine
-        * ?
+* Workbench
+* Tooling:
+  * Sewing machines - induction required?
+  * Sewing kits
+  * CNC Embroidery machine - induction required?
+  * ?
+
 ### Dinky
 
 Small meeting room.
