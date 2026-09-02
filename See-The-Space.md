@@ -1,0 +1,112 @@
+# See the space
+
+This document is a rough guide for those doing the *See The Space* tour at DoES Liverpool.
+
+The idea is to have a tour that lasts about half an hour tops with questions after that if still interested (so session will run for an hour). The aim is to give intereted people an introduction to what the space has to offer in a time when it isn't super busy - differentiating it from maker night.
+
+## High level things to explain to visitors
+
+This is the main points to hit. You can't cover everything about DoES, there will not be time for this
+
+* Show people both sides of DoES
+    * Makerspace
+    * Co-working space
+* Explain ethos
+    * Community ran space
+        * Built for the community by the community
+        * Includes maintenance and cleaning
+    * Mixes both work and fun
+* Costs
+    * Various memberships that depend on what you want
+* Access
+    * Key fob that gives you access
+    * Induction required on many machines
+* Non building things
+    * Google group
+    * Community meeting once a month
+    * Maker nights
+    * Make the space
+
+We can also be up front about what it isn't:
+
+* Not good for (yet - if the community makes it happen it can shift potentially)
+    * Metalwork/welding
+    * Woodwork
+    * Glasswork
+    * High voltage electronics?
+
+## Facilities to show, in rough order
+
+Route: door, then clockwise around edge:
+
+* 3D-printers
+* Printers / heat press
+* CNC room
+* Vacuum formers
+* Laser cutters
+* Eufymake
+* Electronics
+* Storage - what is the deal?
+* Fibre arts room
+* Mail
+* Dinky
+* Coworking space
+* More printers
+* Chat area
+* Kitchen
+* Examples of what was made with the things we’ve seen
+* Event space
+
+## Details per area
+
+### Main space
+
+Co-working space for those doing physical rather than digital creation.
+
+How do people learn about equipment in here?
+* Wiki?
+* Maker night
+* Mailing list?
+
+What requires induction:
+
+* 3D printing
+
+### Laser cutter room
+
+* Laser cutters (induction required)
+* ?
+
+### CNC room
+
+* CNC router (induction required)
+* ?
+
+### Fibre arts room
+
+    * Workbench
+    * Tooling:
+        * Sewing machines
+        * Sewing kits
+        * CNC Embroidery machine
+        * ?
+### Dinky
+
+Small meeting room.
+
+How do people book it?
+
+### Coworking space
+
+Desks more focussed on quiet/digital work
+
+
+### Kitchen
+
+* Coffee and tea included
+* Community cleaning
+
+
+### Event space (finish here ideally - to discuss the memberships/non-building things)
+* How can book?
+* Costs?
