@@ -59,7 +59,7 @@ Route: door, then clockwise around edge:
 
 Q: What is the next action for those interested? Shall we say come to a maker night? Shall we say sign up here? Shall we point them at an induction sign up form?
 
-## Details per area
+## Details per area
 
 ### Main space
 
