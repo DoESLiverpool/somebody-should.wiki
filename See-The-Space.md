@@ -66,38 +66,55 @@ Q: What is the next action for those interested? Shall we say come to a maker ni
 Co-working space for those doing physical rather than digital creation.
 
 How do people learn about equipment in here?
-* Wiki?
+* Wiki
 * Maker night
 * Mailing list?
 
 What requires induction:
 
 * 3D printing
+* CNC router
+* Laser cutters
+* UV texture printer
 
 ### Laser cutter room
 
 * Laser cutters (induction required)
-* ?
+* Large bandsaw
 
 ### CNC room
 
 * CNC router (induction required)
-* ?
+* Small bandsaw
+* Pillar drill
+* Scroll saw
+* Power tools (e.g. sanders, drills)
 
 ### Fibre arts room
 
 * Workbench
 * Tooling:
-  * Sewing machines - induction required?
+  * Sewing machines
+  * Overlockers
   * Sewing kits
-  * CNC Embroidery machine - induction required?
-  * ?
+  * CNC Embroidery machine
+  * Industrial sewing machine
+  * Cover stitch
+  * Irons and ironing board
+  * 42" printer
+  * Large paper trimmer
+  * Some wearable tech stuff
+
+These need inductions: 
+ * Industrial sewing machine
+ * Cover stitch
+ * Embroidery machine
 
 ### Dinky
 
 Small meeting room.
 
-How do people book it?
+Book here: [[text](https://newdinky.youcanbook.me/)](https://newdinky.youcanbook.me/)
 
 ### Coworking space
 
@@ -108,8 +125,10 @@ Desks more focussed on quiet/digital work
 
 * Coffee and tea included
 * Community cleaning
+* Fridge freezer, microwave, dishwasher
 
 
 ### Event space (finish here ideally - to discuss the memberships/non-building things)
-* How can book?
-* Costs?
+* How can book? Email hello@doesliverpool.com
+* https://doesliverpool.com/services/host-your-own-events/
+* £120 per day, £42 evening, sometimes free or negotiable for community groups, pay per person for small groups 
