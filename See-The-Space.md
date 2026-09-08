@@ -114,7 +114,7 @@ These need inductions:
 
 Small meeting room.
 
-Book here: [[text](https://newdinky.youcanbook.me/)](https://newdinky.youcanbook.me/)
+Book here: [https://newdinky.youcanbook.me/](https://newdinky.youcanbook.me/)
 
 ### Coworking space
 
