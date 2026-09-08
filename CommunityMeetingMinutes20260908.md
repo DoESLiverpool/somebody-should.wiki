@@ -12,6 +12,7 @@ Attendees:
 * Kris
 * Sanna
 * Jackie
+* Sarah (joined part-way through)
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, Jackie to arrange a meeting (Jackie)
@@ -36,7 +37,7 @@ Attendees:
 - [ ] Chris T to create physical broken labels that can be put in place on broken equipment
   * Initial ideation underway (Chris T has thought about it but not moved forward on it yet)
 - [x] Design a flyer (Kris and Sanna)
-  * Omar has done a design, there's been some 
+  * Omar has done a design, there's been some feedback from Sanna, Chris and Adrian; and 1000 were ordered today.
 - [ ] Add cleaning bed to laser induction spreadsheet/form and tell Darran (Jackie)
   * Jackie hasn't told Darran yet.
 - [ ] Ask Powei at Eufy about sponsoring a children's event (Jackie)
