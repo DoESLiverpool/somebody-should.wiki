@@ -121,11 +121,11 @@ In tidying Room29, a standing desk mechanism was found.  Kris is going to list i
 #### Events & Workshops
 
 * Jackie will be looking at the wearables workshop after Makefest
-* There's an option for some DoES staff/volunteers to go on a 3D printer training course.  You'd get to know Fusion 360, but also get a free 3D printer.
+* There's an option for some DoES staff/volunteers to go on a 3D printer training course.  You'd get to know Fusion 360, but also get a free 3D printer. Jackie to get in  touch with the company providing this to agree for DoES to take part.
 * Jackie and Mike ran a couple of Eufymake events last month (which we'll get a payment for); they were enjoyed by attendees.
 * Plan for another Eufymake this month
 * Omar is still planning to run 3D printer workshop, but couldn't make it this evening.
-* There's been some progress on improving storage, etc. for the Events Space.  [ACTION] Kris to investigate blinds in the Events Space (with the kitchen windows)
+* There's been some progress on improving storage, etc. for the Events Space.  [ACTION] Kris to investigate blinds in the Events Space (with the kitchen windows) [ACTION] Jackie to get prices from Solarshade.
 * Omar hasn't forgotten running a 3D printer workshop, but couldn't make the meeting to discuss further
 * Michael is running the first See the Space session on 29th September.  There's a proposed script on the wiki, please review :grin: 
 
@@ -133,8 +133,8 @@ In tidying Room29, a standing desk mechanism was found.  Kris is going to list i
 * Chris T has bought a blue-roll dispenser.  Proposal is to put it on the wall next to the bin, and see how it goes.
 * Kris has bought a mop.  Pads are in the bin-bags drawer.
 * Sarah has a toilet seat ready to fit to the accessible toilet.
-* Kris has tidied/cleaned the cleaning cupboard.  The Henry hoover has a new head (that doesn't tear the floor)
-* The outside bin space has moved to the space nearest to the glass doors, and it no longer has a code on the door.
+* Kris has tidied/cleaned the cleaning cupboard.  The Henry hoover has a new head (that doesn't tear the floor). 
+* Jackie reported that the outside bin space has moved to the space nearest to the glass doors, and it doesn't have a code on the door.
 
 ## Date of next meeting
 
