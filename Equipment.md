@@ -51,11 +51,14 @@
 3D printers:
 * [[Bambu-A1-Mini-3D-printer-April]] - A Bambu A1 Mini, bed size 180mm x 180mm.
 * [[Bambu-A1-Mini-3D-printer-Bambi]] - A Bambu A1 Mini, bed size 180mm x 180mm.
-* [[3D-Printer-Eileen]] - A Bambu P1S, bed size  256mm x 256mm
-* [[3D-Printer-Marcus]] A Creality CR 6 Max with 400mm x 400mm bed size
-* [[Ultimaker]] - most widely supported printer
-* [[UV‐Texture‐Printer‐Vivi]] - A EufyMake E1 UV Texture Printer
-* ~[[MakerbotCupCake]] - more of a museum piece these days~
+* [[Bambu-A1-Mini-3D-printer-Metis]] - A Bambu A1 Mini, bed size 180mm x 180mm.
+* [[Bambu‐A1‐3D‐printer‐Daedalus]] - A Bambu A1 with AMS, bed size 256mm x 256mm.
+* [[3D-Printer-Eileen]] - A Bambu P1S, bed size 256mm x 256mm.
+* [[Bambu‐P1S‐3D‐printer‐Erebus]] - A Bambu P1S with AMS 2 Pro, bed size 256mm x 256mm.
+* [[3D-Printer-Marcus]] - A Creality CR 6 Max with 400mm x 400mm bed size.
+* [[Ultimaker]] - Most widely supported printer.
+* [[UV‐Texture‐Printer‐Vivi]] - A EufyMake E1 UV Texture Printer.
+* ~[[MakerbotCupCake]] - More of a museum piece these days~
 * Consumables: [[Materials: 3D Printer Filament]]
 
 ### Electronics (making and measuring)
