@@ -1,7 +1,7 @@
 ☝️ Filter all pages above!<br>
 (Full search available on the top of page)
 
-WiFi: DoES Liverpool, password: `decafbad00`
+WiFi: DoESLiverpool, password: `decafbad00`
 
 * [Wiki Home](Home)
 * Making
