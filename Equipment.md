@@ -51,7 +51,7 @@
 3D printers:
 * [[Bambu-A1-Mini-3D-printer-April]] - A Bambu A1 Mini, bed size 180mm x 180mm.
 * [[Bambu-A1-Mini-3D-printer-Bambi]] - A Bambu A1 Mini, bed size 180mm x 180mm.
-* [[Bambu-A1-Mini-3D-printer-Metis]] - A Bambu A1 Mini, bed size 180mm x 180mm.
+* [[Bambu‐A1‐Mini‐3D‐printer‐Metis]] - A Bambu A1 Mini, bed size 180mm x 180mm.
 * [[Bambu‐A1‐3D‐printer‐Daedalus]] - A Bambu A1 with AMS, bed size 256mm x 256mm.
 * [[3D-Printer-Eileen]] - A Bambu P1S, bed size 256mm x 256mm.
 * [[Bambu‐P1S‐3D‐printer‐Erebus]] - A Bambu P1S with AMS 2 Pro, bed size 256mm x 256mm.
