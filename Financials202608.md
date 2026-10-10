@@ -44,7 +44,7 @@ Just one relatively small unexpected expense from an electrician's visit. 16 mai
 
 ### less Admin Expenses: £6,606
 - Office Costs: £3,345
-    * Electricity (June usage): £428.52
+    * Electricity (July usage): £428.52
 - Rent: £2,610
 - Computer Software: £311
 - Internet & Telephone: £218
