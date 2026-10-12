@@ -16,7 +16,7 @@ Attendees:
 
 ## Actions from the last meeting
 - [ ] Post-induction emails, Jackie to arrange a meeting (Jackie)
-  * Had a meeting with Dionne, they've come up with a wording to put on the end of emails (Jackie has set up her signature on there)
+  * Had a meeting with Dionne, they've come up with a wording to put on the end of emails
   * Jackie's asked Neil to update the github instructions location on the website so it's easier to find.
   * It still need to be added it to the other inductions (it's already on the laser-cutter one)
   * [ACTION] Mike to create an issue to check/set up induction forms for other machines that would need it
