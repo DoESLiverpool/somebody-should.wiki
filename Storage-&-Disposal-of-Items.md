@@ -1,12 +1,11 @@
+# DoES Notice of Disposal (D-NOD) Process
+If you find an item which you don't believe should be in DoES Liverpool, you should follow the below process.
 
-[This is a placeholder at present]
+The labels to be attached to items are...
+* [A4 Format](https://raw.githubusercontent.com/DoESLiverpool/somewhere-safe/refs/heads/master/Notices/DoES%20Notice%20Of%20Disposal%20(A4).pdf)
+* [A3 Format](https://raw.githubusercontent.com/DoESLiverpool/somewhere-safe/refs/heads/master/Notices/DoES%20Notice%20Of%20Disposal%20(A3).pdf)
 
-# DoES Liverpool is moving premises in the near future.
-
-A wide variety of items have accumulated at DoES over the years and it is going to be a challenge, and indeed incur costs, to move everything to the new location.
-
-As such we are attempting to identify ownership of all boxes and equipment currently stored at DoES to determine what is unwanted and can be disposed of, what can be returned to its owners, and what needs to be transferred.
-
-We have adopted a procedure of placing a D-NOD (DoES Notice of Disposal) on items of which the provenance is unknown. If you see a D-NOD sticker on your item please remove it, or write your contact details on the D-NOD and indicate to an organiser your preference regarding transferral to the new premises.
+## Flow Diagram
+![DoES Notice of Disposal flow diagram](https://raw.githubusercontent.com/DoESLiverpool/somewhere-safe/refs/heads/master/Notices/D-NOD%20process.svg)
 
 
