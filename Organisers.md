@@ -8,7 +8,6 @@ The following is a general list of tasks that Organisers do:
 
 A DoES Liverpool Organiser MAY:
 * Respond to hello@doesliverpool.com emails
-    * This requires an account on the SupportBee CRM system
 * Answer the phone to visitors/enquiries (more often than typical members)
 * Be on the organisers private mailing list
 * Be on the organisers WhatsApp group
