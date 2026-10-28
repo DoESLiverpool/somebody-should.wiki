@@ -29,7 +29,7 @@ Attendees:
 - [ ] Procedure to induct event organisers (Jackie & Mike)
     - Asking about insurance cover for events of non-members.
 - [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. (Fibre Arts Team)
-- [ ] Need to do more PAT testing, which can be done as part of hack the space (Mike G) #1860
+- [ ] Need to do more PAT testing, which can be done as part of hack the space (Mike G) [Ticket](https://github.com/DoESLiverpool/somebody-should/issues/1860)
     Hack the space is that Saturday?
 - [x] Mike to email google groups to recruit new members to the laser maintenance team. (Mike G)
     Last Saturday was first training course on laser maintenance. Mike to try schedule regular meetings of the team.
@@ -50,7 +50,7 @@ Attendees:
 - [ ] Adrian to follow up about trying to clear desks where people are no longer members
     Both people have been messaged and said they will clear up
 - [x] Adrian to remind John about price rises
-- [ ] Jackie to investigate blinds in the Events Space (with the kitchen windows) #2213
+- [ ] Jackie to investigate blinds in the Events Space (with the kitchen windows) [Ticket](https://github.com/DoESLiverpool/somebody-should/issues/2213)
     We got a quote of £600 for event space for fitting
     Blind in fibre arts has fallen down - could that also be fixed at the same time?
     Mike G found some blinds left over from Fibre arts room that might be usable in the event space.
@@ -79,7 +79,7 @@ Needs to get more cleaning materials.
 
 ### Fibre Arts
 
-Embroidery machine not working. Cost of fix is £75 - issue open for quite a long time. Two people blocked on this. #2152. Action Jackie to take machine to get it fixed.
+Embroidery machine not working. Cost of fix is £75 - issue open for quite a long time. Two people blocked on this. [Ticket](https://github.com/DoESLiverpool/somebody-should/issues/2152). Action Jackie to take machine to get it fixed.
 
 
 ### 3D Printing
