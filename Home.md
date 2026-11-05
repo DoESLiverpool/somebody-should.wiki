@@ -21,7 +21,7 @@ L3 8HL_ [(see map)](https://www.google.com/maps/place/DoES+Liverpool/@53.4105409
  * Out of hours workshop access is £47 per month, including membership. Out of hours access allows usage before 9:30am and after 5:30pm, and all day at weekends. Any time used during regular business hours is still charged at the normal day rate.
  * Hotdesking/Daily workshop use is £17 per day/£8.50 per half day (£15/£7.50 if you're a member).
  * Flexi Desking is £109 per month, including membership. This allows the user to come and go as they please, within a fair usage policy, and not worry about paying for a half day if they're only in for an hour or two. 
- * Registered Address and Mailbox is £170 per year, not including membership.
+ * Registered Address and Mailbox is £170 per year, not including membership (or £17 per month).
 
 **Payment** - You can set up a Paypal account for a desk or workshop access using the [DoES website](https://doesliverpool.com/services/) or a standing order for one-off or recurrent payments using these [details](https://github.com/DoESLiverpool/somebody-should/wiki/DoES-Liverpool-Bank-Details).
 
