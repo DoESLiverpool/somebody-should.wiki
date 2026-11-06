@@ -7,7 +7,7 @@ If you want to book a room, see [[Booking Rooms]].
 # Event Space
 _Straight ahead at the top of the stairs._  Far wall is all windows.
 
-Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) prices are usually £120/day, £60 for a half day or £36 for an evening. Contact hello@doesliverpool.com to book.
+Open events are generally free to book, but if you have a private event (eg a company away day or private seminar) prices are usually £139/day, £70 for a half day or £41 for an evening. Contact hello@doesliverpool.com to book.
 
 See [the DoES Liverpool events calendar](http://doesliverpool.com/calendar/) for potential availability, or Dinky 3.0 Meeting Room below for a smaller alternative
 
