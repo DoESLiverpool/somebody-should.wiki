@@ -11,28 +11,28 @@ Attendees: Kris, Sarah, Andrew, Dan, Jackie (chair), Adrian (minutes), Sanna, Ne
 
 ## Actions from the last meeting
 - [ ] Induction processes to be reviewed (Mike and Jackie)
-      * Jackie and Mike are planning to talk about it on Friday afternoon
+  * Jackie and Mike are planning to talk about it on Friday afternoon
 - [ ] Create events space booking document that can be used for promotion (Chris T)
-      * Chris T not here for an update
+  * Chris T not here for an update
 - [ ] Procedure to induct event organisers (Jackie & Mike)
-      * Jackie has made a start and expects to have finished the document next month (inc. discussing with Mike)
+  * Jackie has made a start and expects to have finished the document next month (inc. discussing with Mike)
 - [ ] Improve reporting of broken sewing machines Suggestion is to put up signage to make this clearer to people using the machines. Make sure the names of the machines are clear so we can track which are breaking. (Fibre Arts Team)
-      * No-one present from the Fibre Arts machine
+  * No-one present from the Fibre Arts machine
 - [ ] Need to do more PAT testing, which can be done as part of hack the space (Mike G) #1860
-      * Assim has done the online course; Adrian and Assim did most of the laser-cutter room and area around the vinyl cutter at the Hack the Space day
+  * Assim has done the online course; Adrian and Assim did most of the laser-cutter room and area around the vinyl cutter at the Hack the Space day
 - [ ] Fibre arts team will lead on raising the issue of keeping the space tidy and using equipment appropriately, Michael Dales also happy to help. (Michael D and Snoof). 
-      * No-one present, no update.
+  * No-one present, no update.
 - [x] Chris T to create physical broken labels that can be put in place on broken equipment
-      * Assim has done this.  There's 
+  * Assim has done this.  There's a page explaining it on the wiki at https://github.com/DoESLiverpool/somebody-should/wiki/Equipment-tagging-at-DoES
 - [x] Add cleaning bed to laser induction spreadsheet/form and tell Darran (Jackie)
-      * Jackie has now told Darran
+  * Jackie has now told Darran
 - [ ] Mike to create an issue to check/set up induction forms for other machines that would need it
-      * No update
+  * No update
 - [ ] Adrian to follow up about trying to clear desks where people are no longer members
-      * Adrian hasn't followed up on the bike, will do
-      * Mike had spoken to Russ who was supposed to be cleaning his old desk, but hasn't yet.  Mike will chase up
+  * Adrian hasn't followed up on the bike, will do
+  * Mike had spoken to Russ who was supposed to be cleaning his old desk, but hasn't yet.  Mike will chase up
 - [ ] Jackie to investigate blinds in the Events Space (with the kitchen windows) #2213
-      * Andrew has had blinds done elsewhere, so will get another quote once he's got the dimensions
+  * Andrew has had blinds done elsewhere, so will get another quote once he's got the dimensions
 
 ## TEAM UPDATES
 
@@ -70,7 +70,7 @@ The issues are those [labelled with the `Meeting Actions` label](https://github.
 ### 15th Birthday
 * We can mention it in the Christmas Party
 
-### Bage Maker
+### Badge Maker
 * New badges for the badge maker have arrived (they're currently on Mike's desk), beyond that there's no update
 
 ### PAT test all the appliances
@@ -108,7 +108,7 @@ Price rises are up on the posters in the space.
 * [ACTION] Jackie to suggest event-related issues on optimism
 * What domain name should we use for `optimism`.  Going with `my.doesliverpool.com`
 * Making the front-door downstairs wheelchair accessible.
-  * [ACTION] Jackie to introduce Kris to the landlord to discuss further
+  * [ACTION] Jackie to introduce Kris to the landlord to discuss wheelchair access for front door further
 * Andrew asked about advertising to get new members in
   * We should distribute the flyers more (need to update prices)
   * Getting more photos of the space would be good
