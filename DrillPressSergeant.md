@@ -4,7 +4,7 @@ Quick links: [[Usage|DrillPressSergeant#using the machine]] • [[Troubleshootin
 
 | Nickname | Make | Model | Where | Manual | Issue Tracker | Status |
 | -------- | ---- | ----- | ----- | ------ | ------ | ------ |
-| Drill "Sergeant" | Chester Machine Tools | [D13R](https://shop.chesterhobbystore.com/collections/drills/products/d-series-drills?variant=11894647849007) | [[CNC Workshop\|Rooms#metal-working-room]] | TBC | [Tool: Drill - Sergeant](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Drill%20-%20Sergeant) | TBC |
+| Drill "Sergeant" | Chester Machine Tools | [D13R](https://shop.chesterhobbystore.com/collections/drills/products/d-series-drills?variant=11894647849007) | [[CNC Workshop\|Rooms#metal-working-room]] | [Here](https://www.chesterhobbystore.com/wp-content/uploads/2020/11/D-Series-Drill-Press-manual.pdf) | [Tool: Drill - Sergeant](https://github.com/DoESLiverpool/somebody-should/labels/Tool%3A%20Drill%20-%20Sergeant) | TBC |
 
 ![Class Orange Equipment](./img/risk/class-orange.png)
 ![Do not leave unattended](./img/risk/do-not-leave-unattended.png)
