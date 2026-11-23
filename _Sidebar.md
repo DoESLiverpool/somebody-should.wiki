@@ -26,6 +26,8 @@ WiFi: DoESLiverpool, password: `decafbad00`
     * [[Fire Escape Procedure]] 🚒
 * Bank and PayPal Details
     * [DoES Liverpool Bank Details](DoES-Liverpool-Bank-Details) 💷
+* Workshop Maintenance
+    * [[Equipment tagging at DoES]]
 
 or
 * [Edit the Sidebar](https://github.com/DoESLiverpool/somebody-should/wiki/_Sidebar/_edit)
